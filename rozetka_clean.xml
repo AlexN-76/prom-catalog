@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<yml_catalog date="2026-11-29 19:16">
+<yml_catalog date="2026-11-30 01:28">
   <shop>
     <name>Магазин СантехниК</name>
     <company>565043</company>
@@ -284660,14 +284660,14 @@ Lidz Handmade H4545HB – це не просто мийка, це централ
     <price>2963</price>
     <currencyId>UAH</currencyId>
     <categoryId>130110</categoryId>
+    <picture>https://images.prom.ua/qGfOA-42WyQb-PS4JoO3plUB_sKuA2uCD4eFuLkarlM=/7935643263_umyvalnik-uglovoj-valeso.jpg</picture>
+    <picture>https://images.prom.ua/FM89X4PdsTQrDQJPZQ5i98lwUJk59gzY7H6qG6KW60I=/7935646393_umyvalnik-uglovoj-valeso.jpg</picture>
     <picture>https://images.prom.ua/nj6wAivLYWWnXSJfG9bcq-Hp7j1nuIi88vEzVzW6GV4=/7476832104_umyvalnik-uglovoj-valeso.jpg</picture>
     <picture>https://images.prom.ua/JrByGk9qfnws5owYIsat4bx_cL3MFnpehteL8O4fuZk=/7476832106_umyvalnik-uglovoj-valeso.jpg</picture>
     <picture>https://images.prom.ua/Mn52bbCi8reW8gK5b1OVi2NOfkd_CW4qN6-6GepU1s4=/7476832108_umyvalnik-uglovoj-valeso.jpg</picture>
     <picture>https://images.prom.ua/lYqXQilu1cn5bY_ay3nsdKN9FW6b6-cA5STfe56wBvU=/7476832109_umyvalnik-uglovoj-valeso.jpg</picture>
     <picture>https://images.prom.ua/gQTvVrMXeCw0Y__2IyaDisjCnuKbRWKqVdKMcq8qaYc=/7476832111_umyvalnik-uglovoj-valeso.jpg</picture>
     <picture>https://images.prom.ua/0DoBMmLyZ2Yof9KgGIAxZUBP56wz1yXVlfufNbZr2sA=/7476832113_umyvalnik-uglovoj-valeso.jpg</picture>
-    <picture>https://images.prom.ua/t2AaUVmj_6vllf-XrYpEVezlp7lfPc1Mmn81XPhl6lI=/7476832114_umyvalnik-uglovoj-valeso.jpg</picture>
-    <picture>https://images.prom.ua/loMx5v5huKxa8yLI_CO5-E6Sivu-iEHtozI41nZSgek=/7476832116_umyvalnik-uglovoj-valeso.jpg</picture>
     <stock_quantity>18</stock_quantity>
     <name>Умывальник угловой VALESO A406, фаянсовый, с отверстием для смесителя, 460x460x160 мм (SP000053534)</name>
     <name_ua>Умивальник кутовий VALESO A406, фаянсовий, з отвором для змішувача, 460x460x160 мм (SP000053534)</name_ua>
@@ -284760,10 +284760,10 @@ Lidz Handmade H4545HB – це не просто мийка, це централ
     <price>2903</price>
     <currencyId>UAH</currencyId>
     <categoryId>130110</categoryId>
+    <picture>https://images.prom.ua/uJhCXCZif_7cixU1s8PBNejVqAFmoObjPj9WgJvZzIM=/7935623112_umyvalnik-nakladnoj-valeso.jpg</picture>
+    <picture>https://images.prom.ua/crxvuOx_ALDXDvUrrBqz1U10qsRsdEJTQDiMnJhLyBQ=/7935624355_umyvalnik-nakladnoj-valeso.jpg</picture>
     <picture>https://images.prom.ua/xKWOla5TobktaUl6JOM491UnLbFSJaV3PLMePvKFoFs=/7476832136_umyvalnik-nakladnoj-valeso.jpg</picture>
     <picture>https://images.prom.ua/w6TTF5EGBigMDhDrn3hz2BrSdb_cVhMK8OyzvnZUlg0=/7476832139_umyvalnik-nakladnoj-valeso.jpg</picture>
-    <picture>https://images.prom.ua/TQYe1LTOsFf-BQFSHS7IPGiiu_ocntEnYe2CzlVK6d8=/7476832140_umyvalnik-nakladnoj-valeso.jpg</picture>
-    <picture>https://images.prom.ua/u-1UXT2kIAqRnqXG0Xolob1oYSd7zhLSsjhvEd2FZNY=/7476832141_umyvalnik-nakladnoj-valeso.jpg</picture>
     <picture>https://images.prom.ua/rwiTMENYzQynuFMPFjJTlnaBQf-67vJ4j2PfECpNYyQ=/7476832143_umyvalnik-nakladnoj-valeso.jpg</picture>
     <picture>https://images.prom.ua/lxsLCfonWof2FbwtBaHAojTGygOX-GmdkLBh_eXWodo=/7476832145_umyvalnik-nakladnoj-valeso.jpg</picture>
     <picture>https://images.prom.ua/uflsg17tGN6FCgLKdWg2NMvRMRDFmtPxNadBcxmMBto=/7476832148_umyvalnik-nakladnoj-valeso.jpg</picture>
@@ -284771,8 +284771,158 @@ Lidz Handmade H4545HB – це не просто мийка, це централ
     <stock_quantity>43</stock_quantity>
     <name>Умывальник накладной VALESO A173, фаянсовый, квадратный 410x410 мм (SP000053536)</name>
     <name_ua>Умивальник накладний VALESO A173, фаянсовий, квадратний 410x410 мм (SP000053536)</name_ua>
-    <description>&lt;div&gt;&lt;p&gt;Откройте для себя воплощение современного стиля и функциональности с накладным умывальником &lt;strong&gt;VALESO A173&lt;/strong&gt;. Эта модель станет центральным акцентом вашей ванной комнаты благодаря своему элегантному дизайну и безупречному качеству исполнения.&lt;/p&gt;&lt;h2&gt;Ключевые преимущества VALESO A173:&lt;/h2&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Изящный дизайн:&lt;/strong&gt; Квадратная форма и накладной тип установки на столешницу придают интерьеру легкость и соответствуют последним тенденциям в дизайне санузлов. Глянцевая поверхность подчеркивает чистоту и добавляет блеска.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Высококачественный фаянс:&lt;/strong&gt; Изготовленный из первоклассного фаянса, умывальник VALESO A173 отличается идеальной гладкостью, повышенной устойчивостью к царапинам и легкостью в уходе, сохраняя свой безупречный вид на долгие годы.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Оптимальные размеры:&lt;/strong&gt; С компактными габаритами 410x410x150 мм, этот умывальник идеально подходит как для просторных, так и для небольших ванных комнат, позволяя рационально использовать пространство столешницы.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Продуманная функциональность:&lt;/strong&gt; Центральное расположение чаши и наличие отверстия под смеситель обеспечивают удобство в использовании и легкость подключения вашего выбранного смесителя.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Гарантированная надежность:&lt;/strong&gt; Бренд VALESO гарантирует долговечную эксплуатацию и безупречный внешний вид изделия, подтверждая это 10-летней гарантией.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;strong&gt;Обратите внимание:&lt;/strong&gt; Умывальник поставляется без донного клапана, что дает вам свободу выбора идеального аксессуара, который вы можете приобрести отдельно. Для этой модели подходит сифон с узкой горловиной (65 мм), что обеспечивает легкость монтажа и эффективный отвод воды.&lt;/p&gt;&lt;p&gt;VALESO A173 – это сочетание эстетики, практичности и долговечности, созданное для вашего комфорта и удовольствия.&lt;/p&gt;&lt;br&gt;&lt;br&gt;&lt;h2&gt;Технические характеристики:&lt;/h2&gt;&lt;table&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;Вид сантехнического изделия&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;Умывальник&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;Установка умывальника&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;Накладная&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;Форма умывальника&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;Квадратная&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;Материал умывальника&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;Фаянс&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;Ширина&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;410 мм&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;Глубина&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;150 мм&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;Высота&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;150 мм&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;Гарантийный срок&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;10 лет&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;Количество отверстий под смеситель&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;Одно&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;Расположение отверстия под смеситель&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;По центру&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;Сифон&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;подходит сифон с узкой горловиной (65 мм)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;Стиль исполнения&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;Современный&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;Цвет&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;Белый&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;Страна производитель&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;Китай&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;</description>
-    <description_ua>&lt;div&gt;&lt;p&gt;Відкрийте для себе втілення сучасного стилю та функціональності з накладним умивальником &lt;strong&gt;VALESO A173&lt;/strong&gt;. Ця модель стане центральним акцентом вашої ванної кімнати, завдяки своєму елегантному дизайну та бездоганній якості виконання.&lt;/p&gt;&lt;h2&gt;Ключові переваги VALESO A173:&lt;/h2&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Витончений дизайн:&lt;/strong&gt; Квадратна форма та накладний тип установки на стільницю надають інтер'єру легкості та відповідають останнім тенденціям у дизайні санвузлів. Глянцева поверхня підкреслює чистоту та додає блиску.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Високоякісний фаянс:&lt;/strong&gt; Виготовлений з першокласного фаянсу, умивальник VALESO A173 відрізняється ідеальною гладкістю, підвищеною стійкістю до подряпин та легкістю у догляді, зберігаючи свій бездоганний вигляд на довгі роки.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Оптимальні розміри:&lt;/strong&gt; З компактними габаритами 410x410x150 мм, цей умивальник ідеально підходить як для просторих, так і для невеликих ванних кімнат, дозволяючи раціонально використовувати простір стільниці.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Продумана функціональність:&lt;/strong&gt; Центральне розташування чаші та наявність отвору під змішувач забезпечують зручність у використанні та легкість підключення вашого обраного змішувача.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Гарантована надійність:&lt;/strong&gt; Бренд VALESO гарантує довговічну експлуатацію та бездоганний зовнішній вигляд виробу, підтверджуючи це 10-річною гарантією.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;strong&gt;Зверніть увагу:&lt;/strong&gt; Умивальник постачається без донного клапана, що дає вам свободу вибору ідеального аксесуара, який ви можете придбати окремо. Для цієї моделі підходить сифон з вузькою горловиною (65 мм), що забезпечує легкість монтажу та ефективний відвід води.&lt;/p&gt;&lt;p&gt;VALESO A173 – це поєднання естетики, практичності та довговічності, створене для вашого комфорту та задоволення.&lt;/p&gt;&lt;br&gt;&lt;br&gt;&lt;h2&gt;Технічні характеристики:&lt;/h2&gt;&lt;table&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;Вид сантехнічного вироба&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;Умивальник&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;Встановлення умивальника&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;Накладна&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;Форма вмивальника&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;Квадратна&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;Матеріал умивальника&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;Фаянс&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;Ширина&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;410 мм&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;Глибина&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;150 мм&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;Висота&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;150 мм&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;Гарантійний термін&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;10 років&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;Кількість отворів під змішувач&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;Одне&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;Розташування отвору під змішувач&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;По центру&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;Сіфон&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;підходить сифон з вузькою горловиною (65 мм)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;Стиль виконання&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;Сучасний&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;Колір&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;Білий&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;Країна-виробник&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;Китай&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;</description_ua>
+    <description>&lt;div&gt;
+&lt;p&gt;Откройте для себя воплощение современного стиля и функциональности с накладным умывальником &lt;strong&gt;VALESO A173&lt;/strong&gt;. Эта модель станет центральным акцентом вашей ванной комнаты, благодаря своему элегантному дизайну и безупречному качеству исполнения.&lt;/p&gt;
+&lt;h2&gt;Ключевые преимущества VALESO A173:&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Витончений дизайн:&lt;/strong&gt; Квадратная форма и накладной тип установки на столешницу придают интерьеру легкости и соответствуют последним тенденциям в дизайне санузлов. Глянцевая поверхность подчеркивает чистоту и придает блеск.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Высококачественный фаянс:&lt;/strong&gt; Изготовлен из первоклассного фаянса, умывальник VALESO A173 отличается идеальной гладкостью, повышенной устойчивостью к царапинам и легкостью в уходе, сохраняя свой безупречный вид на долгие годы.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Оптимальные размеры:&lt;/strong&gt; С компактными габаритами 410x410x150 мм, этот умывальник идеально подходит как для просторных, так и для небольших ванных комнат, позволяя рационально использовать пространство столешницы.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Продуманная функциональность:&lt;/strong&gt; Центральное расположение чаши и наличие отверстия под смеситель обеспечивают удобство в использовании и легкость подключения вашего выбранного смесителя.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Гарантированная надежность:&lt;/strong&gt; Бренд VALESO гарантирует долговечную эксплуатацию и безупречный внешний вид изделия, подтверждая это 10-летней гарантией.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Обратите внимание:&lt;/strong&gt; Умывальник поставляется без донного клапана, что дает вам свободу выбора идеального аксессуара, который вы можете приобрести отдельно. Для данной модели подходит сифон с узкой горловиной (65 мм), обеспечивающий легкость монтажа и эффективный отвод воды.&lt;/p&gt;
+&lt;p&gt;VALESO A173 – это сочетание эстетики, практичности и долговечности, созданное для вашего комфорта и удовольствия.&lt;/p&gt;
+ 
+
+&lt;h2&gt;Технические характеристики:&lt;/h2&gt;
+&lt;table&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;Вид сантехнического изделия&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;Умывальник&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;Установка умывальника&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;Накладная&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;Форма умывальника&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;Квадратная&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;Материал умывальника&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;Фаянс&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;Ширина&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;410 мм&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;Глубина&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;150 мм&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;Длина&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;410 мм&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;Гарантийный срок&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;10 лет&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;Количество отверстий под смеситель&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;Одно&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;Расположение отверстия под смеситель&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;По центру&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;Сифон&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;подходит сифон с узкой горловиной (65 мм)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;Стиль исполнения&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;Современный&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;Цвет&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;Белый&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;Страна производитель&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;Китай&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;/div&gt;</description>
+    <description_ua>&lt;div&gt;
+&lt;p&gt;Відкрийте для себе втілення сучасного стилю та функціональності з накладним умивальником &lt;strong&gt;VALESO A173&lt;/strong&gt;. Ця модель стане центральним акцентом вашої ванної кімнати, завдяки своєму елегантному дизайну та бездоганній якості виконання.&lt;/p&gt;
+&lt;h2&gt;Ключові переваги VALESO A173:&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Витончений дизайн:&lt;/strong&gt; Квадратна форма та накладний тип установки на стільницю надають інтер'єру легкості та відповідають останнім тенденціям у дизайні санвузлів. Глянцева поверхня підкреслює чистоту та додає блиску.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Високоякісний фаянс:&lt;/strong&gt; Виготовлений з першокласного фаянсу, умивальник VALESO A173 відрізняється ідеальною гладкістю, підвищеною стійкістю до подряпин та легкістю у догляді, зберігаючи свій бездоганний вигляд на довгі роки.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Оптимальні розміри:&lt;/strong&gt; З компактними габаритами 410x410x150 мм, цей умивальник ідеально підходить як для просторих, так і для невеликих ванних кімнат, дозволяючи раціонально використовувати простір стільниці.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Продумана функціональність:&lt;/strong&gt; Центральне розташування чаші та наявність отвору під змішувач забезпечують зручність у використанні та легкість підключення вашого обраного змішувача.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Гарантована надійність:&lt;/strong&gt; Бренд VALESO гарантує довговічну експлуатацію та бездоганний зовнішній вигляд виробу, підтверджуючи це 10-річною гарантією.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Зверніть увагу:&lt;/strong&gt; Умивальник постачається без донного клапана, що дає вам свободу вибору ідеального аксесуара, який ви можете придбати окремо. Для цієї моделі підходить сифон з вузькою горловиною (65 мм), що забезпечує легкість монтажу та ефективний відвід води.&lt;/p&gt;
+&lt;p&gt;VALESO A173 – це поєднання естетики, практичності та довговічності, створене для вашого комфорту та задоволення.&lt;/p&gt;
+ 
+
+&lt;h2&gt;Технічні характеристики:&lt;/h2&gt;
+&lt;table&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;Вид сантехнічного вироба&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;Умивальник&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;Встановлення умивальника&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;Накладна&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;Форма вмивальника&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;Квадратна&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;Матеріал умивальника&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;Фаянс&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;Ширина&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;410 мм&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;Глибина&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;150 мм&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;Довжина&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;410 мм&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;Гарантійний термін&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;10 років&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;Кількість отворів під змішувач&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;Одне&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;Розташування отвору під змішувач&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;По центру&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;Сіфон&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;підходить сифон з вузькою горловиною (65 мм)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;Стиль виконання&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;Сучасний&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;Колір&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;Білий&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;Країна-виробник&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;Китай&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;/div&gt;</description_ua>
     <param name="Вид сантехнического изделия">Умывальник</param>
     <param name="Высота" unit="мм">150</param>
     <param name="Установка умывальника">Накладная</param>
@@ -284787,23 +284937,23 @@ Lidz Handmade H4545HB – це не просто мийка, це централ
     <param name="Стиль исполнения">Современный</param>
     <param name="Форма умывальника">Квадратная</param>
     <param name="Ширина" unit="мм">410</param>
-    <param name="Гарантія" unit="">10 років</param>
-    <param name="Глибина додаткової чаші, мм" unit="">відсутня</param>
-    <param name="Глибина мийки, мм" unit="">150</param>
-    <param name="Глибина основної чаші, мм" unit="">150</param>
-    <param name="Країна виробника" unit="">Китай</param>
     <param name="Материал" unit="">Фаянс</param>
-    <param name="Наявність чаші/ робочої поверхні (сушки)" unit="">одна основна чаша без сушки</param>
-    <param name="Особливості мийки" unit="">отвір під змішувач</param>
-    <param name="Розмір додаткової чаші, мм" unit="">відсутня</param>
-    <param name="Розмір мийки (ШхГхВ), мм" unit="">410*410*150</param>
-    <param name="Розташування чаші" unit="">центральна</param>
-    <param name="Сифон" unit="">підходить сифон з вузькою горловиною (65 мм)</param>
-    <param name="Тип мийки" unit="">накладна</param>
     <param name="Тип установки" unit="">Накладний</param>
-    <param name="Фактура поверхні" unit="">глянцева</param>
+    <param name="Гарантія" unit="">10 років</param>
     <param name="Форма мойки" unit="">Квадратная</param>
+    <param name="Глибина мийки, мм" unit="">150</param>
+    <param name="Розмір мийки (ШхГхВ), мм" unit="">410*410*150</param>
+    <param name="Наявність чаші/ робочої поверхні (сушки)" unit="">одна основна чаша без сушки</param>
+    <param name="Розмір додаткової чаші, мм" unit="">відсутня</param>
+    <param name="Особливості мийки" unit="">отвір під змішувач</param>
     <param name="Ширина мийки, мм" unit="">410</param>
+    <param name="Країна виробника" unit="">Китай</param>
+    <param name="Глибина додаткової чаші, мм" unit="">відсутня</param>
+    <param name="Глибина основної чаші, мм" unit="">150</param>
+    <param name="Фактура поверхні" unit="">глянцева</param>
+    <param name="Розташування чаші" unit="">центральна</param>
+    <param name="Тип мийки" unit="">накладна</param>
+    <param name="Сифон" unit="">підходить сифон з вузькою горловиною (65 мм)</param>
   </offer>
   <offer id="3087892761" available="true">
     <article>SP000053537</article>
@@ -284985,12 +285135,12 @@ Lidz Handmade H4545HB – це не просто мийка, це централ
     <price>3193</price>
     <currencyId>UAH</currencyId>
     <categoryId>130110</categoryId>
+    <picture>https://images.prom.ua/hWAvgsw_DzMWTUxZ9dQIaxhw5i1bFpMNwx8M-1dBSCE=/7935638328_umyvalnik-nakladnoj-valeso.jpg</picture>
+    <picture>https://images.prom.ua/JAubzLTI-WnLsSMq7wWBXeZOCoHMzJ5OnLMXTZBPmcQ=/7935639896_umyvalnik-nakladnoj-valeso.jpg</picture>
     <picture>https://images.prom.ua/kO2ncKVTCAUx2ZJ7BPxcLzEwUP-fjD-Af9C1M9CuU60=/7476832535_umyvalnik-nakladnoj-valeso.jpg</picture>
-    <picture>https://images.prom.ua/vDUGRYi6zZ4bFeKTDvIzyB9lEJbhmEsGbHU7CSip1wY=/7476832536_umyvalnik-nakladnoj-valeso.jpg</picture>
     <picture>https://images.prom.ua/qcs7WgI2ihizKhRdphAWqJdWR5h9Bi6rgPhC9-6pATw=/7476832537_umyvalnik-nakladnoj-valeso.jpg</picture>
     <picture>https://images.prom.ua/w4SBXiRMN5Z6cOB6qQx8EgYXKyBxS4Xjz9pSH2WxJZs=/7476832538_umyvalnik-nakladnoj-valeso.jpg</picture>
     <picture>https://images.prom.ua/_PtN9_7gNlmVK3BmxNfIh_e3TkOxC8kItP6VmcnmRck=/7476832539_umyvalnik-nakladnoj-valeso.jpg</picture>
-    <picture>https://images.prom.ua/1mj6AYOMIZoZbfK51EWyZzy_WeoNAGhCrxKviuDt31o=/7476832540_umyvalnik-nakladnoj-valeso.jpg</picture>
     <picture>https://images.prom.ua/qt1IwfURE1_5Xeqw71vXG5tefAzxT8QMDnzMQPYliLk=/7476832541_umyvalnik-nakladnoj-valeso.jpg</picture>
     <vendor>Valeso</vendor>
     <stock_quantity>19</stock_quantity>
@@ -285011,23 +285161,23 @@ Lidz Handmade H4545HB – це не просто мийка, це централ
     <param name="Стиль исполнения">Современный</param>
     <param name="Форма умывальника">Прямоугольная</param>
     <param name="Ширина" unit="мм">500</param>
-    <param name="Гарантія" unit="">10 років</param>
-    <param name="Глибина додаткової чаші, мм" unit="">відсутня</param>
-    <param name="Глибина мийки, мм" unit="">110</param>
-    <param name="Глибина основної чаші, мм" unit="">110</param>
-    <param name="Країна виробника" unit="">Китай</param>
     <param name="Материал" unit="">Фаянс</param>
-    <param name="Наявність чаші/ робочої поверхні (сушки)" unit="">одна основна чаша без сушки</param>
-    <param name="Особливості мийки" unit="">без додаткових отворів</param>
-    <param name="Розмір додаткової чаші, мм" unit="">відсутня</param>
-    <param name="Розмір мийки (ШхГхВ), мм" unit="">500*355*110</param>
-    <param name="Розташування чаші" unit="">центральна</param>
-    <param name="Сифон" unit="">підходить сифон з вузькою горловиною (65 мм)</param>
-    <param name="Тип мийки" unit="">накладна</param>
     <param name="Тип установки" unit="">Накладний</param>
-    <param name="Фактура поверхні" unit="">глянцева</param>
+    <param name="Гарантія" unit="">10 років</param>
     <param name="Форма мойки" unit="">Прямоугольная</param>
+    <param name="Глибина мийки, мм" unit="">110</param>
+    <param name="Розмір мийки (ШхГхВ), мм" unit="">500*355*110</param>
+    <param name="Наявність чаші/ робочої поверхні (сушки)" unit="">одна основна чаша без сушки</param>
+    <param name="Розмір додаткової чаші, мм" unit="">відсутня</param>
+    <param name="Особливості мийки" unit="">без додаткових отворів</param>
     <param name="Ширина мийки, мм" unit="">500</param>
+    <param name="Країна виробника" unit="">Китай</param>
+    <param name="Глибина додаткової чаші, мм" unit="">відсутня</param>
+    <param name="Глибина основної чаші, мм" unit="">110</param>
+    <param name="Фактура поверхні" unit="">глянцева</param>
+    <param name="Розташування чаші" unit="">центральна</param>
+    <param name="Тип мийки" unit="">накладна</param>
+    <param name="Сифон" unit="">підходить сифон з вузькою горловиною (65 мм)</param>
   </offer>
   <offer id="3087892765" available="true">
     <article>SP000053541</article>
@@ -285541,8 +285691,9 @@ Lidz Handmade H4545HB – це не просто мийка, це централ
     <price>3416</price>
     <currencyId>UAH</currencyId>
     <categoryId>130110</categoryId>
+    <picture>https://images.prom.ua/kc-1VMZZLC5xPLBQ6OZp-O6h7Xuw2rOOxDOvWyWICoQ=/7935625578_umyvalnik-vreznoj-valeso.jpg</picture>
+    <picture>https://images.prom.ua/j_VDLp9wtNWKseNhQeVj84YZXix0TMJN4ZvRRyDGz3c=/7935627541_umyvalnik-vreznoj-valeso.jpg</picture>
     <picture>https://images.prom.ua/qO00-pqzE19jB71Vs1bM6fD1fzagScU5or1742do5aY=/7476832602_umyvalnik-vreznoj-valeso.jpg</picture>
-    <picture>https://images.prom.ua/RHeULzrKdHdUKssCZxWVsNQgOqDBFkA-FX3_5BfOv7E=/7476832603_umyvalnik-vreznoj-valeso.jpg</picture>
     <picture>https://images.prom.ua/ZM2qsDwQotr8rEhKU7yuiOEK3PwTwh1SpruYUMRXfsw=/7476832604_umyvalnik-vreznoj-valeso.jpg</picture>
     <picture>https://images.prom.ua/cJaOmsYbjQ1okoVVfpZFga01gj8qXUZwhhiOryFPI-k=/7476832605_umyvalnik-vreznoj-valeso.jpg</picture>
     <picture>https://images.prom.ua/bg1CGoBkgG_eq9LPhX4UPKZNmNUYNz0u-vJDWvSg-Oc=/7476832606_umyvalnik-vreznoj-valeso.jpg</picture>
@@ -285625,6 +285776,8 @@ Lidz Handmade H4545HB – це не просто мийка, це централ
     <price>3675</price>
     <currencyId>UAH</currencyId>
     <categoryId>130110</categoryId>
+    <picture>https://images.prom.ua/oX-b74Mm9WYqdHX6UkHSRbODabH3A_nOd3gt8CWTY2Q=/7935628882_umyvalnik-vreznoj-mebelnyj.jpg</picture>
+    <picture>https://images.prom.ua/NXxqQto913-LDwYz86rM696qM0u6Cl562bizPG0ggZs=/7935636513_umyvalnik-vreznoj-mebelnyj.jpg</picture>
     <picture>https://images.prom.ua/nXIVOq509aYmls-GIPG8oUe6TfCwq4yPed6w0phC-yQ=/7476832769_umyvalnik-vreznoj-mebelnyj.jpg</picture>
     <picture>https://images.prom.ua/B3AxAC_OoAlpnujJNefcOiFt_cwLldldGIoD15KsFC4=/7476832771_umyvalnik-vreznoj-mebelnyj.jpg</picture>
     <picture>https://images.prom.ua/B38JRn7pPq3mgQpPe-zvV7BAcXqsjp6BljTGKGpJ7Ck=/7476832773_umyvalnik-vreznoj-mebelnyj.jpg</picture>
@@ -285633,34 +285786,172 @@ Lidz Handmade H4545HB – це не просто мийка, це централ
     <picture>https://images.prom.ua/tUFLFHEkugAeAYdyTMQAkTqDDUkLUCIwv2kY-QkPh6I=/7476832778_umyvalnik-vreznoj-mebelnyj.jpg</picture>
     <vendor>Чистая линия</vendor>
     <stock_quantity>8</stock_quantity>
-    <name>Умывальник врезной мебельный VALESO A107, прямоугольный фаянсовый 710х465х170 мм, с отверстием под смеситель (SP000053550)</name>
-    <name_ua>Умивальник врізний меблевий VALESO A107, прямокутний фаянсовий 710х465х170 мм, з отвором під змішувач (SP000053550)</name_ua>
-    <description>&lt;div&gt;&lt;h2&gt;Элегантность и функциональность для вашей ванной комнаты&lt;/h2&gt;
-&lt;p&gt;Представляем вашему вниманию умывальник VALESO A107 – идеальное решение для современного интерьера, сочетающее в себе лаконичный дизайн и высокую функциональность. Эта модель предназначена для врезного монтажа в столешницу тумбы, что обеспечивает не только аккуратный и гармоничный вид, но и эффективное использование пространства, скрывая все коммуникации.&lt;/p&gt;
+    <name>Умывальник врезной мебельный VALESO A107, прямоугольный фаянсовый 760х465х170 мм, с отверстием под смеситель (SP000053550)</name>
+    <name_ua>Умивальник врізний меблевий VALESO A107, прямокутний фаянсовий 760х465х170 мм, з отвором під змішувач (SP000053550)</name_ua>
+    <description>&lt;div&gt;
+&lt;h2&gt;Элегантность и функциональность для вашей ванной комнаты&lt;/h2&gt;
+&lt;p&gt;Представляем вашему вниманию умывальник VALESO A107 – идеальное решение для современного интерьера, сочетающее в себе лаконичный дизайн и высокую функциональность. Данная модель предназначена для врезного монтажа в столешницу тумбы, обеспечивающую не только аккуратный и гармоничный вид, но и эффективное использование пространства, скрывая все коммуникации.&lt;/p&gt;
 &lt;h2&gt;Особенности и преимущества умывальника VALESO A107&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;Высококачественный фаянс:&lt;/strong&gt; Изготовлен из долговечного фаянса, умывальник имеет идеально гладкую, белоснежную глянцевую поверхность. Этот материал устойчив к загрязнениям, легко чистится и сохраняет свой первозданный вид на протяжении многих лет, гарантируя гигиеничность.&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;Современный дизайн:&lt;/strong&gt; Прямоугольная форма и чистые линии VALESO A107 идеально впишутся в любой современный или минималистичный интерьер ванной комнаты, добавляя ей изысканности.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Оптимальные размеры:&lt;/strong&gt; Габариты 710х465х170 мм (ширина х глубина х высота) обеспечивают максимальный комфорт во время ежедневного использования, а глубина чаши 170 мм предотвращает разбрызгивание воды.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Оптимальные размеры:&lt;/strong&gt; Габариты 760х465х170 мм (ширина х глубина х высота) обеспечивают максимальный комфорт при ежедневном использовании, а глубина чаши 170 мм предотвращает разбрызгивание воды.&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;Удобство монтажа:&lt;/strong&gt; Врезная конструкция позволяет надежно зафиксировать умывальник в столешнице, создавая единую эстетическую композицию с вашей мебелью.&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;Подготовлен для установки:&lt;/strong&gt; Модель оснащена стандартным отверстием под смеситель, расположенным по центру, что позволяет легко выбрать и установить любую совместимую модель смесителя, соответствующую вашему стилю.&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;Надежность бренда:&lt;/strong&gt; VALESO – это гарантия качества, надежности и современного дизайна, подтвержденная 10-летней гарантией производителя.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h2&gt;Важная информация по комплектации&lt;/h2&gt;
-&lt;p&gt;Обратите внимание: умывальник VALESO A107 поставляется &lt;strong&gt;без донного клапана&lt;/strong&gt; и &lt;strong&gt;без смесителя&lt;/strong&gt;. Вы можете приобрести подходящий донный клапан, смеситель и сифон (подходит сифон с узкой горловиной 65 мм) отдельно в нашем магазине, чтобы полностью укомплектовать вашу ванную комнату.&lt;/p&gt;&lt;br&gt;&lt;br&gt;&lt;h2&gt;Технические характеристики:&lt;/h2&gt;&lt;table&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;Вид сантехнічного вироба&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;Умывальник&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;Материал умывальника&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;Фаянс&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;Установка умывальника&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;Врезная&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;Форма умывальника&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;Прямоугольная&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;Ширина&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;710 мм&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;Глубина&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;465 мм&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;Высота&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;170 мм&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;Цвет&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;Белый&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;Стиль исполнения&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;Современный&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;Количество отверстий под смеситель&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;Одно&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;Расположение отверстия под смеситель&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;По центру&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;Отверстие под перелив&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;Да&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;Сифон&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;Подходит сифон с узкой горловиной (65 мм)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;Гарантийный срок&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;10 лет&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;Страна производитель&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;Китай&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;</description>
-    <description_ua>&lt;div&gt;&lt;h2&gt;Елегантність та функціональність для вашої ванної кімнати&lt;/h2&gt;
+&lt;p&gt;Обратите внимание: умывальник VALESO A107 поставляется &lt;strong&gt;без донного клапана&lt;/strong&gt; и &lt;strong&gt;без смесителя&lt;/strong&gt;. Вы можете приобрести подходящий донный клапан, смеситель и сифон (подходит сифон с узкой горловиной 65 мм) отдельно в нашем магазине, чтобы полностью укомплектовать вашу ванную комнату.&lt;/p&gt;
+ 
+
+&lt;h2&gt;Технические характеристики:&lt;/h2&gt;
+&lt;table&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;Вид сантехнического изделия&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;Умывальник&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;Материал умывальника&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;Фаянс&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;Установка умывальника&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;Врезная&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;Форма умывальника&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;Прямоугольная&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;Ширина&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;760 мм&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;Глубина&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;465 мм&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;Высота&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;170 мм&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;Цвет&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;Белый&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;Стиль исполнения&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;Современный&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;Количество отверстий под смеситель&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;Одно&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;Расположение отверстия под смеситель&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;По центру&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;Отверстие под перелив&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;Так&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;Сифон&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;Подходит сифон с узкой горловиной (65 мм)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;Гарантийный срок&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;10 лет&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;Страна производитель&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;Китай&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;/div&gt;</description>
+    <description_ua>&lt;div&gt;
+&lt;h2&gt;Елегантність та функціональність для вашої ванної кімнати&lt;/h2&gt;
 &lt;p&gt;Представляємо вашій увазі умивальник VALESO A107 – ідеальне рішення для сучасного інтер'єру, що поєднує в собі лаконічний дизайн та високу функціональність. Ця модель призначена для врізного монтажу у стільницю тумби, що забезпечує не лише акуратний та гармонійний вигляд, але й ефективне використання простору, приховуючи всі комунікації.&lt;/p&gt;
 &lt;h2&gt;Особливості та переваги умивальника VALESO A107&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;Високоякісний фаянс:&lt;/strong&gt; Виготовлений з довговічного фаянсу, умивальник має ідеально гладку, білосніжну глянцеву поверхню. Цей матеріал стійкий до забруднень, легко чиститься та зберігає свій первозданний вигляд протягом багатьох років, гарантуючи гігієнічність.&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;Сучасний дизайн:&lt;/strong&gt; Прямокутна форма та чисті лінії VALESO A107 ідеально впишуться в будь-який сучасний або мінімалістичний інтер'єр ванної кімнати, додаючи їй вишуканості.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Оптимальні розміри:&lt;/strong&gt; Габарити 710х465х170 мм (ширина х глибина х висота) забезпечують максимальний комфорт під час щоденного використання, а глибина чаші 170 мм запобігає розбризкуванню води.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Оптимальні розміри:&lt;/strong&gt; Габарити 760х465х170 мм (ширина х глибина х висота) забезпечують максимальний комфорт під час щоденного використання, а глибина чаші 170 мм запобігає розбризкуванню води.&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;Зручність монтажу:&lt;/strong&gt; Врізна конструкція дозволяє надійно зафіксувати умивальник у стільниці, створюючи єдину естетичну композицію з вашими меблями.&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;Підготовлений для встановлення:&lt;/strong&gt; Модель оснащена стандартним отвором під змішувач, розташованим по центру, що дозволяє легко обрати та встановити будь-яку сумісну модель змішувача, що відповідає вашому стилю.&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;Надійність бренду:&lt;/strong&gt; VALESO – це гарантія якості, надійності та сучасного дизайну, підтверджена 10-річною гарантією виробника.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h2&gt;Важлива інформація щодо комплектації&lt;/h2&gt;
-&lt;p&gt;Зверніть увагу: умивальник VALESO A107 постачається &lt;strong&gt;без донного клапана&lt;/strong&gt; та &lt;strong&gt;без змішувача&lt;/strong&gt;. Ви можете придбати відповідний донний клапан, змішувач та сифон (підходить сифон з вузькою горловиною 65 мм) окремо в нашому магазині, щоб повністю укомплектувати вашу ванну кімнату.&lt;/p&gt;&lt;br&gt;&lt;br&gt;&lt;h2&gt;Технічні характеристики:&lt;/h2&gt;&lt;table&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;Вид сантехнічного вироба&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;Умивальник&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;Матеріал умивальника&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;Фаянс&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;Встановлення умивальника&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;Врізна&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;Форма вмивальника&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;Прямокутна&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;Ширина&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;710 мм&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;Глибина&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;465 мм&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;Висота&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;170 мм&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;Колір&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;Білий&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;Стиль виконання&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;Сучасний&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;Кількість отворів під змішувач&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;Одне&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;Розташування отвору під змішувач&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;По центру&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;Отвір під перелив&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;Так&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;Сіфон&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;Підходить сифон з вузькою горловиною (65 мм)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;Гарантійний термін&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;10 років&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;strong&gt;Країна-виробник&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;Китай&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;</description_ua>
+&lt;p&gt;Зверніть увагу: умивальник VALESO A107 постачається &lt;strong&gt;без донного клапана&lt;/strong&gt; та &lt;strong&gt;без змішувача&lt;/strong&gt;. Ви можете придбати відповідний донний клапан, змішувач та сифон (підходить сифон з вузькою горловиною 65 мм) окремо в нашому магазині, щоб повністю укомплектувати вашу ванну кімнату.&lt;/p&gt;
+ 
+
+&lt;h2&gt;Технічні характеристики:&lt;/h2&gt;
+&lt;table&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;Вид сантехнічного вироба&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;Умивальник&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;Матеріал умивальника&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;Фаянс&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;Встановлення умивальника&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;Врізна&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;Форма вмивальника&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;Прямокутна&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;Ширина&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;760 мм&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;Глибина&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;465 мм&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;Висота&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;170 мм&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;Колір&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;Білий&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;Стиль виконання&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;Сучасний&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;Кількість отворів під змішувач&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;Одне&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;Розташування отвору під змішувач&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;По центру&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;Отвір під перелив&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;Так&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;Сіфон&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;Підходить сифон з вузькою горловиною (65 мм)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;Гарантійний термін&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;10 років&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;Країна-виробник&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;Китай&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;/div&gt;</description_ua>
     <param name="Вид сантехнического изделия">Умывальник</param>
     <param name="Материал умывальника">Фаянс</param>
     <param name="Установка умывальника">Врезная</param>
@@ -285674,6 +285965,7 @@ Lidz Handmade H4545HB – це не просто мийка, це централ
     <param name="Ширина" unit="мм">710</param>
     <param name="Глубина" unit="мм">465</param>
     <param name="Высота" unit="мм">170</param>
+    <param name="Цвет">Белый</param>
     <param name="Материал" unit="">Фаянс</param>
     <param name="Тип установки" unit="">Врізна</param>
     <param name="Гарантія" unit="">10 років</param>
@@ -285839,8 +286131,9 @@ Lidz Handmade H4545HB – це не просто мийка, це централ
     <price>3267</price>
     <currencyId>UAH</currencyId>
     <categoryId>130110</categoryId>
+    <picture>https://images.prom.ua/4XsZ21Ahks0Cidf9RKHaesCxk3SSwsMxgutEhaJdF4o=/7935649468_umyvalnik-vreznoj-valeso.jpg</picture>
+    <picture>https://images.prom.ua/5SJ0jnR2dVJgbMgUi1hiO1b8nqYpzAZ8avb0PaNEaqs=/7935653234_umyvalnik-vreznoj-valeso.jpg</picture>
     <picture>https://images.prom.ua/MDU69aiXOIKc_NMT1vP5w6YCjIMGG2MxogjmjiIM0GM=/7476832813_umyvalnik-vreznoj-valeso.jpg</picture>
-    <picture>https://images.prom.ua/Omwlo4_E6lzvaDqqRR9f1eQBNMP-wm7l4yUkwtx3pWs=/7476832814_umyvalnik-vreznoj-valeso.jpg</picture>
     <picture>https://images.prom.ua/_z6TNQTRIdqInn8FBgOB-OBP2hVmoM0irNxwp90oxKM=/7476832815_umyvalnik-vreznoj-valeso.jpg</picture>
     <picture>https://images.prom.ua/IEMYllwgpXV5ImEMYQtGq4CSf2Rc4kWJvczkU4U0xH8=/7476832816_umyvalnik-vreznoj-valeso.jpg</picture>
     <picture>https://images.prom.ua/G0xOgAThzsEyFy3fx-otgD-drP5Z8vSnG_ofrrm9vzk=/7476832817_umyvalnik-vreznoj-valeso.jpg</picture>
@@ -286005,9 +286298,9 @@ Lidz Handmade H4545HB – це не просто мийка, це централ
     <price>4678</price>
     <currencyId>UAH</currencyId>
     <categoryId>130110</categoryId>
+    <picture>https://images.prom.ua/YBbz3Ev-cd7jLIChJ6ULCyKkOulMhM0wS5H5-3b54sM=/7935659012_umyvalnik-vreznoj-mebelnyj.jpg</picture>
+    <picture>https://images.prom.ua/CHT0Yu1WXm0OPJWniiOgbrpmNr5BzxtIw01pSEAALzQ=/7935664023_umyvalnik-vreznoj-mebelnyj.jpg</picture>
     <picture>https://images.prom.ua/0AE0b_lteCtpd9ytouu3XMvQ2AUnf7oR_cxTT6hDgjU=/7476832834_umyvalnik-vreznoj-mebelnyj.jpg</picture>
-    <picture>https://images.prom.ua/w2kDFi0SSJOQblk7ezgzyzeZDuosbQraKs_1KHTkBwE=/7476832835_umyvalnik-vreznoj-mebelnyj.jpg</picture>
-    <picture>https://images.prom.ua/9PFakiYkSp2T_D6JhrkYjqdz7kzdE6umjQqCwRD832k=/7476832836_umyvalnik-vreznoj-mebelnyj.jpg</picture>
     <picture>https://images.prom.ua/NjtWganmAqPa2fjmLY7fVufa9JsvJbtskrZLJqkJTvE=/7476832837_umyvalnik-vreznoj-mebelnyj.jpg</picture>
     <picture>https://images.prom.ua/c3aFZqBs0OGzp8PrsPRdkRWaFEuF0GU2kHkcfHKB8YY=/7476832838_umyvalnik-vreznoj-mebelnyj.jpg</picture>
     <picture>https://images.prom.ua/C97-32hKwOysVnpuzyOTfoEvAaP_Qma4Q2n2C7shn00=/7476832839_umyvalnik-vreznoj-mebelnyj.jpg</picture>
