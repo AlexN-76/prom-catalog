@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<yml_catalog date="2026-12-06 01:20">
+<yml_catalog date="2026-12-06 09:38">
   <shop>
     <name>PlumberShop Suppliers Catalog</name>
     <company>Сантехник</company>
@@ -8246,7 +8246,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/1/0/10830/10830_4.jpg</picture>
         <name>Футорка Thermo Alliance Forte 2"х1" 1/4 НВ SF3745032</name>
         <model>SF3745032</model>
-        <quantity_in_stock>75</quantity_in_stock>
+        <quantity_in_stock>65</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00002738</vendorCode>
         <description>Футорка Thermo Alliance Forte 2"х1 1/4" НВ изготавливается из латуни с никелированным покрытием. Версия каталога: P9ECA</description>
@@ -8647,7 +8647,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/1/0/10816/10816_4.jpg</picture>
         <name>Футорка Thermo Alliance Forte 3/8"х1/4" НВ SF37496</name>
         <model>SF37496</model>
-        <quantity_in_stock>81</quantity_in_stock>
+        <quantity_in_stock>71</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00002752</vendorCode>
         <description>Футорка Thermo Alliance Forte 3/8"х1/4" НВ изготавливается из латуни с никелированным покрытием. Версия каталога: P9ECA</description>
@@ -16872,7 +16872,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/8/5/8519/8519_4.jpg</picture>
         <name>Обратный клапан Thermo Alliance Standart 1 1/2" SD242W40</name>
         <model>SD242W40</model>
-        <quantity_in_stock>65</quantity_in_stock>
+        <quantity_in_stock>60</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00006767</vendorCode>
         <description>Обратный клапан Thermo Alliance Standart 1" 1/2 SD242W40 устанавливается на горизонтальных участках трубопровода для предотвращения обратного потока жидкости в системах отопления и водоснабжения. Корпус изделия и шток выполнены из латуни. Версия каталога: P9ECA</description>
@@ -16895,7 +16895,7 @@
         <param name="Тип изделия">Обратный клапан</param>
         <param name="Версия каталога">P9ECA</param>
       <portal_category_id>13100633</portal_category_id></offer>
-      <offer id="SD00006768" available="true">
+      <offer id="SD00006768" available="">
         <price>804</price>
         <currencyId>UAH</currencyId>
         <categoryId>c1_915</categoryId>
@@ -16906,7 +16906,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/8/5/8518/8518_4.jpg</picture>
         <name>Обратный клапан Thermo Alliance Standart 1 1/4" SD242W32</name>
         <model>SD242W32</model>
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00006768</vendorCode>
         <description>Обратный клапан Thermo Alliance Standart 1" 1/4 SD242W32 устанавливается на горизонтальных участках трубопровода для предотвращения обратного потока жидкости в системах отопления и водоснабжения. Корпус изделия и шток выполнены из латуни. Версия каталога: P9ECA</description>
@@ -23551,7 +23551,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/2/4286/4286_7.jpg</picture>
         <name>Удлинитель Thermo Alliance Standart 30х1/2" хром SD1301530</name>
         <model>SD1301530</model>
-        <quantity_in_stock>3</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00010132</vendorCode>
         <description>Удлинитель для труб Thermo Alliance Standart 30 мм х 1/2" SD1301530 изготавливается из латуни и имеет хромированное покрытие. Резьба присоединения - 1/2", длина фитинга - 30 мм. Версия каталога: P9ECA</description>
@@ -56033,7 +56033,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/3/5/35625/35625_7.jpg</picture>
         <name>Фильтр самопромывной Thermo Alliance Forte 1/2" с редуктором для горячей воды SF128W15H</name>
         <model>SF128W15H</model>
-        <quantity_in_stock>48</quantity_in_stock>
+        <quantity_in_stock>43</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00041728</vendorCode>
         <description>Защита сантехнического и теплотехнического оборудования от избыточного динамического и статического давления, от механических примесей, которые могут оказаться в водопроводной воде очень важна. Для выполнения этих функций разработан фильтр самопромывной Thermo Alliance Forte 1/2" с редуктором для горячей воды. Фильтрующая сетка &amp;#8212; из стали нержавеющей, а корпус изделия, сгоны американка &amp;#8212; латунные. Изделие укомплектовано манометром с диапазоном измерения 0&amp;#247;10 бар. Версия каталога: P9ECA</description>
@@ -62744,7 +62744,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/1/41774/41774_5.jpg</picture>
         <name>Угол Thermo Alliance Standart 1/2" ВН SD42115U</name>
         <model>SD42115U</model>
-        <quantity_in_stock>18</quantity_in_stock>
+        <quantity_in_stock>8</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00047882</vendorCode>
         <description>Уголок Thermo Alliance Standart 1/2" ВН SD42115U (удлиненный, усиленный) снабжен на одном конце внутренней резьбой, на другом наружной, размером 1/2 дюйма. Такие фитинги используют при монтаже инженерных систем для выполнения поворота трубопровода под углом 90&amp;#176;. Для обеспечения герметичности соединений необходимо использовать уплотнитель. Материал изготовления (латунь) прочен и устойчив к коррозии, это обеспечивает надежную, долговременную службу изделия. Версия каталога: P9ECA</description>
@@ -67099,7 +67099,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/1/41030/41030_20.jpg</picture>
         <name>Насос для повышения давления Thermo Alliance LGS25-13Z (латунь)</name>
         <model>LGS2513Z</model>
-        <quantity_in_stock>3</quantity_in_stock>
+        <quantity_in_stock>2</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00047137</vendorCode>
         <description>Насос Thermo Alliance LGS25-13Z предназначен для повышения давления как в замкнутых, так и в незамкнутых системах, системах отопления, кондиционирования и водоснабжения. Версия каталога: P9ECA</description>
@@ -84346,7 +84346,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/5/45589/45589_9.jpg</picture>
         <name>Мойка для кухни интегрированная Lidz Handmade H6350BL крыло слева (LDH6350BRUL45589) Brushed Black PVD 3,0/1,0 мм</name>
         <model>LDH6350BLPVD45589</model>
-        <quantity_in_stock>73</quantity_in_stock>
+        <quantity_in_stock>72</quantity_in_stock>
         <vendor>Lidz</vendor>
         <vendorCode>SD00051713</vendorCode>
         <description>Прямоугольная мойка для кухни Lidz Handmade H6350BL ручной работы из нержавеющей стали толщиной 3,0/1,0 мм. Интегрированная мойка устанавливается заподлицо, над или под столешницей, черная PVD-поверхность с брашированной отделкой практична в ежедневном использовании; крыло слева. В комплекте сифон, корзинчатый вентиль и дозатор; гарантия 36 месяцев. Версия каталога: P9ECA</description>
@@ -98390,7 +98390,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/6/46103/46103_5.jpg</picture>
         <name>Набор для гигиенического душа Lidz Kubis 110 Nickel LDKUB110NKS46103 прямоугольный</name>
         <model>LDKUB110NKS46103</model>
-        <quantity_in_stock>55</quantity_in_stock>
+        <quantity_in_stock>54</quantity_in_stock>
         <vendor>Lidz</vendor>
         <vendorCode>SD00052227</vendorCode>
         <description>Набор для гигиенического душа Lidz Kubis 110 Nickel прямоугольный отличается строгим и современным дизайном, который впишется в любой интерьер ванной комнаты. Прямоугольные формы подчеркивают четкость линий, а никелевое покрытие придает изделию благородный вид и надежную защиту от коррозии и механических повреждений. Благодаря использованию высококачественных материалов, этот набор прослужит долгие годы, сохраняя свою функциональность и эстетическую привлекательность. Версия каталога: P9ECA</description>
@@ -105134,7 +105134,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/7/47528/47528_7.jpg</picture>
         <name>Комплект Lidz Handmade H6350BL Мойка для кухни интегрированная крыло слева BlackPVD в комплекте с дозатором + Lidz K01B Корзина для кухонной мойки</name>
         <model>LDH6350BLPVD4558947528</model>
-        <quantity_in_stock>73</quantity_in_stock>
+        <quantity_in_stock>72</quantity_in_stock>
         <vendor>Lidz</vendor>
         <vendorCode>SD00053652</vendorCode>
         <description>Комплект Lidz Handmade H6350BL (BlackPVD) сочетает черную мойку с левым крылом, дозатор и корзину Lidz K01B, добавляя функциональности и элегантности кухонному пространству. Версия каталога: P9ECA</description>
@@ -108554,7 +108554,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/7/47061/47061_3.jpg</picture>
         <name>Смеситель для кухни Brinex Pure 015F3 с гибким изливом   Black Matt BRIPUR015F3BLM</name>
         <model>BRIPUR015F3BLM</model>
-        <quantity_in_stock>86</quantity_in_stock>
+        <quantity_in_stock>85</quantity_in_stock>
         <vendor>Brinex</vendor>
         <vendorCode>SD00053185</vendorCode>
         <description>Модель Brinex Pure 015F3 в цвете черный &amp;#8212; смеситель для кухни с гибким изливом и удобной регулировкой температуры и напора одним рычагом. Гибкий излив легко направить в любую часть мойки &amp;#8212; удобно мыть крупную посуду, а корпус из нержавеющей стали 201 не боится влаги. Черный цвет станет стильным акцентом современной кухни, а производитель дает гарантию 12 месяцев. Версия каталога: P9ECA</description>
@@ -121150,7 +121150,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/7/47515/47515_4.jpg</picture>
         <name>Qtap Сиденье для унитаза напольного (Grand) 560×363×30 мм, White, с микролифтом, Slim Duroplast, Quick Release QT26228301W3</name>
         <model>QT26228301W3</model>
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00053639</vendorCode>
         <description>Сиденье для унитаза напольного типа Qtap изготовлено из прочного дюропласта, устойчивого к царапинам и выцветанию. Оснащено микролифтом для плавного и бесшумного опускания крышки, а система Quick Release обеспечивает лёгкое снятие для ухода и очистки. Тонкий корпус Slim делает сиденье эстетичным и удобным в использовании. Версия каталога: P9ECA</description>
@@ -122226,7 +122226,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/7/47232/47232_5.jpg</picture>
         <name>Обратный клапан с латунным штоком Thermo Alliance Forte 2"ВВ никель TAF240W50</name>
         <model>TAF240W50</model>
-        <quantity_in_stock>12</quantity_in_stock>
+        <quantity_in_stock>7</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00053356</vendorCode>
         <description>Обратный клапан Thermo Alliance серии Forte (арт. TAF240W50) используется в системах водоснабжения и сантехнических коммуникациях для предотвращения обратного потока воды. Изготовлен из прочного материала с латунным штоком, что гарантирует надежность и длительный срок службы. Обеспечивает стабильную работу системы, предотвращая нежелательные изменения направления потока жидкости. Версия каталога: P9ECA</description>
@@ -127138,7 +127138,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/8/48437/48437_9.jpg</picture>
         <name>Фильтр-дешламатор Thermo Alliance Forte 3/4", универсальный (магнитный шламоуловитель) TAF410G20</name>
         <model>TAF410G20</model>
-        <quantity_in_stock>11</quantity_in_stock>
+        <quantity_in_stock>9</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00054561</vendorCode>
         <description>Фильтр-дешламатор Thermo Alliance Forte TAF410G20 эффективно очищает теплоноситель от шлама и металлических частиц. Встроенный магнит улавливает мельчайшие загрязнения, продлевая срок службы оборудования, а универсальная конструкция позволяет устанавливать фильтр как в горизонтальном, так и в вертикальном положении. Корпус выполнен из армированного полиамида PA66G30, фильтрующий элемент &amp;#8212; из нержавеющей стали, корпус дивертора и шаровые краны &amp;#8212; из латуни CW617N. Версия каталога: P9ECA</description>
@@ -471785,7 +471785,7 @@ AIM - це відомий завод-виробник, що має високи�
         <personal_price>30.80</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>0</stock_quantity>
-        <main_stock_quantity>0</main_stock_quantity>
+        <main_stock_quantity>1</main_stock_quantity>
         <name>Смеситель для кухни Globus Lux Solly GLSO-0107</name>
         <description>Смеситель SOLLY GLSO-0107  Globus Lux для кухни с вытяжным носом&lt;br&gt;&lt;br&gt;Преимущества смесителей Globus Lux:&lt;br&gt;1 Долговечность и безотказность в эксплуатации&lt;br&gt;2 Элегантность форм, прочность и надежность&lt;br&gt;3 Высокая функциональность&lt;br&gt;4 Использование качественных экологически чистых материалов&lt;br&gt;5 Инновационные технологии производства&lt;br&gt;6 Корпус изготовлен из латуни с содержанием меди не менее 70%&lt;br&gt;&lt;br&gt;Комплектация:&lt;br&gt;Смеситель латунный&lt;br&gt;Лейка&lt;br&gt;Вытяжной  шланг&lt;br&gt;Шланг М10*1/2″-2шт&lt;br&gt;Крепление для смесителя ″шпильки″</description>
         <param name="Страна происхождения">Китай</param>
@@ -569852,6 +569852,53 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Гарантія на деталі змішувача (міс)">12</param>
         <param name="Гарантія на корпус змішувача (міс)">60</param>
       </offer>
+      <offer id="bfa3c233-53e7-4266-9fb7-7ffd844384d2" available="true">
+        <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-vanni/liti-zmishuvachi-dlya-vannoi/zmishuvach-dlya-vanni-mixxus-premium-dali-009-euro-brushed-gold-kolir-matove-zoloto-mi6765</url>
+        <price>4263.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>c5_23c6d203-11f7-4053-af59-6b254d5b6662</categoryId>
+        <picture>https://ol.partners/Products/Photo/F7760ECD-2C6E-4E45-BF5B-60FEF17087A5</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/bfa3c233-53e7-4266-9fb7-7ffd844384d2/image_01.jpg</picture>
+        <vendor>MIXXUS PREMIUM</vendor>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
+        <name>Змішувач для ванни MIXXUS PREMIUM DALI 009 EURO BRUSHED GOLD (Колір матове золото) (MI6765)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>MI6765</vendorCode>
+        <param name="Од. в упак.">10</param>
+        <param name="Об'єм ящ.">0.072</param>
+        <param name="Вага ящ.">23</param>
+        <param name="Тип монтажу">Настінні</param>
+        <param name="Вид виробу">Змішувачі для ванни з коротким зливом</param>
+        <param name="Модель">009</param>
+        <param name="Група товару">Змішувачі</param>
+        <param name="Торгова марка">MIXXUS PREMIUM</param>
+        <param name="Серія">DALI</param>
+        <param name="Тип виробу">Змішувачі для ванни</param>
+        <param name="Країна виробник">Китай</param>
+        <param name="Країна бренду">Німеччина</param>
+        <param name="Колір">Золото матове</param>
+        <param name="Стиль">Модерн</param>
+        <param name="Вилив">Короткий вилив</param>
+        <param name="Покриття">З покриттям</param>
+        <param name="Гарантія на деталі змішувача (міс)">12</param>
+        <param name="Комплектація">Шланг 150 см, лійка для душу 8х24,5 см, чашки, ексцентрики, гумові прокладки, посібник з експлуатації та гарантійний талон</param>
+        <param name="Гарантія на корпус змішувача (міс)">60</param>
+        <param name="MAX різниця тиску гарячої та холодної води (бар)">1,50</param>
+        <param name="Діаметр картриджа (мм)">35</param>
+        <param name="Довжина шланга (см)">150</param>
+        <param name="Робочий тиск (бар)">1-5</param>
+        <param name="Максимальний тиск (бар)">10,00</param>
+        <param name="Мінімальний тиск (бар)">0,50</param>
+        <param name="Картридж чи кран букса">Картридж</param>
+        <param name="Максимальна температура води (°C)">90</param>
+        <param name="Тип керування">Одноважільні</param>
+        <param name="Матеріал виробу">Латунь</param>
+        <param name="Мінімальна температура води (°C)">5</param>
+        <param name="Довжина виливу (мм)">125</param>
+        <param name="Довжина виливу (см)">11-15</param>
+        <param name="Загальна довжина (мм)">165</param>
+      </offer>
       <offer id="6d689b15-a146-4ea5-9e38-83d773f406dd" available="true">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-umivalnika/odnovazhilniy-zmishuvach-dlya-rakovini/zmishuvach-dlya-umivalnika-mixxus-premium-verdi-001-nut-mi8240</url>
         <price>1575.00</price>
@@ -569906,53 +569953,6 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Комплектація">Гнучка підводка, аератор, елемент кріплення</param>
         <param name="Гарантія на корпус змішувача (міс)">60</param>
         <param name="Гарантія на деталі змішувача (міс)">12</param>
-      </offer>
-      <offer id="bfa3c233-53e7-4266-9fb7-7ffd844384d2" available="true">
-        <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-vanni/liti-zmishuvachi-dlya-vannoi/zmishuvach-dlya-vanni-mixxus-premium-dali-009-euro-brushed-gold-kolir-matove-zoloto-mi6765</url>
-        <price>4263.00</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>c5_23c6d203-11f7-4053-af59-6b254d5b6662</categoryId>
-        <picture>https://ol.partners/Products/Photo/F7760ECD-2C6E-4E45-BF5B-60FEF17087A5</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/bfa3c233-53e7-4266-9fb7-7ffd844384d2/image_01.jpg</picture>
-        <vendor>MIXXUS PREMIUM</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
-        <name>Змішувач для ванни MIXXUS PREMIUM DALI 009 EURO BRUSHED GOLD (Колір матове золото) (MI6765)</name>
-        <description>&lt;![CDATA[]]&gt;</description>
-        <vendorCode>MI6765</vendorCode>
-        <param name="Од. в упак.">10</param>
-        <param name="Об'єм ящ.">0.072</param>
-        <param name="Вага ящ.">23</param>
-        <param name="Тип монтажу">Настінні</param>
-        <param name="Вид виробу">Змішувачі для ванни з коротким зливом</param>
-        <param name="Модель">009</param>
-        <param name="Група товару">Змішувачі</param>
-        <param name="Торгова марка">MIXXUS PREMIUM</param>
-        <param name="Серія">DALI</param>
-        <param name="Тип виробу">Змішувачі для ванни</param>
-        <param name="Країна виробник">Китай</param>
-        <param name="Країна бренду">Німеччина</param>
-        <param name="Колір">Золото матове</param>
-        <param name="Стиль">Модерн</param>
-        <param name="Вилив">Короткий вилив</param>
-        <param name="Покриття">З покриттям</param>
-        <param name="Гарантія на деталі змішувача (міс)">12</param>
-        <param name="Комплектація">Шланг 150 см, лійка для душу 8х24,5 см, чашки, ексцентрики, гумові прокладки, посібник з експлуатації та гарантійний талон</param>
-        <param name="Гарантія на корпус змішувача (міс)">60</param>
-        <param name="MAX різниця тиску гарячої та холодної води (бар)">1,50</param>
-        <param name="Діаметр картриджа (мм)">35</param>
-        <param name="Довжина шланга (см)">150</param>
-        <param name="Робочий тиск (бар)">1-5</param>
-        <param name="Максимальний тиск (бар)">10,00</param>
-        <param name="Мінімальний тиск (бар)">0,50</param>
-        <param name="Картридж чи кран букса">Картридж</param>
-        <param name="Максимальна температура води (°C)">90</param>
-        <param name="Тип керування">Одноважільні</param>
-        <param name="Матеріал виробу">Латунь</param>
-        <param name="Мінімальна температура води (°C)">5</param>
-        <param name="Довжина виливу (мм)">125</param>
-        <param name="Довжина виливу (см)">11-15</param>
-        <param name="Загальна довжина (мм)">165</param>
       </offer>
       <offer id="ae4a26e6-ec52-4375-98d5-c4c23a361da2" available="true">
         <url>https://ol.partners/products/radiatori-opalennya/komplektuyuchi-do-radiatoriv/termogolovka-ta-kran-termostatichniy/kran-termostatichniy-kutoviy-koer-kr921-1-kr2915</url>
