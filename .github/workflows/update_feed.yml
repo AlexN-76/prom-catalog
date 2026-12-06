@@ -40,23 +40,28 @@ jobs:
           python3 - <<'PY'
           import xml.etree.ElementTree as ET
           from pathlib import Path
+
           path = Path('rozetka_clean.xml')
           if not path.is_file():
               raise RuntimeError('rozetka_clean.xml was not created')
+
           size = path.stat().st_size
           if size < 1_000_000:
               raise RuntimeError(
                   f'Rozetka feed is unexpectedly small: {size}'
               )
+
           offers = 0
           for _, elem in ET.iterparse(path, events=('end',)):
               if elem.tag == 'offer':
                   offers += 1
               elem.clear()
+
           if offers < 1_000:
               raise RuntimeError(
                   f'Rozetka feed has too few offers: {offers}'
               )
+
           print('Rozetka XML validation passed')
           print('Bytes:', size)
           print('Offers:', offers)
@@ -69,7 +74,10 @@ jobs:
           git add -f rozetka_clean.xml
           if ! git diff --cached --quiet; then
             git commit -m "Auto-update rozetka_clean.xml feed"
-            git push origin HEAD:main
+            for i in 1 2 3; do
+              git pull --rebase origin main && git push origin HEAD:main && break
+              sleep 5
+            done
             echo "Rozetka feed committed to repository."
           else
             echo "No changes in rozetka_clean.xml to commit."
