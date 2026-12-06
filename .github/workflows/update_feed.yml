@@ -67,6 +67,16 @@ jobs:
           print('Offers:', offers)
           PY
 
+      - name: Publish rozetka_clean.xml to GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="rozetka-feed-latest"
+          if ! gh release view "$TAG" >/dev/null 2>&1; then
+            gh release create "$TAG" --title "Rozetka Feed Latest" --notes "Automated Rozetka XML feed"
+          fi
+          gh release upload "$TAG" rozetka_clean.xml --clobber
+
       - name: Commit and push updated Rozetka feed
         run: |
           git config user.name "github-actions[bot]"
