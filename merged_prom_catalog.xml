@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<yml_catalog date="2026-12-05 18:32">
+<yml_catalog date="2026-12-06 01:20">
   <shop>
     <name>PlumberShop Suppliers Catalog</name>
     <company>Сантехник</company>
@@ -191184,7 +191184,7 @@
         <name_ua>Змішувач для умивальника VALESO BW155 білий + хром</name_ua>
         <name>Смеситель для умывальника VALESO BW155 белый + хром</name>
         <vendorCode>SP000054022</vendorCode>
-        <quantity_in_stock>48</quantity_in_stock>
+        <quantity_in_stock>49</quantity_in_stock>
         <description>&lt;p&gt;Смеситель для умывальника &lt;span style="background-color: #ffffff;color: #000000;font-family: Arial;font-size: 10pt;font-style: normal;font-weight: bold;line-height: 1.15;text-align: left;"&gt;VALESO BW155&lt;/span&gt; выполнен в стильном сочетании &lt;span style="background-color: #ffffff;color: #000000;font-family: Arial;font-size: 10pt;font-style: normal;font-weight: bold;line-height: 1.15;text-align: left;"&gt;белого цвета и хрома&lt;/span&gt;. Светлое контрастное оформление придает модели современный и аккуратный вид и позволяет гармонично сочетать ее с различными умывальниками и оформлением ванной комнаты.&lt;/p&gt;
 &lt;p&gt;Общая высота смесителя составляет &lt;span style="background-color: #ffffff;color: #000000;font-family: Arial;font-size: 10pt;font-style: normal;font-weight: bold;line-height: 1.15;text-align: left;"&gt;255 мм&lt;/span&gt;, высота до аэратора — &lt;span style="background-color: #ffffff;color: #000000;font-family: Arial;font-size: 10pt;font-style: normal;font-weight: bold;line-height: 1.15;text-align: left;"&gt;235 мм&lt;/span&gt;. Вылет излива &lt;span style="background-color: #ffffff;color: #000000;font-family: Arial;font-size: 10pt;font-style: normal;font-weight: bold;line-height: 1.15;text-align: left;"&gt;160 мм&lt;/span&gt; обеспечивает комфортное расположение потока воды над чашей умывальника.&lt;/p&gt;
 &lt;p&gt;&lt;span style="background-color: #ffffff;color: #000000;font-family: Arial;font-size: 10pt;font-style: normal;font-weight: bold;line-height: 1.15;text-align: left;"&gt;Характеристики:&lt;/span&gt;&lt;/p&gt;
@@ -222151,7 +222151,7 @@
         <name_ua>Гранітна мийка для кухні VALESO VERONA 7850 матова Карбон</name_ua>
         <name>Гранитная мойка для кухни VALESO VERONA 7850 матовая Карбон</name>
         <vendorCode>SP000047126</vendorCode>
-        <quantity_in_stock>3</quantity_in_stock>
+        <quantity_in_stock>4</quantity_in_stock>
         <country_of_origin>Україна</country_of_origin>
         <description>&lt;p&gt;&lt;span style="background-color: #ffffff;color: #000000;font-size: 12pt;font-style: normal;font-weight: normal;line-height: 1.15;text-align: left;"&gt;  &lt;/span&gt;&lt;/p&gt;
 &lt;p&gt;&lt;span style="background-color: #ffffff;color: #000000;font-size: 12pt;font-style: normal;font-weight: normal;line-height: 1.15;text-align: left;"&gt;Гранитная мойка для кухни 7850 VERONA украинского бренда VALESO - это стильная, врезная, овальная мойка, которая отлично своим видом дополнит дизайн вашей кухни. &lt;/span&gt;&lt;/p&gt;
@@ -263983,6 +263983,92 @@
         <param name_ua="Комплектація до мийки">кріплення, кошик, змішувач, режим "Водоспад"</param>
         <param name_ua="Розмір основної чаші (ШхГхВ), мм">485х323х200</param>
       <portal_category_id>1302</portal_category_id></offer>
+      <offer id="Pr51420" available="true">
+        <url>https://b2b.valeso.ua/catalog/51420</url>
+        <price>6180.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>c2_Pr694</categoryId>
+        <picture>https://b2b.valeso.ua/uploads/cache/CatalogItems/CatalogItems51420/fb4a518355-1_resize_1200x1200.JPEG</picture>
+        <picture>https://b2b.valeso.ua/uploads/cache/CatalogItems/CatalogItems51420/c0fccfd5d4-2_resize_1200x1200.JPEG</picture>
+        <picture>https://b2b.valeso.ua/uploads/cache/CatalogItems/CatalogItems51420/4806ffa147-3_resize_1200x1200.JPEG</picture>
+        <picture>https://b2b.valeso.ua/uploads/cache/CatalogItems/CatalogItems51420/92462f6028-4_resize_1200x1200.JPEG</picture>
+        <picture>https://b2b.valeso.ua/uploads/cache/CatalogItems/CatalogItems51420/1840259a5e-5_resize_1200x1200.JPEG</picture>
+        <picture>https://b2b.valeso.ua/uploads/cache/CatalogItems/CatalogItems51420/241c628aee-6_resize_1200x1200.JPEG</picture>
+        <picture>https://b2b.valeso.ua/uploads/cache/CatalogItems/CatalogItems51420/f933352cb9-7_resize_1200x1200.JPEG</picture>
+        <picture>https://b2b.valeso.ua/uploads/cache/CatalogItems/CatalogItems51420/9a690cc63b-8_resize_1200x1200.JPEG</picture>
+        <pickup>true</pickup>
+        <delivery>true</delivery>
+        <keywords />
+        <name_ua>Гранітна мийка VALESO CRIPTA 6550 матова Титан</name_ua>
+        <name>Гранитная мойка для кухни VALESO CRIPTA 6550 матовая Титан</name>
+        <vendorCode>SP000049417</vendorCode>
+        <quantity_in_stock>1</quantity_in_stock>
+        <country_of_origin>Україна</country_of_origin>
+        <description>&lt;p&gt;&lt;span style="background-color: #ffffff;color: #000000;font-family: Arial;font-size: 10pt;font-style: normal;font-weight: bold;line-height: 1.15;text-align: left;"&gt;Гранитная мойка VALESO 6550 CRIPTA&lt;/span&gt; в цвете &lt;span style="background-color: #ffffff;color: #000000;font-family: Arial;font-size: 10pt;font-style: italic;font-weight: normal;line-height: 1.15;text-align: left;"&gt;титан&lt;/span&gt; — это современное, функциональное и эстетичное решение для любой кухни. Изготовлена из искусственного камня, мойка сочетает долговечность и стильный внешний вид, который гармонично впишется в интерьер.&lt;/p&gt;
+&lt;p&gt; • Размер мойки (ШхГхВ): &lt;span style="background-color: #ffffff;color: #000000;font-family: Arial;font-size: 10pt;font-style: normal;font-weight: bold;line-height: 1.15;text-align: left;"&gt;650×500×200 мм&lt;/span&gt;&lt;br&gt; • Размер основной чаши (ШхГхВ): &lt;span style="background-color: #ffffff;color: #000000;font-family: Arial;font-size: 10pt;font-style: normal;font-weight: bold;line-height: 1.15;text-align: left;"&gt;340×440×200 мм&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;Благодаря глубокой чаше мойка удобна в использовании, позволяет с комфортом мыть крупную посуду и кухонные принадлежности. Матовая поверхность приятна на ощупь и легко очищается. В стандартной комплектации отверстие под смеситель не предусмотрено, но может быть выполнено по запросу. Крепления входят в комплект.&lt;/p&gt;
+&lt;p&gt;&lt;span style="background-color: #ffffff;color: #000000;font-family: Arial;font-size: 10pt;font-style: normal;font-weight: bold;line-height: 1.15;text-align: left;"&gt;Гарантия — 10 лет.&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;&lt;br&gt;&lt;/p&gt;</description>
+        <description_ua>&lt;p&gt;&lt;span style="background-color: #ffffff;color: #000000;font-family: Arial;font-size: 10pt;font-style: normal;font-weight: bold;line-height: 1.15;text-align: left;"&gt;Мийка гранітна VALESO 6550 CRIPTA&lt;/span&gt; у кольорі &lt;span style="background-color: #ffffff;color: #000000;font-family: Arial;font-size: 10pt;font-style: italic;font-weight: normal;line-height: 1.15;text-align: left;"&gt;титан&lt;/span&gt; — це сучасне, функціональне та естетичне рішення для будь-якої кухні. Виготовлена зі штучного каменю, мийка поєднує довговічність і стильний вигляд, що легко впишеться в інтер'єр.&lt;/p&gt;
+&lt;p&gt; • Розмір мийки (ШхГхВ): &lt;span style="background-color: #ffffff;color: #000000;font-family: Arial;font-size: 10pt;font-style: normal;font-weight: bold;line-height: 1.15;text-align: left;"&gt;650×500×200 мм&lt;/span&gt;&lt;br&gt; • Розмір основної чаші (ШхГхВ): &lt;span style="background-color: #ffffff;color: #000000;font-family: Arial;font-size: 10pt;font-style: normal;font-weight: bold;line-height: 1.15;text-align: left;"&gt;340×440×200 мм&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;Завдяки глибокій чаші мийка зручна у використанні, дозволяє комфортно мити великий посуд та кухонне приладдя. Матова поверхня приємна на дотик і легко очищується. У стандартній комплектації отвір під змішувач не передбачений, але його можна зробити за потреби. Кріплення входять до комплекту.&lt;/p&gt;
+&lt;p&gt;&lt;span style="background-color: #ffffff;color: #000000;font-family: Arial;font-size: 10pt;font-style: normal;font-weight: bold;line-height: 1.15;text-align: left;"&gt;Гарантія — 10 років.&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;&lt;br&gt;&lt;/p&gt;</description_ua>
+        <param name="Гарантія">10 років</param>
+        <param name="Колір мийки">титан</param>
+        <param name="Фактура поверхні">матова</param>
+        <vendor>VALESO</vendor>
+        <param name="Матеріал">граніт</param>
+        <param name="Ширина мийки, мм">650</param>
+        <param name="Глибина мийки, мм">500</param>
+        <param name="Тип встановлення">Врізна</param>
+        <param name="Наявність чаші/ робочої поверхні (сушки)">одна основна чаша з сушкою</param>
+        <param name="Форма мийки">прямокутна</param>
+        <param name="Ширина шафи для монтажу, мм">від 700</param>
+        <param name="Тип мийки">врізна</param>
+        <param name="Комплектація до мийки">кріплення</param>
+        <param name="Глибина основної чаші, мм">200</param>
+        <param name="Сифон">підходить євросифон (широка горловина, 110 мм)</param>
+        <param name="Особливості мийки">отвір під змішувач</param>
+        <param name="Розташування чаші">чаша зліва</param>
+        <param name="Розмір додаткової чаші, мм">відсутня</param>
+        <param name="Перелив">боковий</param>
+        <param name="Глибина додаткової чаші, мм">відсутня</param>
+        <param name="Розмір мийки (ШхГхВ), мм">650х500х200</param>
+        <param name="Вага (нетто), кг">10</param>
+        <param name="Розмір коробки (ШхДхВ), мм">550х705х240</param>
+        <param name="Вага коробки, кг">2,1</param>
+        <param name="Країна виробника">Україна</param>
+        <param name="Вага (брутто), кг">13,7</param>
+        <param name="Розмір основної чаші (ШхГхВ), мм">340x440x200</param>
+        <param name_ua="Гарантія">10 років</param>
+        <param name_ua="Колір мийки">титан</param>
+        <param name_ua="Фактура поверхні">матова</param>
+        <param name_ua="Бренд">VALESO</param>
+        <param name_ua="Матеріал">граніт</param>
+        <param name_ua="Ширина мийки, мм">650</param>
+        <param name_ua="Глибина мийки, мм">500</param>
+        <param name_ua="Тип встановлення">Врізна</param>
+        <param name_ua="Наявність чаші/ робочої поверхні (сушки)">одна основна чаша з сушкою</param>
+        <param name_ua="Форма мийки">прямокутна</param>
+        <param name_ua="Ширина шафи для монтажу, мм">від 700</param>
+        <param name_ua="Тип мийки">врізна</param>
+        <param name_ua="Комплектація до мийки">кріплення</param>
+        <param name_ua="Глибина основної чаші, мм">200</param>
+        <param name_ua="Сифон">підходить євросифон (широка горловина, 110 мм)</param>
+        <param name_ua="Особливості мийки">отвір під змішувач</param>
+        <param name_ua="Розташування чаші">чаша зліва</param>
+        <param name_ua="Розмір додаткової чаші, мм">відсутня</param>
+        <param name_ua="Перелив">боковий</param>
+        <param name_ua="Глибина додаткової чаші, мм">відсутня</param>
+        <param name_ua="Розмір мийки (ШхГхВ), мм">650х500х200</param>
+        <param name_ua="Вага (нетто), кг">10</param>
+        <param name_ua="Розмір коробки (ШхДхВ), мм">550х705х240</param>
+        <param name_ua="Вага коробки, кг">2,1</param>
+        <param name_ua="Країна виробника">Україна</param>
+        <param name_ua="Вага (брутто), кг">13,7</param>
+        <param name_ua="Розмір основної чаші (ШхГхВ), мм">340x440x200</param>
+      <portal_category_id>1302</portal_category_id></offer>
       <offer id="Pr51421" available="true">
         <url>https://b2b.valeso.ua/catalog/51421</url>
         <price>8218.00</price>
@@ -276488,7 +276574,7 @@
         <picture>https://b2b.valeso.ua/uploads/cache/CatalogItems/CatalogItems55484/849ede6eea-5_resize_1200x1200.JPEG</picture>
         <picture>https://b2b.valeso.ua/uploads/cache/CatalogItems/CatalogItems55484/f3d05879d9-6_resize_1200x1200.JPEG</picture>
         <picture>https://b2b.valeso.ua/uploads/cache/CatalogItems/CatalogItems55484/99cfca9a06-7_resize_1200x1200.JPEG</picture>
-        <picture>https://b2b.valeso.ua/uploads/cache/CatalogItems/CatalogItems55484/a36739689f-8_resize_1200x1200.JPEG</picture>
+        <picture>https://b2b.valeso.ua/uploads/cache/CatalogItems/CatalogItems55484/5d1895d9e4-8_resize_1200x1200.JPEG</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <keywords />
@@ -282884,7 +282970,7 @@
         <name_ua>Умивальник накладний 400*400*145 VALESO A460B (фаянс, без донного клапана)</name_ua>
         <name>Умывальник накладной 400*400*145 VALESO A460B (фаянс, без донного клапана)</name>
         <vendorCode>SP000053541</vendorCode>
-        <quantity_in_stock>18</quantity_in_stock>
+        <quantity_in_stock>19</quantity_in_stock>
         <country_of_origin>Китай</country_of_origin>
         <description>&lt;p&gt;&lt;span style="background-color: #ffffff;color: #000000;font-family: Arial;font-size: 10pt;font-style: normal;font-weight: bold;line-height: 1.15;text-align: left;"&gt;Современный акцент вашей ванной комнаты!&lt;/span&gt; Круглый накладной умывальник &lt;span style="background-color: #ffffff;color: #000000;font-family: Arial;font-size: 10pt;font-style: normal;font-weight: bold;line-height: 1.15;text-align: left;"&gt;VALESO A460B&lt;/span&gt; — это воплощение утонченности и гармонии. Его плавные линии и лаконичная форма создают ощущение легкости, устанавливаясь непосредственно на столешницу. Благодаря компактным габаритам &lt;span style="background-color: #ffffff;color: #000000;font-family: Arial;font-size: 10pt;font-style: normal;font-weight: bold;line-height: 1.15;text-align: left;"&gt;400*400*145&lt;/span&gt; мм, этот умывальник станет идеальным выбором для создания стильного и современного интерьера.&lt;/p&gt;
 &lt;p&gt;&lt;span style="background-color: #ffffff;color: #000000;font-family: Arial;font-size: 10pt;font-style: normal;font-weight: bold;line-height: 1.15;text-align: left;"&gt;Основные преимущества:&lt;/span&gt;&lt;/p&gt;
@@ -447354,7 +447440,7 @@ ISO 2548
         <name_ua>Мийка кухонна з нержавіючої сталі Platinum 5060 (0,4/120 мм)</name_ua>
         <name>Мойка кухонная из нержавеющей стали Platinum 5060 (0,4/120 мм)</name>
         <vendorCode>SP000000303</vendorCode>
-        <quantity_in_stock>18</quantity_in_stock>
+        <quantity_in_stock>20</quantity_in_stock>
         <country_of_origin>Китай</country_of_origin>
         <description>&lt;p&gt;Кухонная мойка &lt;span style="background-color: #ffffff;color: #000000;font-family: Arial;font-size: 10pt;font-style: normal;font-weight: bold;line-height: 1.15;text-align: left;"&gt;VALESO 5060&lt;/span&gt; — это удобное и практичное решение для ежедневного использования. Изготовленная из нержавеющей стали, она устойчива к влаге, коррозии и проста в уходе.&lt;/p&gt;
 &lt;p&gt;Общий размер мойки составляет &lt;span style="background-color: #ffffff;color: #000000;font-family: Arial;font-size: 10pt;font-style: normal;font-weight: bold;line-height: 1.15;text-align: left;"&gt;500×600×125 мм&lt;/span&gt;, что позволяет легко установить её даже в небольшой кухне.&lt;/p&gt;
@@ -448284,7 +448370,7 @@ ISO 2548
         <name_ua>Мийка кухонна VALESO Handmade CM 78*50 R нержавіюча сталь (3,0/1,0 мм)</name_ua>
         <name>Мойка кухонная VALESO Handmade CM 78*50 R нержавеющая сталь (3,0/1,0 мм)</name>
         <vendorCode>SP000033654</vendorCode>
-        <quantity_in_stock>149</quantity_in_stock>
+        <quantity_in_stock>150</quantity_in_stock>
         <country_of_origin>Китай</country_of_origin>
         <description>&lt;p&gt;Обновите вашу кухню вместе с Кухонной мойкой CM 78*50 R нержавеющая сталь VALESO Handmade (круглый сифон 3.0/1.0)&lt;/p&gt;
 &lt;p&gt;Эта кухонная мойка станет не только функциональным, но и стильным элементом вашего интерьера. Элегантная высококачественная нержавеющая сталь SUS 201 обеспечивает долговечность и устойчивость к царапинам.&lt;/p&gt;
@@ -454311,14 +454397,14 @@ ISO 2548
         <price>10701.00</price>
         <currencyId>UAH</currencyId>
         <categoryId>c2_Pr781</categoryId>
-        <picture>https://b2b.valeso.ua/uploads/cache/CatalogItems/CatalogItems57516/473abce2bc-1_resize_1200x1200.PNG</picture>
-        <picture>https://b2b.valeso.ua/uploads/cache/CatalogItems/CatalogItems57516/74d6b239d9-8_resize_1200x1200.PNG</picture>
-        <picture>https://b2b.valeso.ua/uploads/cache/CatalogItems/CatalogItems57516/6a15afddc6-9_resize_1200x1200.JPEG</picture>
-        <picture>https://b2b.valeso.ua/uploads/cache/CatalogItems/CatalogItems57516/f99579fc9e-3_resize_1200x1200.JPEG</picture>
-        <picture>https://b2b.valeso.ua/uploads/cache/CatalogItems/CatalogItems57516/662ca83141-4_resize_1200x1200.JPEG</picture>
-        <picture>https://b2b.valeso.ua/uploads/cache/CatalogItems/CatalogItems57516/37f34dea14-5_resize_1200x1200.JPEG</picture>
-        <picture>https://b2b.valeso.ua/uploads/cache/CatalogItems/CatalogItems57516/c4f78bf4f3-6_resize_1200x1200.JPEG</picture>
-        <picture>https://b2b.valeso.ua/uploads/cache/CatalogItems/CatalogItems57516/f16ccedf05-7_resize_1200x1200.JPEG</picture>
+        <picture>https://b2b.valeso.ua/uploads/cache/CatalogItems/CatalogItems57516/01c1aa0642-1_resize_1200x1200.JPEG</picture>
+        <picture>https://b2b.valeso.ua/uploads/cache/CatalogItems/CatalogItems57516/cb2b9b706a-8_resize_1200x1200.JPEG</picture>
+        <picture>https://b2b.valeso.ua/uploads/cache/CatalogItems/CatalogItems57516/cfabb14e4b-9_resize_1200x1200.JPEG</picture>
+        <picture>https://b2b.valeso.ua/uploads/cache/CatalogItems/CatalogItems57516/8bba99902b-3_resize_1200x1200.JPEG</picture>
+        <picture>https://b2b.valeso.ua/uploads/cache/CatalogItems/CatalogItems57516/98ac3163aa-4_resize_1200x1200.JPEG</picture>
+        <picture>https://b2b.valeso.ua/uploads/cache/CatalogItems/CatalogItems57516/b871de78db-5_resize_1200x1200.JPEG</picture>
+        <picture>https://b2b.valeso.ua/uploads/cache/CatalogItems/CatalogItems57516/ee5c708b10-6_resize_1200x1200.JPEG</picture>
+        <picture>https://b2b.valeso.ua/uploads/cache/CatalogItems/CatalogItems57516/221aca2347-7_resize_1200x1200.JPEG</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <keywords />
@@ -454348,14 +454434,14 @@ ISO 2548
         <price>13209.00</price>
         <currencyId>UAH</currencyId>
         <categoryId>c2_Pr781</categoryId>
-        <picture>https://b2b.valeso.ua/uploads/cache/CatalogItems/CatalogItems57517/cc33c6f0ad-1_resize_1200x1200.PNG</picture>
-        <picture>https://b2b.valeso.ua/uploads/cache/CatalogItems/CatalogItems57517/105902b84d-8_resize_1200x1200.PNG</picture>
-        <picture>https://b2b.valeso.ua/uploads/cache/CatalogItems/CatalogItems57517/983f39b2a5-9_resize_1200x1200.PNG</picture>
-        <picture>https://b2b.valeso.ua/uploads/cache/CatalogItems/CatalogItems57517/741919ff1c-3_resize_1200x1200.JPEG</picture>
-        <picture>https://b2b.valeso.ua/uploads/cache/CatalogItems/CatalogItems57517/218cbcb616-4_resize_1200x1200.JPEG</picture>
-        <picture>https://b2b.valeso.ua/uploads/cache/CatalogItems/CatalogItems57517/88e012c793-5_resize_1200x1200.JPEG</picture>
-        <picture>https://b2b.valeso.ua/uploads/cache/CatalogItems/CatalogItems57517/9e4e6186b9-6_resize_1200x1200.JPEG</picture>
-        <picture>https://b2b.valeso.ua/uploads/cache/CatalogItems/CatalogItems57517/d77e93a090-7_resize_1200x1200.JPEG</picture>
+        <picture>https://b2b.valeso.ua/uploads/cache/CatalogItems/CatalogItems57517/dbce0c0540-1_resize_1200x1200.JPEG</picture>
+        <picture>https://b2b.valeso.ua/uploads/cache/CatalogItems/CatalogItems57517/ca7b7a0436-8_resize_1200x1200.JPEG</picture>
+        <picture>https://b2b.valeso.ua/uploads/cache/CatalogItems/CatalogItems57517/53c57641ad-9_resize_1200x1200.JPEG</picture>
+        <picture>https://b2b.valeso.ua/uploads/cache/CatalogItems/CatalogItems57517/2f6bfbde80-3_resize_1200x1200.JPEG</picture>
+        <picture>https://b2b.valeso.ua/uploads/cache/CatalogItems/CatalogItems57517/48167aa06c-4_resize_1200x1200.JPEG</picture>
+        <picture>https://b2b.valeso.ua/uploads/cache/CatalogItems/CatalogItems57517/f180926a9d-5_resize_1200x1200.JPEG</picture>
+        <picture>https://b2b.valeso.ua/uploads/cache/CatalogItems/CatalogItems57517/d302b62a1b-6_resize_1200x1200.JPEG</picture>
+        <picture>https://b2b.valeso.ua/uploads/cache/CatalogItems/CatalogItems57517/d9a945aa3a-7_resize_1200x1200.JPEG</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <keywords />
@@ -454564,14 +454650,14 @@ ISO 2548
         <price>11705.00</price>
         <currencyId>UAH</currencyId>
         <categoryId>c2_Pr781</categoryId>
-        <picture>https://b2b.valeso.ua/uploads/cache/CatalogItems/CatalogItems57523/1675958dc1-1_resize_1200x1200.PNG</picture>
-        <picture>https://b2b.valeso.ua/uploads/cache/CatalogItems/CatalogItems57523/2878e5f1da-9_resize_1200x1200.PNG</picture>
-        <picture>https://b2b.valeso.ua/uploads/cache/CatalogItems/CatalogItems57523/4ca2da27df-4_resize_1200x1200.JPEG</picture>
-        <picture>https://b2b.valeso.ua/uploads/cache/CatalogItems/CatalogItems57523/76e6be92af-2_resize_1200x1200.JPEG</picture>
-        <picture>https://b2b.valeso.ua/uploads/cache/CatalogItems/CatalogItems57523/6967a61679-5_resize_1200x1200.JPEG</picture>
-        <picture>https://b2b.valeso.ua/uploads/cache/CatalogItems/CatalogItems57523/d1c43ab870-6_resize_1200x1200.JPEG</picture>
-        <picture>https://b2b.valeso.ua/uploads/cache/CatalogItems/CatalogItems57523/2cfaf9a2c0-7_resize_1200x1200.JPEG</picture>
-        <picture>https://b2b.valeso.ua/uploads/cache/CatalogItems/CatalogItems57523/46033fa414-8_resize_1200x1200.JPEG</picture>
+        <picture>https://b2b.valeso.ua/uploads/cache/CatalogItems/CatalogItems57523/bcf47cf292-1_resize_1200x1200.JPEG</picture>
+        <picture>https://b2b.valeso.ua/uploads/cache/CatalogItems/CatalogItems57523/ae54692681-3_resize_1200x1200.JPEG</picture>
+        <picture>https://b2b.valeso.ua/uploads/cache/CatalogItems/CatalogItems57523/0caf3ea0b8-4_resize_1200x1200.JPEG</picture>
+        <picture>https://b2b.valeso.ua/uploads/cache/CatalogItems/CatalogItems57523/ce6ebc7c33-5_resize_1200x1200.JPEG</picture>
+        <picture>https://b2b.valeso.ua/uploads/cache/CatalogItems/CatalogItems57523/bd84c95e6f-6_resize_1200x1200.JPEG</picture>
+        <picture>https://b2b.valeso.ua/uploads/cache/CatalogItems/CatalogItems57523/8d7a2d72a0-7_resize_1200x1200.JPEG</picture>
+        <picture>https://b2b.valeso.ua/uploads/cache/CatalogItems/CatalogItems57523/91086a958b-8_resize_1200x1200.JPEG</picture>
+        <picture>https://b2b.valeso.ua/uploads/cache/CatalogItems/CatalogItems57523/42c7cd39db-2_resize_1200x1200.PNG</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <keywords />
@@ -454601,14 +454687,14 @@ ISO 2548
         <price>14647.00</price>
         <currencyId>UAH</currencyId>
         <categoryId>c2_Pr781</categoryId>
-        <picture>https://b2b.valeso.ua/uploads/cache/CatalogItems/CatalogItems57524/985e848caf-1_resize_1200x1200.PNG</picture>
-        <picture>https://b2b.valeso.ua/uploads/cache/CatalogItems/CatalogItems57524/16da867982-9_resize_1200x1200.PNG</picture>
-        <picture>https://b2b.valeso.ua/uploads/cache/CatalogItems/CatalogItems57524/6c015bb3ca-10_resize_1200x1200.PNG</picture>
-        <picture>https://b2b.valeso.ua/uploads/cache/CatalogItems/CatalogItems57524/2d87c22f89-11_resize_1200x1200.PNG</picture>
-        <picture>https://b2b.valeso.ua/uploads/cache/CatalogItems/CatalogItems57524/2dfac94bd4-2_resize_1200x1200.JPEG</picture>
-        <picture>https://b2b.valeso.ua/uploads/cache/CatalogItems/CatalogItems57524/81c669013f-4_resize_1200x1200.JPEG</picture>
-        <picture>https://b2b.valeso.ua/uploads/cache/CatalogItems/CatalogItems57524/e72ba20dec-5_resize_1200x1200.JPEG</picture>
-        <picture>https://b2b.valeso.ua/uploads/cache/CatalogItems/CatalogItems57524/f203f5b186-6_resize_1200x1200.JPEG</picture>
+        <picture>https://b2b.valeso.ua/uploads/cache/CatalogItems/CatalogItems57524/a2a8fffe6a-1_resize_1200x1200.JPEG</picture>
+        <picture>https://b2b.valeso.ua/uploads/cache/CatalogItems/CatalogItems57524/5ace86daca-3_resize_1200x1200.JPEG</picture>
+        <picture>https://b2b.valeso.ua/uploads/cache/CatalogItems/CatalogItems57524/777b5987c8-4_resize_1200x1200.JPEG</picture>
+        <picture>https://b2b.valeso.ua/uploads/cache/CatalogItems/CatalogItems57524/4aacd96209-5_resize_1200x1200.JPEG</picture>
+        <picture>https://b2b.valeso.ua/uploads/cache/CatalogItems/CatalogItems57524/f764b36d1f-6_resize_1200x1200.JPEG</picture>
+        <picture>https://b2b.valeso.ua/uploads/cache/CatalogItems/CatalogItems57524/8944f5e9f3-7_resize_1200x1200.JPEG</picture>
+        <picture>https://b2b.valeso.ua/uploads/cache/CatalogItems/CatalogItems57524/7bab6f3b7a-8_resize_1200x1200.JPEG</picture>
+        <picture>https://b2b.valeso.ua/uploads/cache/CatalogItems/CatalogItems57524/8e71e7bba2-2_resize_1200x1200.PNG</picture>
         <pickup>true</pickup>
         <delivery>true</delivery>
         <keywords />
@@ -569766,53 +569852,6 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Гарантія на деталі змішувача (міс)">12</param>
         <param name="Гарантія на корпус змішувача (міс)">60</param>
       </offer>
-      <offer id="bfa3c233-53e7-4266-9fb7-7ffd844384d2" available="true">
-        <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-vanni/liti-zmishuvachi-dlya-vannoi/zmishuvach-dlya-vanni-mixxus-premium-dali-009-euro-brushed-gold-kolir-matove-zoloto-mi6765</url>
-        <price>4263.00</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>c5_23c6d203-11f7-4053-af59-6b254d5b6662</categoryId>
-        <picture>https://ol.partners/Products/Photo/F7760ECD-2C6E-4E45-BF5B-60FEF17087A5</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/bfa3c233-53e7-4266-9fb7-7ffd844384d2/image_01.jpg</picture>
-        <vendor>MIXXUS PREMIUM</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
-        <name>Змішувач для ванни MIXXUS PREMIUM DALI 009 EURO BRUSHED GOLD (Колір матове золото) (MI6765)</name>
-        <description>&lt;![CDATA[]]&gt;</description>
-        <vendorCode>MI6765</vendorCode>
-        <param name="Од. в упак.">10</param>
-        <param name="Об'єм ящ.">0.072</param>
-        <param name="Вага ящ.">23</param>
-        <param name="Тип монтажу">Настінні</param>
-        <param name="Вид виробу">Змішувачі для ванни з коротким зливом</param>
-        <param name="Модель">009</param>
-        <param name="Група товару">Змішувачі</param>
-        <param name="Торгова марка">MIXXUS PREMIUM</param>
-        <param name="Серія">DALI</param>
-        <param name="Тип виробу">Змішувачі для ванни</param>
-        <param name="Країна виробник">Китай</param>
-        <param name="Країна бренду">Німеччина</param>
-        <param name="Колір">Золото матове</param>
-        <param name="Стиль">Модерн</param>
-        <param name="Вилив">Короткий вилив</param>
-        <param name="Покриття">З покриттям</param>
-        <param name="Гарантія на деталі змішувача (міс)">12</param>
-        <param name="Комплектація">Шланг 150 см, лійка для душу 8х24,5 см, чашки, ексцентрики, гумові прокладки, посібник з експлуатації та гарантійний талон</param>
-        <param name="Гарантія на корпус змішувача (міс)">60</param>
-        <param name="MAX різниця тиску гарячої та холодної води (бар)">1,50</param>
-        <param name="Діаметр картриджа (мм)">35</param>
-        <param name="Довжина шланга (см)">150</param>
-        <param name="Робочий тиск (бар)">1-5</param>
-        <param name="Максимальний тиск (бар)">10,00</param>
-        <param name="Мінімальний тиск (бар)">0,50</param>
-        <param name="Картридж чи кран букса">Картридж</param>
-        <param name="Максимальна температура води (°C)">90</param>
-        <param name="Тип керування">Одноважільні</param>
-        <param name="Матеріал виробу">Латунь</param>
-        <param name="Мінімальна температура води (°C)">5</param>
-        <param name="Довжина виливу (мм)">125</param>
-        <param name="Довжина виливу (см)">11-15</param>
-        <param name="Загальна довжина (мм)">165</param>
-      </offer>
       <offer id="6d689b15-a146-4ea5-9e38-83d773f406dd" available="true">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-umivalnika/odnovazhilniy-zmishuvach-dlya-rakovini/zmishuvach-dlya-umivalnika-mixxus-premium-verdi-001-nut-mi8240</url>
         <price>1575.00</price>
@@ -569867,6 +569906,53 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Комплектація">Гнучка підводка, аератор, елемент кріплення</param>
         <param name="Гарантія на корпус змішувача (міс)">60</param>
         <param name="Гарантія на деталі змішувача (міс)">12</param>
+      </offer>
+      <offer id="bfa3c233-53e7-4266-9fb7-7ffd844384d2" available="true">
+        <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-vanni/liti-zmishuvachi-dlya-vannoi/zmishuvach-dlya-vanni-mixxus-premium-dali-009-euro-brushed-gold-kolir-matove-zoloto-mi6765</url>
+        <price>4263.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>c5_23c6d203-11f7-4053-af59-6b254d5b6662</categoryId>
+        <picture>https://ol.partners/Products/Photo/F7760ECD-2C6E-4E45-BF5B-60FEF17087A5</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/bfa3c233-53e7-4266-9fb7-7ffd844384d2/image_01.jpg</picture>
+        <vendor>MIXXUS PREMIUM</vendor>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
+        <name>Змішувач для ванни MIXXUS PREMIUM DALI 009 EURO BRUSHED GOLD (Колір матове золото) (MI6765)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>MI6765</vendorCode>
+        <param name="Од. в упак.">10</param>
+        <param name="Об'єм ящ.">0.072</param>
+        <param name="Вага ящ.">23</param>
+        <param name="Тип монтажу">Настінні</param>
+        <param name="Вид виробу">Змішувачі для ванни з коротким зливом</param>
+        <param name="Модель">009</param>
+        <param name="Група товару">Змішувачі</param>
+        <param name="Торгова марка">MIXXUS PREMIUM</param>
+        <param name="Серія">DALI</param>
+        <param name="Тип виробу">Змішувачі для ванни</param>
+        <param name="Країна виробник">Китай</param>
+        <param name="Країна бренду">Німеччина</param>
+        <param name="Колір">Золото матове</param>
+        <param name="Стиль">Модерн</param>
+        <param name="Вилив">Короткий вилив</param>
+        <param name="Покриття">З покриттям</param>
+        <param name="Гарантія на деталі змішувача (міс)">12</param>
+        <param name="Комплектація">Шланг 150 см, лійка для душу 8х24,5 см, чашки, ексцентрики, гумові прокладки, посібник з експлуатації та гарантійний талон</param>
+        <param name="Гарантія на корпус змішувача (міс)">60</param>
+        <param name="MAX різниця тиску гарячої та холодної води (бар)">1,50</param>
+        <param name="Діаметр картриджа (мм)">35</param>
+        <param name="Довжина шланга (см)">150</param>
+        <param name="Робочий тиск (бар)">1-5</param>
+        <param name="Максимальний тиск (бар)">10,00</param>
+        <param name="Мінімальний тиск (бар)">0,50</param>
+        <param name="Картридж чи кран букса">Картридж</param>
+        <param name="Максимальна температура води (°C)">90</param>
+        <param name="Тип керування">Одноважільні</param>
+        <param name="Матеріал виробу">Латунь</param>
+        <param name="Мінімальна температура води (°C)">5</param>
+        <param name="Довжина виливу (мм)">125</param>
+        <param name="Довжина виливу (см)">11-15</param>
+        <param name="Загальна довжина (мм)">165</param>
       </offer>
       <offer id="ae4a26e6-ec52-4375-98d5-c4c23a361da2" available="true">
         <url>https://ol.partners/products/radiatori-opalennya/komplektuyuchi-do-radiatoriv/termogolovka-ta-kran-termostatichniy/kran-termostatichniy-kutoviy-koer-kr921-1-kr2915</url>
