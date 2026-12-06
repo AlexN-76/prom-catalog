@@ -1,0 +1,1 @@
+rozetka_clean.xml filter=lfs diff=lfs merge=lfs -text
