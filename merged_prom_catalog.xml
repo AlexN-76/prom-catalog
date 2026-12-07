@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<yml_catalog date="2026-12-06 18:22">
+<yml_catalog date="2026-12-07 01:34">
   <shop>
     <name>PlumberShop Suppliers Catalog</name>
     <company>Сантехник</company>
@@ -960,13 +960,13 @@
       <category id="c4_109" parentId="c4_106" portal_id="13240206">Шланги газовые</category>
       <category id="c4_111" parentId="c4_106" portal_id="13240206">Шланги водяные</category>
       <category id="c4_112" parentId="c4_106" portal_id="13240206">Шланги для смесителей</category>
-      <category id="c5_d191ae68-f2ee-4472-8036-e37d06c8ffc9" portal_id="13240417">Водоочищення</category>
-      <category id="c5_23c6d203-11f7-4053-af59-6b254d5b6662">Змішувачі та комплектуючі</category>
-      <category id="c5_98cef2a4-d106-4da2-9b4c-f8e66696fd13">Аксесуари для ванної кімнати</category>
-      <category id="c5_271f5959-3c31-47d1-81a4-4ed3ce39cde4">Радіатори опалення</category>
       <category id="c5_85089059-b2ea-414c-a0f0-0cb7187f4e74">Запірно-регулююча арматура</category>
+      <category id="c5_271f5959-3c31-47d1-81a4-4ed3ce39cde4">Радіатори опалення</category>
+      <category id="c5_23c6d203-11f7-4053-af59-6b254d5b6662">Змішувачі та комплектуючі</category>
       <category id="c5_40137948-7c36-4187-a598-0d50eb1df16f">Рушникосушарки</category>
+      <category id="c5_98cef2a4-d106-4da2-9b4c-f8e66696fd13">Аксесуари для ванної кімнати</category>
       <category id="c5_e679a4a9-0158-4101-9206-332f81d1f22b">Сифони, трапи</category>
+      <category id="c5_d191ae68-f2ee-4472-8036-e37d06c8ffc9" portal_id="13240417">Водоочищення</category>
       <category id="c5_5adab046-a28f-4ef5-824e-e977336b9bf8">Полив</category>
       <category id="c5_21bf4c08-c3bf-4876-b970-58a97d3d985b">Дзеркала</category>
       <category id="c5_4b1ed2a0-7372-49d4-8570-7be730b86a84">Мийки для кухні</category>
@@ -1130,7 +1130,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/1/6/16093.jpg</picture>
         <name>Угол коаксиальный 45° 60х100</name>
         <model>COAXCONVELBOW45(СЕ.00.30 Н)</model>
-        <quantity_in_stock>19</quantity_in_stock>
+        <quantity_in_stock>15</quantity_in_stock>
         <vendor>Коаксиальные дымоходы</vendor>
         <vendorCode>SD00022190</vendorCode>
         <description>Коаксиальный угол 45 град., 60/100 (Standart) позволяет изменять направление трубопровода под углом 45&amp;#176;, обеспечивая гибкость и эффективность системы. Версия каталога: P9ECA</description>
@@ -1153,7 +1153,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/1/6/16094/16094_2.jpg</picture>
         <name>Угол коаксиальный 90° 60х100 (Condensing)</name>
         <model>COAXCONDELBOW90(СЕ 00.34 С)</model>
-        <quantity_in_stock>51</quantity_in_stock>
+        <quantity_in_stock>41</quantity_in_stock>
         <vendor>Коаксиальные дымоходы</vendor>
         <vendorCode>SD00022191</vendorCode>
         <description>Коаксиальный угол 90 град., 60/100 (Condensing) предназначен для конденсационных систем, обеспечивая эффективное изменение направления трубопровода под углом 90&amp;#176; и высокую производительность системы. Версия каталога: P9ECA</description>
@@ -14272,7 +14272,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/4/4473/4473_3.jpg</picture>
         <name>Крепеж PPR Blue Ocean 40</name>
         <model>BOPCUX40XXXXX</model>
-        <quantity_in_stock>99</quantity_in_stock>
+        <quantity_in_stock>71</quantity_in_stock>
         <vendor>Blue Ocean</vendor>
         <vendorCode>SD00005799</vendorCode>
         <description>Крепеж PPR Blue Ocean 40 состоит из плоской опоры с отверстиями для шурупов для возможности крепления к стене, и U-образной скобы для фиксации трубы диаметром 40 мм. Такое крепление выглядит эстетично. Процесс монтажа не требует особых усилий и много времени благодаря простоте конструкции и небольшому весу. Версия каталога: P9ECA</description>
@@ -16507,7 +16507,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/4/4495/4495_4.jpg</picture>
         <name>Муфта PPR с накидной гайкой Blue Ocean 20х3/4" ВР с латунным штоком</name>
         <model>BOCAFT2002NBX</model>
-        <quantity_in_stock>71</quantity_in_stock>
+        <quantity_in_stock>51</quantity_in_stock>
         <vendor>Blue Ocean</vendor>
         <vendorCode>SD00006460</vendorCode>
         <description>Муфта PPR Blue Ocean с накидной гайкой 20х3/4" ВР служит для соединения полипропиленовой трубы со стальной или с элементом инженерной системы с резьбовым подключением. Она состоит из полипропиленового корпуса с внутренней трубной резьбой из латуни диаметром 3/4", накидной шестигранной гайки и участка под гаечный или рычажный ключ. С обратной стороны расположен выход с диаметром 20 мм для подключения методом сварки. Версия каталога: P9ECA</description>
@@ -17229,7 +17229,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/5/4576/4576_6.jpg</picture>
         <name>Паяльник Blue Ocean 20-63 с боковым дисплеем</name>
         <model>BOWUXX2063ZX1</model>
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <vendor>Blue Ocean</vendor>
         <vendorCode>SD00007006</vendorCode>
         <description>Паяльник Blue Ocean 20-63 с боковым цифровым дисплеем является одним из лучших и легких способов спайки полипропиленовых труб, а также, достижения идеальной герметизации от протечек без использования фитингов. Прибор выполнен в виде плоского утюга с отверстиями для насадок, дисплеем с индикатором нагрева и терморегулятором, рогообразной подставкой и прорезиненной рукояткой. Он имеет мощность 1200 Вт, что позволит быстро спаять трубы с наружным диаметром от 20 до 63 мм. Версия каталога: P9ECA</description>
@@ -17935,7 +17935,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/5/2/5236/5236_2.jpg</picture>
         <name>Предохранительный клапан Icma  1/2" ВР 2,5 бар №241</name>
         <model>91241ADAE</model>
-        <quantity_in_stock>99</quantity_in_stock>
+        <quantity_in_stock>82</quantity_in_stock>
         <vendor>Icma</vendor>
         <vendorCode>SD00007443</vendorCode>
         <description>Предохранительный клапан ICMA Арт. 241 применяется для контроля давления в системах отопления и водоснабжения. При достижении настроенного давления клапан срабатывает и не позволяет давлению в системе достичь опасных для котла и других компонентов значений. Настройка - 2,5 бар, размер подключения - 1/2". Версия каталога: P9ECA</description>
@@ -18003,7 +18003,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/5/2/5240/5240_2.jpg</picture>
         <name>Предохранительный клапан Icma  1/2" ВР 6 бар №241</name>
         <model>91241ADAN</model>
-        <quantity_in_stock>99</quantity_in_stock>
+        <quantity_in_stock>97</quantity_in_stock>
         <vendor>Icma</vendor>
         <vendorCode>SD00007451</vendorCode>
         <description>Предохранительный клапан ICMA Арт. 241 применяется для контроля давления в системах отопления и водоснабжения. При достижении настроенного давления клапан срабатывает и не позволяет давлению в системе достичь опасных для котла и других компонентов значений. Настройка - 6 бар, размер подключения - 1/2". Версия каталога: P9ECA</description>
@@ -18037,7 +18037,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/8/8/8858/8858_2.jpg</picture>
         <name>Предохранительный клапан Icma 1/2" ВН 2,5 бар №242</name>
         <model>91242ADAE</model>
-        <quantity_in_stock>97</quantity_in_stock>
+        <quantity_in_stock>95</quantity_in_stock>
         <vendor>Icma</vendor>
         <vendorCode>SD00007455</vendorCode>
         <description>Предохранительный клапан ICMA Арт. 242 применяется для контроля давления в системах отопления и водоснабжения. При достижении настроенного давления клапан срабатывает и не позволяет давлению в системе достичь опасных для котла и других компонентов значений. Настройка - 2,5 бар, размер подключения - 1/2", с резьбой внутренняя-наружная. Версия каталога: P9ECA</description>
@@ -20038,7 +20038,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/6/4/6466/6466_4.jpg</picture>
         <name>Тройник PPR Blue Ocean 75х25х75 редукционный</name>
         <model>BORTXX7525XXX</model>
-        <quantity_in_stock>57</quantity_in_stock>
+        <quantity_in_stock>54</quantity_in_stock>
         <vendor>Blue Ocean</vendor>
         <vendorCode>SD00009224</vendorCode>
         <description>Тройник PPR Blue Ocean 75х25х75 редукционный имеет проходы разного диаметра, расположенные в одной плоскости. Изделие используют для того, чтобы в трубопроводе из полипропилена выполнить ответвление. Метод подсоединения Т-образного фитинга &amp;#8212; полифузная пайка, для выполнения которой потребуется специальный инструмент с насадками соответствующих размеров. Версия каталога: P9ECA</description>
@@ -20694,7 +20694,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/6/4600/4600_4.jpg</picture>
         <name>Тройник PPR Blue Ocean 32х1"х32 ВР</name>
         <model>BOITTX3203XXX</model>
-        <quantity_in_stock>36</quantity_in_stock>
+        <quantity_in_stock>29</quantity_in_stock>
         <vendor>Blue Ocean</vendor>
         <vendorCode>SD00009252</vendorCode>
         <description>Тройник PPR Blue Ocean 32х1"х32 ВР сделан из качественного полипропилена и снабжен латунной вставкой с внутренней резьбой 1 дюйм. Предназначение изделия &amp;#8212; соединение участков трубопровода из разных материалов: полипропилена и металла. Тройник поможет выполнить ответвление, подключить приборный кран или другое устройство. Для подсоединения к полипропиленовой трубе понадобиться выполнить полифузную сварку. Место эксплуатации фасонной детали &amp;#8212; системы отопления и водоснабжения. Версия каталога: P9ECA</description>
@@ -22745,7 +22745,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/7/4722/4722_4.jpg</picture>
         <name>Уголок PPR Blue Ocean 75, 90°</name>
         <model>BO90EX75XXXXX</model>
-        <quantity_in_stock>99</quantity_in_stock>
+        <quantity_in_stock>96</quantity_in_stock>
         <vendor>Blue Ocean</vendor>
         <vendorCode>SD00009977</vendorCode>
         <description>Уголок PPR Blue Ocean 75, 90&amp;#176; изготовлен из качественного полипропилена, поэтому имеет малый вес, не теряет форму долгое время и не имеет негативного влияния на здоровье людей. Применение данного изделия позволяет осуществить изменение направление полипропиленовой трубы на 90&amp;#176;. Диаметр подключения с обеих сторон составляет 75 мм. Для монтажа уголка используют паяльник. После нагревания в насадке одной стороны изделия , его присоединяют к трубе. Те же действия выполняют с другой стороной. Версия каталога: P9ECA</description>
@@ -26427,7 +26427,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/7/4746/4746_6.jpg</picture>
         <name>Кран шаровой Blue Ocean 32 с шаром ABS</name>
         <model>BOBVCW32XXABS</model>
-        <quantity_in_stock>96</quantity_in_stock>
+        <quantity_in_stock>76</quantity_in_stock>
         <vendor>Blue Ocean</vendor>
         <vendorCode>SD00010632</vendorCode>
         <description>Кран шаровой Blue Ocean 32 &amp;#8212; запорная арматура, широко используемая при обустройстве систем водоснабжения жилых и промышленных зданий, частных домов. Изделие способно выдерживать температуру рабочей среды до 60 &amp;#176;C. Дизайн крана лаконичен, удобная эргономичная ручка выполнена в форме длинного рычага. Монтаж выполняют методом полифузной сварки с помощью паяльника для полипропилена. Затвор-шар сделан из ABS-пластика, может находиться в двух положениях &amp;#8212; закрыто или открыто. Версия каталога: P9ECA</description>
@@ -28712,7 +28712,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/1/4/14583.jpg</picture>
         <name>Коаксиальный удлинитель 60х100 0,5 м (Standart)</name>
         <model>COAXCONVEXT500(СЕ.00.21 Н)</model>
-        <quantity_in_stock>36</quantity_in_stock>
+        <quantity_in_stock>26</quantity_in_stock>
         <vendor>Коаксиальные дымоходы</vendor>
         <vendorCode>SD00020680</vendorCode>
         <description>Коаксиальный удлинитель ал. 0.5 м, 60/100 (Standart) является важным элементом для удлинения коаксиальных трубопроводов. Высококачественные материалы и продуманная конструкция обеспечивают надежность и долговечность использования. Версия каталога: P9ECA</description>
@@ -28737,7 +28737,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/1/4/14584.jpg</picture>
         <name>Коаксиальный удлинитель 60х100 1,0 м (Standart)</name>
         <model>COAXCONVEXT1000(СЕ.00.22 Н)</model>
-        <quantity_in_stock>81</quantity_in_stock>
+        <quantity_in_stock>71</quantity_in_stock>
         <vendor>Коаксиальные дымоходы</vendor>
         <vendorCode>SD00020681</vendorCode>
         <description>Коаксиальный удлинитель Fe+Al 1.0 м, 60/100 (Standart) позволяет эффективно удлинять коаксиальные трубопроводы, обеспечивая надежное соединение и герметичность системы. Идеально подходит для сложных инженерных решений. Версия каталога: P9ECA</description>
@@ -28764,7 +28764,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/1/4/14587/14587_3.jpg</picture>
         <name>Угол коаксиальный 90° 60х100 (Standart)</name>
         <model>COAXCONVELBOW90(СЕ 00.34 Н)</model>
-        <quantity_in_stock>59</quantity_in_stock>
+        <quantity_in_stock>49</quantity_in_stock>
         <vendor>Коаксиальные дымоходы</vendor>
         <vendorCode>SD00020684</vendorCode>
         <description>Коаксиальный угол 90 град., 60/100 (Standart) предназначен для изменения направления трубопровода под углом 90&amp;#176;, обеспечивая плавные переходы и эффективное функционирование системы. Версия каталога: P9ECA</description>
@@ -36740,7 +36740,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/2/3/23291/23291_2.jpg</picture>
         <name>Тройник PPR Thermo Alliance 25х3/4"х25 ВР</name>
         <model>DSC2035</model>
-        <quantity_in_stock>99</quantity_in_stock>
+        <quantity_in_stock>89</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00029388</vendorCode>
         <description>Тройник PPR Thermo Alliance 25х3/4"х25 ВР &amp;#8212; комбинированное изделие из полипропилена и латуни. Латунная вставка с внутренней резьбой 3/4 дюйма обеспечивает стыковку с полипропиленовым трубопроводом элементов инженерной системы, которые предполагают резьбовое подсоединение. Внутренний диаметр выходов Т-образного фитинга под полифузную пайку &amp;#8212; 25 мм. Сфера применения &amp;#8212; сети отопления, ГХВС, вентиляции и др. Максимум температуры рабочей среды &amp;#8212; 90 &amp;#176;C. Версия каталога: P9ECA</description>
@@ -38999,7 +38999,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/1/9/19319.jpg</picture>
         <name>Коаксиальный удлинитель 60х100 0,25 м</name>
         <model>COAXCONVEXT250(СЕ.00.20 Н-1)</model>
-        <quantity_in_stock>73</quantity_in_stock>
+        <quantity_in_stock>58</quantity_in_stock>
         <vendor>Коаксиальные дымоходы</vendor>
         <vendorCode>SD00025416</vendorCode>
         <description>Коаксиальный удлинитель ал. 0.25 м 60/100 (Standart) позволяет эффективно удлинять коаксиальные трубопроводы, обеспечивая надежное соединение и герметичность системы. Версия каталога: P9ECA</description>
@@ -84136,7 +84136,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/5/45587/45587_9.jpg</picture>
         <name>Мойка для кухни интегрированная Lidz Handmade H6350R крыло справа (LDH6350BRUR45587) Brushed Steel 3,0/1,0 мм</name>
         <model>LDH6350BRUR45587</model>
-        <quantity_in_stock>87</quantity_in_stock>
+        <quantity_in_stock>85</quantity_in_stock>
         <vendor>Lidz</vendor>
         <vendorCode>SD00051711</vendorCode>
         <description>Прямоугольная мойка для кухни Lidz Handmade H6350R ручной работы из нержавеющей стали толщиной 3,0/1,0 мм. Интегрированная мойка устанавливается заподлицо, над или под столешницей, поверхность с брашированной отделкой практична в ежедневном использовании; крыло справа. В комплекте сифон, корзинчатый вентиль и дозатор; гарантия 36 месяцев. Версия каталога: P9ECA</description>
@@ -98025,7 +98025,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/3/9/39211/39211_7.jpg</picture>
         <name>Смеситель для кухни Lidz Aria 020F3 с гибким изливом с подключением для питьевой воды (k35) LDARI020F3GNK39211 GNK</name>
         <model>LDARI020F3GNK39211</model>
-        <quantity_in_stock>10</quantity_in_stock>
+        <quantity_in_stock>9</quantity_in_stock>
         <vendor>Lidz</vendor>
         <vendorCode>SD00045315</vendorCode>
         <description>Смеситель для кухни с гибким изливом и краном для питьевой воды Lidz Aria 020F3 обеспечивает удобную регулировку температуры и напора одним рычагом. Отдельный канал для питьевой воды позволяет подключить фильтр без второго крана, а корпус из пищевой нержавеющей стали 304 гигиеничен и не боится коррозии. Двухцветное исполнение серый / никель добавит кухне выразительности, а производитель дает гарантию 20 лет. Версия каталога: P9ECA</description>
@@ -104940,7 +104940,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/7/47522/47522_7.jpg</picture>
         <name>Комплект Lidz Handmade H6350R Мойка для кухни интегрированная крыло справа Brushed в комплекте с дозатором + Lidz K01G Корзина для кухонной мойки</name>
         <model>LDH6350BRUR4558747522</model>
-        <quantity_in_stock>87</quantity_in_stock>
+        <quantity_in_stock>85</quantity_in_stock>
         <vendor>Lidz</vendor>
         <vendorCode>SD00053646</vendorCode>
         <description>Комплект Lidz Handmade H6350R (Brushed) сочетает интегрированную мойку с правым крылом и шлифованной поверхностью Brushed, а также дозатор и корзину Lidz K01G для максимального удобства. Версия каталога: P9ECA</description>
@@ -175087,7 +175087,7 @@
         <name_ua>Сифон одинарний для гранітних мийок VALESO (арт. 505)</name_ua>
         <name>Сифон одинарный для гранитных моек VALESO (арт. 505)</name>
         <vendorCode>SP000045313</vendorCode>
-        <quantity_in_stock>466</quantity_in_stock>
+        <quantity_in_stock>467</quantity_in_stock>
         <param name="Матеріал">нержавіюча сталь SUS 201+пластик</param>
         <vendor>VALESO</vendor>
         <param name_ua="Матеріал">нержавіюча сталь SUS 201+пластик</param>
@@ -175109,7 +175109,7 @@
         <name_ua>Сифон одинарний для гранітних мийок (білий) TM Valeso (арт. 610)</name_ua>
         <name>Сифон одинарний для гранітних мийок (білий) TM Valeso (арт. 610)</name>
         <vendorCode>SP000045315</vendorCode>
-        <quantity_in_stock>1054</quantity_in_stock>
+        <quantity_in_stock>1065</quantity_in_stock>
       <portal_category_id>13240208</portal_category_id></offer>
       <offer id="Pr47017" available="true">
         <url>https://b2b.valeso.ua/catalog/47017</url>
@@ -176086,7 +176086,7 @@
         <name_ua>Кухонна мийка з нержавіючої сталі Valeso САТИН 510 (0,8/180 мм)</name_ua>
         <name>Кухонная мойка из нержавеющей стали Valeso САТИН 510 (0,8/180 мм)</name>
         <vendorCode>SP000044070</vendorCode>
-        <quantity_in_stock>64</quantity_in_stock>
+        <quantity_in_stock>65</quantity_in_stock>
         <country_of_origin>Китай</country_of_origin>
         <description>&lt;p&gt;Кухонная мойка VALESO 510 – это оптимальное решение для кухни небольших размеров. Лаконичный дизайн округлой формы хорошо подходит разным интерьерам кухни.&lt;br&gt;Мойка изготовлена ​​из экологически чистого материала – нержавеющей стали SUS 201. Материал обеспечивает стойкость к перепаду температур, отсутствие сколов при использовании. Вы можете выбрать полированную, матовую или поверхность с микродекором.&lt;br&gt;Поверхность металлической кухонной мойки VALESO не задерживает пятна, за ней легко ухаживать, на ней не остается следов от воздействия моющих средств.&lt;br&gt;Преимущества мойки VALESO 510:&lt;br&gt;- доступная стоимость;&lt;br&gt;- низкий вес;&lt;br&gt;- легкость монтажа;&lt;br&gt;- не требует специального ухода.&lt;br&gt;Мойка имеет чашу глубиной 180 мм, способную вместить габаритную посуду. Тип установки – врезная. Для монтажа мойки требуется ширина столешницы не менее 550 мм.&lt;br&gt;Комплектация мойки: сифон, крепеж.&lt;/p&gt;</description>
         <description_ua>&lt;p&gt;Кухонна мийка VALESO 510 це оптимальне рішення для кухні невеликих розмірів. Лаконічний дизайн округлої форми добре пасує різним інтер’єрам кухні.&lt;br&gt;Мийка виготовлена з екологічно чистого матеріалу – нержавіючої сталі SUS 201. Матеріал забезпечує стійкість до перепаду температур, відсутність сколів при використанні. Ви можете обрати поліровану, матову, чи поверхню з мікродекором.&lt;br&gt;Поверхня металевої кухонної мийки VALESO не затримує плями, її легко доглядати, на ній не залишається слідів від впливу мийних засобів.&lt;br&gt;Переваги мийки VALESO 510:&lt;br&gt;-    доступна вартість;&lt;br&gt;-   низька вага;&lt;br&gt;- легкість монтажу;&lt;br&gt;-    не потребує спеціального догляду.&lt;br&gt;Мийка має чашу глибиною 180 мм, що здатна вмістити габаритний посуд. Тип встановлення – врізна. Для монтажу мийки потрібна ширина стільниці не менше 550 мм.&lt;br&gt;Комплектація мийки: сифон, кріплення.&lt;/p&gt;</description_ua>
@@ -176351,7 +176351,7 @@
         <name_ua>Кухонна мийка з нержавіючої сталі Valeso ДЕКОР 6642 (0,8/180 мм)</name_ua>
         <name>Кухонная мойка из нержавеющей стали Valeso ДЕКОР 6642 (0,8/180 мм)</name>
         <vendorCode>SP000044081</vendorCode>
-        <quantity_in_stock>50</quantity_in_stock>
+        <quantity_in_stock>51</quantity_in_stock>
         <country_of_origin>Китай</country_of_origin>
         <description>&lt;p&gt;Кухонная мойка VALESO 6642 – это оптимальное решение для кухни небольших и средних размеров. Лаконичный дизайн прямоугольной формы хорошо подходит разным интерьерам кухни, а вместительная чаша обеспечит удобное повседневное использование.&lt;br&gt;Мойка изготовлена ​​из экологически чистого материала – нержавеющей стали SUS 201. Материал обеспечивает стойкость к перепаду температур, отсутствие сколов при использовании. Вы можете выбрать матовую или поверхность с микродекором.&lt;br&gt;Поверхность металлической кухонной мойки VALESO не задерживает пятна, за ней легко ухаживать, на ней не остается следов от воздействия моющих средств.&lt;br&gt;Преимущества мойки VALESO 6642:&lt;br&gt;- доступная стоимость;&lt;br&gt;- низкий вес;&lt;br&gt;- легкость монтажа;&lt;br&gt;- не требует специального ухода.&lt;br&gt;Мойка имеет чашу глубиной 180 мм, способную вместить габаритную посуду.&lt;br&gt;Тип установки – врезная. Для монтажа мойки требуется ширина столешницы не менее 500 мм.&lt;br&gt;Комплектация мойки: сифон, крепеж.&lt;br&gt;Также у нас можно приобрести смеситель для этой мойки.&lt;/p&gt;</description>
         <description_ua>&lt;p&gt;Кухонна мийка VALESO 6642 це оптимальне рішення для кухні невеликих та середніх розмірів. Лаконічний дизайн прямокутної форми добре пасує різним інтер’єрам кухні, а містка чаша забезпечить зручне повсякденне використання. &lt;br&gt;Мийка виготовлена з екологічно чистого матеріалу – нержавіючої сталі SUS 201. Матеріал забезпечує стійкість до перепаду температур, відсутність сколів при використанні. Ви можете обрати матову чи поверхню з мікродекором.&lt;br&gt;Поверхня металевої кухонної мийки VALESO не затримує плями, її легко доглядати, на ній не залишається слідів від впливу мийних засобів.&lt;br&gt;Переваги мийки VALESO 6642:&lt;br&gt;-  доступна вартість;&lt;br&gt;- низька вага;&lt;br&gt;- легкість монтажу;&lt;br&gt;- не потребує спеціального догляду.&lt;br&gt;Мийка має чашу глибиною 180 мм, що здатна вмістити габаритний посуд. &lt;br&gt;Тип встановлення – врізна. Для монтажу мийки потрібна ширина стільниці не менше 500 мм.&lt;br&gt;Комплектація мийки: сифон, кріплення. &lt;br&gt;Також у нас можна придбати змішувач для цієї мийки.&lt;/p&gt;</description_ua>
@@ -177424,7 +177424,7 @@
         <name_ua>Кухонна мийка з нержавіючої сталі Valeso ДЕКОР 4848 (0,6/170 мм)</name_ua>
         <name>Кухонная мойка из нержавеющей стали Valeso ДЕКОР 4848 (0,6/170 мм)</name>
         <vendorCode>SP000044142</vendorCode>
-        <quantity_in_stock>57</quantity_in_stock>
+        <quantity_in_stock>58</quantity_in_stock>
         <country_of_origin>Китай</country_of_origin>
         <description>&lt;p&gt;Кухонная мойка VALESO 4848 Декор (0,6/170) изготавливается из нержавеющей стали, что обеспечивает долговечность, прочность и легкость ухода. Такая мойка является экономичным вариантом для вашей кухни, подходит для небольших помещений.&lt;br&gt;Нержавеющая сталь SUS 201 хорошо сочетается с фактурой различных материалов и цветом кухонного интерьера.&lt;br&gt;Поверхность мойки VALESO имеет микро декор, который защищает ее от царапин и создает привлекательный внешний вид.&lt;br&gt;Преимущества мойки VALESO 4848 (0,6/170):&lt;br&gt;-доступная стоимость;&lt;br&gt;-дополнительная защита от повреждений;&lt;br&gt;-устойчивость к высоким температурам;&lt;br&gt;- не требует специального ухода.&lt;br&gt;Мойка имеет чашу глубиной 170 мм, способную вместить габаритную посуду. Тип установки – врезная.&lt;br&gt;Также у нас можно приобрести смесители и сифоны для этой мойки.&lt;/p&gt;</description>
         <description_ua>&lt;p&gt;Кухонна мийка VALESO 4848 Декор (0,6/170) виготовляється з нержавіючої сталі, що забезпечує довговічність, міцність та легкість догляду. Така мийка є економним варіантом для вашої кухні, підходить для невеликих приміщень.&lt;br&gt;Нержавіюча сталь SUS 201 добре поєднується з фактурою різних матеріалів та кольорами кухонного інтер’єру.&lt;br&gt;Поверхня мийки VALESO має мікро декор, який захищає її від подряпин та створює привабливий зовнішній вигляд.&lt;br&gt;Переваги мийки VALESO 4848 (0,6/170):&lt;br&gt;-доступна вартість;&lt;br&gt;-додатковий захист від пошкоджень;&lt;br&gt;-стійкість до високих температур;&lt;br&gt;- не потребує спеціального догляду.&lt;br&gt;Мийка має чашу глибиною 170 мм, що здатна вмістити габаритний посуд. Тип встановлення – врізна.&lt;br&gt;Також у нас можна придбати змішувачі та сифон для цієї мийки.&lt;/p&gt;</description_ua>
@@ -178028,7 +178028,7 @@
         <name_ua>Кухонна мийка з нержавіючої сталі Valeso 5848 ДЕКОР (0,8/180 мм)</name_ua>
         <name>Кухонная мойка из нержавеющей стали Valeso 5848 ДЕКОР (0,8 /180 мм)</name>
         <vendorCode>SP000044155</vendorCode>
-        <quantity_in_stock>129</quantity_in_stock>
+        <quantity_in_stock>130</quantity_in_stock>
         <country_of_origin>Китай</country_of_origin>
         <description>&lt;p&gt;Кухонная мойка VALESO 5848 – это оптимальное решение для кухни небольших и средних размеров. Лаконичный дизайн прямоугольной формы хорошо подходит разным интерьерам кухни, а вместительная чаша обеспечит удобное повседневное использование.&lt;br&gt;Мойка изготовлена ​​из экологически чистого материала – нержавеющей стали SUS 201. Материал обеспечивает стойкость к перепаду температур, отсутствие сколов при использовании. Вы можете выбрать матовую, полированную или поверхность с микродекором.&lt;br&gt;Поверхность металлической кухонной мойки VALESO не задерживает пятна, за ней легко ухаживать, на ней не остается следов от воздействия моющих средств.&lt;br&gt;Преимущества мойки VALESO 5848:&lt;br&gt;- доступная стоимость;&lt;br&gt;- низкий вес;&lt;br&gt;- легкость монтажа;&lt;br&gt;- не требует специального ухода.&lt;br&gt;Мойка имеет чашу глубиной 180 мм, способную вместить габаритную посуду.&lt;br&gt;Тип установки – врезная. Для монтажа мойки требуется ширина столешницы не менее 500 мм.&lt;br&gt;Комплектация мойки: сифон, крепеж.&lt;br&gt;Также у нас можно приобрести смеситель для этой мойки.&lt;/p&gt;</description>
         <description_ua>&lt;p&gt;Кухонна мийка VALESO 5848 це оптимальне рішення для кухні невеликих та середніх розмірів. Лаконічний дизайн прямокутної форми добре пасує різним інтер’єрам кухні, а містка чаша забезпечить зручне повсякденне використання. &lt;br&gt;Мийка виготовлена з екологічно чистого матеріалу – нержавіючої сталі SUS 201. Матеріал забезпечує стійкість до перепаду температур, відсутність сколів при використанні. Ви можете обрати матову, поліровану чи поверхню з мікродекором.&lt;br&gt;Поверхня металевої кухонної мийки VALESO не затримує плями, її легко доглядати, на ній не залишається слідів від впливу мийних засобів.&lt;br&gt;Переваги мийки VALESO 5848:&lt;br&gt;-  доступна вартість;&lt;br&gt;- низька вага;&lt;br&gt;- легкість монтажу;&lt;br&gt;- не потребує спеціального догляду.&lt;br&gt;Мийка має чашу глибиною 180 мм, що здатна вмістити габаритний посуд. &lt;br&gt;Тип встановлення – врізна. Для монтажу мийки потрібна ширина стільниці не менше 500 мм.&lt;br&gt;Комплектація мийки: сифон, кріплення. &lt;br&gt;Також у нас можна придбати змішувач для цієї мийки.&lt;/p&gt;</description_ua>
@@ -178892,7 +178892,7 @@
         <name_ua>Кухонна мийка з нержавіючої сталі VALESO 3838В САТИН 0,6/160</name_ua>
         <name>Кухонная мойка из нержавеющей стали VALESO 3838В САТИН 0,6 / 160</name>
         <vendorCode>SP000046551</vendorCode>
-        <quantity_in_stock>104</quantity_in_stock>
+        <quantity_in_stock>105</quantity_in_stock>
         <country_of_origin>Китай</country_of_origin>
         <description>&lt;p&gt;&lt;span style="background-color: #ffffff;color: #000000;font-family: Arial;font-size: 10pt;font-style: normal;font-weight: bold;line-height: 1.15;text-align: left;"&gt;Компактность и стиль: Кухонная мойка VALESO 3838 САТИН&lt;/span&gt;&lt;/p&gt;
 &lt;p&gt;Мойка VALESO 3838 САТИН — это идеальное решение для небольших кухонь, студий или офисных мини-кухонь, где важно рационально использовать каждый сантиметр пространства. Благодаря лаконичному дизайну и качественным материалам, она гармонично впишется в любой интерьер.&lt;/p&gt;
@@ -198647,7 +198647,7 @@
         <name_ua>Кухонна мийка CM 65*50 R PVD чорна VALESO Handmade 3.0/1.0</name_ua>
         <name>Кухонная мойка CM 65*50 R PVD черная VALESO Handmade 3.0/1.0</name>
         <vendorCode>SP000043036</vendorCode>
-        <quantity_in_stock>94</quantity_in_stock>
+        <quantity_in_stock>97</quantity_in_stock>
         <country_of_origin>Китай</country_of_origin>
         <description>&lt;p&gt;&lt;span style="background-color: #ffffff;color: #000000;font-family: Arial;font-size: 10pt;font-style: normal;font-weight: bold;line-height: 1.15;text-align: left;"&gt;Обновите вашу кухню вместе с кухонной мойкой CM 65*50 R PVD черная VALESO Handmade (правая чаша, 3,0/1,0)!&lt;/span&gt;&lt;/p&gt;
 &lt;p&gt;Эта кухонная мойка с правосторонней чашей станет не только функциональным, но и стильным элементом вашего интерьера. Элегантное черное PVD покрытие добавляет роскоши, а высококачественная нержавеющая сталь обеспечивает долговечность и стойкость к царапинам.&lt;/p&gt;
@@ -199540,7 +199540,7 @@
         <name_ua>Кухонна мийка 50*50 PVD чорна Valeso Handmade ECN (2,0/0,5)</name_ua>
         <name>Кухонная мойка 50*50 PVD черная Valeso Handmade ECN (2,0/0,5)</name>
         <vendorCode>SP000044300</vendorCode>
-        <quantity_in_stock>663</quantity_in_stock>
+        <quantity_in_stock>664</quantity_in_stock>
         <country_of_origin>Китай</country_of_origin>
         <description>&lt;p&gt;Кухонная мойка 50*50 PVD черная VALESO Handmade ECN (2,0/0,5) это отличное стильное решение для кухни небольших и средних размеров. Лаконичный дизайн квадратной формы хорошо подходит различным интерьерам кухни.&lt;/p&gt;
 &lt;p&gt;Размер мойки: 500x500x230 мм&lt;/p&gt;
@@ -209918,7 +209918,7 @@
         <name_ua>Гранітна мийка для кухні VALESO INTENSO 6550 матова Сіра</name_ua>
         <name>Гранитная мойка для кухни VALESO INTENSO 6550 матовая Серая</name>
         <vendorCode>SP000046803</vendorCode>
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>3</quantity_in_stock>
         <country_of_origin>Україна</country_of_origin>
         <description>&lt;p&gt;&lt;span style="background-color: #ffffff;color: #000000;font-family: Times New Roman;font-size: 12pt;font-style: normal;font-weight: normal;line-height: 1.15;"&gt;  &lt;/span&gt;&lt;/p&gt;
 &lt;p&gt;&lt;span style="background-color: #ffffff;color: #000000;font-family: Arial;font-size: 12pt;font-style: normal;font-weight: normal;line-height: 1.15;"&gt;Гранитная мойка для кухни &lt;/span&gt;&lt;span style="background-color: #ffffff;color: #000000;font-family: Calibri;font-size: 12pt;font-style: normal;font-weight: normal;line-height: 1.15;"&gt;6550 INTENSO&lt;/span&gt;&lt;span style="background-color: #ffffff;color: #000000;font-family: Calibri;font-size: 12pt;font-style: normal;font-weight: normal;line-height: 1.15;"&gt; украинского бренда VALESO - это стильная, врезная, квадратная мойка, которая отлично своим видом дополнит дизайн вашей кухни. &lt;/span&gt;&lt;/p&gt;
@@ -239434,7 +239434,7 @@
         <name_ua>Гранітна мийка для кухні VALESO LIRA 7750 матова Чорний металік</name_ua>
         <name>Гранитная мойка для кухни VALESO LIRA 7750 матовая Черный металлик</name>
         <vendorCode>SP000047418</vendorCode>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>2</quantity_in_stock>
         <country_of_origin>Україна</country_of_origin>
         <description>&lt;p&gt;&lt;span style="background-color: #ffffff;color: #000000;font-family: Times New Roman;font-size: 12pt;font-style: normal;font-weight: normal;line-height: 1.15;text-align: left;"&gt;  &lt;/span&gt;&lt;/p&gt;
 &lt;p&gt;&lt;span style="background-color: #ffffff;color: #000000;font-family: Calibri;font-size: 12pt;font-style: normal;font-weight: normal;line-height: 1.15;text-align: left;"&gt;Гранитная мойка для кухни 7750 LIRA украинского бренда VALESO - это стильная, врезная, овальная мойка, которая отлично своим видом дополнит дизайн вашей кухни. &lt;/span&gt;&lt;/p&gt;
@@ -279243,7 +279243,7 @@
         <name_ua>Q411B змішувач кухонний VALESO ЧОРНИЙ МЕТАЛІК (з висувною лійкою)</name_ua>
         <name>Q411B змішувач кухонний VALESO ЧОРНИЙ МЕТАЛІК (з висувною лійкою)</name>
         <vendorCode>SP000047691</vendorCode>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>2</quantity_in_stock>
       <portal_category_id>130103</portal_category_id></offer>
       <offer id="Pr49548" available="true">
         <url>https://b2b.valeso.ua/catalog/49548</url>
@@ -281026,7 +281026,7 @@
         <name_ua>Змішувач кухонний VALESO NS02B (3008B-NA) сірий</name_ua>
         <name>Смеситель кухонный VALESO NS02B (3008B-NA) серый</name>
         <vendorCode>SP000048181</vendorCode>
-        <quantity_in_stock>7</quantity_in_stock>
+        <quantity_in_stock>8</quantity_in_stock>
         <country_of_origin>Китай</country_of_origin>
         <description>&lt;p&gt;Смеситель кухонный VALESO NS02B (3008B-NA) серый - это изысканный и функциональный аксессуар для вашей кухни, предназначенный для обеспечения комфорта и эффективности при приготовлении и мытье посуды. Вот больше информации об этом смесителе:&lt;br&gt;- Цвет: Серый.&lt;br&gt;- Высота смесителя: 320 мм, что делает его подходящим для больших сосудов и кастрюль.&lt;br&gt;- Длина излива: 175 мм, обеспечивая удобство при наполнении посуды и мойки.&lt;br&gt;- Высота от основания до носика: 250 мм, что позволяет удобно пользоваться смесителем при различных задачах на кухне.&lt;br&gt;- Картридж 35 обеспечивает надежную работу смесителя и длительный срок службы.&lt;br&gt;- Гарантия 12 месяцев подтверждает качество и надежность этого смесителя.&lt;br&gt;-Смеситель изготовлен из высококачественной нержавеющей стали SUS304, что гарантирует его длительный срок службы и коррозионную стойкость.&lt;/p&gt;
 &lt;p&gt;Кроме того, VALESO предлагает широкий выбор цветов для этого смесителя, что позволяет вам подобрать оптимальный вариант, соответствующий стилю и дизайну вашей кухни. Смеситель кухонный VALESO NS02B (3008B-NA) серый – это не просто практичное устройство, но и стильный аксессуар, который подчеркнет эстетику и функциональность вашего кухонного интерьера.&lt;/p&gt;</description>
@@ -369926,7 +369926,7 @@ ISO 2548
         <vendor>VSplast</vendor>
         <personal_price>177.28</personal_price>
         <personal_currency>UAH</personal_currency>
-        <stock_quantity>10</stock_quantity>
+        <stock_quantity>3</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
         <name>Сифон д/чаши Генуя (ПП)</name>
         <description>Сифон для Генуя – обязательный элемент для унитаза, чаши, писсуара любой конструкции.&lt;br&gt; Назначение: отвод воды и продуктов, защита от проникновения запахов во внутрь помещения.</description>
@@ -424321,35 +424321,6 @@ ISO 2548
         <picture>https://b2b-sklad.com/storage/img/products/32510/2.jpeg</picture>
         <picture>https://b2b-sklad.com/storage/img/products/32510/3.jpeg</picture>
       <portal_category_id>13240206</portal_category_id></offer>
-      <offer id="0158fe3a-cb25-4933-b579-3c49ac262926" available="true">
-        <url>https://ol.partners/products/filtri-ochischennya-vodi/komplektuyuchi-dlya-filtriv-vodi/kartridzh-polipropilenoviy-pp1-25kh10-koer-kv01251001-stariy-artikul-kv0001-kr3155</url>
-        <price>54.00</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>c5_d191ae68-f2ee-4472-8036-e37d06c8ffc9</categoryId>
-        <picture>https://ol.partners/Products/Photo/BF8BE41A-1E8C-4C09-9E0C-1946ABEACD1B</picture>
-        <vendor>KOER</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
-        <name>Картридж поліпропіленовий PP1 2,5"х10" KOER KV-01-2510-01 (старий артикул KV.0001) (KR3155)</name>
-        <description>&lt;![CDATA[]]&gt;</description>
-        <vendorCode>KR3155</vendorCode>
-        <param name="Од. в упак.">48</param>
-        <param name="Об'єм ящ.">0.051</param>
-        <param name="Вага ящ.">5.2</param>
-        <param name="Тип виробу">Змінні картриджі</param>
-        <param name="Торгова марка">KOER</param>
-        <param name="Країна бренду">Чехія</param>
-        <param name="Призначення">Для води</param>
-        <param name="Модель">KV.0001</param>
-        <param name="Мінімальна температура води (°C)">4</param>
-        <param name="Максимальна продуктивність (л/хв)">35</param>
-        <param name="Матеріал">Поліпропілен спінений</param>
-        <param name="Мінімальний тиск (бар)">3,00</param>
-        <param name="Рекомендована швидкість фільтрування (л/хв)">8,00</param>
-        <param name="Максимальна температура води (°C)">45</param>
-        <param name="Особливості">Утримує частинки від 1 мкм</param>
-        <param name="Розміри (дюйм)">2,5"х10"</param>
-      <portal_category_id>13240409</portal_category_id></offer>
       <offer id="7cfd3ffb-7510-4be3-b4c7-78054745218b" available="true">
         <url>https://ol.partners/products/filtri-ochischennya-vodi/komplektuyuchi-dlya-filtriv-vodi/membrana-zvorotnoosmotichna-75-gpd-koer-kv0475-kr3166</url>
         <price>1008.00</price>
@@ -426089,6 +426060,35 @@ ISO 2548
         <param name="Торгова марка">KOER</param>
         <param name="Розміри (дюйм)">2,5"х10"</param>
         <param name="Особливості">Утримує частинки від 20 мкм</param>
+      <portal_category_id>13240409</portal_category_id></offer>
+      <offer id="0158fe3a-cb25-4933-b579-3c49ac262926" available="true">
+        <url>https://ol.partners/products/filtri-ochischennya-vodi/komplektuyuchi-dlya-filtriv-vodi/kartridzh-polipropilenoviy-pp1-25kh10-koer-kv01251001-stariy-artikul-kv0001-kr3155</url>
+        <price>54.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>c5_d191ae68-f2ee-4472-8036-e37d06c8ffc9</categoryId>
+        <picture>https://ol.partners/Products/Photo/BF8BE41A-1E8C-4C09-9E0C-1946ABEACD1B</picture>
+        <vendor>KOER</vendor>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
+        <name>Картридж поліпропіленовий PP1 2,5"х10" KOER KV-01-2510-01 (старий артикул KV.0001) (KR3155)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>KR3155</vendorCode>
+        <param name="Од. в упак.">48</param>
+        <param name="Об'єм ящ.">0.051</param>
+        <param name="Вага ящ.">5.2</param>
+        <param name="Тип виробу">Змінні картриджі</param>
+        <param name="Торгова марка">KOER</param>
+        <param name="Країна бренду">Чехія</param>
+        <param name="Призначення">Для води</param>
+        <param name="Модель">KV.0001</param>
+        <param name="Мінімальна температура води (°C)">4</param>
+        <param name="Максимальна продуктивність (л/хв)">35</param>
+        <param name="Матеріал">Поліпропілен спінений</param>
+        <param name="Мінімальний тиск (бар)">3,00</param>
+        <param name="Рекомендована швидкість фільтрування (л/хв)">8,00</param>
+        <param name="Максимальна температура води (°C)">45</param>
+        <param name="Особливості">Утримує частинки від 1 мкм</param>
+        <param name="Розміри (дюйм)">2,5"х10"</param>
       <portal_category_id>13240409</portal_category_id></offer>
       <offer id="511a8e39-d9fd-4eb3-9dcc-a4ab5790d248" available="true">
         <url>https://ol.partners/products/filtri-ochischennya-vodi/komplektuyuchi-dlya-filtriv-vodi/kartridzh-z-ionoobminnoyu-smoloyu-25x10-koer-kv032510-kr5542</url>
@@ -431572,7 +431572,7 @@ ISO 2548
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/3/43312/43312_4.jpg</picture>
         <name>Предохранительный клапан Thermo Alliance 3 бар 6-12 кВт</name>
         <model />
-        <quantity_in_stock>3</quantity_in_stock>
+        <quantity_in_stock>2</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00049434</vendorCode>
         <description>Предохранительный клапан Thermo Alliance 3 бар 6-12 кВт &amp;#8212; изделие необходимое для обеспечения безопасной эксплуатации электрического котла. Автоматический предохранительный клапан выполняет роль защиты от избыточного давления воды в электрокотле. При превышении порога срабатывания (3 бара) отверстие в устройстве приоткрывается и происходит сбрасывание теплоносителя. Версия каталога: P9ECA</description>
@@ -446899,7 +446899,7 @@ ISO 2548
         <name_ua>Мийка кухонна з нержавіючої сталі Platinum 6060 L (0,4/120 мм)</name_ua>
         <name>Мойка кухонная из нержавеющей стали Platinum 6060 L (0,4/120 мм)</name>
         <vendorCode>SP000000411</vendorCode>
-        <quantity_in_stock>8</quantity_in_stock>
+        <quantity_in_stock>18</quantity_in_stock>
         <country_of_origin>Китай</country_of_origin>
         <description>&lt;p&gt;Кухонная мойка Platinum 6060 (0,4/120) производится из нержавеющей стали, что обеспечивает долговечность, прочность и легкость ухода. Такая мойка является экономичным вариантом для любой классической кухни.&lt;br&gt;Нержавеющая сталь SUS 201 хорошо сочетается с фактурой различных материалов и цветом кухонного интерьера. Мойка может иметь левое и правое крыло сушки (L или R) с соответствующим отверстием для смесителя.&lt;br&gt;Металлические мойки Platinum имеют гладкую поверхность, поэтому пятна от продуктов на ней почти не остаются, что облегчает чистку и ежедневный уход.&lt;br&gt;Преимущества мойки Platinum 6060 (0,4/120)&lt;br&gt;-доступная стоимость;&lt;br&gt;-легкость установки;&lt;br&gt;-устойчивость к высоким температурам;&lt;br&gt;- не требует специального ухода.&lt;br&gt;Размеры мойки: ширина 600 мм, длина 605 мм.&lt;br&gt;Мойка имеет чашу глубиной 120 мм, способную вместить габаритную посуду. Тип установки – накладная на тумбу.&lt;br&gt;Также можно купить смесители и сифон с узкой горловиной для этой мойки.&lt;/p&gt;</description>
         <description_ua>&lt;p&gt;Кухонна мийка Platinum 6060 (0,4/120) виготовляється з нержавіючої сталі, що забезпечує довговічність, міцність та легкість догляду. Така мийка є економним варіантом для будь-якої класичної кухні.&lt;br&gt;Нержавіюча сталь SUS 201 добре поєднується з фактурою різних матеріалів та кольорами кухонного інтер’єру. Мийка може мати ліве та праве крило сушки (L або R), з відповідним отвором для змішувача.&lt;br&gt;Металеві мийки Platinum мають гладку поверхню, тому плями від продуктів на ній майже не залишаються, а це полегшує чищення та щоденний догляд.&lt;br&gt;Переваги мийки Platinum 6060 (0,4/120)&lt;br&gt;-доступна вартість;&lt;br&gt;-легкість встановлення;&lt;br&gt;-стійкість до високих температур;&lt;br&gt;- не потребує спеціального догляду.&lt;br&gt;Розміри мийки: ширина 600 мм, довжина 605 мм.&lt;br&gt;Мийка має чашу глибиною 120 мм, що здатна вмістити габаритний посуд. Тип встановлення – накладна, на тумбу.&lt;br&gt;Також у нас можна придбати змішувачі та сифон з вузькою горловиною для цієї мийки.&lt;/p&gt;</description_ua>
@@ -446964,7 +446964,7 @@ ISO 2548
         <name_ua>Мийка кухонна з нержавіючої сталі Platinum 8060 L (0,4/120 мм)</name_ua>
         <name>Мойка кухонная из нержавеющей стали Platinum 8060 L (0,4/120 мм)</name>
         <vendorCode>SP000000598</vendorCode>
-        <quantity_in_stock>26</quantity_in_stock>
+        <quantity_in_stock>36</quantity_in_stock>
         <country_of_origin>Китай</country_of_origin>
         <description>&lt;p&gt;Кухонная мойка Platinum 8060 (0,4/120) производится из нержавеющей стали, что обеспечивает долговечность, прочность и легкость ухода. Такая мойка является экономичным вариантом для любой классической кухни.&lt;br&gt;Нержавеющая сталь SUS 201 хорошо сочетается с фактурой различных материалов и цветом кухонного интерьера. Мойка может иметь левое и правое крыло сушки (L или R) с соответствующим отверстием для смесителя.&lt;br&gt;Металлические мойки Platinum имеют гладкую поверхность, поэтому пятна от продуктов на ней почти не остаются, что облегчает чистку и ежедневный уход.&lt;br&gt;Преимущества мойки Platinum 8060 (0,4/120):&lt;br&gt;-доступная стоимость;&lt;br&gt;-легкость установки;&lt;br&gt;-устойчивость к высоким температурам;&lt;br&gt;- не требует специального ухода.&lt;br&gt;Размеры мойки: ширина 800 мм, длина 605 мм.&lt;br&gt;Мойка имеет чашу глубиной 120 мм, способную вместить габаритную посуду. Тип установки – накладная на тумбу.&lt;br&gt;Также можно купить смесители и сифон с узкой горловиной для этой мойки.&lt;/p&gt;</description>
         <description_ua>&lt;p&gt;Кухонна мийка Platinum 8060 (0,4/120) виготовляється з нержавіючої сталі, що забезпечує довговічність, міцність та легкість догляду. Така мийка є економним варіантом для будь-якої класичної кухні.&lt;br&gt;Нержавіюча сталь SUS 201 добре поєднується з фактурою різних матеріалів та кольорами кухонного інтер’єру. Мийка може мати ліве та праве крило сушки (L або R), з відповідним отвором для змішувача.&lt;br&gt;Металеві мийки Platinum мають гладку поверхню, тому плями від продуктів на ній майже не залишаються, а це полегшує чищення та щоденний догляд.&lt;br&gt;Переваги мийки Platinum 8060 (0,4/120):&lt;br&gt;-доступна вартість;&lt;br&gt;-легкість встановлення;&lt;br&gt;-стійкість до високих температур;&lt;br&gt;- не потребує спеціального догляду.&lt;br&gt;Розміри мийки: ширина 800 мм, довжина 605 мм.&lt;br&gt;Мийка має чашу глибиною 120 мм, що здатна вмістити габаритний посуд. Тип встановлення – накладна, на тумбу.&lt;br&gt;Також у нас можна придбати змішувачі та сифон з вузькою горловиною для цієї мийки.&lt;/p&gt;</description_ua>
@@ -447122,7 +447122,7 @@ ISO 2548
         <name_ua>Мийка кухонна з нержавіючої сталі Platinum 8060 R (0,4/120 мм)</name_ua>
         <name>Мойка кухонная из нержавеющей стали Platinum 8060 R (0,4/120 мм)</name>
         <vendorCode>SP000000599</vendorCode>
-        <quantity_in_stock>28</quantity_in_stock>
+        <quantity_in_stock>38</quantity_in_stock>
         <country_of_origin>Китай</country_of_origin>
         <description>&lt;p&gt;Кухонная мойка Platinum 8060 (0,4/120) производится из нержавеющей стали, что обеспечивает долговечность, прочность и легкость ухода. Такая мойка является экономичным вариантом для любой классической кухни.&lt;br&gt;Нержавеющая сталь SUS 201 хорошо сочетается с фактурой различных материалов и цветом кухонного интерьера. Мойка может иметь левое и правое крыло сушки (L или R) с соответствующим отверстием для смесителя.&lt;br&gt;Металлические мойки Platinum имеют гладкую поверхность, поэтому пятна от продуктов на ней почти не остаются, что облегчает чистку и ежедневный уход.&lt;br&gt;Преимущества мойки Platinum 8060 (0,4/120):&lt;br&gt;-доступная стоимость;&lt;br&gt;-легкость установки;&lt;br&gt;-устойчивость к высоким температурам;&lt;br&gt;- не требует специального ухода.&lt;br&gt;Размеры мойки: ширина 800 мм, длина 605 мм.&lt;br&gt;Мойка имеет чашу глубиной 120 мм, способную вместить габаритную посуду. Тип установки – накладная на тумбу.&lt;br&gt;Также можно купить смесители и сифон с узкой горловиной для этой мойки.&lt;/p&gt;</description>
         <description_ua>&lt;p&gt;Кухонна мийка Platinum 8060 (0,4/120) виготовляється з нержавіючої сталі, що забезпечує довговічність, міцність та легкість догляду. Така мийка є економним варіантом для будь-якої класичної кухні.&lt;br&gt;Нержавіюча сталь SUS 201 добре поєднується з фактурою різних матеріалів та кольорами кухонного інтер’єру. Мийка може мати ліве та праве крило сушки (L або R), з відповідним отвором для змішувача.&lt;br&gt;Металеві мийки Platinum мають гладку поверхню, тому плями від продуктів на ній майже не залишаються, а це полегшує чищення та щоденний догляд.&lt;br&gt;Переваги мийки Platinum 8060 (0,4/120):&lt;br&gt;-доступна вартість;&lt;br&gt;-легкість встановлення;&lt;br&gt;-стійкість до високих температур;&lt;br&gt;- не потребує спеціального догляду.&lt;br&gt;Розміри мийки: ширина 800 мм, довжина 605 мм.&lt;br&gt;Мийка має чашу глибиною 120 мм, що здатна вмістити габаритний посуд. Тип встановлення – накладна, на тумбу.&lt;br&gt;Також у нас можна придбати змішувачі та сифон з вузькою горловиною для цієї мийки.&lt;/p&gt;</description_ua>
@@ -447184,7 +447184,7 @@ ISO 2548
         <name_ua>Мийка кухонна з нержавіючої сталі Platinum 6060 R (0,4/120 мм)</name_ua>
         <name>Мойка кухонная из нержавеющей стали Platinum 6060 R (0,4/120 мм)</name>
         <vendorCode>SP000000412</vendorCode>
-        <quantity_in_stock>10</quantity_in_stock>
+        <quantity_in_stock>20</quantity_in_stock>
         <country_of_origin>Китай</country_of_origin>
         <description>&lt;p&gt;Кухонная мойка Platinum 6060 (0,4/120) производится из нержавеющей стали, что обеспечивает долговечность, прочность и легкость ухода. Такая мойка является экономичным вариантом для любой классической кухни.&lt;br&gt;Нержавеющая сталь SUS 201 хорошо сочетается с фактурой различных материалов и цветом кухонного интерьера. Мойка может иметь левое и правое крыло сушки (L или R) с соответствующим отверстием для смесителя.&lt;br&gt;Металлические мойки Platinum имеют гладкую поверхность, поэтому пятна от продуктов на ней почти не остаются, что облегчает чистку и ежедневный уход.&lt;br&gt;Преимущества мойки Platinum 6060 (0,4/120)&lt;br&gt;-доступная стоимость;&lt;br&gt;-легкость установки;&lt;br&gt;-устойчивость к высоким температурам;&lt;br&gt;- не требует специального ухода.&lt;br&gt;Размеры мойки: ширина 600 мм, длина 605 мм.&lt;br&gt;Мойка имеет чашу глубиной 120 мм, способную вместить габаритную посуду. Тип установки – накладная на тумбу.&lt;br&gt;Также можно купить смесители и сифон с узкой горловиной для этой мойки.&lt;/p&gt;</description>
         <description_ua>&lt;p&gt;Кухонна мийка Platinum 6060 (0,4/120) виготовляється з нержавіючої сталі, що забезпечує довговічність, міцність та легкість догляду. Така мийка є економним варіантом для будь-якої класичної кухні.&lt;br&gt;Нержавіюча сталь SUS 201 добре поєднується з фактурою різних матеріалів та кольорами кухонного інтер’єру. Мийка може мати ліве та праве крило сушки (L або R), з відповідним отвором для змішувача.&lt;br&gt;Металеві мийки Platinum мають гладку поверхню, тому плями від продуктів на ній майже не залишаються, а це полегшує чищення та щоденний догляд.&lt;br&gt;Переваги мийки Platinum 6060 (0,4/120)&lt;br&gt;-доступна вартість;&lt;br&gt;-легкість встановлення;&lt;br&gt;-стійкість до високих температур;&lt;br&gt;- не потребує спеціального догляду.&lt;br&gt;Розміри мийки: ширина 600 мм, довжина 605 мм.&lt;br&gt;Мийка має чашу глибиною 120 мм, що здатна вмістити габаритний посуд. Тип встановлення – накладна, на тумбу.&lt;br&gt;Також у нас можна придбати змішувачі та сифон з вузькою горловиною для цієї мийки.&lt;/p&gt;</description_ua>
@@ -454738,7 +454738,7 @@ ISO 2548
         <name_ua>Сушарка для рушників електрична VALESO 460*590 мм, графіт PVD, з дисплеєм і таймером (MH-04)</name_ua>
         <name>Полотенцесушитель электрический VALESO 460*590 мм, графит PVD, с дисплеем и таймером (MH-04)</name>
         <vendorCode>SP000055255</vendorCode>
-        <quantity_in_stock>43</quantity_in_stock>
+        <quantity_in_stock>44</quantity_in_stock>
         <description>&lt;p&gt;Электрический полотенцесушитель VALESO MH-04 размером 460*590 мм в цвете графит — стильное и практичное решение для современной ванной комнаты. Модель изготовлена из нержавеющей стали с вакуумным PVD-покрытием, которое придаёт изделию элегантный внешний вид и гармонично дополняет интерьер.&lt;/p&gt;
 &lt;p&gt;Система нагрева на основе сплавной проволоки и углеродного волокна обеспечивает нагрев полотенцесушителя. Сенсорное управление с дисплеем позволяет выбрать один из шести температурных режимов: 45°C, 50°C, 55°C, 60°C, 65°C или 70°C. Встроенный таймер отключения позволяет настроить автоматическое выключение прибора и делает ежедневное использование удобнее.&lt;/p&gt;
 &lt;p&gt;Для безопасной эксплуатации предусмотрена вилка с защитой от утечки тока. Класс защиты от воды IPX4 означает защиту от водяных брызг. Настенное крепление позволяет удобно разместить полотенцесушитель в ванной комнате.&lt;/p&gt;
@@ -475067,7 +475067,7 @@ AIM - це відомий завод-виробник, що має високи�
         <personal_price>231.57</personal_price>
         <personal_currency>UAH</personal_currency>
         <stock_quantity>0</stock_quantity>
-        <main_stock_quantity>6</main_stock_quantity>
+        <main_stock_quantity>4</main_stock_quantity>
         <name>Трап 150*150 мм, нижний отвод Ø110, пластиковый ″Waterstal″ (YS 115)</name>
         <description>Трап 150*150 мм, нижний отвод Ø110, пластиковый ″Waterstal″ (YS 115)&lt;br&gt;Сливной трап представляет собой пластиковое сантехническое устройство, которое предназначено для сбора и отведения сточной воды из душевой комнаты в главный сливной стояк. &lt;br&gt;Он имеет простую удобную конструкцию, которая монтируется под водонепроницаемым полом. Все компоненты изделия выполняются из антикоррозийного материала.&lt;br&gt;Помимо основного назначения, трап имеет еще и несколько дополнительных функций:&lt;br&gt;выполняет фильтрацию сточной воды от крупных загрязнений;&lt;br&gt;обеспечивает полную герметизацию с напольным покрытием;&lt;br&gt;защищает от неприятных запахов, исходящих из общей системы канализации.</description>
         <param name="Страна происхождения" />
@@ -528978,250 +528978,6 @@ AIM - це відомий завод-виробник, що має високи�
         <picture>https://b2b-sklad.com/storage/img/products/32798/3.jpeg</picture>
         <picture>https://b2b-sklad.com/storage/img/products/32798/4.jpeg</picture>
       <portal_category_id>13100606</portal_category_id></offer>
-      <offer id="4055b498-28e3-4d24-b9a0-dd35a6e87b10" available="true">
-        <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-umivalnika/odnovazhilniy-zmishuvach-dlya-rakovini/zmishuvach-dlya-umivalnika-mixxus-premium-verdi-001-nut-high-mi8241</url>
-        <price>2688.00</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>c5_23c6d203-11f7-4053-af59-6b254d5b6662</categoryId>
-        <picture>https://ol.partners/Products/Photo/093BAE15-5C0B-44CD-822E-4F2C74415A61</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/4055b498-28e3-4d24-b9a0-dd35a6e87b10/image_03.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/4055b498-28e3-4d24-b9a0-dd35a6e87b10/image_01.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/4055b498-28e3-4d24-b9a0-dd35a6e87b10/image_05.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/4055b498-28e3-4d24-b9a0-dd35a6e87b10/image_04.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/4055b498-28e3-4d24-b9a0-dd35a6e87b10/image_02.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/4055b498-28e3-4d24-b9a0-dd35a6e87b10/image_06.jpg</picture>
-        <vendor>MIXXUS PREMIUM</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
-        <name>Змішувач для умивальника MIXXUS PREMIUM VERDI 001 NUT HIGH (MI8241)</name>
-        <description>&lt;![CDATA[]]&gt;</description>
-        <vendorCode>MI8241</vendorCode>
-        <param name="Од. в упак.">10</param>
-        <param name="Об'єм ящ.">0</param>
-        <param name="Вага ящ.">0</param>
-        <param name="Картридж чи кран букса">Картридж</param>
-        <param name="Діаметр шланга підключення">1/2</param>
-        <param name="Довжина шланга підключення">50 см</param>
-        <param name="Мінімальна температура води (°C)">5</param>
-        <param name="MAX різниця тиску гарячої та холодної води (бар)">1,50</param>
-        <param name="Робочий тиск (бар)">1-5</param>
-        <param name="Тип кріплення">Гайка</param>
-        <param name="Максимальний тиск (бар)">10,00</param>
-        <param name="Матеріал виробу">Латунь</param>
-        <param name="Тип керування">Одноважільні</param>
-        <param name="Мінімальний тиск (бар)">0,50</param>
-        <param name="Максимальна температура води (°C)">90</param>
-        <param name="Висота змішувача (мм)">299</param>
-        <param name="Довжина виливу (см)">16-20</param>
-        <param name="Висота змішувача (см)">26-30</param>
-        <param name="Довжина виливу (мм)">161</param>
-        <param name="Загальна довжина (мм)">198</param>
-        <param name="Комплектація">Гнучка підводка, аератор, елемент кріплення</param>
-        <param name="Гарантія на корпус змішувача (міс)">60</param>
-        <param name="Гарантія на деталі змішувача (міс)">12</param>
-        <param name="Тип монтажу">Врізні</param>
-        <param name="Торгова марка">MIXXUS PREMIUM</param>
-        <param name="Тип виробу">Змішувачі для умивальника</param>
-        <param name="Група товару">Змішувачі</param>
-        <param name="Модель">001</param>
-        <param name="Країна виробник">Китай</param>
-        <param name="Вид виробу">Змішувачі для умивальника високі</param>
-        <param name="Серія">VERDI</param>
-        <param name="Країна бренду">Німеччина</param>
-        <param name="Стиль">Класичний</param>
-        <param name="Тип виливу">Литий</param>
-        <param name="Колір">Хром</param>
-        <param name="Покриття">З покриттям</param>
-      </offer>
-      <offer id="be31ff9b-64ef-4f2a-b184-dd7aaac1c53d" available="false">
-        <url>https://ol.partners/products/dushovi-koloni-ta-sistemi/dushovi-koloni/dushova-kolona-z-termostatichnim-zmishuvachem-koer-ki5701702-3-funktsii-z-nerzh-stali-sus304-kolir-nerzhaviyucha-stal-kr4788</url>
-        <price>9752.00</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>c5_23c6d203-11f7-4053-af59-6b254d5b6662</categoryId>
-        <picture>https://ol.partners/Products/Photo/B666E83B-BC0B-46ED-920F-80D42B6D10EB</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/be31ff9b-64ef-4f2a-b184-dd7aaac1c53d/image_01.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/be31ff9b-64ef-4f2a-b184-dd7aaac1c53d/image_09.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/be31ff9b-64ef-4f2a-b184-dd7aaac1c53d/image_06.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/be31ff9b-64ef-4f2a-b184-dd7aaac1c53d/image_07.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/be31ff9b-64ef-4f2a-b184-dd7aaac1c53d/image_04.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/be31ff9b-64ef-4f2a-b184-dd7aaac1c53d/image_08.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/be31ff9b-64ef-4f2a-b184-dd7aaac1c53d/image_03.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/be31ff9b-64ef-4f2a-b184-dd7aaac1c53d/image_02.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/be31ff9b-64ef-4f2a-b184-dd7aaac1c53d/image_05.jpg</picture>
-        <vendor>KOER</vendor>
-        <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Немає в наявності</availabilityStatus>
-        <name>Душова колона з термостатичним змішувачем KOER KI-57017-02, 3 функції, з нерж. сталі SUS304 (Колір нержавіюча сталь) (KR4788)</name>
-        <description>&lt;![CDATA[]]&gt;</description>
-        <vendorCode>KR4788</vendorCode>
-        <param name="Од. в упак.">4</param>
-        <param name="Об'єм ящ.">0.124</param>
-        <param name="Вага ящ.">21.5</param>
-        <param name="Особливості">Розміри ручної лійки: 24х10 см. Розміри стельової лійки: 25х25 см. Максимальна висота 140 см. Мінімальна 110 см.</param>
-        <param name="Комплектація">Шланг 150 см, ручна лійка 3 режими, стельова лійка, чашки, ексцентрики, гумові прокладки, тримач для лійки</param>
-        <param name="Гарантія на корпус змішувача (міс)">60</param>
-        <param name="Гарантія на деталі змішувача (міс)">12</param>
-        <param name="Стиль">Модерн</param>
-        <param name="Покриття">Без покриття</param>
-        <param name="Тип виливу">Литий</param>
-        <param name="Колір">Нержавіюча сталь</param>
-        <param name="Матеріал виробу">Нержавіюча сталь SUS304</param>
-        <param name="Мінімальний тиск (бар)">0,50</param>
-        <param name="Мінімальна температура води (°C)">5</param>
-        <param name="Картридж чи кран букса">Картридж</param>
-        <param name="Максимальний тиск (бар)">10,00</param>
-        <param name="Довжина шланга (см)">150</param>
-        <param name="Міжосьова відстань кріплень (мм)">968</param>
-        <param name="Максимальна температура води (°C)">90</param>
-        <param name="Наявність термостату">Так</param>
-        <param name="Тип керування">Поворотні</param>
-        <param name="MAX різниця тиску гарячої та холодної води (бар)">1,50</param>
-        <param name="Модель">KI-57017-02</param>
-        <param name="Група товару">Змішувачі</param>
-        <param name="Тип виробу">Душові колони</param>
-        <param name="Країна виробник">Китай</param>
-        <param name="Торгова марка">KOER</param>
-        <param name="Країна бренду">Чехія</param>
-        <param name="Тип монтажу">Настінні</param>
-        <param name="Серія">017</param>
-        <param name="Вид виробу">Душові колони на 3 режими</param>
-        <param name="Довжина виливу (мм)">80</param>
-        <param name="Загальна довжина (мм)">340</param>
-        <param name="Довжина виливу (см)">5-10</param>
-        <param name="Максимальна висота (см)">140</param>
-      </offer>
-      <offer id="8adace52-306f-43ee-b598-97eb3a814ee4" available="true">
-        <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-umivalnika/odnovazhilniy-zmishuvach-dlya-rakovini/zmishuvach-dlya-umivalnika-plamix-lucas001-set-white-z-pidvedennyam-kolir-biliy-pm0706</url>
-        <price>631.00</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>c5_23c6d203-11f7-4053-af59-6b254d5b6662</categoryId>
-        <picture>https://ol.partners/Products/Photo/6457CBBF-9251-425C-A998-CCFF774E1619</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/8adace52-306f-43ee-b598-97eb3a814ee4/image_05.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/8adace52-306f-43ee-b598-97eb3a814ee4/image_03.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/8adace52-306f-43ee-b598-97eb3a814ee4/image_04.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/8adace52-306f-43ee-b598-97eb3a814ee4/image_06.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/8adace52-306f-43ee-b598-97eb3a814ee4/image_02.jpg</picture>
-        <vendor>PLAMIX</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
-        <name>Змішувач для умивальника PLAMIX LUCAS-001 SET WHITE (з підведенням) (Колір білий) (PM0706)</name>
-        <description>&lt;![CDATA[]]&gt;</description>
-        <vendorCode>PM0706</vendorCode>
-        <param name="Од. в упак.">30</param>
-        <param name="Об'єм ящ.">0.094</param>
-        <param name="Вага ящ.">21</param>
-        <param name="Максимальна температура води (°C)">90</param>
-        <param name="Картридж чи кран букса">Картридж</param>
-        <param name="Діаметр картриджа (мм)">35</param>
-        <param name="Максимальний тиск (бар)">10,00</param>
-        <param name="Діаметр шланга підключення">1/2</param>
-        <param name="Тип кріплення">Гайка</param>
-        <param name="MAX різниця тиску гарячої та холодної води (бар)">1,50</param>
-        <param name="Робочий тиск (бар)">1-5</param>
-        <param name="Мінімальний тиск (бар)">0,50</param>
-        <param name="Матеріал виробу">ABS-пластик</param>
-        <param name="Мінімальна температура води (°C)">5</param>
-        <param name="Довжина шланга підключення">50 см</param>
-        <param name="Тип керування">Одноважільні</param>
-        <param name="Модель">001</param>
-        <param name="Тип виробу">Змішувачі для умивальника</param>
-        <param name="Країна бренду">Китай</param>
-        <param name="Група товару">Змішувачі</param>
-        <param name="Вид виробу">Змішувачі для умивальника низькі</param>
-        <param name="Серія">LUCAS</param>
-        <param name="Торгова марка">PLAMIX</param>
-        <param name="Тип монтажу">Врізні</param>
-        <param name="Країна виробник">Китай</param>
-        <param name="Висота змішувача (мм)">180</param>
-        <param name="Загальна довжина (мм)">170</param>
-        <param name="Довжина виливу (см)">11-15</param>
-        <param name="Висота змішувача (см)">16-20</param>
-        <param name="Висота до виливу (мм)">105</param>
-        <param name="Довжина виливу (мм)">115</param>
-        <param name="Гарантія на корпус змішувача (міс)">24</param>
-        <param name="Гарантія на деталі змішувача (міс)">12</param>
-        <param name="Комплектація">Гнучка підводка, аератор, елемент кріплення</param>
-        <param name="Колір">Білий глянцевий</param>
-        <param name="Покриття">Без покриття</param>
-        <param name="Стиль">Класичний</param>
-        <param name="Тип виливу">Литий</param>
-      </offer>
-      <offer id="0187b8fa-95c9-429a-8241-3f664fc68b17" available="true">
-        <url>https://ol.partners/products/aksesuari-dlya-vannoi/shtori-dlya-vannoi/shtorka-dlya-vannoi-zerix-scp003180x180-z-peva-polietilenvinilatsetatu-vizerunok-krapli-zx5002</url>
-        <price>236.00</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>c5_98cef2a4-d106-4da2-9b4c-f8e66696fd13</categoryId>
-        <picture>https://ol.partners/Products/Photo/5090FDFB-20C3-4370-8E24-4EFD97D419C1</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/0187b8fa-95c9-429a-8241-3f664fc68b17/image_03.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/0187b8fa-95c9-429a-8241-3f664fc68b17/image_02.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/0187b8fa-95c9-429a-8241-3f664fc68b17/image_04.jpg</picture>
-        <vendor>ZERIX</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
-        <name>Шторка для ванної ZERIX SCP-003-180x180 з PEVA (поліетиленвінілацетату) (Візерунок "Краплі") (ZX5002)</name>
-        <description>&lt;![CDATA[]]&gt;</description>
-        <vendorCode>ZX5002</vendorCode>
-        <param name="Од. в упак.">50</param>
-        <param name="Об'єм ящ.">0.049</param>
-        <param name="Вага ящ.">17</param>
-        <param name="Колір">Візерунок "Краплі"</param>
-        <param name="Форма">Квадратна</param>
-        <param name="Ширина (мм)">1800</param>
-        <param name="Розміри виробу (ВхШхГ)">180x180</param>
-        <param name="Висота (мм)">1800</param>
-        <param name="Серія">SCP</param>
-        <param name="Призначення">Текстиль для ванної</param>
-        <param name="Тип монтажу">Настінний</param>
-        <param name="Країна виробник">Китай</param>
-        <param name="Тип виробу">Шторки для ванни</param>
-        <param name="Країна бренду">Китай</param>
-        <param name="Торгова марка">ZERIX</param>
-        <param name="Вид виробу">Шторка-фіранка для ванни</param>
-        <param name="Гарантійний період (міс)">12</param>
-        <param name="Комплектація">Шторка, комплект пластикових кілець (12 штук), запаковані в пакет з тримачем</param>
-        <param name="Умови експлуатації та догляд">1. Рекомендується прати не рідше 1 разу на місяць у ручному режимі при температурі не більше 30°С. 2. Для збереження зовнішнього вигляду виробу рекомендується споліскувати фіранку після прийому душу. 3. При появі плісняви рекомендується замочити фіранку в розчині прального порошку з теплою водою та невеликої кількості відбілювача на 30-40 хв, після чого прати у ручному режимі за температури 30 °С. Якщо через нетривалий час цвіль з'явиться знову, рекомендується замінити виріб на новий.</param>
-        <param name="Тип кріплення">Пластиковими кільцями до штанги</param>
-        <param name="Матеріал">PEVA (поліетиленвінілацетат)</param>
-      </offer>
-      <offer id="c1f187f1-ce74-41f8-839c-dd66e0b5c9c3" available="true">
-        <url>https://ol.partners/products/zapirnoregulyuyucha-armatura/krani/krani-ventilni/ventilniy-kran-34x34-koer-kr903-kr0140</url>
-        <price>599.00</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>c5_271f5959-3c31-47d1-81a4-4ed3ce39cde4</categoryId>
-        <picture>https://ol.partners/Products/Photo/8026B2D8-7694-4F68-A7A1-2DE56E9B6C28</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/c1f187f1-ce74-41f8-839c-dd66e0b5c9c3/image_01.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/c1f187f1-ce74-41f8-839c-dd66e0b5c9c3/image_04_KR0140.jpg</picture>
-        <vendor>KOER</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
-        <name>Вентильний кран 3/4x3/4 Koer KR.903 (KR0140)</name>
-        <description>&lt;![CDATA[]]&gt;</description>
-        <vendorCode>KR0140</vendorCode>
-        <param name="Од. в упак.">40</param>
-        <param name="Об'єм ящ.">0.015</param>
-        <param name="Вага ящ.">14.9</param>
-        <param name="Максимальний робочий тиск (бар)">10</param>
-        <param name="Максимальний тиск (бар)">15,00</param>
-        <param name="Матеріал виробу">Латунь CW617N нікельована</param>
-        <param name="Мін. температура навколишнього середовища (°C)">5</param>
-        <param name="Робочий тиск (бар)">до 10</param>
-        <param name="Тип приєднання">Різьбове</param>
-        <param name="Модель">KR.903</param>
-        <param name="Тип">Прямий</param>
-        <param name="Вид виробу">Вентель регулюючий радіатора</param>
-        <param name="Тип виробу">Радіаторна арматура</param>
-        <param name="Торгова марка">KOER</param>
-        <param name="Країна бренду">Чехія</param>
-        <param name="Призначення">Для опалення</param>
-        <param name="Макс. температура навколишнього середовища (°C)">55</param>
-        <param name="Гарантійний період (міс)">12</param>
-        <param name="Особливості">Надійне перекриття та регулювання потоку в системах опалення та водопостачання зі стійкістю до високих навантажень.</param>
-        <param name="Колір">Сталевий</param>
-        <param name="Тип ручки">Вентиль</param>
-        <param name="Покриття">Нікель</param>
-        <param name="Діаметр підключення (дюйм)">3/4</param>
-        <param name="G (дюйм)">3/4</param>
-      </offer>
       <offer id="23b80bf7-043d-4f40-a491-a56a44237d9a" available="true">
         <url>https://ol.partners/products/zapirnoregulyuyucha-armatura/krani/krani-kulovi/kran-kuloviy-koer-34-shshm-kr219-kr0158</url>
         <price>368.00</price>
@@ -530406,7 +530162,7 @@ AIM - це відомий завод-виробник, що має високи�
         <price>13748.00</price>
         <currencyId>UAH</currencyId>
         <categoryId>c5_271f5959-3c31-47d1-81a4-4ed3ce39cde4</categoryId>
-        <picture>https://ol.partners/Products/Photo/E8C4C6EE-CF34-4342-910D-629FF91D3EFF</picture>
+        <picture>https://ol.partners/Products/Photo/4F27C579-871E-4E47-BF1D-1816894AC97E</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/238ce846-b7eb-4a88-b818-4b174d072e9a/image_05.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/238ce846-b7eb-4a88-b818-4b174d072e9a/image_02.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/238ce846-b7eb-4a88-b818-4b174d072e9a/image_04.jpg</picture>
@@ -534098,7 +533854,6 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Максимальна температура води (°C)">90</param>
         <param name="Мінімальна температура води (°C)">5</param>
         <param name="Робочий тиск (бар)">1-5</param>
-        <param name="Керування">Механічне</param>
         <param name="Мінімальний тиск (бар)">0,50</param>
         <param name="MAX різниця тиску гарячої та холодної води (бар)">1,50</param>
         <param name="Максимальний тиск (бар)">10,00</param>
@@ -534359,6 +534114,24 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Комплектація">Змішувач, верхній душ, кронштейн верхнього душу, блок змішувача, що вбудовується, декоративна накладка 19х13 см, рукоятка управління, шланг 150 см, ручна лійка, тримач для лійки, посібник з експлуатації та гарантійний талон</param>
         <param name="Особливості">Розміри ручної лійки: 12х24 см. Розміри стельової лійки: 25х25 см. Довжина кронштейна для тропічного душу 40 см</param>
         <param name="Гарантія на корпус змішувача (міс)">60</param>
+      </offer>
+      <offer id="2c165eb1-2c27-4de7-934a-7f4385dce32f" available="true">
+        <url>https://ol.partners/products/aksesuari-dlya-vannoi/shtori-dlya-vannoi/shtorka-dlya-vannoi-mixxus-sct020180x180-z-poliesteru-iz-vbudovanimi-magnitami-kolir-shavliyevozeleniy-ac3601</url>
+        <price>456.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>c5_98cef2a4-d106-4da2-9b4c-f8e66696fd13</categoryId>
+        <picture>https://ol.partners/Products/Photo/AEA32D1D-2FB9-4A63-B60D-21865B1168CF</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/2c165eb1-2c27-4de7-934a-7f4385dce32f/image_05.jpg</picture>
+        <vendor>MIXXUS</vendor>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
+        <name>Шторка для ванної MIXXUS SCT-020-180x180 з поліестеру із вбудованими магнітами (Колір шавлієво-зелений) (AC3601)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>AC3601</vendorCode>
+        <param name="Од. в упак.">24</param>
+        <param name="Об'єм ящ.">0</param>
+        <param name="Вага ящ.">0</param>
+        <param name="Торгова марка">MIXXUS</param>
       </offer>
       <offer id="1b8fde0c-a2a2-4c4b-9b98-e56225d30e8a" available="true">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-gigiyenichnogo-dushu/zmishuvach-dlya-gigiyenichnogo-dushu-vbudovaniy-koer-kb2302905-kolir-chorniy-kr5493</url>
@@ -539727,6 +539500,32 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Покриття">Нікель</param>
         <param name="Колір ручки / метелика">Жовтий</param>
       </offer>
+      <offer id="7a8d2ddd-f23b-466c-bcb5-be24869787e2" available="true">
+        <url>https://ol.partners/products/truboprovodi-ta-zyednannya/gnuchka-pidvodka/gnuchke-pidvedennya-koer-kh01fm12-1000-nerzhaviyka-gsh100-sm-kr0267</url>
+        <price>144.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>c5_85089059-b2ea-414c-a0f0-0cb7187f4e74</categoryId>
+        <picture>https://ol.partners/Products/Photo/24F6C8D9-1A43-42C0-B9DF-14985CF18383</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/7a8d2ddd-f23b-466c-bcb5-be24869787e2/image_01.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/7a8d2ddd-f23b-466c-bcb5-be24869787e2/image_04.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/7a8d2ddd-f23b-466c-bcb5-be24869787e2/image_03.jpg</picture>
+        <vendor>KOER</vendor>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
+        <name>Гнучке підведення KOER KH-01-FM1/2"- 1000 нержавійка ГШ-100 см (KR0267)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>KR0267</vendorCode>
+        <param name="Од. в упак.">80</param>
+        <param name="Об'єм ящ.">0.038</param>
+        <param name="Вага ящ.">14.2</param>
+        <param name="Вид виробу">Шланги в оплетенні</param>
+        <param name="Тип виробу">Шланги та гнучкі підведення</param>
+        <param name="Торгова марка">KOER</param>
+        <param name="Країна бренду">Чехія</param>
+        <param name="Тип з'єднання">Гайка-Штуцер 1/2x1/2</param>
+        <param name="Кількість (шт)">1</param>
+        <param name="Гарантійний період (міс)">96</param>
+      </offer>
       <offer id="2198b961-03b4-483f-ba22-c79677978dc7" available="true">
         <url>https://ol.partners/products/zapirnoregulyuyucha-armatura/krani/krani-mini/kran-mini-12-ggm-koer-kr400-kr0155</url>
         <price>188.00</price>
@@ -539767,66 +539566,6 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип виробу">Крани кульові</param>
         <param name="Вид виробу">Кран міні</param>
         <param name="Діаметр підключення (дюйм)">1/2</param>
-      </offer>
-      <offer id="7a8d2ddd-f23b-466c-bcb5-be24869787e2" available="true">
-        <url>https://ol.partners/products/truboprovodi-ta-zyednannya/gnuchka-pidvodka/gnuchke-pidvedennya-koer-kh01fm12-1000-nerzhaviyka-gsh100-sm-kr0267</url>
-        <price>144.00</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>c5_85089059-b2ea-414c-a0f0-0cb7187f4e74</categoryId>
-        <picture>https://ol.partners/Products/Photo/24F6C8D9-1A43-42C0-B9DF-14985CF18383</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/7a8d2ddd-f23b-466c-bcb5-be24869787e2/image_01.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/7a8d2ddd-f23b-466c-bcb5-be24869787e2/image_04.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/7a8d2ddd-f23b-466c-bcb5-be24869787e2/image_03.jpg</picture>
-        <vendor>KOER</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
-        <name>Гнучке підведення KOER KH-01-FM1/2"- 1000 нержавійка ГШ-100 см (KR0267)</name>
-        <description>&lt;![CDATA[]]&gt;</description>
-        <vendorCode>KR0267</vendorCode>
-        <param name="Од. в упак.">80</param>
-        <param name="Об'єм ящ.">0.038</param>
-        <param name="Вага ящ.">14.2</param>
-        <param name="Вид виробу">Шланги в оплетенні</param>
-        <param name="Тип виробу">Шланги та гнучкі підведення</param>
-        <param name="Торгова марка">KOER</param>
-        <param name="Країна бренду">Чехія</param>
-        <param name="Тип з'єднання">Гайка-Штуцер 1/2x1/2</param>
-        <param name="Кількість (шт)">1</param>
-        <param name="Гарантійний період (міс)">96</param>
-      </offer>
-      <offer id="b7cbc454-c4af-4a00-bf4e-d34b8822f9bb" available="true">
-        <url>https://ol.partners/products/sifoni-trapi-dlya-dushu/zlivni-trapi/dushoviy-trap-koer-fd0570x500-z-nerzh-stali-sus304-70x500mm-ac0708</url>
-        <price>1783.00</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>c5_e679a4a9-0158-4101-9206-332f81d1f22b</categoryId>
-        <picture>https://ol.partners/Products/Photo/30CDD66A-41E9-4E73-95E5-9F609A9E340B</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/b7cbc454-c4af-4a00-bf4e-d34b8822f9bb/image_02.jpg</picture>
-        <vendor>KOER</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
-        <name>Душовий трап KOER FD05-70x500 з нерж. сталі SUS304 70x500мм (AC0708)</name>
-        <description>&lt;![CDATA[]]&gt;</description>
-        <vendorCode>AC0708</vendorCode>
-        <param name="Од. в упак.">5</param>
-        <param name="Об'єм ящ.">0.074</param>
-        <param name="Вага ящ.">11.6</param>
-        <param name="Матеріал">Нержавіюча сталь SUS 304</param>
-        <param name="Тип затвору">Комбінований</param>
-        <param name="Пропускна здатність (л/хв)">30,00</param>
-        <param name="Діаметр випускного отвору (мм)">40,00</param>
-        <param name="Загальна висота монтажа (мм)">70,00</param>
-        <param name="Монтажна глибина (мм)">100-155</param>
-        <param name="Країна бренду">Чехія</param>
-        <param name="Вид виробу">Лінійні трапи</param>
-        <param name="Тип виробу">Трапи для душу</param>
-        <param name="Модель">FD05</param>
-        <param name="Торгова марка">KOER</param>
-        <param name="Колір">Нержавіюча сталь</param>
-        <param name="Гарантійний період (міс)">60</param>
-        <param name="Особливості">Регульована висота ринви, ухил внутрішньої частини корпусу ринви</param>
-        <param name="Комплектація">Водовідвідний жолоб, решітка, гідроізоляційна стрічка, що відповідає жолобу, комбінований гідрозатвор SMART, опорні ноги, монтажний гачок</param>
-        <param name="Довжина (мм)">500</param>
-        <param name="Ширина (мм)">70</param>
       </offer>
       <offer id="65694f7c-29d7-4cc0-a955-61804c9aed4a" available="false">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-kukhni/dvokhventilni-zmishuvachi-dlya-kukhni/zmishuvach-dlya-kukhni-ep-smes-271-ep0092</url>
@@ -539880,6 +539619,40 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Стиль">Класичний</param>
         <param name="Покриття">З покриттям</param>
         <param name="Колір">Сатин</param>
+      </offer>
+      <offer id="b7cbc454-c4af-4a00-bf4e-d34b8822f9bb" available="true">
+        <url>https://ol.partners/products/sifoni-trapi-dlya-dushu/zlivni-trapi/dushoviy-trap-koer-fd0570x500-z-nerzh-stali-sus304-70x500mm-ac0708</url>
+        <price>1783.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>c5_e679a4a9-0158-4101-9206-332f81d1f22b</categoryId>
+        <picture>https://ol.partners/Products/Photo/30CDD66A-41E9-4E73-95E5-9F609A9E340B</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/b7cbc454-c4af-4a00-bf4e-d34b8822f9bb/image_02.jpg</picture>
+        <vendor>KOER</vendor>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
+        <name>Душовий трап KOER FD05-70x500 з нерж. сталі SUS304 70x500мм (AC0708)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>AC0708</vendorCode>
+        <param name="Од. в упак.">5</param>
+        <param name="Об'єм ящ.">0.074</param>
+        <param name="Вага ящ.">11.6</param>
+        <param name="Матеріал">Нержавіюча сталь SUS 304</param>
+        <param name="Тип затвору">Комбінований</param>
+        <param name="Пропускна здатність (л/хв)">30,00</param>
+        <param name="Діаметр випускного отвору (мм)">40,00</param>
+        <param name="Загальна висота монтажа (мм)">70,00</param>
+        <param name="Монтажна глибина (мм)">100-155</param>
+        <param name="Країна бренду">Чехія</param>
+        <param name="Вид виробу">Лінійні трапи</param>
+        <param name="Тип виробу">Трапи для душу</param>
+        <param name="Модель">FD05</param>
+        <param name="Торгова марка">KOER</param>
+        <param name="Колір">Нержавіюча сталь</param>
+        <param name="Гарантійний період (міс)">60</param>
+        <param name="Особливості">Регульована висота ринви, ухил внутрішньої частини корпусу ринви</param>
+        <param name="Комплектація">Водовідвідний жолоб, решітка, гідроізоляційна стрічка, що відповідає жолобу, комбінований гідрозатвор SMART, опорні ноги, монтажний гачок</param>
+        <param name="Довжина (мм)">500</param>
+        <param name="Ширина (мм)">70</param>
       </offer>
       <offer id="40aa4769-1e83-42fe-ac66-7f08fb45b7a3" available="true">
         <url>https://ol.partners/products/poliv/shlang-dlya-polivu/shlang-armovaniy-1-plamix-plh01301-pm6115</url>
@@ -539960,41 +539733,6 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Комплектація">Шланг 150 см, ручна лійка 1 режим розміром 7х18 см, тримач для лійки, ексцентрики, чашки, гумові прокладки, посібник з експлуатації та гарантійний талон</param>
         <param name="Гарантія на деталі змішувача (міс)">12</param>
       </offer>
-      <offer id="b46c2012-6858-41d7-a198-442d054885ef" available="true">
-        <url>https://ol.partners/products/sifoni-trapi-dlya-dushu/zlivni-trapi/dushoviy-trap-koer-fd3070x550-z-nerzh-stali-sus304-70x550mm-kr5228</url>
-        <price>1902.00</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>c5_e679a4a9-0158-4101-9206-332f81d1f22b</categoryId>
-        <picture>https://ol.partners/Products/Photo/7E1C8094-0BC7-4F6F-B0A8-F73DA5AE1465</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/b46c2012-6858-41d7-a198-442d054885ef/image_06.jpg</picture>
-        <vendor>KOER</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Малий залишок</availabilityStatus>
-        <name>Душовий трап KOER FD30-70x550 з нерж. сталі SUS304 70x550мм (KR5228)</name>
-        <description>&lt;![CDATA[]]&gt;</description>
-        <vendorCode>KR5228</vendorCode>
-        <param name="Од. в упак.">5</param>
-        <param name="Об'єм ящ.">0.076</param>
-        <param name="Вага ящ.">10.9</param>
-        <param name="Діаметр випускного отвору (мм)">40,00</param>
-        <param name="Комбінований гідрозатвор (мм)">40,00</param>
-        <param name="Матеріал">Нержавіюча сталь SUS 304</param>
-        <param name="Пропускна здатність (л/хв)">30,00</param>
-        <param name="Тип затвору">Комбінований</param>
-        <param name="Монтажна глибина (мм)">100-155</param>
-        <param name="Загальна висота монтажа (мм)">70,00</param>
-        <param name="Тип виробу">Трапи для душу</param>
-        <param name="Вид виробу">Лінійні трапи</param>
-        <param name="Модель">FD30</param>
-        <param name="Торгова марка">KOER</param>
-        <param name="Країна бренду">Чехія</param>
-        <param name="Колір">Нержавіюча сталь</param>
-        <param name="Особливості">Регульована висота ринви, ухил внутрішньої частини корпусу ринви</param>
-        <param name="Гарантійний період (міс)">60</param>
-        <param name="Комплектація">Водовідвідний жолоб, решітка, гідроізоляційна стрічка, що відповідає жолобу, комбінований гідрозатвор SMART, опорні ноги, монтажний гачок</param>
-        <param name="Довжина (мм)">550</param>
-        <param name="Ширина (мм)">70</param>
-      </offer>
       <offer id="571b31d0-6ed4-4dac-89b8-9a0c8fefee7b" available="true">
         <url>https://ol.partners/products/aksesuari-dlya-vannoi/politsi-u-vannu/politsya-dlya-vannoi-kimnati-mixxus-premium-niche0102-black-mi6680</url>
         <price>5391.00</price>
@@ -540037,6 +539775,41 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Глибина (мм)">80</param>
         <param name="Висота (мм)">300</param>
         <param name="Ширина (мм)">600</param>
+      </offer>
+      <offer id="b46c2012-6858-41d7-a198-442d054885ef" available="true">
+        <url>https://ol.partners/products/sifoni-trapi-dlya-dushu/zlivni-trapi/dushoviy-trap-koer-fd3070x550-z-nerzh-stali-sus304-70x550mm-kr5228</url>
+        <price>1902.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>c5_e679a4a9-0158-4101-9206-332f81d1f22b</categoryId>
+        <picture>https://ol.partners/Products/Photo/7E1C8094-0BC7-4F6F-B0A8-F73DA5AE1465</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/b46c2012-6858-41d7-a198-442d054885ef/image_06.jpg</picture>
+        <vendor>KOER</vendor>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Малий залишок</availabilityStatus>
+        <name>Душовий трап KOER FD30-70x550 з нерж. сталі SUS304 70x550мм (KR5228)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>KR5228</vendorCode>
+        <param name="Од. в упак.">5</param>
+        <param name="Об'єм ящ.">0.076</param>
+        <param name="Вага ящ.">10.9</param>
+        <param name="Діаметр випускного отвору (мм)">40,00</param>
+        <param name="Комбінований гідрозатвор (мм)">40,00</param>
+        <param name="Матеріал">Нержавіюча сталь SUS 304</param>
+        <param name="Пропускна здатність (л/хв)">30,00</param>
+        <param name="Тип затвору">Комбінований</param>
+        <param name="Монтажна глибина (мм)">100-155</param>
+        <param name="Загальна висота монтажа (мм)">70,00</param>
+        <param name="Тип виробу">Трапи для душу</param>
+        <param name="Вид виробу">Лінійні трапи</param>
+        <param name="Модель">FD30</param>
+        <param name="Торгова марка">KOER</param>
+        <param name="Країна бренду">Чехія</param>
+        <param name="Колір">Нержавіюча сталь</param>
+        <param name="Особливості">Регульована висота ринви, ухил внутрішньої частини корпусу ринви</param>
+        <param name="Гарантійний період (міс)">60</param>
+        <param name="Комплектація">Водовідвідний жолоб, решітка, гідроізоляційна стрічка, що відповідає жолобу, комбінований гідрозатвор SMART, опорні ноги, монтажний гачок</param>
+        <param name="Довжина (мм)">550</param>
+        <param name="Ширина (мм)">70</param>
       </offer>
       <offer id="a096ef7d-6fd2-472e-8121-a6981b54a838" available="true">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-umivalnika/odnovazhilniy-zmishuvach-dlya-rakovini/zmishuvach-dlya-umivalnika-mixxus-premium-lago-001-nut-kolir-khrom-mp6724</url>
@@ -543217,6 +542990,24 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Вміст кисню (мкг/л)">&lt;100</param>
         <param name="Жорсткість води (мг-екв/л)">&lt;2</param>
         <param name="Колір">Білий (RAL 9016)</param>
+      </offer>
+      <offer id="12fb07de-509b-4043-9692-f6cced6ba1e5" available="true">
+        <url>https://ol.partners/products/aksesuari-dlya-vannoi/shtori-dlya-vannoi/shtorka-dlya-vannoi-mixxus-sct018180x180-z-poliesteru-iz-vbudovanimi-magnitami-kolir-yaskravosirokorichneviy-ac3599</url>
+        <price>456.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>c5_98cef2a4-d106-4da2-9b4c-f8e66696fd13</categoryId>
+        <picture>https://ol.partners/Products/Photo/04831F6A-DFBC-42D5-AAF4-8A559A757011</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/12fb07de-509b-4043-9692-f6cced6ba1e5/image_05.jpg</picture>
+        <vendor>MIXXUS</vendor>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
+        <name>Шторка для ванної MIXXUS SCT-018-180x180 з поліестеру із вбудованими магнітами (Колір яскраво-сіро-коричневий) (AC3599)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>AC3599</vendorCode>
+        <param name="Од. в упак.">24</param>
+        <param name="Об'єм ящ.">0</param>
+        <param name="Вага ящ.">0</param>
+        <param name="Торгова марка">MIXXUS</param>
       </offer>
       <offer id="c58374df-3035-4a21-bbf2-0a19f02bc8cc" available="true">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-vanni/liti-zmishuvachi-dlya-vannoi/zmishuvach-dlya-vanni-mixxus-premium-derby-009-euro-graphite-kolir-grafit-mi6609</url>
@@ -550492,6 +550283,42 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Гарантійний період (міс)">24</param>
         <param name="Комплектація">Донний клапан з кришкою</param>
       </offer>
+      <offer id="7a883829-a314-4a4b-b23f-dda9708ca42a" available="true">
+        <url>https://ol.partners/products/radiatori-opalennya/komplektuyuchi-do-radiatoriv/komplekt-radiatorniy/komplekt-dlya-pidklyuchennya-radiatora-pryamiy-z-termogolovkoyu-12-koer-set30-kr5717</url>
+        <price>726.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>c5_271f5959-3c31-47d1-81a4-4ed3ce39cde4</categoryId>
+        <picture>https://ol.partners/Products/Photo/A90CC016-B353-4F47-AE42-C66064189DEF</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/7a883829-a314-4a4b-b23f-dda9708ca42a/image_02.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/7a883829-a314-4a4b-b23f-dda9708ca42a/image_03.jpg</picture>
+        <vendor>KOER</vendor>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
+        <name>Комплект для підключення радіатора (прямий) з термоголовкою 1/2'' ( KOER SET-30 ) (KR5717)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>KR5717</vendorCode>
+        <param name="Од. в упак.">30</param>
+        <param name="Об'єм ящ.">0.059</param>
+        <param name="Вага ящ.">17</param>
+        <param name="Особливості">Прямий комплект для нижнього підключення радіатора з термоголовкою, що забезпечує точне регулювання температури, високу міцність корпусу до 100 Н·м та герметичність з'єднань 0–5 см³/хв при 1 кПа.</param>
+        <param name="Макс. температура навколишнього середовища (°C)">55</param>
+        <param name="Гарантійний період (міс)">12</param>
+        <param name="Призначення">Для опалення</param>
+        <param name="Модель">SET-30</param>
+        <param name="Вид виробу">Термокомплекти</param>
+        <param name="Тип виробу">Радіаторна арматура</param>
+        <param name="Тип">Прямий</param>
+        <param name="Країна бренду">Чехія</param>
+        <param name="Торгова марка">KOER</param>
+        <param name="Країна виробник">Китай</param>
+        <param name="Колір">Білий/Сталевий</param>
+        <param name="Покриття">Нікель</param>
+        <param name="Робочий тиск (бар)">до 10</param>
+        <param name="Максимальний робочий тиск (бар)">10</param>
+        <param name="Тип приєднання">Різьбове</param>
+        <param name="Матеріал виробу">Пластик/Латунь CW617N нікельована</param>
+        <param name="Діаметр підключення (дюйм)">1/2</param>
+      </offer>
       <offer id="56050a17-dc6e-4425-852f-26e0b45fbe89" available="true">
         <url>https://ol.partners/products/zapirnoregulyuyucha-armatura/krani/krani-kulovi/kran-kuloviy-gshm-koer-extreme-ke21820-34-fm-ruchka-metelik-chervona-kr5760</url>
         <price>382.00</price>
@@ -550530,42 +550357,6 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Колір">Сталевий</param>
         <param name="Колір ручки / метелика">Червоний</param>
         <param name="Тип ручки">Метелик</param>
-      </offer>
-      <offer id="7a883829-a314-4a4b-b23f-dda9708ca42a" available="true">
-        <url>https://ol.partners/products/radiatori-opalennya/komplektuyuchi-do-radiatoriv/komplekt-radiatorniy/komplekt-dlya-pidklyuchennya-radiatora-pryamiy-z-termogolovkoyu-12-koer-set30-kr5717</url>
-        <price>726.00</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>c5_271f5959-3c31-47d1-81a4-4ed3ce39cde4</categoryId>
-        <picture>https://ol.partners/Products/Photo/A90CC016-B353-4F47-AE42-C66064189DEF</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/7a883829-a314-4a4b-b23f-dda9708ca42a/image_02.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/7a883829-a314-4a4b-b23f-dda9708ca42a/image_03.jpg</picture>
-        <vendor>KOER</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
-        <name>Комплект для підключення радіатора (прямий) з термоголовкою 1/2'' ( KOER SET-30 ) (KR5717)</name>
-        <description>&lt;![CDATA[]]&gt;</description>
-        <vendorCode>KR5717</vendorCode>
-        <param name="Од. в упак.">30</param>
-        <param name="Об'єм ящ.">0.059</param>
-        <param name="Вага ящ.">17</param>
-        <param name="Особливості">Прямий комплект для нижнього підключення радіатора з термоголовкою, що забезпечує точне регулювання температури, високу міцність корпусу до 100 Н·м та герметичність з'єднань 0–5 см³/хв при 1 кПа.</param>
-        <param name="Макс. температура навколишнього середовища (°C)">55</param>
-        <param name="Гарантійний період (міс)">12</param>
-        <param name="Призначення">Для опалення</param>
-        <param name="Модель">SET-30</param>
-        <param name="Вид виробу">Термокомплекти</param>
-        <param name="Тип виробу">Радіаторна арматура</param>
-        <param name="Тип">Прямий</param>
-        <param name="Країна бренду">Чехія</param>
-        <param name="Торгова марка">KOER</param>
-        <param name="Країна виробник">Китай</param>
-        <param name="Колір">Білий/Сталевий</param>
-        <param name="Покриття">Нікель</param>
-        <param name="Робочий тиск (бар)">до 10</param>
-        <param name="Максимальний робочий тиск (бар)">10</param>
-        <param name="Тип приєднання">Різьбове</param>
-        <param name="Матеріал виробу">Пластик/Латунь CW617N нікельована</param>
-        <param name="Діаметр підключення (дюйм)">1/2</param>
       </offer>
       <offer id="e9465f51-ac54-41c0-9597-28591aa3fed9" available="true">
         <url>https://ol.partners/products/zapirnoregulyuyucha-armatura/krani/krani-ventilni/ventil-kutoviy-34x34-koer-kr901-kr0138</url>
@@ -550833,6 +550624,24 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Об'єм ящ.">0.04</param>
         <param name="Вага ящ.">29.9</param>
         <param name="Торгова марка">KOER</param>
+      </offer>
+      <offer id="30dc99aa-f998-4130-a697-5c003a7f9022" available="true">
+        <url>https://ol.partners/products/aksesuari-dlya-vannoi/shtori-dlya-vannoi/shtorka-dlya-vannoi-mixxus-sct021180x180-z-poliesteru-iz-vbudovanimi-magnitami-kolir-chervoniy-ac3602</url>
+        <price>456.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>c5_98cef2a4-d106-4da2-9b4c-f8e66696fd13</categoryId>
+        <picture>https://ol.partners/Products/Photo/029D7891-9B02-40D8-9731-5519DAF794B2</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/30dc99aa-f998-4130-a697-5c003a7f9022/image_05.jpg</picture>
+        <vendor>MIXXUS</vendor>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
+        <name>Шторка для ванної MIXXUS SCT-021-180x180 з поліестеру із вбудованими магнітами (Колір червоний) (AC3602)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>AC3602</vendorCode>
+        <param name="Од. в упак.">24</param>
+        <param name="Об'єм ящ.">0</param>
+        <param name="Вага ящ.">0</param>
+        <param name="Торгова марка">MIXXUS</param>
       </offer>
       <offer id="54b8e352-8e5c-4836-b8a7-d65e35087946" available="true">
         <url>https://ol.partners/products/poliv/shlang-dlya-polivu/shlang-armovaniy-34-plamix-plh015034-pm6113</url>
@@ -554686,7 +554495,7 @@ AIM - це відомий завод-виробник, що має високи�
         <price>16436.00</price>
         <currencyId>UAH</currencyId>
         <categoryId>c5_271f5959-3c31-47d1-81a4-4ed3ce39cde4</categoryId>
-        <picture>https://ol.partners/Products/Photo/29A742FA-8713-4477-9CA1-D0CDF5E9D26E</picture>
+        <picture>https://ol.partners/Products/Photo/F7D38EBE-2CF9-4050-BAE5-CA00E2A11A1E</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/0bb9a97d-9061-4e99-a9c2-474294464f5f/image_03.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/0bb9a97d-9061-4e99-a9c2-474294464f5f/image_02.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/0bb9a97d-9061-4e99-a9c2-474294464f5f/image_05.jpg</picture>
@@ -559843,6 +559652,24 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Комплектація">Гнучке підведення, аератор, елемент кріплення</param>
         <param name="Гарантія на корпус змішувача (міс)">60</param>
         <param name="Гарантія на деталі змішувача (міс)">12</param>
+      </offer>
+      <offer id="cc6c25cc-a01c-4232-b88d-e48c7fb43dab" available="true">
+        <url>https://ol.partners/products/aksesuari-dlya-vannoi/shtori-dlya-vannoi/shtorka-dlya-vannoi-mixxus-sct019180x180-z-poliesteru-iz-vbudovanimi-magnitami-kolir-yaskravobiryuzoviy-ac3600</url>
+        <price>456.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>c5_98cef2a4-d106-4da2-9b4c-f8e66696fd13</categoryId>
+        <picture>https://ol.partners/Products/Photo/AB9509E9-670A-43D5-9E6F-C1B49D4DC2EE</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/cc6c25cc-a01c-4232-b88d-e48c7fb43dab/image_05.jpg</picture>
+        <vendor>MIXXUS</vendor>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
+        <name>Шторка для ванної MIXXUS SCT-019-180x180 з поліестеру із вбудованими магнітами (Колір яскраво-бірюзовий) (AC3600)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>AC3600</vendorCode>
+        <param name="Од. в упак.">24</param>
+        <param name="Об'єм ящ.">0</param>
+        <param name="Вага ящ.">0</param>
+        <param name="Торгова марка">MIXXUS</param>
       </offer>
       <offer id="eaaf410f-3536-49ce-8fb8-247ca73aad24" available="true">
         <url>https://ol.partners/products/zapchastini-dlya-zmishuvacha/ruchki-dlya-zmishuvachiv/ruchki-dlya-zmishuvacha-z-kran-buksami-para-ep-dominox-ac0556</url>
@@ -571935,6 +571762,24 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Кількість режимів струменя">3</param>
         <param name="З'єднувальний діаметр (дюйм)">1/2</param>
       </offer>
+      <offer id="3138d858-f933-44e0-bc7b-987ee3305c7c" available="true">
+        <url>https://ol.partners/products/aksesuari-dlya-vannoi/shtori-dlya-vannoi/shtorka-dlya-vannoi-mixxus-sct023180x180-z-poliesteru-iz-vbudovanimi-magnitami-kolir-yaskravosribniy-ac3604</url>
+        <price>456.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>c5_98cef2a4-d106-4da2-9b4c-f8e66696fd13</categoryId>
+        <picture>https://ol.partners/Products/Photo/FF4AF93A-CE25-4116-A3FA-9CF0247C9CE6</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/3138d858-f933-44e0-bc7b-987ee3305c7c/image_05.jpg</picture>
+        <vendor>MIXXUS</vendor>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
+        <name>Шторка для ванної MIXXUS SCT-023-180x180 з поліестеру із вбудованими магнітами (Колір яскраво-срібний) (AC3604)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>AC3604</vendorCode>
+        <param name="Од. в упак.">24</param>
+        <param name="Об'єм ящ.">0</param>
+        <param name="Вага ящ.">0</param>
+        <param name="Торгова марка">MIXXUS</param>
+      </offer>
       <offer id="4a16f556-3f25-45c4-b163-5edaee91cf21" available="true">
         <url>https://ol.partners/products/radiatori-opalennya/stalevi-radiatori/staleviy-radiator-koer-33x500x500s-1387-vt-2247-kg-bokove-pidklyuchennya-rad116</url>
         <price>6166.00</price>
@@ -576095,7 +575940,7 @@ AIM - це відомий завод-виробник, що має високи�
         <price>19277.00</price>
         <currencyId>UAH</currencyId>
         <categoryId>c5_271f5959-3c31-47d1-81a4-4ed3ce39cde4</categoryId>
-        <picture>https://ol.partners/Products/Photo/475119CA-50BD-4233-919D-AE4D006D1453</picture>
+        <picture>https://ol.partners/Products/Photo/708374CA-DFD4-48FA-94A8-F90619CC5EE5</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/7b6890a9-e88e-4148-b375-2503e959342a/image_02.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/7b6890a9-e88e-4148-b375-2503e959342a/image_05.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/7b6890a9-e88e-4148-b375-2503e959342a/image_01.jpg</picture>
@@ -582314,7 +582159,8 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип виробу">Крани для пісуару</param>
         <param name="Вид виробу">Крани для пісуару</param>
         <param name="Країна бренду">Німеччина</param>
-        <param name="Керування">Сенсорне</param>
+        <param name="Покриття">З покриттям</param>
+        <param name="Колір">Хром</param>
         <param name="Мінімальний тиск (бар)">0,50</param>
         <param name="Максимальний тиск (бар)">10,00</param>
         <param name="Матеріал виробу">Латунь</param>
@@ -582323,8 +582169,6 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Робочий тиск (бар)">1-5</param>
         <param name="Тип керування">Сенсорні</param>
         <param name="Мінімальна температура води (°C)">5</param>
-        <param name="Покриття">З покриттям</param>
-        <param name="Колір">Хром</param>
         <param name="Гарантія на корпус змішувача (міс)">60</param>
         <param name="Гарантія на деталі змішувача (міс)">12</param>
         <param name="Комплектація">Корпус, ущільнююча прокладка, зливний патрубок довжиною 18 см з гайкою, декоративна кришка, інструкція з експлуатації з гарантійним талоном</param>
@@ -588116,118 +587960,6 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Максимальна висота (см)">143</param>
         <param name="Довжина виливу (мм)">10</param>
       </offer>
-      <offer id="dd964f48-7545-42cb-acd2-1ccffae17a22" available="true">
-        <url>https://ol.partners/products/zapirnoregulyuyucha-armatura/kolektori/kolektor-dlya-teploi-pidlogi-koer-kr11263-1x3-ways-kr2839</url>
-        <price>929.00</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>c5_85089059-b2ea-414c-a0f0-0cb7187f4e74</categoryId>
-        <picture>https://ol.partners/Products/Photo/4D57CB9B-4607-47C8-8662-0BA88B6946B8</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/dd964f48-7545-42cb-acd2-1ccffae17a22/image_01.png</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/dd964f48-7545-42cb-acd2-1ccffae17a22/image_03_KR2839.jpg</picture>
-        <vendor>KOER</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
-        <name>Колектор для теплої підлоги Koer KR.1126-3 1"x3 ways (KR2839)</name>
-        <description>&lt;![CDATA[]]&gt;</description>
-        <vendorCode>KR2839</vendorCode>
-        <param name="Од. в упак.">32</param>
-        <param name="Об'єм ящ.">0.024</param>
-        <param name="Вага ящ.">22.5</param>
-        <param name="Вид виробу">Колектор з кульовими кранами</param>
-        <param name="Торгова марка">KOER</param>
-        <param name="Країна бренду">Чехія</param>
-        <param name="Тип виробу">Колектори</param>
-        <param name="Тип колектора">Відсікаючий</param>
-        <param name="Модель">KR.1126-3</param>
-        <param name="Призначення">Для систем опалення</param>
-        <param name="G1 (дюйм)">1/2</param>
-        <param name="G2 (дюйм)">1</param>
-        <param name="Кількість контурів">3</param>
-        <param name="A (мм)">129,00</param>
-        <param name="C (мм)">76,00</param>
-        <param name="B (мм)">36,00</param>
-        <param name="Покриття">Нікель</param>
-        <param name="Колір">Сталевий</param>
-        <param name="Гарантійний період (міс)">84</param>
-        <param name="Робочий тиск (бар)">до 16</param>
-        <param name="Матеріал виробу">Латунь CW617N нікельована</param>
-      </offer>
-      <offer id="bb81b071-7f89-4dbf-9c27-c36bcec6eb74" available="true">
-        <url>https://ol.partners/products/zapirnoregulyuyucha-armatura/kolektori/kolektor-ventilniy-bez-fitingu-34x34x34x3-ways-koer-kr11283-kr5872</url>
-        <price>1497.00</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>c5_85089059-b2ea-414c-a0f0-0cb7187f4e74</categoryId>
-        <picture>https://ol.partners/Products/Photo/CB5764D7-9254-4CC2-B982-A39B032A7570</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/bb81b071-7f89-4dbf-9c27-c36bcec6eb74/image_02.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/bb81b071-7f89-4dbf-9c27-c36bcec6eb74/image_03.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/bb81b071-7f89-4dbf-9c27-c36bcec6eb74/image_04.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/bb81b071-7f89-4dbf-9c27-c36bcec6eb74/image_05.jpg</picture>
-        <vendor>KOER</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
-        <name>Колектор вентильний без фітингу 3/4"x3/4"x3/4"x3 WAYS (KOER KR.1128-3) (KR5872)</name>
-        <description>&lt;![CDATA[]]&gt;</description>
-        <vendorCode>KR5872</vendorCode>
-        <param name="Од. в упак.">40</param>
-        <param name="Об'єм ящ.">0.032</param>
-        <param name="Вага ящ.">32.6</param>
-        <param name="Умовна пропускна здатність (м3/год)">4,50</param>
-        <param name="Матеріал виробу">Латунь</param>
-        <param name="Робочий тиск (бар)">до 16</param>
-        <param name="Температура експлуатації (° C)">95</param>
-        <param name="Тип з'єднання">Внутрішня-зовнішня</param>
-        <param name="Тип приєднання">Різьбове</param>
-        <param name="Торгова марка">KOER</param>
-        <param name="Призначення">Для систем опалення</param>
-        <param name="Країна бренду">Чехія</param>
-        <param name="Тип колектора">Регулюючий</param>
-        <param name="Тип виробу">Колектори</param>
-        <param name="Модель">KR.1128-3</param>
-        <param name="Вид виробу">Колектор вентильний</param>
-        <param name="Кількість контурів">3</param>
-        <param name="G1 (дюйм)">3/4</param>
-        <param name="Покриття">Хром</param>
-        <param name="Колір">Сталевий</param>
-        <param name="Гарантійний період (міс)">84</param>
-      </offer>
-      <offer id="694df58a-4d17-4b64-a0e3-616a5b0c16bd" available="true">
-        <url>https://ol.partners/products/zapirnoregulyuyucha-armatura/krani/krani-kulovi/kran-kuloviy-gshv-koer-extreme-ke21515-12-fm-ruchka-vazhil-chervona-kr5750</url>
-        <price>277.00</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>c5_85089059-b2ea-414c-a0f0-0cb7187f4e74</categoryId>
-        <picture>https://ol.partners/Products/Photo/6655FD60-B898-4A8A-9435-714E7B7C315A</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/694df58a-4d17-4b64-a0e3-616a5b0c16bd/image_02.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/694df58a-4d17-4b64-a0e3-616a5b0c16bd/image_01.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/694df58a-4d17-4b64-a0e3-616a5b0c16bd/image_05.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/694df58a-4d17-4b64-a0e3-616a5b0c16bd/image_03.jpg</picture>
-        <vendor>KOER</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
-        <name>Кран кульовий ГШВ KOER EXTREME KE.215-15 - 1/2" FM ручка "важіль" червона (KR5750)</name>
-        <description>&lt;![CDATA[]]&gt;</description>
-        <vendorCode>KR5750</vendorCode>
-        <param name="Од. в упак.">80</param>
-        <param name="Об'єм ящ.">0.018</param>
-        <param name="Вага ящ.">18.3</param>
-        <param name="Робоче середовище">Вода</param>
-        <param name="Матеріал кульового затвора">Латунь</param>
-        <param name="Тип з'єднання">Внутрішня-зовнішня</param>
-        <param name="Матеріал виробу">Латунь</param>
-        <param name="Максимальний робочий тиск (бар)">64</param>
-        <param name="Тип приєднання">Різьбове</param>
-        <param name="Модель">KE.215-15</param>
-        <param name="Торгова марка">KOER</param>
-        <param name="Країна бренду">Чехія</param>
-        <param name="Серія">EXTREME</param>
-        <param name="Вид виробу">Кран кульовий для води</param>
-        <param name="Тип">Прямий</param>
-        <param name="Тип виробу">Крани кульові</param>
-        <param name="Призначення">Перекриття потоку в системах водопостачання та опалення</param>
-        <param name="Діаметр підключення (дюйм)">1/2</param>
-        <param name="Колір">Сталевий</param>
-        <param name="Тип ручки">Важіль</param>
-        <param name="Колір ручки / метелика">Червоний</param>
-      </offer>
       <offer id="d84601f6-8903-481c-8d6f-8b6774d5067c" available="true">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-kukhni/zmishuvach-na-kukhnyu-z-gnuchkim-silikonovim-vilivom/zmishuvach-dlya-kukhni-mixxus-premium-rossi-017-reflblack-z-gnuchkim-vilivom-kolir-nerzhviliv-chorniy-mi6828</url>
         <price>1959.00</price>
@@ -588471,167 +588203,6 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Довжина виливу (см)">5-10</param>
         <param name="Висота змішувача (мм)">130</param>
         <param name="Загальна довжина (мм)">140</param>
-      </offer>
-      <offer id="31d961a7-8b3f-46da-a544-49410a630de2" available="true">
-        <url>https://ol.partners/products/radiatori-opalennya/stalevi-radiatori/radiator-trubchastiy-dizaynerskiy-koer-orbisuc218010bl-universalne-pidklyuchennya-kolir-chorniy-kr6553</url>
-        <price>14132.00</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>c5_271f5959-3c31-47d1-81a4-4ed3ce39cde4</categoryId>
-        <picture>https://ol.partners/Products/Photo/DB823002-E6D8-42A6-B09D-4C254B85CDAD</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/31d961a7-8b3f-46da-a544-49410a630de2/image_06.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/31d961a7-8b3f-46da-a544-49410a630de2/image_01.png</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/31d961a7-8b3f-46da-a544-49410a630de2/image_02.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/31d961a7-8b3f-46da-a544-49410a630de2/image_04.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/31d961a7-8b3f-46da-a544-49410a630de2/image_03.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/31d961a7-8b3f-46da-a544-49410a630de2/image_05.jpg</picture>
-        <vendor>KOER</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
-        <name>Радіатор трубчастий дизайнерський KOER ORBIS-UC2-180-10-BL універсальне підключення (Колір чорний) (KR6553)</name>
-        <description>&lt;![CDATA[]]&gt;</description>
-        <vendorCode>KR6553</vendorCode>
-        <param name="Од. в упак.">1</param>
-        <param name="Об'єм ящ.">0.093</param>
-        <param name="Вага ящ.">36.2</param>
-        <param name="Висота (мм)">1800</param>
-        <param name="Крок секції (мм)">45</param>
-        <param name="Глибина (мм)">68</param>
-        <param name="Товщина стінки (мм)">1,50</param>
-        <param name="Ширина (мм)">470</param>
-        <param name="Об'єм (л)">14,30</param>
-        <param name="Вага (кг)">36,40</param>
-        <param name="Підключення">Універсальне</param>
-        <param name="Матеріал виробу">Сталь</param>
-        <param name="Випробувальний тиск (бар)">15</param>
-        <param name="Різьблення">1/2"</param>
-        <param name="Тепловіддача (∆Т=70°С), Вт">2357,60</param>
-        <param name="Робочий тиск (бар)">10</param>
-        <param name="Кількість секцій">10</param>
-        <param name="Модель">ORBIS-UC2-180-10-BL</param>
-        <param name="Призначення">Для опалення</param>
-        <param name="Торгова марка">KOER</param>
-        <param name="Серія">ORBIS</param>
-        <param name="Тип виробу">Дизайнерські радіатори</param>
-        <param name="Країна бренду">Чехія</param>
-        <param name="Максимальна температура робочої рідини (°C)">95</param>
-        <param name="Гарантійний період (міс)">120</param>
-        <param name="Комплектація">Кріплення, термоклапан</param>
-        <param name="Колір">Чорний</param>
-      </offer>
-      <offer id="285a5d04-482d-42de-83fd-0144281f5892" available="true">
-        <url>https://ol.partners/products/radiatori-opalennya/stalevi-radiatori/radiator-staleviy-koer-22-x-300-x-1000b-1347-vt-1601-kg-nizhnye-pidklyuchennya-z-termoklapanom-z-universalnim-kriplennyam-kr6201</url>
-        <price>6210.00</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>c5_271f5959-3c31-47d1-81a4-4ed3ce39cde4</categoryId>
-        <picture>https://ol.partners/Products/Photo/7691CDF0-565F-4BAB-9D28-B90B3A2760B3</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/285a5d04-482d-42de-83fd-0144281f5892/image_02.jpg</picture>
-        <vendor>KOER</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
-        <name>Радіатор сталевий KOER 22 x 300 x 1000B (1347 Вт, 16,01 кг, нижнє підключення, з термоклапаном, з універсальним кріпленням) (KR6201)</name>
-        <description>&lt;![CDATA[]]&gt;</description>
-        <vendorCode>KR6201</vendorCode>
-        <param name="Од. в упак.">1</param>
-        <param name="Об'єм ящ.">0</param>
-        <param name="Вага ящ.">0</param>
-        <param name="Максимальний робочий тиск (атм)">10</param>
-        <param name="Тиск (бар)">10,00</param>
-        <param name="pH теплоносія">8-9,5</param>
-        <param name="Підключення">Нижнє</param>
-        <param name="Вміст зважених речовин (мг/л)">&lt;5</param>
-        <param name="Вміст кисню (мкг/л)">&lt;20</param>
-        <param name="Теплоносій">Вода та незамерзаючі рідини</param>
-        <param name="Тепловіддача (Вт)">1347</param>
-        <param name="Жорсткість води (мг-екв/л)">&lt;7</param>
-        <param name="Матеріал">Сталь</param>
-        <param name="Тип різби">Внутрішня</param>
-        <param name="Вага (кг)">16,01</param>
-        <param name="Довжина (мм)">1000</param>
-        <param name="Висота (мм)">300</param>
-        <param name="Об'єм (л)">3,60</param>
-        <param name="Тип виробу">Сталеві радіатори</param>
-        <param name="Тип (Клас)">22</param>
-        <param name="Країна бренду">Чехія</param>
-        <param name="Торгова марка">KOER</param>
-        <param name="Модель">22 x 300 x 1000B</param>
-        <param name="Упаковка">Термоусаджувальна плівка і фірмова упаковка</param>
-        <param name="Гарантійний період (міс)">120</param>
-        <param name="Комплектація">Термоклапан, кронштейна для кріплення, відвідник повітря (кран Маєвського), заглушки, шурупи з дюбелями</param>
-        <param name="Колір">Білий (RAL 9016)</param>
-      </offer>
-      <offer id="16b31235-7389-46c1-a108-89541391fd91" available="true">
-        <url>https://ol.partners/products/zapchastini-dlya-zmishuvacha/shlangi-dlya-dushu/shlang-dlya-dushu-koer-kb080215005-black-obpletka-nerzhaviyucha-stal-150-sm-kolir-chorniy-kr4841</url>
-        <price>519.00</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>c5_23c6d203-11f7-4053-af59-6b254d5b6662</categoryId>
-        <picture>https://ol.partners/Products/Photo/AEE8F271-2DFA-45DF-8659-26B5B0F8B939</picture>
-        <vendor>KOER</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
-        <name>Шланг для душу KOER KB-0802-150-05 BLACK, обплетка нержавіюча сталь 150 см (Колір чорний) (KR4841)</name>
-        <description>&lt;![CDATA[]]&gt;</description>
-        <vendorCode>KR4841</vendorCode>
-        <param name="Од. в упак.">30</param>
-        <param name="Об'єм ящ.">0.092</param>
-        <param name="Вага ящ.">11.6</param>
-        <param name="Покриття">З покриттям</param>
-        <param name="Колір">Чорний матовий</param>
-        <param name="Група товару">Комплектуючі для змішувачів</param>
-        <param name="Модель">KB-0802-150-05</param>
-        <param name="Вид виробу">Шланги для душу</param>
-        <param name="Торгова марка">KOER</param>
-        <param name="Тип виробу">Комплектуючі для змішувачів</param>
-        <param name="Країна бренду">Чехія</param>
-        <param name="Країна виробник">Китай</param>
-        <param name="Упаковка">Блістер</param>
-        <param name="Розтяжний шланг">Ні</param>
-        <param name="Довжина шланга (см)">150</param>
-        <param name="Матеріал виробу">Нержавіюча сталь</param>
-      </offer>
-      <offer id="d8589b5b-7e88-461e-b2b6-af4dc298d0a4" available="true">
-        <url>https://ol.partners/products/radiatori-opalennya/stalevi-radiatori/radiator-staleviy-korado-22vk-500x400-z-nizhnim-pidklyuchennyam-ko1068</url>
-        <price>4782.00</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>c5_271f5959-3c31-47d1-81a4-4ed3ce39cde4</categoryId>
-        <picture>https://ol.partners/Products/Photo/48C5AC31-B092-4156-BC9E-CFFD9F8126EF</picture>
-        <vendor>KORADO</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
-        <name>Радіатор сталевий Korado 22VK 500x400 з нижнім підключенням (KO1068)</name>
-        <description>&lt;![CDATA[]]&gt;</description>
-        <vendorCode>KO1068</vendorCode>
-        <param name="Од. в упак.">1</param>
-        <param name="Об'єм ящ.">0</param>
-        <param name="Вага ящ.">0</param>
-        <param name="Вміст кисню (мкг/л)">&lt;100</param>
-        <param name="Максимальний робочий тиск (бар)">10</param>
-        <param name="Тип різби">Внутрішня</param>
-        <param name="Матеріал виробу">Сталь</param>
-        <param name="Кількість панелей">2</param>
-        <param name="Максимальний тиск, мПа">1,00</param>
-        <param name="Кількість додаткових теплопередаючих поверхонь">2</param>
-        <param name="Підключення">Нижнє</param>
-        <param name="Теплоносій">Вода та незамерзаючі рідини</param>
-        <param name="Жорсткість води (мг-екв/л)">&lt;2</param>
-        <param name="pH теплоносія">8,5-9,5</param>
-        <param name="Призначення">Для опалення</param>
-        <param name="Серія">22VK</param>
-        <param name="Модель">22VK 500x400</param>
-        <param name="Тип виробу">Сталеві радіатори</param>
-        <param name="Країна бренду">Чехія</param>
-        <param name="Торгова марка">KORADO</param>
-        <param name="Тип (Клас)">22</param>
-        <param name="Комплектація">Кронштейн для кріплення, повітровідвідник (кран Маєвського), заглушка, бічні панелі та верхня решітка, приварені дві верхні та дві нижні кріпильні скоби, інструкція з експлуатації</param>
-        <param name="Упаковка">Паперовий картон; захисні пластикові кути; самоусаджувальна плівка; стягуюча стрічка</param>
-        <param name="Гарантійний період (міс)">120</param>
-        <param name="Максимальна температура робочої рідини (°C)">110</param>
-        <param name="Додаткові характеристики">Солевміст води в діапазоні від 300 до 500 мкС/см</param>
-        <param name="Довжина (мм)">400</param>
-        <param name="Глибина (мм)">100</param>
-        <param name="Міжосьова відстань (мм)">50</param>
-        <param name="Висота (мм)">500</param>
-        <param name="Діаметр підключення (дюйм)">1/2</param>
-        <param name="Колір">Білий (RAL 9016)</param>
       </offer>
       <offer id="bf13e080-2024-4ce5-91e3-47fd6547998e" available="false">
         <url>https://ol.partners/products/dushovi-koloni-ta-sistemi/vbudovani-dushovi-sistemi/dushova-sistema-vbudovana-koer-kb6401005-3-funktsii-kolir-chorniy-kr3493</url>
@@ -590970,6 +590541,24 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Матеріал">Нержавіюча сталь</param>
         <param name="Підключення">Будь-яке (4х4)</param>
       </offer>
+      <offer id="92c55022-60b9-4e89-86b2-c21ac9f0a8d3" available="true">
+        <url>https://ol.partners/products/aksesuari-dlya-vannoi/shtori-dlya-vannoi/shtorka-dlya-vannoi-mixxus-sct024180x180-z-poliesteru-iz-vbudovanimi-magnitami-kolir-yaskravozhovtiy-ac3605</url>
+        <price>456.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>c5_98cef2a4-d106-4da2-9b4c-f8e66696fd13</categoryId>
+        <picture>https://ol.partners/Products/Photo/964CA2CA-CE3E-4E5A-B7DD-CB53300C2DEE</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/92c55022-60b9-4e89-86b2-c21ac9f0a8d3/image_05.jpg</picture>
+        <vendor>MIXXUS</vendor>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
+        <name>Шторка для ванної MIXXUS SCT-024-180x180 з поліестеру із вбудованими магнітами (Колір яскраво-жовтий) (AC3605)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>AC3605</vendorCode>
+        <param name="Од. в упак.">24</param>
+        <param name="Об'єм ящ.">0</param>
+        <param name="Вага ящ.">0</param>
+        <param name="Торгова марка">MIXXUS</param>
+      </offer>
       <offer id="8f843847-5f45-4e7c-903c-56f8ee3a78bd" available="true">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-gigiyenichnogo-dushu/zmishuvach-dlya-gigiyenichnogo-dushu-plamix-kubus222-set-white-z-shlangom-ta-liykoyu-pm0744</url>
         <price>795.00</price>
@@ -593257,53 +592846,6 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Підключення">Універсальне</param>
         <param name="Кількість секцій">8</param>
         <param name="Тепловіддача (∆Т=70°С), Вт">2813,60</param>
-      </offer>
-      <offer id="aca7afbc-46a3-4590-85f5-f5b146fa8eda" available="true">
-        <url>https://ol.partners/products/aksesuari-dlya-vannoi/shtangi-teleskopichni/shtanga-dlya-shtorki-teleskopichna-pryama-mixxus-crs140x260-140cm260cm-nerzhaviyucha-stal-ac0654</url>
-        <price>375.00</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>c5_98cef2a4-d106-4da2-9b4c-f8e66696fd13</categoryId>
-        <picture>https://ol.partners/Products/Photo/B0F558A2-E5C6-48B0-9FC1-0DE4EC5E90E7</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/aca7afbc-46a3-4590-85f5-f5b146fa8eda/image_02.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/aca7afbc-46a3-4590-85f5-f5b146fa8eda/image_11.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/aca7afbc-46a3-4590-85f5-f5b146fa8eda/image_08.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/aca7afbc-46a3-4590-85f5-f5b146fa8eda/image_12.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/aca7afbc-46a3-4590-85f5-f5b146fa8eda/image_04.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/aca7afbc-46a3-4590-85f5-f5b146fa8eda/image_09.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/aca7afbc-46a3-4590-85f5-f5b146fa8eda/image_03.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/aca7afbc-46a3-4590-85f5-f5b146fa8eda/image_05.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/aca7afbc-46a3-4590-85f5-f5b146fa8eda/image_10.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/aca7afbc-46a3-4590-85f5-f5b146fa8eda/image_07.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/aca7afbc-46a3-4590-85f5-f5b146fa8eda/image_13.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/aca7afbc-46a3-4590-85f5-f5b146fa8eda/image_14.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/aca7afbc-46a3-4590-85f5-f5b146fa8eda/image_06.jpg</picture>
-        <vendor>MIXXUS</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
-        <name>Штанга для шторки телескопічна пряма MIXXUS CRS-140x260 140cm-260cm (нержавіюча сталь) (AC0654)</name>
-        <description>&lt;![CDATA[]]&gt;</description>
-        <vendorCode>AC0654</vendorCode>
-        <param name="Од. в упак.">24</param>
-        <param name="Об'єм ящ.">0.062</param>
-        <param name="Вага ящ.">12</param>
-        <param name="Призначення">Аксесуари для ванної</param>
-        <param name="Тип виробу">Шторки для ванни</param>
-        <param name="Тип монтажу">Настінний</param>
-        <param name="Серія">CRS</param>
-        <param name="Вид виробу">Штанга для штор</param>
-        <param name="Торгова марка">MIXXUS</param>
-        <param name="Країна бренду">Німеччина</param>
-        <param name="Країна виробник">Китай</param>
-        <param name="Довжина (мм)">2600</param>
-        <param name="Розміри виробу (ВхШхГ)">140x260</param>
-        <param name="Діапазон довжини (мм)">1400-2600</param>
-        <param name="Комплектація">Штанга, запакована у блістер з тримачем</param>
-        <param name="Умови експлуатації та догляд">Виріб призначений для використання лише у побутових умовах. Не перевантажуйте штангу.</param>
-        <param name="Гарантійний період (міс)">12</param>
-        <param name="Тип кріплення">До стіни</param>
-        <param name="Матеріал">Нержавіюча сталь</param>
-        <param name="Колір">Нержавіюча сталь</param>
-        <param name="Форма">Телескопічна пряма</param>
       </offer>
       <offer id="517331c1-85a3-4cba-ad3e-95ef2041e100" available="true">
         <url>https://ol.partners/products/truboprovodi-ta-zyednannya/gnuchka-pidvodka/gnuchke-pidvedennya-koer-kh01fm12-1200-nerzhaviyka-gsh120-sm-kr0268</url>
@@ -601699,6 +601241,200 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Покриття">Нікель</param>
         <param name="Діаметр підключення (дюйм)">1/2</param>
       </offer>
+      <offer id="4055b498-28e3-4d24-b9a0-dd35a6e87b10" available="true">
+        <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-umivalnika/odnovazhilniy-zmishuvach-dlya-rakovini/zmishuvach-dlya-umivalnika-mixxus-premium-verdi-001-nut-high-mi8241</url>
+        <price>2688.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>c5_23c6d203-11f7-4053-af59-6b254d5b6662</categoryId>
+        <picture>https://ol.partners/Products/Photo/093BAE15-5C0B-44CD-822E-4F2C74415A61</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/4055b498-28e3-4d24-b9a0-dd35a6e87b10/image_03.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/4055b498-28e3-4d24-b9a0-dd35a6e87b10/image_01.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/4055b498-28e3-4d24-b9a0-dd35a6e87b10/image_05.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/4055b498-28e3-4d24-b9a0-dd35a6e87b10/image_04.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/4055b498-28e3-4d24-b9a0-dd35a6e87b10/image_02.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/4055b498-28e3-4d24-b9a0-dd35a6e87b10/image_06.jpg</picture>
+        <vendor>MIXXUS PREMIUM</vendor>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
+        <name>Змішувач для умивальника MIXXUS PREMIUM VERDI 001 NUT HIGH (MI8241)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>MI8241</vendorCode>
+        <param name="Од. в упак.">10</param>
+        <param name="Об'єм ящ.">0</param>
+        <param name="Вага ящ.">0</param>
+        <param name="Картридж чи кран букса">Картридж</param>
+        <param name="Діаметр шланга підключення">1/2</param>
+        <param name="Довжина шланга підключення">50 см</param>
+        <param name="Мінімальна температура води (°C)">5</param>
+        <param name="MAX різниця тиску гарячої та холодної води (бар)">1,50</param>
+        <param name="Робочий тиск (бар)">1-5</param>
+        <param name="Тип кріплення">Гайка</param>
+        <param name="Максимальний тиск (бар)">10,00</param>
+        <param name="Матеріал виробу">Латунь</param>
+        <param name="Тип керування">Одноважільні</param>
+        <param name="Мінімальний тиск (бар)">0,50</param>
+        <param name="Максимальна температура води (°C)">90</param>
+        <param name="Висота змішувача (мм)">299</param>
+        <param name="Довжина виливу (см)">16-20</param>
+        <param name="Висота змішувача (см)">26-30</param>
+        <param name="Довжина виливу (мм)">161</param>
+        <param name="Загальна довжина (мм)">198</param>
+        <param name="Комплектація">Гнучка підводка, аератор, елемент кріплення</param>
+        <param name="Гарантія на корпус змішувача (міс)">60</param>
+        <param name="Гарантія на деталі змішувача (міс)">12</param>
+        <param name="Тип монтажу">Врізні</param>
+        <param name="Торгова марка">MIXXUS PREMIUM</param>
+        <param name="Тип виробу">Змішувачі для умивальника</param>
+        <param name="Група товару">Змішувачі</param>
+        <param name="Модель">001</param>
+        <param name="Країна виробник">Китай</param>
+        <param name="Вид виробу">Змішувачі для умивальника високі</param>
+        <param name="Серія">VERDI</param>
+        <param name="Країна бренду">Німеччина</param>
+        <param name="Стиль">Класичний</param>
+        <param name="Тип виливу">Литий</param>
+        <param name="Колір">Хром</param>
+        <param name="Покриття">З покриттям</param>
+      </offer>
+      <offer id="be31ff9b-64ef-4f2a-b184-dd7aaac1c53d" available="false">
+        <url>https://ol.partners/products/dushovi-koloni-ta-sistemi/dushovi-koloni/dushova-kolona-z-termostatichnim-zmishuvachem-koer-ki5701702-3-funktsii-z-nerzh-stali-sus304-kolir-nerzhaviyucha-stal-kr4788</url>
+        <price>9752.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>c5_23c6d203-11f7-4053-af59-6b254d5b6662</categoryId>
+        <picture>https://ol.partners/Products/Photo/B666E83B-BC0B-46ED-920F-80D42B6D10EB</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/be31ff9b-64ef-4f2a-b184-dd7aaac1c53d/image_01.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/be31ff9b-64ef-4f2a-b184-dd7aaac1c53d/image_09.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/be31ff9b-64ef-4f2a-b184-dd7aaac1c53d/image_06.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/be31ff9b-64ef-4f2a-b184-dd7aaac1c53d/image_07.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/be31ff9b-64ef-4f2a-b184-dd7aaac1c53d/image_04.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/be31ff9b-64ef-4f2a-b184-dd7aaac1c53d/image_08.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/be31ff9b-64ef-4f2a-b184-dd7aaac1c53d/image_03.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/be31ff9b-64ef-4f2a-b184-dd7aaac1c53d/image_02.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/be31ff9b-64ef-4f2a-b184-dd7aaac1c53d/image_05.jpg</picture>
+        <vendor>KOER</vendor>
+        <stock_quantity>0</stock_quantity>
+        <availabilityStatus>Немає в наявності</availabilityStatus>
+        <name>Душова колона з термостатичним змішувачем KOER KI-57017-02, 3 функції, з нерж. сталі SUS304 (Колір нержавіюча сталь) (KR4788)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>KR4788</vendorCode>
+        <param name="Од. в упак.">4</param>
+        <param name="Об'єм ящ.">0.124</param>
+        <param name="Вага ящ.">21.5</param>
+        <param name="Особливості">Розміри ручної лійки: 24х10 см. Розміри стельової лійки: 25х25 см. Максимальна висота 140 см. Мінімальна 110 см.</param>
+        <param name="Комплектація">Шланг 150 см, ручна лійка 3 режими, стельова лійка, чашки, ексцентрики, гумові прокладки, тримач для лійки</param>
+        <param name="Гарантія на корпус змішувача (міс)">60</param>
+        <param name="Гарантія на деталі змішувача (міс)">12</param>
+        <param name="Стиль">Модерн</param>
+        <param name="Покриття">Без покриття</param>
+        <param name="Тип виливу">Литий</param>
+        <param name="Колір">Нержавіюча сталь</param>
+        <param name="Матеріал виробу">Нержавіюча сталь SUS304</param>
+        <param name="Мінімальний тиск (бар)">0,50</param>
+        <param name="Мінімальна температура води (°C)">5</param>
+        <param name="Картридж чи кран букса">Картридж</param>
+        <param name="Максимальний тиск (бар)">10,00</param>
+        <param name="Довжина шланга (см)">150</param>
+        <param name="Міжосьова відстань кріплень (мм)">968</param>
+        <param name="Максимальна температура води (°C)">90</param>
+        <param name="Наявність термостату">Так</param>
+        <param name="Тип керування">Поворотні</param>
+        <param name="MAX різниця тиску гарячої та холодної води (бар)">1,50</param>
+        <param name="Модель">KI-57017-02</param>
+        <param name="Група товару">Змішувачі</param>
+        <param name="Тип виробу">Душові колони</param>
+        <param name="Країна виробник">Китай</param>
+        <param name="Торгова марка">KOER</param>
+        <param name="Країна бренду">Чехія</param>
+        <param name="Тип монтажу">Настінні</param>
+        <param name="Серія">017</param>
+        <param name="Вид виробу">Душові колони на 3 режими</param>
+        <param name="Довжина виливу (мм)">80</param>
+        <param name="Загальна довжина (мм)">340</param>
+        <param name="Довжина виливу (см)">5-10</param>
+        <param name="Максимальна висота (см)">140</param>
+      </offer>
+      <offer id="0187b8fa-95c9-429a-8241-3f664fc68b17" available="true">
+        <url>https://ol.partners/products/aksesuari-dlya-vannoi/shtori-dlya-vannoi/shtorka-dlya-vannoi-zerix-scp003180x180-z-peva-polietilenvinilatsetatu-vizerunok-krapli-zx5002</url>
+        <price>236.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>c5_98cef2a4-d106-4da2-9b4c-f8e66696fd13</categoryId>
+        <picture>https://ol.partners/Products/Photo/5090FDFB-20C3-4370-8E24-4EFD97D419C1</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/0187b8fa-95c9-429a-8241-3f664fc68b17/image_03.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/0187b8fa-95c9-429a-8241-3f664fc68b17/image_02.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/0187b8fa-95c9-429a-8241-3f664fc68b17/image_04.jpg</picture>
+        <vendor>ZERIX</vendor>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
+        <name>Шторка для ванної ZERIX SCP-003-180x180 з PEVA (поліетиленвінілацетату) (Візерунок "Краплі") (ZX5002)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>ZX5002</vendorCode>
+        <param name="Од. в упак.">50</param>
+        <param name="Об'єм ящ.">0.049</param>
+        <param name="Вага ящ.">17</param>
+        <param name="Колір">Візерунок "Краплі"</param>
+        <param name="Форма">Квадратна</param>
+        <param name="Ширина (мм)">1800</param>
+        <param name="Розміри виробу (ВхШхГ)">180x180</param>
+        <param name="Висота (мм)">1800</param>
+        <param name="Серія">SCP</param>
+        <param name="Призначення">Текстиль для ванної</param>
+        <param name="Тип монтажу">Настінний</param>
+        <param name="Країна виробник">Китай</param>
+        <param name="Тип виробу">Шторки для ванни</param>
+        <param name="Країна бренду">Китай</param>
+        <param name="Торгова марка">ZERIX</param>
+        <param name="Вид виробу">Шторка-фіранка для ванни</param>
+        <param name="Гарантійний період (міс)">12</param>
+        <param name="Комплектація">Шторка, комплект пластикових кілець (12 штук), запаковані в пакет з тримачем</param>
+        <param name="Умови експлуатації та догляд">1. Рекомендується прати не рідше 1 разу на місяць у ручному режимі при температурі не більше 30°С. 2. Для збереження зовнішнього вигляду виробу рекомендується споліскувати фіранку після прийому душу. 3. При появі плісняви рекомендується замочити фіранку в розчині прального порошку з теплою водою та невеликої кількості відбілювача на 30-40 хв, після чого прати у ручному режимі за температури 30 °С. Якщо через нетривалий час цвіль з'явиться знову, рекомендується замінити виріб на новий.</param>
+        <param name="Тип кріплення">Пластиковими кільцями до штанги</param>
+        <param name="Матеріал">PEVA (поліетиленвінілацетат)</param>
+      </offer>
+      <offer id="d8589b5b-7e88-461e-b2b6-af4dc298d0a4" available="true">
+        <url>https://ol.partners/products/radiatori-opalennya/stalevi-radiatori/radiator-staleviy-korado-22vk-500x400-z-nizhnim-pidklyuchennyam-ko1068</url>
+        <price>4782.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>c5_271f5959-3c31-47d1-81a4-4ed3ce39cde4</categoryId>
+        <picture>https://ol.partners/Products/Photo/48C5AC31-B092-4156-BC9E-CFFD9F8126EF</picture>
+        <vendor>KORADO</vendor>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
+        <name>Радіатор сталевий Korado 22VK 500x400 з нижнім підключенням (KO1068)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>KO1068</vendorCode>
+        <param name="Од. в упак.">1</param>
+        <param name="Об'єм ящ.">0</param>
+        <param name="Вага ящ.">0</param>
+        <param name="Вміст кисню (мкг/л)">&lt;100</param>
+        <param name="Максимальний робочий тиск (бар)">10</param>
+        <param name="Тип різби">Внутрішня</param>
+        <param name="Матеріал виробу">Сталь</param>
+        <param name="Кількість панелей">2</param>
+        <param name="Максимальний тиск, мПа">1,00</param>
+        <param name="Кількість додаткових теплопередаючих поверхонь">2</param>
+        <param name="Підключення">Нижнє</param>
+        <param name="Теплоносій">Вода та незамерзаючі рідини</param>
+        <param name="Жорсткість води (мг-екв/л)">&lt;2</param>
+        <param name="pH теплоносія">8,5-9,5</param>
+        <param name="Призначення">Для опалення</param>
+        <param name="Серія">22VK</param>
+        <param name="Модель">22VK 500x400</param>
+        <param name="Тип виробу">Сталеві радіатори</param>
+        <param name="Країна бренду">Чехія</param>
+        <param name="Торгова марка">KORADO</param>
+        <param name="Тип (Клас)">22</param>
+        <param name="Комплектація">Кронштейн для кріплення, повітровідвідник (кран Маєвського), заглушка, бічні панелі та верхня решітка, приварені дві верхні та дві нижні кріпильні скоби, інструкція з експлуатації</param>
+        <param name="Упаковка">Паперовий картон; захисні пластикові кути; самоусаджувальна плівка; стягуюча стрічка</param>
+        <param name="Гарантійний період (міс)">120</param>
+        <param name="Максимальна температура робочої рідини (°C)">110</param>
+        <param name="Додаткові характеристики">Солевміст води в діапазоні від 300 до 500 мкС/см</param>
+        <param name="Довжина (мм)">400</param>
+        <param name="Глибина (мм)">100</param>
+        <param name="Міжосьова відстань (мм)">50</param>
+        <param name="Висота (мм)">500</param>
+        <param name="Діаметр підключення (дюйм)">1/2</param>
+        <param name="Колір">Білий (RAL 9016)</param>
+      </offer>
       <offer id="e60b5e41-1ed3-4d8a-be9c-b4e288b5dc9f" available="true">
         <url>https://ol.partners/products/rushnikosushki/vodyani-rushnikosushki/sushka-dlya-rushnikiv-vodyana-ep-drabina-38-4kh4-5004400-ps0024</url>
         <price>2852.00</price>
@@ -606399,7 +606135,7 @@ AIM - це відомий завод-виробник, що має високи�
         <price>8141.00</price>
         <currencyId>UAH</currencyId>
         <categoryId>c5_271f5959-3c31-47d1-81a4-4ed3ce39cde4</categoryId>
-        <picture>https://ol.partners/Products/Photo/F99777AE-5B08-48EA-83C7-8640E4ABB72F</picture>
+        <picture>https://ol.partners/Products/Photo/B743137B-201B-4BCF-89B5-1C3241B7C7D5</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/54b56b22-a163-46b4-9567-633023ae5917/image_02.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/54b56b22-a163-46b4-9567-633023ae5917/image_05.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/54b56b22-a163-46b4-9567-633023ae5917/image_03.jpg</picture>
@@ -606531,6 +606267,53 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Кількість перемичок">6</param>
         <param name="Наявність полиці">Так</param>
         <param name="Матеріал">Нержавіюча сталь</param>
+      </offer>
+      <offer id="aca7afbc-46a3-4590-85f5-f5b146fa8eda" available="true">
+        <url>https://ol.partners/products/aksesuari-dlya-vannoi/shtangi-teleskopichni/shtanga-dlya-shtorki-teleskopichna-pryama-mixxus-crs140x260-140cm260cm-nerzhaviyucha-stal-ac0654</url>
+        <price>375.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>c5_98cef2a4-d106-4da2-9b4c-f8e66696fd13</categoryId>
+        <picture>https://ol.partners/Products/Photo/B0F558A2-E5C6-48B0-9FC1-0DE4EC5E90E7</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/aca7afbc-46a3-4590-85f5-f5b146fa8eda/image_02.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/aca7afbc-46a3-4590-85f5-f5b146fa8eda/image_11.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/aca7afbc-46a3-4590-85f5-f5b146fa8eda/image_08.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/aca7afbc-46a3-4590-85f5-f5b146fa8eda/image_12.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/aca7afbc-46a3-4590-85f5-f5b146fa8eda/image_04.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/aca7afbc-46a3-4590-85f5-f5b146fa8eda/image_09.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/aca7afbc-46a3-4590-85f5-f5b146fa8eda/image_03.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/aca7afbc-46a3-4590-85f5-f5b146fa8eda/image_05.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/aca7afbc-46a3-4590-85f5-f5b146fa8eda/image_10.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/aca7afbc-46a3-4590-85f5-f5b146fa8eda/image_07.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/aca7afbc-46a3-4590-85f5-f5b146fa8eda/image_13.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/aca7afbc-46a3-4590-85f5-f5b146fa8eda/image_14.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/aca7afbc-46a3-4590-85f5-f5b146fa8eda/image_06.jpg</picture>
+        <vendor>MIXXUS</vendor>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
+        <name>Штанга для шторки телескопічна пряма MIXXUS CRS-140x260 140cm-260cm (нержавіюча сталь) (AC0654)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>AC0654</vendorCode>
+        <param name="Од. в упак.">24</param>
+        <param name="Об'єм ящ.">0.062</param>
+        <param name="Вага ящ.">12</param>
+        <param name="Призначення">Аксесуари для ванної</param>
+        <param name="Тип виробу">Шторки для ванни</param>
+        <param name="Тип монтажу">Настінний</param>
+        <param name="Серія">CRS</param>
+        <param name="Вид виробу">Штанга для штор</param>
+        <param name="Торгова марка">MIXXUS</param>
+        <param name="Країна бренду">Німеччина</param>
+        <param name="Країна виробник">Китай</param>
+        <param name="Довжина (мм)">2600</param>
+        <param name="Розміри виробу (ВхШхГ)">140x260</param>
+        <param name="Діапазон довжини (мм)">1400-2600</param>
+        <param name="Комплектація">Штанга, запакована у блістер з тримачем</param>
+        <param name="Умови експлуатації та догляд">Виріб призначений для використання лише у побутових умовах. Не перевантажуйте штангу.</param>
+        <param name="Гарантійний період (міс)">12</param>
+        <param name="Тип кріплення">До стіни</param>
+        <param name="Матеріал">Нержавіюча сталь</param>
+        <param name="Колір">Нержавіюча сталь</param>
+        <param name="Форма">Телескопічна пряма</param>
       </offer>
       <offer id="7a4b601e-5e45-49e4-9562-e7f9a174343d" available="true">
         <url>https://ol.partners/products/zapirnoregulyuyucha-armatura/krani/krani-kulovi/kran-kuloviy-pvc-plamix-pvf4-ff-ruchka-vazhil-greyred-pm0755</url>
@@ -606755,7 +606538,6 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Торгова марка">MIXXUS PREMIUM</param>
         <param name="Модель">030</param>
         <param name="Група товару">Змішувачі</param>
-        <param name="Керування">Сенсорне</param>
         <param name="Матеріал виробу">Латунь</param>
         <param name="Максимальна температура води (°C)">90</param>
         <param name="Мінімальний тиск (бар)">0,50</param>
@@ -611527,7 +611309,7 @@ AIM - це відомий завод-виробник, що має високи�
         <price>22119.00</price>
         <currencyId>UAH</currencyId>
         <categoryId>c5_271f5959-3c31-47d1-81a4-4ed3ce39cde4</categoryId>
-        <picture>https://ol.partners/Products/Photo/1F449FA5-4EB7-48D7-93BB-39F14A974CA0</picture>
+        <picture>https://ol.partners/Products/Photo/5B52A39B-CD81-4577-934F-33C95A19AAFB</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/f9fde7eb-45ad-4fa2-84e9-152d8d686bf3/image_05.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/f9fde7eb-45ad-4fa2-84e9-152d8d686bf3/image_02.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/f9fde7eb-45ad-4fa2-84e9-152d8d686bf3/image_04.jpg</picture>
@@ -614754,7 +614536,7 @@ AIM - це відомий завод-виробник, що має високи�
         <price>10906.00</price>
         <currencyId>UAH</currencyId>
         <categoryId>c5_271f5959-3c31-47d1-81a4-4ed3ce39cde4</categoryId>
-        <picture>https://ol.partners/Products/Photo/A40B818B-BA4B-48F9-A52B-E290DE17E83D</picture>
+        <picture>https://ol.partners/Products/Photo/1CCBB11F-5B13-4B32-A9B3-A2B511791514</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/338a90c2-2ce2-47c1-b4f5-3960aa7a6514/image_04.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/338a90c2-2ce2-47c1-b4f5-3960aa7a6514/image_05.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/338a90c2-2ce2-47c1-b4f5-3960aa7a6514/image_02.jpg</picture>
@@ -615162,6 +614944,329 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип виробу">Сталеві радіатори</param>
         <param name="Країна бренду">Чехія</param>
         <param name="Торгова марка">KOER</param>
+      </offer>
+      <offer id="8adace52-306f-43ee-b598-97eb3a814ee4" available="true">
+        <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-umivalnika/odnovazhilniy-zmishuvach-dlya-rakovini/zmishuvach-dlya-umivalnika-plamix-lucas001-set-white-z-pidvedennyam-kolir-biliy-pm0706</url>
+        <price>631.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>c5_23c6d203-11f7-4053-af59-6b254d5b6662</categoryId>
+        <picture>https://ol.partners/Products/Photo/6457CBBF-9251-425C-A998-CCFF774E1619</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/8adace52-306f-43ee-b598-97eb3a814ee4/image_05.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/8adace52-306f-43ee-b598-97eb3a814ee4/image_03.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/8adace52-306f-43ee-b598-97eb3a814ee4/image_04.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/8adace52-306f-43ee-b598-97eb3a814ee4/image_06.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/8adace52-306f-43ee-b598-97eb3a814ee4/image_02.jpg</picture>
+        <vendor>PLAMIX</vendor>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
+        <name>Змішувач для умивальника PLAMIX LUCAS-001 SET WHITE (з підведенням) (Колір білий) (PM0706)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>PM0706</vendorCode>
+        <param name="Од. в упак.">30</param>
+        <param name="Об'єм ящ.">0.094</param>
+        <param name="Вага ящ.">21</param>
+        <param name="Максимальна температура води (°C)">90</param>
+        <param name="Картридж чи кран букса">Картридж</param>
+        <param name="Діаметр картриджа (мм)">35</param>
+        <param name="Максимальний тиск (бар)">10,00</param>
+        <param name="Діаметр шланга підключення">1/2</param>
+        <param name="Тип кріплення">Гайка</param>
+        <param name="MAX різниця тиску гарячої та холодної води (бар)">1,50</param>
+        <param name="Робочий тиск (бар)">1-5</param>
+        <param name="Мінімальний тиск (бар)">0,50</param>
+        <param name="Матеріал виробу">ABS-пластик</param>
+        <param name="Мінімальна температура води (°C)">5</param>
+        <param name="Довжина шланга підключення">50 см</param>
+        <param name="Тип керування">Одноважільні</param>
+        <param name="Модель">001</param>
+        <param name="Тип виробу">Змішувачі для умивальника</param>
+        <param name="Країна бренду">Китай</param>
+        <param name="Група товару">Змішувачі</param>
+        <param name="Вид виробу">Змішувачі для умивальника низькі</param>
+        <param name="Серія">LUCAS</param>
+        <param name="Торгова марка">PLAMIX</param>
+        <param name="Тип монтажу">Врізні</param>
+        <param name="Країна виробник">Китай</param>
+        <param name="Висота змішувача (мм)">180</param>
+        <param name="Загальна довжина (мм)">170</param>
+        <param name="Довжина виливу (см)">11-15</param>
+        <param name="Висота змішувача (см)">16-20</param>
+        <param name="Висота до виливу (мм)">105</param>
+        <param name="Довжина виливу (мм)">115</param>
+        <param name="Гарантія на корпус змішувача (міс)">24</param>
+        <param name="Гарантія на деталі змішувача (міс)">12</param>
+        <param name="Комплектація">Гнучка підводка, аератор, елемент кріплення</param>
+        <param name="Колір">Білий глянцевий</param>
+        <param name="Покриття">Без покриття</param>
+        <param name="Стиль">Класичний</param>
+        <param name="Тип виливу">Литий</param>
+      </offer>
+      <offer id="c1f187f1-ce74-41f8-839c-dd66e0b5c9c3" available="true">
+        <url>https://ol.partners/products/zapirnoregulyuyucha-armatura/krani/krani-ventilni/ventilniy-kran-34x34-koer-kr903-kr0140</url>
+        <price>599.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>c5_271f5959-3c31-47d1-81a4-4ed3ce39cde4</categoryId>
+        <picture>https://ol.partners/Products/Photo/8026B2D8-7694-4F68-A7A1-2DE56E9B6C28</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/c1f187f1-ce74-41f8-839c-dd66e0b5c9c3/image_01.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/c1f187f1-ce74-41f8-839c-dd66e0b5c9c3/image_04_KR0140.jpg</picture>
+        <vendor>KOER</vendor>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
+        <name>Вентильний кран 3/4x3/4 Koer KR.903 (KR0140)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>KR0140</vendorCode>
+        <param name="Од. в упак.">40</param>
+        <param name="Об'єм ящ.">0.015</param>
+        <param name="Вага ящ.">14.9</param>
+        <param name="Максимальний робочий тиск (бар)">10</param>
+        <param name="Максимальний тиск (бар)">15,00</param>
+        <param name="Матеріал виробу">Латунь CW617N нікельована</param>
+        <param name="Мін. температура навколишнього середовища (°C)">5</param>
+        <param name="Робочий тиск (бар)">до 10</param>
+        <param name="Тип приєднання">Різьбове</param>
+        <param name="Модель">KR.903</param>
+        <param name="Тип">Прямий</param>
+        <param name="Вид виробу">Вентель регулюючий радіатора</param>
+        <param name="Тип виробу">Радіаторна арматура</param>
+        <param name="Торгова марка">KOER</param>
+        <param name="Країна бренду">Чехія</param>
+        <param name="Призначення">Для опалення</param>
+        <param name="Макс. температура навколишнього середовища (°C)">55</param>
+        <param name="Гарантійний період (міс)">12</param>
+        <param name="Особливості">Надійне перекриття та регулювання потоку в системах опалення та водопостачання зі стійкістю до високих навантажень.</param>
+        <param name="Колір">Сталевий</param>
+        <param name="Тип ручки">Вентиль</param>
+        <param name="Покриття">Нікель</param>
+        <param name="Діаметр підключення (дюйм)">3/4</param>
+        <param name="G (дюйм)">3/4</param>
+      </offer>
+      <offer id="dd964f48-7545-42cb-acd2-1ccffae17a22" available="true">
+        <url>https://ol.partners/products/zapirnoregulyuyucha-armatura/kolektori/kolektor-dlya-teploi-pidlogi-koer-kr11263-1x3-ways-kr2839</url>
+        <price>929.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>c5_85089059-b2ea-414c-a0f0-0cb7187f4e74</categoryId>
+        <picture>https://ol.partners/Products/Photo/4D57CB9B-4607-47C8-8662-0BA88B6946B8</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/dd964f48-7545-42cb-acd2-1ccffae17a22/image_01.png</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/dd964f48-7545-42cb-acd2-1ccffae17a22/image_03_KR2839.jpg</picture>
+        <vendor>KOER</vendor>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
+        <name>Колектор для теплої підлоги Koer KR.1126-3 1"x3 ways (KR2839)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>KR2839</vendorCode>
+        <param name="Од. в упак.">32</param>
+        <param name="Об'єм ящ.">0.024</param>
+        <param name="Вага ящ.">22.5</param>
+        <param name="Вид виробу">Колектор з кульовими кранами</param>
+        <param name="Торгова марка">KOER</param>
+        <param name="Країна бренду">Чехія</param>
+        <param name="Тип виробу">Колектори</param>
+        <param name="Тип колектора">Відсікаючий</param>
+        <param name="Модель">KR.1126-3</param>
+        <param name="Призначення">Для систем опалення</param>
+        <param name="G1 (дюйм)">1/2</param>
+        <param name="G2 (дюйм)">1</param>
+        <param name="Кількість контурів">3</param>
+        <param name="A (мм)">129,00</param>
+        <param name="C (мм)">76,00</param>
+        <param name="B (мм)">36,00</param>
+        <param name="Покриття">Нікель</param>
+        <param name="Колір">Сталевий</param>
+        <param name="Гарантійний період (міс)">84</param>
+        <param name="Робочий тиск (бар)">до 16</param>
+        <param name="Матеріал виробу">Латунь CW617N нікельована</param>
+      </offer>
+      <offer id="bb81b071-7f89-4dbf-9c27-c36bcec6eb74" available="true">
+        <url>https://ol.partners/products/zapirnoregulyuyucha-armatura/kolektori/kolektor-ventilniy-bez-fitingu-34x34x34x3-ways-koer-kr11283-kr5872</url>
+        <price>1497.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>c5_85089059-b2ea-414c-a0f0-0cb7187f4e74</categoryId>
+        <picture>https://ol.partners/Products/Photo/CB5764D7-9254-4CC2-B982-A39B032A7570</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/bb81b071-7f89-4dbf-9c27-c36bcec6eb74/image_02.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/bb81b071-7f89-4dbf-9c27-c36bcec6eb74/image_03.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/bb81b071-7f89-4dbf-9c27-c36bcec6eb74/image_04.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/bb81b071-7f89-4dbf-9c27-c36bcec6eb74/image_05.jpg</picture>
+        <vendor>KOER</vendor>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
+        <name>Колектор вентильний без фітингу 3/4"x3/4"x3/4"x3 WAYS (KOER KR.1128-3) (KR5872)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>KR5872</vendorCode>
+        <param name="Од. в упак.">40</param>
+        <param name="Об'єм ящ.">0.032</param>
+        <param name="Вага ящ.">32.6</param>
+        <param name="Умовна пропускна здатність (м3/год)">4,50</param>
+        <param name="Матеріал виробу">Латунь</param>
+        <param name="Робочий тиск (бар)">до 16</param>
+        <param name="Температура експлуатації (° C)">95</param>
+        <param name="Тип з'єднання">Внутрішня-зовнішня</param>
+        <param name="Тип приєднання">Різьбове</param>
+        <param name="Торгова марка">KOER</param>
+        <param name="Призначення">Для систем опалення</param>
+        <param name="Країна бренду">Чехія</param>
+        <param name="Тип колектора">Регулюючий</param>
+        <param name="Тип виробу">Колектори</param>
+        <param name="Модель">KR.1128-3</param>
+        <param name="Вид виробу">Колектор вентильний</param>
+        <param name="Кількість контурів">3</param>
+        <param name="G1 (дюйм)">3/4</param>
+        <param name="Покриття">Хром</param>
+        <param name="Колір">Сталевий</param>
+        <param name="Гарантійний період (міс)">84</param>
+      </offer>
+      <offer id="694df58a-4d17-4b64-a0e3-616a5b0c16bd" available="true">
+        <url>https://ol.partners/products/zapirnoregulyuyucha-armatura/krani/krani-kulovi/kran-kuloviy-gshv-koer-extreme-ke21515-12-fm-ruchka-vazhil-chervona-kr5750</url>
+        <price>277.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>c5_85089059-b2ea-414c-a0f0-0cb7187f4e74</categoryId>
+        <picture>https://ol.partners/Products/Photo/6655FD60-B898-4A8A-9435-714E7B7C315A</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/694df58a-4d17-4b64-a0e3-616a5b0c16bd/image_02.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/694df58a-4d17-4b64-a0e3-616a5b0c16bd/image_01.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/694df58a-4d17-4b64-a0e3-616a5b0c16bd/image_05.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/694df58a-4d17-4b64-a0e3-616a5b0c16bd/image_03.jpg</picture>
+        <vendor>KOER</vendor>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
+        <name>Кран кульовий ГШВ KOER EXTREME KE.215-15 - 1/2" FM ручка "важіль" червона (KR5750)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>KR5750</vendorCode>
+        <param name="Од. в упак.">80</param>
+        <param name="Об'єм ящ.">0.018</param>
+        <param name="Вага ящ.">18.3</param>
+        <param name="Робоче середовище">Вода</param>
+        <param name="Матеріал кульового затвора">Латунь</param>
+        <param name="Тип з'єднання">Внутрішня-зовнішня</param>
+        <param name="Матеріал виробу">Латунь</param>
+        <param name="Максимальний робочий тиск (бар)">64</param>
+        <param name="Тип приєднання">Різьбове</param>
+        <param name="Модель">KE.215-15</param>
+        <param name="Торгова марка">KOER</param>
+        <param name="Країна бренду">Чехія</param>
+        <param name="Серія">EXTREME</param>
+        <param name="Вид виробу">Кран кульовий для води</param>
+        <param name="Тип">Прямий</param>
+        <param name="Тип виробу">Крани кульові</param>
+        <param name="Призначення">Перекриття потоку в системах водопостачання та опалення</param>
+        <param name="Діаметр підключення (дюйм)">1/2</param>
+        <param name="Колір">Сталевий</param>
+        <param name="Тип ручки">Важіль</param>
+        <param name="Колір ручки / метелика">Червоний</param>
+      </offer>
+      <offer id="31d961a7-8b3f-46da-a544-49410a630de2" available="true">
+        <url>https://ol.partners/products/radiatori-opalennya/stalevi-radiatori/radiator-trubchastiy-dizaynerskiy-koer-orbisuc218010bl-universalne-pidklyuchennya-kolir-chorniy-kr6553</url>
+        <price>14132.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>c5_271f5959-3c31-47d1-81a4-4ed3ce39cde4</categoryId>
+        <picture>https://ol.partners/Products/Photo/DB823002-E6D8-42A6-B09D-4C254B85CDAD</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/31d961a7-8b3f-46da-a544-49410a630de2/image_06.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/31d961a7-8b3f-46da-a544-49410a630de2/image_01.png</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/31d961a7-8b3f-46da-a544-49410a630de2/image_02.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/31d961a7-8b3f-46da-a544-49410a630de2/image_04.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/31d961a7-8b3f-46da-a544-49410a630de2/image_03.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/31d961a7-8b3f-46da-a544-49410a630de2/image_05.jpg</picture>
+        <vendor>KOER</vendor>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
+        <name>Радіатор трубчастий дизайнерський KOER ORBIS-UC2-180-10-BL універсальне підключення (Колір чорний) (KR6553)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>KR6553</vendorCode>
+        <param name="Од. в упак.">1</param>
+        <param name="Об'єм ящ.">0.093</param>
+        <param name="Вага ящ.">36.2</param>
+        <param name="Висота (мм)">1800</param>
+        <param name="Крок секції (мм)">45</param>
+        <param name="Глибина (мм)">68</param>
+        <param name="Товщина стінки (мм)">1,50</param>
+        <param name="Ширина (мм)">470</param>
+        <param name="Об'єм (л)">14,30</param>
+        <param name="Вага (кг)">36,40</param>
+        <param name="Підключення">Універсальне</param>
+        <param name="Матеріал виробу">Сталь</param>
+        <param name="Випробувальний тиск (бар)">15</param>
+        <param name="Різьблення">1/2"</param>
+        <param name="Тепловіддача (∆Т=70°С), Вт">2357,60</param>
+        <param name="Робочий тиск (бар)">10</param>
+        <param name="Кількість секцій">10</param>
+        <param name="Модель">ORBIS-UC2-180-10-BL</param>
+        <param name="Призначення">Для опалення</param>
+        <param name="Торгова марка">KOER</param>
+        <param name="Серія">ORBIS</param>
+        <param name="Тип виробу">Дизайнерські радіатори</param>
+        <param name="Країна бренду">Чехія</param>
+        <param name="Максимальна температура робочої рідини (°C)">95</param>
+        <param name="Гарантійний період (міс)">120</param>
+        <param name="Комплектація">Кріплення, термоклапан</param>
+        <param name="Колір">Чорний</param>
+      </offer>
+      <offer id="285a5d04-482d-42de-83fd-0144281f5892" available="true">
+        <url>https://ol.partners/products/radiatori-opalennya/stalevi-radiatori/radiator-staleviy-koer-22-x-300-x-1000b-1347-vt-1601-kg-nizhnye-pidklyuchennya-z-termoklapanom-z-universalnim-kriplennyam-kr6201</url>
+        <price>6210.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>c5_271f5959-3c31-47d1-81a4-4ed3ce39cde4</categoryId>
+        <picture>https://ol.partners/Products/Photo/7691CDF0-565F-4BAB-9D28-B90B3A2760B3</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/285a5d04-482d-42de-83fd-0144281f5892/image_02.jpg</picture>
+        <vendor>KOER</vendor>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
+        <name>Радіатор сталевий KOER 22 x 300 x 1000B (1347 Вт, 16,01 кг, нижнє підключення, з термоклапаном, з універсальним кріпленням) (KR6201)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>KR6201</vendorCode>
+        <param name="Од. в упак.">1</param>
+        <param name="Об'єм ящ.">0</param>
+        <param name="Вага ящ.">0</param>
+        <param name="Максимальний робочий тиск (атм)">10</param>
+        <param name="Тиск (бар)">10,00</param>
+        <param name="pH теплоносія">8-9,5</param>
+        <param name="Підключення">Нижнє</param>
+        <param name="Вміст зважених речовин (мг/л)">&lt;5</param>
+        <param name="Вміст кисню (мкг/л)">&lt;20</param>
+        <param name="Теплоносій">Вода та незамерзаючі рідини</param>
+        <param name="Тепловіддача (Вт)">1347</param>
+        <param name="Жорсткість води (мг-екв/л)">&lt;7</param>
+        <param name="Матеріал">Сталь</param>
+        <param name="Тип різби">Внутрішня</param>
+        <param name="Вага (кг)">16,01</param>
+        <param name="Довжина (мм)">1000</param>
+        <param name="Висота (мм)">300</param>
+        <param name="Об'єм (л)">3,60</param>
+        <param name="Тип виробу">Сталеві радіатори</param>
+        <param name="Тип (Клас)">22</param>
+        <param name="Країна бренду">Чехія</param>
+        <param name="Торгова марка">KOER</param>
+        <param name="Модель">22 x 300 x 1000B</param>
+        <param name="Упаковка">Термоусаджувальна плівка і фірмова упаковка</param>
+        <param name="Гарантійний період (міс)">120</param>
+        <param name="Комплектація">Термоклапан, кронштейна для кріплення, відвідник повітря (кран Маєвського), заглушки, шурупи з дюбелями</param>
+        <param name="Колір">Білий (RAL 9016)</param>
+      </offer>
+      <offer id="16b31235-7389-46c1-a108-89541391fd91" available="true">
+        <url>https://ol.partners/products/zapchastini-dlya-zmishuvacha/shlangi-dlya-dushu/shlang-dlya-dushu-koer-kb080215005-black-obpletka-nerzhaviyucha-stal-150-sm-kolir-chorniy-kr4841</url>
+        <price>519.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>c5_23c6d203-11f7-4053-af59-6b254d5b6662</categoryId>
+        <picture>https://ol.partners/Products/Photo/AEE8F271-2DFA-45DF-8659-26B5B0F8B939</picture>
+        <vendor>KOER</vendor>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
+        <name>Шланг для душу KOER KB-0802-150-05 BLACK, обплетка нержавіюча сталь 150 см (Колір чорний) (KR4841)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>KR4841</vendorCode>
+        <param name="Од. в упак.">30</param>
+        <param name="Об'єм ящ.">0.092</param>
+        <param name="Вага ящ.">11.6</param>
+        <param name="Покриття">З покриттям</param>
+        <param name="Колір">Чорний матовий</param>
+        <param name="Група товару">Комплектуючі для змішувачів</param>
+        <param name="Модель">KB-0802-150-05</param>
+        <param name="Вид виробу">Шланги для душу</param>
+        <param name="Торгова марка">KOER</param>
+        <param name="Тип виробу">Комплектуючі для змішувачів</param>
+        <param name="Країна бренду">Чехія</param>
+        <param name="Країна виробник">Китай</param>
+        <param name="Упаковка">Блістер</param>
+        <param name="Розтяжний шланг">Ні</param>
+        <param name="Довжина шланга (см)">150</param>
+        <param name="Матеріал виробу">Нержавіюча сталь</param>
       </offer>
       <offer id="78f1baf4-a5fb-4004-aa1b-e3ada20d0097" available="true">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-kukhni/zmishuvach-z-visuvnim-vilivom-dlya-kukhni/zmishuvach-dlya-kukhni-mixxus-premium-pull-014-z-visuvnim-vilivom-kolir-khrom-mi6958</url>
@@ -625670,6 +625775,24 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Країна виробник">Китай</param>
         <param name="Модель">017</param>
         <param name="Вид виробу">Змішувачі для кухні високі</param>
+      </offer>
+      <offer id="7d5884b7-60b8-4675-a05f-c7cbe5c07673" available="true">
+        <url>https://ol.partners/products/aksesuari-dlya-vannoi/shtori-dlya-vannoi/shtorka-dlya-vannoi-mixxus-sct022180x180-z-poliesteru-iz-vbudovanimi-magnitami-kolir-temnoshokoladnokorichneviy-ac3603</url>
+        <price>456.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>c5_98cef2a4-d106-4da2-9b4c-f8e66696fd13</categoryId>
+        <picture>https://ol.partners/Products/Photo/4581E3B5-3A9A-4B39-870D-32F12DED867F</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/7d5884b7-60b8-4675-a05f-c7cbe5c07673/image_05.jpg</picture>
+        <vendor>MIXXUS</vendor>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
+        <name>Шторка для ванної MIXXUS SCT-022-180x180 з поліестеру із вбудованими магнітами (Колір темно-шоколадно-коричневий) (AC3603)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>AC3603</vendorCode>
+        <param name="Од. в упак.">24</param>
+        <param name="Об'єм ящ.">0</param>
+        <param name="Вага ящ.">0</param>
+        <param name="Торгова марка">MIXXUS</param>
       </offer>
       <offer id="f7d20353-3343-470d-8581-5a499e0923ca" available="true">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-kukhni/dvokhventilni-zmishuvachi-dlya-kukhni/zmishuvach-dlya-kukhni-mixxus-premium-dominox-271-kolir-khrom-mi1582</url>
