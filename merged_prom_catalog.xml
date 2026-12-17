@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<yml_catalog date="2026-12-16 18:30">
+<yml_catalog date="2026-12-17 01:12">
   <shop>
     <name>PlumberShop Suppliers Catalog</name>
     <company>Сантехник</company>
@@ -376562,7 +376562,7 @@ ISO 2548
         <personal_price>0.37</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>10</stock_quantity>
-        <main_stock_quantity>500</main_stock_quantity>
+        <main_stock_quantity>100</main_stock_quantity>
         <name>Муфта VSplast PPR 40** 1002</name>
         <description>Муфта полипропиленовая соединительная   «VS Plast» 40 мм&lt;br&gt;&lt;br&gt;Страна производитель – Украина&lt;br&gt;Торговая марка «VS Plast»&lt;br&gt;Материал корпуса - полипропилен&lt;br&gt;Рабочее давление – PN25 (25 атмосфер )&lt;br&gt;&lt;br&gt;  Муфты полипропиленовые соединительные  «VS Plast» это полипропиленовый фитинг, предназначенный для прямого соединения полипропиленовых труб одинакового диаметра. Применяются  в системах холодного и горячего водоснабжения. Используются для отопления жилых, административных, а также промышленных зданий, при прокладке трубопроводов.&lt;br&gt;    Муфты «VS Plast» универсальны,  то есть  подходят для сварки всех видов полипропиленовых труб от разных производителей, будь то композитные ( армированные алюминиевой фольгой ), армированные стекловолокном или не армированные. &lt;br&gt;&lt;br&gt;Муфта 40 мм  полипропиленовая соединительная   «VS Plast» &lt;br&gt;&lt;br&gt;Преимущества соединительных муфт «VS  Plast» &lt;br&gt;•-долговечность;&lt;br&gt;•-простота в монтажа;&lt;br&gt;•-надежное герметическое соединение &lt;br&gt;•-химическая устойчивость и устойчивость к коррозии;&lt;br&gt;•-возможность соединения с металлическими элементами;&lt;br&gt;•-экологически безопасны;&lt;br&gt;•-устойчивость к внешнему воздействию и перепадам температур, морозостойкость.</description>
         <param name="Страна происхождения">Украина</param>
@@ -565624,7 +565624,7 @@ AIM - це відомий завод-виробник, що має високи�
         <picture>https://cdn.olinfrastructure.com/productfile/076d43a3-f149-4689-9973-5142ac75dc2c/image_03.jpg</picture>
         <vendor>KOER</vendor>
         <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
+        <availabilityStatus>Малий залишок</availabilityStatus>
         <name>Радіатор трубчастий дизайнерський KOER ORBIS-UC3-180-14-AN універсальне підключення (Колір антрацит) (KR6571)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>KR6571</vendorCode>
@@ -570917,7 +570917,7 @@ AIM - це відомий завод-виробник, що має високи�
         <picture>https://cdn.olinfrastructure.com/productfile/2549509d-a3d5-4664-864d-e60e7f232ede/image_15.jpg</picture>
         <vendor>KOER</vendor>
         <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
+        <availabilityStatus>Малий залишок</availabilityStatus>
         <name>Донний клапан для раковини універсальний (з/без переливу) KOER PW-11-01 автоматичний (Click-Clack) (Колір хром) 1 1/4'' (KR5790)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>KR5790</vendorCode>
@@ -622615,7 +622615,7 @@ AIM - це відомий завод-виробник, що має високи�
         <picture>https://cdn.olinfrastructure.com/productfile/ea51e4ad-5765-4675-8ed4-922049ed3585/image_05.jpg</picture>
         <vendor>KOER</vendor>
         <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
+        <availabilityStatus>Малий залишок</availabilityStatus>
         <name>Душова система вбудована KOER KB-66007-05, 3 функції (Колір чорний) (KR3465)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>KR3465</vendorCode>
