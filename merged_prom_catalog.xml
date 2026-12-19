@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<yml_catalog date="2026-12-19 13:41">
+<yml_catalog date="2026-12-19 17:58">
   <shop>
     <name>PlumberShop Suppliers Catalog</name>
     <company>Сантехник</company>
@@ -1230,7 +1230,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/1/6/16215/16215_3.jpg</picture>
         <name>Термоголовка Icma 30х1,5 №1101</name>
         <model>821101AC20</model>
-        <quantity_in_stock>23</quantity_in_stock>
+        <quantity_in_stock>31</quantity_in_stock>
         <vendor>Icma</vendor>
         <vendorCode>SD00022312</vendorCode>
         <description>Термостатические вентили с установленной термостатической головкой ICMA созданы специально для автоматического поддержания заданной температуры в помещении. Принцип работы термоголовки основан на сжимании и расширении внутреннего цилиндрического гофрированного устройства наполненного специальной жидкостью. Термостатическая головка с жидкостным элементом имеет современный и привлекательный дизайн. Компактные рабочие детали выполнены из твердого и прочного пластика. Версия каталога: P9ECA</description>
@@ -2340,7 +2340,7 @@
         <param name="Тип изделия">Антиконденсационный клапан</param>
         <param name="Версия каталога">P9ECA</param>
       <portal_category_id>13240122</portal_category_id></offer>
-      <offer id="SD00024412" available="">
+      <offer id="SD00024412" available="true">
         <price>11</price>
         <currencyId>UAH</currencyId>
         <categoryId>c1_860</categoryId>
@@ -2349,7 +2349,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/1/8/18315/18315_2.jpg</picture>
         <name>Ключ под кран Маевского Thermo Alliance Standart SD197</name>
         <model>SD197</model>
-        <quantity_in_stock>0</quantity_in_stock>
+        <quantity_in_stock>58</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00024412</vendorCode>
         <description>Ключ под кран Маевского Thermo Alliance Standart SD197 предназначен для ручного спуска воздуха с системы радиаторного отопления. Версия каталога: P9ECA</description>
@@ -2492,7 +2492,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/1/9/19217/19217_7.jpg</picture>
         <name>Кран шаровой "мини" Thermo Alliance Forte 1/2" ВР SF265W15</name>
         <model>SF265W15</model>
-        <quantity_in_stock>51</quantity_in_stock>
+        <quantity_in_stock>50</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00025314</vendorCode>
         <description>Кран шаровой "мини" Thermo Alliance Forte 1/2" ВР &amp;#8212; элемент запорно-регулирующей арматуры, изготавливается из латуни с никелированным покрытием. Версия каталога: P9ECA</description>
@@ -5050,7 +5050,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/1/0/10862/10862_4.jpg</picture>
         <name>Заглушка Thermo Alliance Forte 1/2" НР хром  SF353H15</name>
         <model>SF353H15</model>
-        <quantity_in_stock>28</quantity_in_stock>
+        <quantity_in_stock>30</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00002521</vendorCode>
         <description>Заглушка Thermo Alliance Forte с наружной резьбой 1/2" изготовлена из латуни и покрыта хромом. Отличается надежностью и высокой износостойкостью. Версия каталога: P9ECA</description>
@@ -5139,7 +5139,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/1/0/10689/10689_3.jpg</picture>
         <name>Контргайка Thermo Alliance Forte 1/2" SF35015</name>
         <model>SF35015</model>
-        <quantity_in_stock>28</quantity_in_stock>
+        <quantity_in_stock>31</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00002529</vendorCode>
         <description>Контргайка Thermo Alliance Forte подключение 1/2" изготовлена из никелированной латуни, которая используется для предотвращения самопроизвольного раскручивания резьбовых соединений. Версия каталога: P9ECA</description>
@@ -6061,7 +6061,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/1/0/10746/10746_4.jpg</picture>
         <name>Ниппель редукционный Thermo Alliance Forte 1 1/2х3/4" SF3594020</name>
         <model>SF3594020</model>
-        <quantity_in_stock>41</quantity_in_stock>
+        <quantity_in_stock>42</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00002578</vendorCode>
         <description>Ниппель редукционный Thermo Alliance Forte подключение 1 1/2"х3/4" НН изготовлен из никелированной латуни, предназначен для соединения труб разных диаметров. Версия каталога: P9ECA</description>
@@ -6185,7 +6185,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/1/0/10743/10743_4.jpg</picture>
         <name>Ниппель редукционный Thermo Alliance Forte 1 1/4х3/4" SF3593220</name>
         <model>SF3593220</model>
-        <quantity_in_stock>85</quantity_in_stock>
+        <quantity_in_stock>86</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00002582</vendorCode>
         <description>Ниппель редукционный Thermo Alliance Forte подключение 1 1/4"х3/4" НН изготовлен из никелированной латуни, предназначен для соединения труб разных диаметров. Версия каталога: P9ECA</description>
@@ -8647,7 +8647,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/1/0/10816/10816_4.jpg</picture>
         <name>Футорка Thermo Alliance Forte 3/8"х1/4" НВ SF37496</name>
         <model>SF37496</model>
-        <quantity_in_stock>70</quantity_in_stock>
+        <quantity_in_stock>71</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00002752</vendorCode>
         <description>Футорка Thermo Alliance Forte 3/8"х1/4" НВ изготавливается из латуни с никелированным покрытием. Версия каталога: P9ECA</description>
@@ -8678,7 +8678,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/1/0/10859/10859_4.jpg</picture>
         <name>Футорка Thermo Alliance Forte 3/4"х1/2" НВ хром SF374H2015</name>
         <model>SF374H2015</model>
-        <quantity_in_stock>58</quantity_in_stock>
+        <quantity_in_stock>60</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00002756</vendorCode>
         <description>Футорка Thermo Alliance Forte 3/4"х1/2" НВ хром изготавливается из латуни, является трубопроводным фитингом. Версия каталога: P9ECA</description>
@@ -9554,7 +9554,7 @@
         <param name="Тип ручки">Рычаг</param>
         <param name="Версия каталога">P9ECA</param>
       <portal_category_id>13100606</portal_category_id></offer>
-      <offer id="SD00002797" available="">
+      <offer id="SD00002797" available="true">
         <price>924</price>
         <currencyId>UAH</currencyId>
         <categoryId>c1_904</categoryId>
@@ -9568,7 +9568,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/1/4166/4166_7.jpg</picture>
         <name>Кран шаровой Thermo Alliance Base 1 1/2 ВН для воды (рычаг) SD605W40</name>
         <model>SD605W40</model>
-        <quantity_in_stock>0</quantity_in_stock>
+        <quantity_in_stock>4</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00002797</vendorCode>
         <description>Кран шаровой Thermo Alliance Base 1 1/2" ВН для воды (рычаг) SD605W40 изготовлен из латуни и покрыт никелевым покрытием для усиления защиты изделия от коррозии. Резьба подключения &amp;#8212; с одной стороны внутренняя, с другой &amp;#8212; наружная. Такая водопроводная арматура предназначена для полного перекрытия потока рабочей среды. Для переключения состояния открыто/закрыто используют ручку-рычаг, ее необходимо повернуть одним движением на 1/4 оборота (90&amp;#176;). Кран не предназначен для регулировки! Запорный механизм &amp;#8212; шар. Версия каталога: P9ECA</description>
@@ -12690,7 +12690,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/5/7/5774/5774_3.jpg</picture>
         <name>Комплект фланцевого соединения Blue Ocean 75</name>
         <model>BOFLCX75XXXXX</model>
-        <quantity_in_stock>51</quantity_in_stock>
+        <quantity_in_stock>53</quantity_in_stock>
         <vendor>Blue Ocean</vendor>
         <vendorCode>SD00004896</vendorCode>
         <description>Комплект фланцевого соединения Blue Ocean 75 состоит из трех элементов: втулки, фланца и силиконовой прокладки. Втулка выполнена из полипропилена с буртом, в который упирается фланец. Фланец выполнен из стали с покрытием Fiber-G и четырьмя отверстиями для соединения. Он надевается на втулку с тыльной стороны, после чего втулку приваривают к трубе или запорной арматуре. Такое соединение гарантирует герметичность стыка и долговечность трубопровода. Версия каталога: P9ECA</description>
@@ -14382,7 +14382,7 @@
         <param name="Цвет">Серый</param>
         <param name="Версия каталога">P9ECA</param>
       <portal_category_id>420509</portal_category_id></offer>
-      <offer id="SD00005810" available="">
+      <offer id="SD00005810" available="true">
         <price>44</price>
         <currencyId>UAH</currencyId>
         <categoryId>c1_864</categoryId>
@@ -14390,7 +14390,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/3/8/3837/3837_1.jpg</picture>
         <name>Крепеж Thermo Alliance Standart на алюминиевый радиатор 9х170 мм SD112170</name>
         <model>SD112170</model>
-        <quantity_in_stock>0</quantity_in_stock>
+        <quantity_in_stock>61</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00005810</vendorCode>
         <description>Настенный крепеж Thermo Alliance Standart 9х170 мм SD112170 для монтажа алюминиевого радиатора. Версия каталога: P9ECA</description>
@@ -14573,7 +14573,7 @@
         <param name="Тип изделия">Настенное крепление радиатора</param>
         <param name="Версия каталога">P9ECA</param>
       <portal_category_id>13240115</portal_category_id></offer>
-      <offer id="SD00005839" available="">
+      <offer id="SD00005839" available="true">
         <price>70</price>
         <currencyId>UAH</currencyId>
         <categoryId>c1_864</categoryId>
@@ -14581,7 +14581,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/2/4263/4263_1.jpg</picture>
         <name>Крепление радиаторное Thermo Alliance Standart боковое SD114</name>
         <model>SD114</model>
-        <quantity_in_stock>0</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00005839</vendorCode>
         <description>Крепление радиаторное Thermo Alliance Standart боковое SD114 - для настенного монтажа алюминиевого радиатора. Версия каталога: P9ECA</description>
@@ -16662,7 +16662,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/5/5/5596.jpg</picture>
         <name>Ножницы для обрезки металлопластиковых труб Blue Ocean 20-75</name>
         <model>BOBOCU2075075</model>
-        <quantity_in_stock>17</quantity_in_stock>
+        <quantity_in_stock>18</quantity_in_stock>
         <vendor>Blue Ocean</vendor>
         <vendorCode>SD00006680</vendorCode>
         <description>Ножницы для обрезки металлопластиковых труб Blue Ocean 20-75 выполнены из нержавеющей стали в синем цвете с фиксатором, благодаря которому инструмент можно безопасно хранить и переносить. Данные ножницы подходят для работы с пластиковыми или металлопластиковыми водопроводными трубами, трубами для установки теплого пола и системы отопления диаметром до 75 мм. Острое лезвие из закаленной стали и зубчатый механизм обеспечивают ровный срез. Тип конструкции - храповый механизм. Версия каталога: P9ECA</description>
@@ -16838,7 +16838,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/8/5/8520/8520_4.jpg</picture>
         <name>Обратный клапан Thermo Alliance Standart 2" SD242W50</name>
         <model>SD242W50</model>
-        <quantity_in_stock>7</quantity_in_stock>
+        <quantity_in_stock>6</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00006766</vendorCode>
         <description>Обратный клапан Thermo Alliance Standart 2" SD242W50 устанавливается на горизонтальных участках трубопровода для предотвращения обратного потока жидкости в системах отопления и водоснабжения. Корпус изделия и шток выполнены из латуни. Версия каталога: P9ECA</description>
@@ -17693,7 +17693,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/9/5/9562/9562_6.jpg</picture>
         <name>Предохранительный клапан Thermo Alliance Standart 1/2" ВР 2 бар SD2442</name>
         <model>SD2442</model>
-        <quantity_in_stock>96</quantity_in_stock>
+        <quantity_in_stock>97</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00007423</vendorCode>
         <description>Предохранительный клапан Thermo Alliance Standar 1/2" ВР 2 бар SD2442 применяется для контроля давления в системах отопления и водоснабжения. При достижении настроенного давления клапан срабатывает и не позволяет давлению в системе достичь опасных значений. Версия каталога: P9ECA</description>
@@ -18293,7 +18293,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/8/7/8719/8719_6.jpg</picture>
         <name>Сгон "Американка" Thermo Alliance Forte 3/4" прямой SF190W20</name>
         <model>SF190W20</model>
-        <quantity_in_stock>3</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00008304</vendorCode>
         <description>Сгон "Американка" латунный Thermo Alliance Forte 3/4" прямой с никелированным покрытием, является надёжным и современным соединением, который позволяет соединить два неподвижных участка трубопровода. Версия каталога: P9ECA</description>
@@ -18410,7 +18410,7 @@
         <param name="Тип изделия">Сгон "Американка" прямой</param>
         <param name="Версия каталога">P9ECA</param>
       <portal_category_id>13100648</portal_category_id></offer>
-      <offer id="SD00008308" available="">
+      <offer id="SD00008308" available="true">
         <price>1582</price>
         <currencyId>UAH</currencyId>
         <categoryId>c1_944</categoryId>
@@ -18423,7 +18423,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/1/0/10585/10585_6.jpg</picture>
         <name>Сгон "Американка" Thermo Alliance Forte 2" прямой SF190W50</name>
         <model>SF190W50</model>
-        <quantity_in_stock>0</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00008308</vendorCode>
         <description>Сгон "Американка" латунный Thermo Alliance Forte 2" прямой с никелированным покрытием, является надёжным и современным соединением, который позволяет соединить два неподвижных участка трубопровода. Версия каталога: P9ECA</description>
@@ -18673,7 +18673,7 @@
         <param name="Тип изделия">Сгон "Американка" прямой</param>
         <param name="Версия каталога">P9ECA</param>
       <portal_category_id>13100648</portal_category_id></offer>
-      <offer id="SD00008337" available="">
+      <offer id="SD00008337" available="true">
         <price>148</price>
         <currencyId>UAH</currencyId>
         <categoryId>c1_944</categoryId>
@@ -18685,7 +18685,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/3/7/3756/3756_5.jpg</picture>
         <name>Сгон-американка Thermo Alliance Base 1/2"ВН угловой, никель  SD191W15</name>
         <model>SD191W15</model>
-        <quantity_in_stock>0</quantity_in_stock>
+        <quantity_in_stock>10</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00008337</vendorCode>
         <description>Сгон-американка Thermo Alliance Base угловой SD191W15 предназначен для соединения труб в системах водоснабжения и отопления под углом. Обеспечивает надёжное соединение и долгий срок службы. Версия каталога: P9ECA</description>
@@ -23537,7 +23537,7 @@
         <param name="Тип изделия">Удлинитель</param>
         <param name="Версия каталога">P9ECA</param>
       <portal_category_id>13100645</portal_category_id></offer>
-      <offer id="SD00010132" available="">
+      <offer id="SD00010132" available="true">
         <price>91</price>
         <currencyId>UAH</currencyId>
         <categoryId>c1_941</categoryId>
@@ -23551,7 +23551,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/2/4286/4286_7.jpg</picture>
         <name>Удлинитель Thermo Alliance Standart 30х1/2" хром SD1301530</name>
         <model>SD1301530</model>
-        <quantity_in_stock>0</quantity_in_stock>
+        <quantity_in_stock>2</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00010132</vendorCode>
         <description>Удлинитель для труб Thermo Alliance Standart 30 мм х 1/2" SD1301530 изготавливается из латуни и имеет хромированное покрытие. Резьба присоединения - 1/2", длина фитинга - 30 мм. Версия каталога: P9ECA</description>
@@ -23731,7 +23731,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/2/4291/4291_7.jpg</picture>
         <name>Удлинитель Thermo Alliance Standart 80х1/2" хром SD1301580</name>
         <model>SD1301580</model>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>6</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00010142</vendorCode>
         <description>Фитинг &amp;#8212; удлинитель Thermo Alliance Standart 80х1/2" хром SD1301580 изготавливается из латуни и имеет хромированное покрытие. Резьба присоединения - 1/2", длина фитинга - 80 мм. Версия каталога: P9ECA</description>
@@ -23873,7 +23873,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/1/0/10552/10552_7.jpg</picture>
         <name>Удлинитель Thermo Alliance Standart 15х3/4" хром SD1302015</name>
         <model>SD1302015</model>
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00010154</vendorCode>
         <description>Фитинг &amp;#8212; удлинитель Thermo Alliance Standart 15х3/4" хром SD1302015 изготавливается из латуни и имеет хромированное покрытие. Резьба присоединения - 3/4", длина фитинга - 15 мм. Версия каталога: P9ECA</description>
@@ -24053,7 +24053,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/1/0/10557/10557_7.jpg</picture>
         <name>Удлинитель Thermo Alliance Standart 60х3/4" хром SD1302060</name>
         <model>SD1302060</model>
-        <quantity_in_stock>70</quantity_in_stock>
+        <quantity_in_stock>71</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00010159</vendorCode>
         <description>Фитинг &amp;#8212; удлинитель Thermo Alliance Standart 60х3/4" хром SD1302060 изготавливается из латуни и имеет хромированное покрытие. Резьба присоединения - 3/4", длина фитинга - 60 мм. Версия каталога: P9ECA</description>
@@ -25436,7 +25436,7 @@
         <param name="Тип ручки">Бабочка</param>
         <param name="Версия каталога">P9ECA</param>
       <portal_category_id>13100606</portal_category_id></offer>
-      <offer id="SD00010570" available="">
+      <offer id="SD00010570" available="true">
         <price>511</price>
         <currencyId>UAH</currencyId>
         <categoryId>c1_905</categoryId>
@@ -25450,7 +25450,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/8/7/8702/8702_7.jpg</picture>
         <name>Кран шаровой Thermo Alliance Forte 3/4" ВН для газа (бабочка) SF607G20</name>
         <model>SF607G20</model>
-        <quantity_in_stock>0</quantity_in_stock>
+        <quantity_in_stock>2</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00010570</vendorCode>
         <description>Кран шаровой Thermo Alliance Forte 3/4" ВН для газа (бабочка) имеет прочный корпус, изготовленный из никелированной латуни. Применяется в газопроводных системах. Версия каталога: P9ECA</description>
@@ -28052,7 +28052,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/1/0/10152/10152_2.jpg</picture>
         <name>Шланг для газа Thermo Alliance Standart черный 1/2" ВВ 400 см SD91G400</name>
         <model>SD091G400</model>
-        <quantity_in_stock>76</quantity_in_stock>
+        <quantity_in_stock>74</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00011016</vendorCode>
         <description>Гибкая подводка для газа Thermo Alliance 400 см (черный) SD091G400 применяется для подключения хозяйственных газовых приборов. Версия каталога: P9ECA</description>
@@ -30823,7 +30823,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/1/5/15249/15249_7.jpg</picture>
         <name>Кран шаровой Thermo Alliance Standart 1/2" ВН для газа (бабочка) SD607NG15PN40</name>
         <model>SD607NG15PN40</model>
-        <quantity_in_stock>23</quantity_in_stock>
+        <quantity_in_stock>26</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00021347</vendorCode>
         <description>Шаровой кран Thermo Alliance Standart 1/2 БГШ газ PN40 SD607NG15PN40 &amp;#8212; это надежное устройство для перекрытия газа в системах газоснабжения. Обеспечивает герметичное закрытие и предотвращение утечек. Версия каталога: P9ECA</description>
@@ -31022,7 +31022,7 @@
         <param name="Тип ручки">Бабочка</param>
         <param name="Версия каталога">P9ECA</param>
       <portal_category_id>13100606</portal_category_id></offer>
-      <offer id="SD00021422" available="">
+      <offer id="SD00021422" available="true">
         <price>534</price>
         <currencyId>UAH</currencyId>
         <categoryId>c1_906</categoryId>
@@ -31037,7 +31037,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/1/5/15324/15324_8.jpg</picture>
         <name>Кран шаровой "Американка" Thermo Alliance Standart 3/4" ВН прямой SD220NW20PN40</name>
         <model>SD220NW20PN40</model>
-        <quantity_in_stock>0</quantity_in_stock>
+        <quantity_in_stock>5</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00021422</vendorCode>
         <description>Кран шаровой "Американка" Thermo Alliance Standart 3/4" ВН прямой SD220NW20PN40 - применяется в качестве запорной арматуры. Управляется с помощью ручки в форме бабочки, строго на 90&amp;#176;С. Версия каталога: P9ECA</description>
@@ -31454,7 +31454,7 @@
         <param name="Тип ручки">Рычаг</param>
         <param name="Версия каталога">P9ECA</param>
       <portal_category_id>13100606</portal_category_id></offer>
-      <offer id="SD00005691" available="">
+      <offer id="SD00005691" available="true">
         <price>396</price>
         <currencyId>UAH</currencyId>
         <categoryId>c1_884</categoryId>
@@ -31466,7 +31466,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/3/8/3888/3888_5.jpg</picture>
         <name>Кран шаровой Thermo Alliance Standart приборный с удлинителем 3/4"ННВ SD183W20</name>
         <model>SD183W20</model>
-        <quantity_in_stock>0</quantity_in_stock>
+        <quantity_in_stock>2</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00005691</vendorCode>
         <description>Кран приборный шаровой Thermo Alliance Standart с удлинителем 3/4" ННВ SD183W20 изготовлен из латуни и покрыт хромированным покрытием. Такая водопроводная арматура предназначена для полного перекрытия потока рабочей среды. Запорный механизм &amp;#8212; шар. Версия каталога: P9ECA</description>
@@ -37744,7 +37744,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/2/3/23325/23325_2.jpg</picture>
         <name>Уголок PPR Thermo Alliance 25х3/4" НР</name>
         <model>DSE4035</model>
-        <quantity_in_stock>42</quantity_in_stock>
+        <quantity_in_stock>99</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00029422</vendorCode>
         <description>Сделанный из полипропилена и латуни уголок PPR Thermo Alliance 25х3/4" НР предназначен для выполнения резьбовых подсоединений к полипропиленовому трубопроводу. Корпус углового фитинга повернут под прямым углом. Латунная вставка снабжена наружной резьбой 3/4", выход для стыковки с ППР-трубой &amp;#8212; с внутренним диаметром 25 мм. Условия эксплуатации позволяют использовать изделие в системах с температурой рабочей жидкости до 90&amp;#176; С, PN25 (отопление, ГХВС и др.). Версия каталога: P9ECA</description>
@@ -39062,7 +39062,7 @@
         <param name="Тип изделия">Фланец</param>
         <param name="Версия каталога">P9ECA</param>
       <portal_category_id>13240122</portal_category_id></offer>
-      <offer id="SD00030344" available="">
+      <offer id="SD00030344" available="true">
         <price>13</price>
         <currencyId>UAH</currencyId>
         <categoryId>c1_860</categoryId>
@@ -39072,7 +39072,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/2/4/24247/24247_3.jpg</picture>
         <name>Ключ под кран Маевского Thermo Alliance Standart SD197Z</name>
         <model>SD197Z</model>
-        <quantity_in_stock>0</quantity_in_stock>
+        <quantity_in_stock>99</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00030344</vendorCode>
         <description>Ключ под кран МаевскогоThermo Alliance Standart SD197Z (цинк) предназначен для ручного спуска воздуха с системы радиаторного отопления. Версия каталога: P9ECA</description>
@@ -41506,7 +41506,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/3/0/30128/30128_9.jpg</picture>
         <name>Унитаз подвесной Qtap Swan безободковый с сиденьем Soft-close QT16335178W</name>
         <model>QT16335178W</model>
-        <quantity_in_stock>10</quantity_in_stock>
+        <quantity_in_stock>9</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00036227</vendorCode>
         <description>Подвесной унитаз Qtap Swan размером 520&amp;#215;360&amp;#215;320 мм с безободковой чашей Rimless &amp;#8212; без скрытых ободков, где копится налет, чашу легко мыть. В комплекте тонкое сиденье Slim из дюропласта с микролифтом и быстросъемным креплением, а подвесной монтаж облегчает уборку пола. Глянцевая белая керамика подойдет для современной ванной, производитель дает гарантию 27 лет на унитаз. Версия каталога: P9ECA</description>
@@ -41839,7 +41839,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/3/0/30637/30637_7.jpg</picture>
         <name>Зеркало Qtap Mideya (DC-F911) 500х800 с LED-подсветкой Touch, с антизапотеванием, диммером QT2078F911W</name>
         <model>QT2078F911W</model>
-        <quantity_in_stock>10</quantity_in_stock>
+        <quantity_in_stock>12</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00036737</vendorCode>
         <description>Зеркало для ванной Qtap Mideya (MI2) 500&amp;#215;800 мм, прямоугольное, со встроенной LED-подсветкой. Сенсорное управление, функция антизапотевания &amp;#8212; зеркало не запотевает после душа, подключение через вилку. Гарантия 36 месяцев. Версия каталога: P9ECA</description>
@@ -48525,7 +48525,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/3/6/36045.jpg</picture>
         <name>Труба PPR Blue Ocean "Белый" FIBER-G армированная стекловолокном 32х4,4</name>
         <model />
-        <quantity_in_stock>39</quantity_in_stock>
+        <quantity_in_stock>50</quantity_in_stock>
         <vendor>Blue Ocean</vendor>
         <vendorCode>SD00042148</vendorCode>
         <description>Труба PPR Blue Ocean "Белый" FIBER-G армированная стекловолокном 32х4,4 предназначена для сооружения трубопроводов различных инженерных коммуникаций. Трубопроводы из трехслойной композитной трубы ППР/фиберволокно/ППР могут быть составляющей частью систем, в которых рабочая температура жидкости не выше 70 &amp;#176;C (кратковременно разрешены пики до 90 градусов). Изделие отличается высокой стабильностью, малым  тепловое расширение. Для монтажа необходим полифузный паяльник. Версия каталога: P9ECA</description>
@@ -51085,7 +51085,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/2/9/29451/29451_5.jpg</picture>
         <name>Кран радиаторный Thermo Alliance Base 1/2" ВН с антипротечкой угловой SD228W15</name>
         <model>SD228W15</model>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>5</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00035550</vendorCode>
         <description>Кран радиаторный Thermo Alliance Base 1/2" SD228W15 угловой с антипротечкой для регулировки теплового режима. Изделие изготовлено из латуни с никелированным покрытием. Версия каталога: P9ECA</description>
@@ -53654,7 +53654,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/3/6/36888/36888_9.jpg</picture>
         <name>Готовое решение Qtap для ванной комнаты: подвесной унитаз  Swan Rimless 520х360х320 + комплект инсталляции Nest 4 в 1 (квадратная клавиша Chrome)</name>
         <model>QT16335178W0133M425M06028CRM</model>
-        <quantity_in_stock>10</quantity_in_stock>
+        <quantity_in_stock>9</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00042991</vendorCode>
         <description>Готовый комплект Qtap: белый подвесной унитаз Swan 355&amp;#215;515&amp;#215;350 мм с сиденьем и инсталляция Nest 4 в 1 с квадратной хромированной клавишей смыва. Безободковая чаша Rimless легко моется, а скрытый бачок экономит место в санузле. Гарантия: 27 лет на унитаз и 10 лет на инсталляцию. Версия каталога: P9ECA</description>
@@ -53789,7 +53789,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/3/6/36891/36891_9.jpg</picture>
         <name>Готовое решение Qtap для ванной комнаты: подвесной унитаз  Swan Rimless 520х360х320 + комплект инсталляции Nest 4 в 1 (линейная клавиша White)</name>
         <model>QT16335178W0133M425M08V1384W</model>
-        <quantity_in_stock>10</quantity_in_stock>
+        <quantity_in_stock>9</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00042994</vendorCode>
         <description>Готовый комплект Qtap: белый подвесной унитаз Swan 355&amp;#215;515&amp;#215;350 мм с сиденьем и инсталляция Nest 4 в 1 с линейной белой клавишей смыва. Безободковая чаша Rimless легко моется, а скрытый бачок экономит место в санузле. Гарантия: 27 лет на унитаз и 10 лет на инсталляцию. Версия каталога: P9ECA</description>
@@ -54523,7 +54523,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/3/6/36434/36434_7.jpg</picture>
         <name>Биде подвесное Qtap Tern 520x350x320 White QT17551303GW</name>
         <model>QT17551303GW</model>
-        <quantity_in_stock>21</quantity_in_stock>
+        <quantity_in_stock>22</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00042537</vendorCode>
         <description>Подвесное биде Qtap Tern размером 520&amp;#215;350&amp;#215;320 мм крепится на инсталляцию и оставляет пол свободным для уборки. Отверстие под смеситель уже есть, донный клапан и смеситель приобретаются отдельно. Глянцевая белая керамика гигиенична, легко моется и подойдет к унитазу этой же серии, производитель дает гарантию 27 лет. Версия каталога: P9ECA</description>
@@ -62015,7 +62015,7 @@
         <param name="Цвет">Серый / Белый</param>
         <param name="Версия каталога">P9ECA</param>
       <portal_category_id>13240219</portal_category_id></offer>
-      <offer id="SD00045661" available="">
+      <offer id="SD00045661" available="true">
         <price>28</price>
         <currencyId>UAH</currencyId>
         <categoryId>c1_954</categoryId>
@@ -62024,7 +62024,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/3/9/39557/39557_2.jpg</picture>
         <name>Заглушка Thermo Alliance Standart 1/2" для полотенцесушителя/радиатора SD213W15</name>
         <model>SD213W15</model>
-        <quantity_in_stock>0</quantity_in_stock>
+        <quantity_in_stock>15</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00045661</vendorCode>
         <description>Заглушка Thermo Alliance Standart 1/2" SD213W15 - применяется для полотенцесушителя или радиатора. Изготавливается из латуни, имеет хромированное покрытие. Версия каталога: P9ECA</description>
@@ -62347,7 +62347,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/1/41764/41764_5.jpg</picture>
         <name>Угол Thermo Alliance Standart 1/2" ВР SD41815</name>
         <model>SD41815</model>
-        <quantity_in_stock>18</quantity_in_stock>
+        <quantity_in_stock>17</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00047872</vendorCode>
         <description>Уголок Thermo Alliance Standart 1/2" ВР SD41815 снабжен на концах внутренней резьбой размером 1/2 дюйма. Такие фитинги используют при монтаже инженерных систем для выполнения поворота трубопровода под углом 90&amp;#176;. Для обеспечения герметичности соединений необходимо использовать уплотнитель. Материал изготовления (латунь) прочен и устойчив к коррозии, это обеспечивает надежную, долговременную службу изделия. Версия каталога: P9ECA</description>
@@ -62714,7 +62714,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/1/41772/41772_6.jpg</picture>
         <name>Угол Thermo Alliance Standart 1/2" ВН SD42015U</name>
         <model>SD42015U</model>
-        <quantity_in_stock>90</quantity_in_stock>
+        <quantity_in_stock>91</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00047880</vendorCode>
         <description>Уголок Thermo Alliance Standart 1/2" ВН SD42015U (усиленный) снабжен на одном конце внутренней резьбой, на другом наружной, размером 1/2 дюйма. Такие фитинги используют при монтаже инженерных систем для выполнения поворота трубопровода под углом 90&amp;#176;. Для обеспечения герметичности соединений необходимо использовать уплотнитель. Материал изготовления (латунь) прочен и устойчив к коррозии, это обеспечивает надежную, долговременную службу изделия. Версия каталога: P9ECA</description>
@@ -62744,7 +62744,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/1/41774/41774_5.jpg</picture>
         <name>Угол Thermo Alliance Standart 1/2" ВН SD42115U</name>
         <model>SD42115U</model>
-        <quantity_in_stock>80</quantity_in_stock>
+        <quantity_in_stock>79</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00047882</vendorCode>
         <description>Уголок Thermo Alliance Standart 1/2" ВН SD42115U (удлиненный, усиленный) снабжен на одном конце внутренней резьбой, на другом наружной, размером 1/2 дюйма. Такие фитинги используют при монтаже инженерных систем для выполнения поворота трубопровода под углом 90&amp;#176;. Для обеспечения герметичности соединений необходимо использовать уплотнитель. Материал изготовления (латунь) прочен и устойчив к коррозии, это обеспечивает надежную, долговременную службу изделия. Версия каталога: P9ECA</description>
@@ -62917,7 +62917,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/1/41723/41723_4.jpg</picture>
         <name>Переходник Thermo Alliance Standart 2"х1" ВН SD4095025</name>
         <model>SD4095025</model>
-        <quantity_in_stock>15</quantity_in_stock>
+        <quantity_in_stock>16</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00047830</vendorCode>
         <description>Переход Thermo Alliance Standart 2"х1" ВН SD4095025 &amp;#8212; переходник, снабженный с одного конца внутренней, а с другого наружной резьбой. Используют такую фасонную деталь для выполнения перехода между трубами разного размера в трубопроводах систем отопления, охлаждения, водоснабжения и др. Фитинг полностью латунный, для герметизации резьбовых соединений следует использовать уплотнительные материалы. Версия каталога: P9ECA</description>
@@ -63126,7 +63126,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/1/41746/41746_5.jpg</picture>
         <name>Тройник Thermo Alliance Standart 1/2" НР SD41215</name>
         <model>SD41215</model>
-        <quantity_in_stock>76</quantity_in_stock>
+        <quantity_in_stock>70</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00047853</vendorCode>
         <description>Тройник Thermo Alliance Standart 1/2" НР SD41215 &amp;#8212; Т-образный латунный фитинг, снабженный с трех сторон наружной резьбой. Используется для обустройства разветвлений в трубопроводах систем отопления, холодного и горячего водоснабжения и других инженерных систем. Благодаря материалу изготовления фасонная деталь будет служить долго и надежно. Соединения необходимо герметизировать уплотнителями (например, паклей, ФУМ лентой). Версия каталога: P9ECA</description>
@@ -63384,7 +63384,7 @@
         <param name="Тип изделия">Ниппель редукционный</param>
         <param name="Версия каталога">P9ECA</param>
       <portal_category_id>13100625</portal_category_id></offer>
-      <offer id="SD00047893" available="">
+      <offer id="SD00047893" available="true">
         <price>273</price>
         <currencyId>UAH</currencyId>
         <categoryId>c1_959</categoryId>
@@ -63395,7 +63395,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/1/41785/41785_4.jpg</picture>
         <name>Футорка Thermo Alliance Standart 1 1/2"х1" НВ SD4234025</name>
         <model>SD4234025</model>
-        <quantity_in_stock>0</quantity_in_stock>
+        <quantity_in_stock>4</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00047893</vendorCode>
         <description>Футорка Thermo Alliance Standart 1 1/2"х1" НВ SD4234025 &amp;#8212; это редукционный фитинг. Использовать такую фасонную деталь, например, можно для выполнения резьбового соединения между собой разноразмерных труб. Футорка сделана из латуни, прочная и стойкая к коррозии. Версия каталога: P9ECA</description>
@@ -63983,7 +63983,7 @@
         <param name="Тип изделия">Пятерник</param>
         <param name="Версия каталога">P9ECA</param>
       <portal_category_id>13241405</portal_category_id></offer>
-      <offer id="SD00047835" available="">
+      <offer id="SD00047835" available="true">
         <price>176</price>
         <currencyId>UAH</currencyId>
         <categoryId>c1_960</categoryId>
@@ -63994,7 +63994,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/1/41728/41728_4.jpg</picture>
         <name>Переходник Thermo Alliance Standart 1 1/4"х3/4" ВН SD4093220</name>
         <model>SD4093220</model>
-        <quantity_in_stock>0</quantity_in_stock>
+        <quantity_in_stock>5</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00047835</vendorCode>
         <description>Переход Thermo Alliance Standart 1 1/4"х3/4" ВН SD4093220 &amp;#8212; переходник, снабженный с одного конца внутренней, а с другого наружной резьбой. Используют такую фасонную деталь для выполнения перехода между трубами разного размера в трубопроводах систем отопления, охлаждения, водоснабжения и др. Фитинг полностью латунный, для герметизации резьбовых соединений следует использовать уплотнительные материалы. Версия каталога: P9ECA</description>
@@ -64712,7 +64712,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/1/41817/41817_4.jpg</picture>
         <name>Штуцер Thermo Alliance Standart 25х1" НР SD4272525</name>
         <model>SD4272525</model>
-        <quantity_in_stock>78</quantity_in_stock>
+        <quantity_in_stock>79</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00047926</vendorCode>
         <description>Штуцер Thermo Alliance Standart 25х1" НР SD4272525 &amp;#8212; это фитинг, который предназначен для выполнения соединения шланга с металлической трубой или патрубком водопроводной арматуры. Для стыковки на изделии есть внутренняя резьба размером 1 дюйм, а шланг необходимо натянуть на другой конец штуцера, снабженный выступами и впадинами в форме «елочки». Чтобы повысить надежность следует использовать хомут. Версия каталога: P9ECA</description>
@@ -64935,7 +64935,7 @@
         <param name="Тип изделия">Штуцер</param>
         <param name="Версия каталога">P9ECA</param>
       <portal_category_id>13100644</portal_category_id></offer>
-      <offer id="SD00047938" available="">
+      <offer id="SD00047938" available="true">
         <price>66</price>
         <currencyId>UAH</currencyId>
         <categoryId>c1_955</categoryId>
@@ -64945,7 +64945,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/1/41829/41829_3.jpg</picture>
         <name>Штуцер Thermo Alliance Standart 10х1/2" НР SD4271510</name>
         <model>SD4271510</model>
-        <quantity_in_stock>0</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00047938</vendorCode>
         <description>Штуцер Thermo Alliance Standart 10х1/2" НР SD4271510 &amp;#8212; это фитинг, который предназначен для выполнения соединения шланга с металлической трубой или патрубком водопроводной арматуры. Для стыковки на изделии есть внутренняя резьба размером 1/2 дюйма, а шланг необходимо натянуть на другой конец штуцера, снабженный выступами и впадинами в форме «елочки». Чтобы повысить надежность следует использовать хомут. Версия каталога: P9ECA</description>
@@ -65315,7 +65315,7 @@
         <param name="Тип изделия">Переход редукционный</param>
         <param name="Версия каталога">P9ECA</param>
       <portal_category_id>13100607</portal_category_id></offer>
-      <offer id="SD00047904" available="">
+      <offer id="SD00047904" available="true">
         <price>74</price>
         <currencyId>UAH</currencyId>
         <categoryId>c1_955</categoryId>
@@ -65326,7 +65326,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/1/41796/41796_4.jpg</picture>
         <name>Одинарник Thermo Alliance Standart 14 SD42414</name>
         <model>SD42414</model>
-        <quantity_in_stock>0</quantity_in_stock>
+        <quantity_in_stock>9</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00047904</vendorCode>
         <description>Thermo Alliance Standart Одинарник 14 (желт.) SD42414: Предназначен для прочного соединения труб определенного диаметра. Обеспечивает надежность и устойчивость к воздействию внешних условий благодаря качественным материалам и долговечной конструкции. Версия каталога: P9ECA</description>
@@ -75909,7 +75909,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/4/44248/44248_4.jpg</picture>
         <name>Раковина Qtap Albatross 720x460x180 White без донного клапана QT01113070CW</name>
         <model>QT01113070CW1</model>
-        <quantity_in_stock>43</quantity_in_stock>
+        <quantity_in_stock>42</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00050372</vendorCode>
         <description>Прямоугольная врезная раковина Qtap Albatross 720&amp;#215;460&amp;#215;180 мм из керамики, белая глянцевая. Монтируется в столешницу мебели, оставляя больше места для хранения. Перелив защищает от переполнения, есть отверстие под смеситель; гарантия 27 лет на раковину. Версия каталога: P9ECA</description>
@@ -90800,7 +90800,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/5/45806/45806_9.jpg</picture>
         <name>Писсуар напольный Qtap Scorpio с ИК-датчиком автоматического смыва 440x360x995 White QT1488101HW</name>
         <model>QT1488101HW</model>
-        <quantity_in_stock>17</quantity_in_stock>
+        <quantity_in_stock>18</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00051930</vendorCode>
         <description>Напольный писсуар Qtap Scorpio 440&amp;#215;360&amp;#215;995 мм с инфракрасным датчиком автоматического смыва &amp;#8212; гигиеничное решение для общественных санузлов с высокой проходимостью. Смыв срабатывает без прикосновения, а глянцевая белая керамика легко моется и не теряет вида. Производитель дает гарантию 27 лет. Версия каталога: P9ECA</description>
@@ -93433,7 +93433,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/6/46778/46778_5.jpg</picture>
         <name>Раковина Qtap Tern 450х250х158 White QT1711H02LW</name>
         <model>QT1711H02LW</model>
-        <quantity_in_stock>19</quantity_in_stock>
+        <quantity_in_stock>18</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00052902</vendorCode>
         <description>Прямоугольная подвесная раковина Qtap Tern 450&amp;#215;250&amp;#215;158 мм (левая версия) из керамики, белая глянцевая. Крепится к стене и освобождает пространство под раковиной. Перелив защищает от переполнения, есть отверстие под смеситель; гарантия 27 лет на раковину. Версия каталога: P9ECA</description>
@@ -93465,7 +93465,7 @@
         <param name="Цвет">Белый</param>
         <param name="Версия каталога">P9ECA</param>
       <portal_category_id>130110</portal_category_id></offer>
-      <offer id="SD00052903" available="true">
+      <offer id="SD00052903" available="">
         <price>3048</price>
         <currencyId>UAH</currencyId>
         <categoryId>c1_688</categoryId>
@@ -93477,7 +93477,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/6/46779/46779_5.jpg</picture>
         <name>Раковина Qtap Tern 450х250х158 White QT1711H02RW</name>
         <model>QT1711H02RW</model>
-        <quantity_in_stock>3</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00052903</vendorCode>
         <description>Прямоугольная подвесная раковина Qtap Tern 450&amp;#215;250&amp;#215;158 мм (правая версия) из керамики, белая глянцевая. Крепится к стене и освобождает пространство под раковиной. Перелив защищает от переполнения, есть отверстие под смеситель; гарантия 27 лет на раковину. Версия каталога: P9ECA</description>
@@ -93609,7 +93609,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/6/46783/46783_4.jpg</picture>
         <name>Раковина-чаша Qtap Dove 415x340x140 White QT06116062AW</name>
         <model>QT06116062AW</model>
-        <quantity_in_stock>17</quantity_in_stock>
+        <quantity_in_stock>15</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00052907</vendorCode>
         <description>Овальная накладная раковина Qtap Dove 415&amp;#215;340&amp;#215;140 мм из керамики, белая глянцевая. Устанавливается на столешницу или тумбу и становится акцентом интерьера. Смеситель устанавливается отдельно на столешницу или стену; гарантия 27 лет на раковину. Версия каталога: P9ECA</description>
@@ -93699,7 +93699,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/6/46786/46786_4.jpg</picture>
         <name>Раковина-чаша Qtap Tern 480х370х135 White QT17116069W</name>
         <model>QT17116069W</model>
-        <quantity_in_stock>17</quantity_in_stock>
+        <quantity_in_stock>16</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00052910</vendorCode>
         <description>Прямоугольная накладная раковина Qtap Tern 480&amp;#215;370&amp;#215;135 мм из керамики, белая глянцевая. Устанавливается на столешницу или тумбу и становится акцентом интерьера. Смеситель устанавливается отдельно на столешницу или стену; гарантия 27 лет на раковину. Версия каталога: P9ECA</description>
@@ -93743,7 +93743,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/6/46787/46787_4.jpg</picture>
         <name>Раковина-чаша Qtap Tern 480х370х135 Matt black QT176069MB</name>
         <model>QT176069MB</model>
-        <quantity_in_stock>47</quantity_in_stock>
+        <quantity_in_stock>48</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00052911</vendorCode>
         <description>Прямоугольная накладная раковина Qtap Tern 480&amp;#215;370&amp;#215;135 мм из керамики, черная матовая. Устанавливается на столешницу или тумбу и становится акцентом интерьера. Смеситель устанавливается отдельно на столешницу или стену; гарантия 27 лет на раковину. Версия каталога: P9ECA</description>
@@ -94013,7 +94013,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/6/46793/46793_5.jpg</picture>
         <name>Раковина Qtap Nando LT 610х420х140 White QT12116146W</name>
         <model>QT12116146W</model>
-        <quantity_in_stock>94</quantity_in_stock>
+        <quantity_in_stock>91</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00052917</vendorCode>
         <description>Прямоугольная подвесная раковина Qtap Nando 610&amp;#215;420&amp;#215;140 мм из керамики, белая глянцевая. Крепится к стене и освобождает пространство под раковиной. Перелив защищает от переполнения, есть отверстие под смеситель; гарантия 27 лет на раковину. Версия каталога: P9ECA</description>
@@ -94232,7 +94232,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/6/46958/46958_4.jpg</picture>
         <name>Раковина-чаша Qtap Owl 400х400х155 White QT1911K53WN</name>
         <model>QT1911K53WN</model>
-        <quantity_in_stock>9</quantity_in_stock>
+        <quantity_in_stock>8</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00053082</vendorCode>
         <description>Круглая накладная раковина Qtap Owl 400&amp;#215;400&amp;#215;155 мм из керамики, белая глянцевая. Устанавливается на столешницу или тумбу и становится акцентом интерьера. Смеситель устанавливается отдельно на столешницу или стену; гарантия 27 лет на раковину. Версия каталога: P9ECA</description>
@@ -96818,7 +96818,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/6/46192/46192_9.jpg</picture>
         <name>Зеркало Qtap Gemini 700×500 с LED-подсветкой Touch, с антизапотеванием, с диммером, рег. темп. цвета (3000-6500K) QT2578R5070</name>
         <model>QT2578R5070</model>
-        <quantity_in_stock>59</quantity_in_stock>
+        <quantity_in_stock>60</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00052316</vendorCode>
         <description>Зеркало для ванной Qtap Gemini (GE1) 700&amp;#215;500 мм, овальное, со встроенной LED-подсветкой. Сенсорное управление, функция антизапотевания &amp;#8212; зеркало не запотевает после душа, регулировка цвета подсветки: теплый, нейтральный и холодный, подключение через вилку. Гарантия 36 месяцев. Версия каталога: P9ECA</description>
@@ -97670,7 +97670,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/6/46441/46441_10.jpg</picture>
         <name>Унитаз напольный Qtap Robin New Ultra Quiet безободковый с сиденьем Soft-Close WHITE QT13226083AW</name>
         <model>QT13226083AW</model>
-        <quantity_in_stock>22</quantity_in_stock>
+        <quantity_in_stock>23</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00052565</vendorCode>
         <description>Напольный унитаз-компакт Qtap Robin размером 660&amp;#215;360&amp;#215;855 мм с тихой системой смыва Ultra Quiet и безободковой чашей &amp;#8212; вихревой смыв Tornado 3 промывает всю поверхность. В комплекте тонкое сиденье Slim из дюропласта с микролифтом и быстросъемным креплением, бачок с двухрежимным смывом экономит воду. Глянцевая белая керамика подойдет для современной ванной, производитель дает гарантию 27 лет на унитаз. Версия каталога: P9ECA</description>
@@ -100045,7 +100045,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/6/46471/46471_6.jpg</picture>
         <name>Раковина Qtap Leo 380x360x130 White QT11115010WN</name>
         <model>QT11115010WN</model>
-        <quantity_in_stock>9</quantity_in_stock>
+        <quantity_in_stock>8</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00052595</vendorCode>
         <description>Овальная подвесная раковина Qtap Leo 380&amp;#215;360&amp;#215;130 мм из керамики, белая глянцевая. Крепится к стене и освобождает пространство под раковиной. Перелив защищает от переполнения, есть отверстие под смеситель; гарантия 27 лет на раковину. Версия каталога: P9ECA</description>
@@ -101064,7 +101064,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/7/47300/47300_5.jpg</picture>
         <name>Комплект Qtap Tern: Раковина накладная прямоугольная 480х370х135 мм Matt Black + Донный клапан PU03</name>
         <model>QT172074MBMBN47300</model>
-        <quantity_in_stock>47</quantity_in_stock>
+        <quantity_in_stock>48</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00053424</vendorCode>
         <description>Набор 2 в 1: прямоугольная накладная раковина Qtap Tern 480&amp;#215;370&amp;#215;135 мм из керамики и керамический донный клапан &amp;#8212; все для установки в одном комплекте. Устанавливается на столешницу или тумбу и становится акцентом интерьера. Цвет &amp;#8212; черный, поверхность матовая, смеситель устанавливается отдельно на столешницу или стену; гарантия 27 лет на раковину. Версия каталога: P9ECA</description>
@@ -101111,7 +101111,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/7/47301/47301_5.jpg</picture>
         <name>Комплект Qtap Tern: Раковина накладная прямоугольная 480х370х135 мм White + Донный клапан PU02</name>
         <model>QT17112074WN47301</model>
-        <quantity_in_stock>17</quantity_in_stock>
+        <quantity_in_stock>16</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00053425</vendorCode>
         <description>Набор 2 в 1: прямоугольная накладная раковина Qtap Tern 480&amp;#215;370&amp;#215;135 мм из керамики и керамический донный клапан &amp;#8212; все для установки в одном комплекте. Устанавливается на столешницу или тумбу и становится акцентом интерьера. Цвет &amp;#8212; белый, поверхность глянцевая, смеситель устанавливается отдельно на столешницу или стену; гарантия 27 лет на раковину. Версия каталога: P9ECA</description>
@@ -101337,7 +101337,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/7/47308/47308_5.jpg</picture>
         <name>Комплект Qtap Dove: Раковина накладная овальная 415x340x140 мм White + Донный клапан PU02</name>
         <model>QT06113078WN47308</model>
-        <quantity_in_stock>17</quantity_in_stock>
+        <quantity_in_stock>15</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00053432</vendorCode>
         <description>Набор 2 в 1: овальная накладная раковина Qtap Dove 420&amp;#215;330&amp;#215;150 мм из керамики и керамический донный клапан &amp;#8212; все для установки в одном комплекте. Устанавливается на столешницу или тумбу и становится акцентом интерьера. Цвет &amp;#8212; белый, поверхность глянцевая, смеситель устанавливается отдельно на столешницу или стену; гарантия 27 лет на раковину. Версия каталога: P9ECA</description>
@@ -101664,7 +101664,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/7/47319/47319_5.jpg</picture>
         <name>Комплект Qtap Owl: Раковина накладная круглая 400х400х155 мм White + Донный клапан PU02</name>
         <model>QT1911K53WN47319</model>
-        <quantity_in_stock>9</quantity_in_stock>
+        <quantity_in_stock>8</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00053443</vendorCode>
         <description>Набор 2 в 1: круглая накладная раковина Qtap Owl 400&amp;#215;400&amp;#215;155 мм из керамики и керамический донный клапан &amp;#8212; все для установки в одном комплекте. Устанавливается на столешницу или тумбу и становится акцентом интерьера. Цвет &amp;#8212; белый, поверхность глянцевая, смеситель устанавливается отдельно на столешницу или стену; гарантия 27 лет на раковину. Версия каталога: P9ECA</description>
@@ -101903,7 +101903,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/7/47326/47326_6.jpg</picture>
         <name>Комплект Qtap Nando LT: Раковина подвесная прямоугольная 610х420х140 мм White + Донный клапан PU02O</name>
         <model>QT12112173WN47326</model>
-        <quantity_in_stock>94</quantity_in_stock>
+        <quantity_in_stock>91</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00053450</vendorCode>
         <description>Набор 2 в 1: прямоугольная подвесная раковина Qtap Nando 610&amp;#215;420&amp;#215;140 мм из керамики и керамический донный клапан &amp;#8212; все для установки в одном комплекте. Крепится к стене и освобождает пространство под раковиной. Цвет &amp;#8212; белый, поверхность глянцевая, перелив защищает от переполнения, есть отверстие под смеситель; гарантия 27 лет на раковину. Версия каталога: P9ECA</description>
@@ -101951,7 +101951,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/7/47327/47327_6.jpg</picture>
         <name>Комплект Qtap Tern: Раковина подвесная прямоугольная левая 450х250х158 мм White + Донный клапан PU02O</name>
         <model>QT17115117LWN47327</model>
-        <quantity_in_stock>19</quantity_in_stock>
+        <quantity_in_stock>18</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00053451</vendorCode>
         <description>Набор 2 в 1: прямоугольная подвесная раковина Qtap Tern 450&amp;#215;250&amp;#215;158 мм (левая версия) из керамики и керамический донный клапан &amp;#8212; все для установки в одном комплекте. Крепится к стене и освобождает пространство под раковиной. Цвет &amp;#8212; белый, поверхность глянцевая, перелив защищает от переполнения, есть отверстие под смеситель; гарантия 27 лет на раковину. Версия каталога: P9ECA</description>
@@ -101985,7 +101985,7 @@
         <param name="Габариты чаши (ШхДхГ), мм">320×200×105</param>
         <param name="Версия каталога">P9ECA</param>
       <portal_category_id>130110</portal_category_id></offer>
-      <offer id="SD00053452" available="true">
+      <offer id="SD00053452" available="">
         <price>4003</price>
         <currencyId>UAH</currencyId>
         <categoryId>c1_688</categoryId>
@@ -101998,7 +101998,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/7/47328/47328_6.jpg</picture>
         <name>Комплект Qtap Tern: Раковина подвесная прямоугольная правая 450х250х158 мм White + Донный клапан PU02O</name>
         <model>QT17115117RWN47328</model>
-        <quantity_in_stock>3</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00053452</vendorCode>
         <description>Набор 2 в 1: прямоугольная подвесная раковина Qtap Tern 450&amp;#215;250&amp;#215;158 мм (правая версия) из керамики и керамический донный клапан &amp;#8212; все для установки в одном комплекте. Крепится к стене и освобождает пространство под раковиной. Цвет &amp;#8212; белый, поверхность глянцевая, перелив защищает от переполнения, есть отверстие под смеситель; гарантия 27 лет на раковину. Версия каталога: P9ECA</description>
@@ -102093,7 +102093,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/7/47331/47331_6.jpg</picture>
         <name>Комплект Qtap Leo N: Раковина подвесная угловая овальная 380x360x130 мм WHITE + Донный клапан PU02O</name>
         <model>QT11115010WN47331</model>
-        <quantity_in_stock>9</quantity_in_stock>
+        <quantity_in_stock>8</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00053455</vendorCode>
         <description>Набор 2 в 1: овальная подвесная раковина Qtap Leo 380&amp;#215;360&amp;#215;130 мм из керамики и керамический донный клапан &amp;#8212; все для установки в одном комплекте. Крепится к стене и освобождает пространство под раковиной. Цвет &amp;#8212; белый, поверхность глянцевая, перелив защищает от переполнения, есть отверстие под смеситель; гарантия 27 лет на раковину. Версия каталога: P9ECA</description>
@@ -104166,7 +104166,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/7/47435/47435_6.jpg</picture>
         <name>Комплект Qtap Swan 2 в 1: унитаз подвесной Rimless + биде подвесное</name>
         <model>QT16335178W47435</model>
-        <quantity_in_stock>10</quantity_in_stock>
+        <quantity_in_stock>9</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00053559</vendorCode>
         <description>Qtap Swan 2 в 1 &amp;#8211; это набор для ванной комнаты, сочетающий изящный дизайн и функциональность. Подвесной унитаз с безободковой конструкцией Rimless и стильное биде обеспечивают комфорт и высокую гигиеничность. Rimless-технология облегчает чистку унитаза и поддержание чистоты, а подвесной монтаж способствует оптимальной уборке пола и созданию ощущения простора. Комплект подойдет для тех, кто ценит чистоту, эстетику и долговечность. Версия каталога: P9ECA</description>
@@ -104230,7 +104230,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/7/47437/47437_6.jpg</picture>
         <name>Комплект Qtap Tern 2 в 1: унитаз подвесной Ultra Quiet + биде подвесное</name>
         <model>QT1733052EUQW47437</model>
-        <quantity_in_stock>21</quantity_in_stock>
+        <quantity_in_stock>22</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00053561</vendorCode>
         <description>Qtap Tern 2 в 1 &amp;#8211; это современный комплект для ванной комнаты, в который входят подвесной унитаз Ultra Quiet и подвесное биде. Технология Ultra Quiet обеспечивает минимальный уровень шума, делая использование унитаза комфортным и неприметным. Подвесное крепление создает удобство для ухода и добавляет современный штрих в интерьер. Такой комплект станет отличным выбором для тех, кто ищет сочетание спокойствия, функциональности и эстетической гармонии. Версия каталога: P9ECA</description>
@@ -106131,7 +106131,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/6/46448/46448_9.jpg</picture>
         <name>Унитаз подвесной Qtap Tern New Ultra Quiet с сиденьем с сиденьем Soft-Close MATT BLACK QT17332303ASMB</name>
         <model>QT17332303ASMB</model>
-        <quantity_in_stock>49</quantity_in_stock>
+        <quantity_in_stock>50</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00052572</vendorCode>
         <description>Подвесной унитаз Qtap Tern размером 490&amp;#215;365&amp;#215;325 мм с тихой системой смыва Ultra Quiet и безободковой чашей &amp;#8212; вихревой смыв Tornado 3 промывает всю поверхность. В комплекте тонкое сиденье Slim из дюропласта с микролифтом и быстросъемным креплением, а подвесной монтаж облегчает уборку пола. Матовая черная керамика станет акцентом интерьера, производитель дает гарантию 27 лет на унитаз. Версия каталога: P9ECA</description>
@@ -108666,7 +108666,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/7/47486/47486_4.jpg</picture>
         <name>Раковина Qtap Albatross 820х460х180 White QT01113080CW1</name>
         <model>QT01113080CW1</model>
-        <quantity_in_stock>28</quantity_in_stock>
+        <quantity_in_stock>29</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00053610</vendorCode>
         <description>Прямоугольная врезная раковина Qtap Albatross 820&amp;#215;460&amp;#215;180 мм из керамики, белая глянцевая. Монтируется в столешницу мебели, оставляя больше места для хранения. Перелив защищает от переполнения, есть отверстие под смеситель; гарантия 27 лет на раковину. Версия каталога: P9ECA</description>
@@ -109863,7 +109863,7 @@
         <param name="Тип изделия">Обратный клапан</param>
         <param name="Версия каталога">P9ECA</param>
       <portal_category_id>13100633</portal_category_id></offer>
-      <offer id="SD00053372" available="">
+      <offer id="SD00053372" available="true">
         <price>216</price>
         <currencyId>UAH</currencyId>
         <categoryId>c1_877</categoryId>
@@ -109875,7 +109875,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/7/47248/47248_5.jpg</picture>
         <name>Фильтр грубой очистки Thermo Alliance Standart 1/2"ВВ никель для воды косой TAS124W15</name>
         <model>TAS124W15</model>
-        <quantity_in_stock>0</quantity_in_stock>
+        <quantity_in_stock>4</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00053372</vendorCode>
         <description>Фильтр грубой очистки Thermo Alliance серии Standart (арт. TAS124W15) с косым расположением предназначен для удаления механических примесей из воды, защищая сантехническое оборудование и трубопроводную систему от загрязнений. Корпус с никелевым покрытием обеспечивает стойкость к коррозии и длительный срок службы. Версия каталога: P9ECA</description>
@@ -109900,7 +109900,7 @@
         <param name="Тип изделия">Косой фильтр</param>
         <param name="Версия каталога">P9ECA</param>
       <portal_category_id>13100629</portal_category_id></offer>
-      <offer id="SD00053373" available="">
+      <offer id="SD00053373" available="true">
         <price>338</price>
         <currencyId>UAH</currencyId>
         <categoryId>c1_877</categoryId>
@@ -109912,7 +109912,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/7/47249/47249_5.jpg</picture>
         <name>Фильтр грубой очистки Thermo Alliance Standart 3/4"ВВ никель для воды косой TAS124W20</name>
         <model>TAS124W20</model>
-        <quantity_in_stock>0</quantity_in_stock>
+        <quantity_in_stock>2</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00053373</vendorCode>
         <description>Фильтр грубой очистки Thermo Alliance серии Standart (арт. AS124W20) с косым расположением предназначен для удаления механических примесей из воды, защищая сантехническое оборудование и трубопроводную систему от загрязнений. Корпус с никелевым покрытием обеспечивает стойкость к коррозии и длительный срок службы. Версия каталога: P9ECA</description>
@@ -110124,7 +110124,7 @@
         <param name="Тип изделия">Косой фильтр</param>
         <param name="Версия каталога">P9ECA</param>
       <portal_category_id>13240601</portal_category_id></offer>
-      <offer id="SD00053380" available="">
+      <offer id="SD00053380" available="true">
         <price>353</price>
         <currencyId>UAH</currencyId>
         <categoryId>c1_902</categoryId>
@@ -110138,7 +110138,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/7/47256/47256_7.jpg</picture>
         <name>Фильтр Thermo Alliance Standart для газа 3/4"ВВ никель, косой TAS125G20</name>
         <model>TAS125G20</model>
-        <quantity_in_stock>0</quantity_in_stock>
+        <quantity_in_stock>4</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00053380</vendorCode>
         <description>Фильтр для газа Thermo Alliance серии Standart (арт. TAS125G20) с косым расположением предназначен для очистки газового потока от механических примесей, предотвращая засорение оборудования и системы подачи газа. Корпус с никелевым покрытием обеспечивает защиту от коррозии и долгий срок службы. Версия каталога: P9ECA</description>
@@ -110198,7 +110198,7 @@
         <param name="Тип изделия">Сгон "Американка" прямой</param>
         <param name="Версия каталога">P9ECA</param>
       <portal_category_id>13100648</portal_category_id></offer>
-      <offer id="SD00053401" available="">
+      <offer id="SD00053401" available="true">
         <price>216</price>
         <currencyId>UAH</currencyId>
         <categoryId>c1_944</categoryId>
@@ -110211,7 +110211,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/7/47277/47277_6.jpg</picture>
         <name>Сгон-американка Thermo Alliance Standart 3/4"ВН никель, прямой TAS190W20</name>
         <model>TAS190W20</model>
-        <quantity_in_stock>0</quantity_in_stock>
+        <quantity_in_stock>4</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00053401</vendorCode>
         <description>Прямой сгон-американка Thermo Alliance серии Standart (арт. TAS190W20) с никелевым покрытием используется для надежного соединения трубопроводных элементов в системах водоснабжения и отопления. Обеспечивает герметичность соединения, удобен в монтаже и разборке, а устойчивое к коррозии покрытие увеличивает срок службы изделия. Версия каталога: P9ECA</description>
@@ -110281,7 +110281,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/7/47279/47279_6.jpg</picture>
         <name>Сгон-американка Thermo Alliance Standart 1 1/4"ВН никель, прямой TAS190W32</name>
         <model>TAS190W32</model>
-        <quantity_in_stock>28</quantity_in_stock>
+        <quantity_in_stock>29</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00053403</vendorCode>
         <description>Прямой сгон-американка Thermo Alliance серии Standart (арт. TAS190W32) с никелевым покрытием используется для надежного соединения трубопроводных элементов в системах водоснабжения и отопления. Обеспечивает герметичность соединения, удобен в монтаже и разборке, а устойчивое к коррозии покрытие увеличивает срок службы изделия. Версия каталога: P9ECA</description>
@@ -110441,7 +110441,7 @@
         <param name="Тип изделия">Сгон "Американка" угловой</param>
         <param name="Версия каталога">P9ECA</param>
       <portal_category_id>13100648</portal_category_id></offer>
-      <offer id="SD00053408" available="">
+      <offer id="SD00053408" available="true">
         <price>502</price>
         <currencyId>UAH</currencyId>
         <categoryId>c1_944</categoryId>
@@ -110453,7 +110453,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/7/47284/47284_5.jpg</picture>
         <name>Сгон-американка Thermo Alliance Standart 1"ВН никель, угловой TAS191W25</name>
         <model>TAS191W25</model>
-        <quantity_in_stock>0</quantity_in_stock>
+        <quantity_in_stock>5</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00053408</vendorCode>
         <description>Угловой сгон-американка Thermo Alliance серии Standart (арт. TAS191W25) с никелевым покрытием предназначен для прочного и герметичного соединения труб в системах водоснабжения и отопления. Угловая конструкция упрощает монтаж в ограниченном пространстве, а устойчивое к коррозии покрытие обеспечивает долговечность и надежность эксплуатации. Версия каталога: P9ECA</description>
@@ -110640,7 +110640,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/7/47482/47482_4.jpg</picture>
         <name>Раковина-чаша Qtap Cardinal 500х380х140 мм White QT04116302W</name>
         <model>QT04116302W</model>
-        <quantity_in_stock>10</quantity_in_stock>
+        <quantity_in_stock>11</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00053606</vendorCode>
         <description>Овальная накладная раковина Qtap Cardinal 500&amp;#215;380&amp;#215;140 мм из керамики, белая глянцевая. Устанавливается на столешницу или тумбу и становится акцентом интерьера. Смеситель устанавливается отдельно на столешницу или стену; гарантия 27 лет на раковину. Версия каталога: P9ECA</description>
@@ -110685,7 +110685,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/7/47483/47483_4.jpg</picture>
         <name>Раковина-чаша Qtap Cardinal 600х380х140 мм White QT04116257W</name>
         <model>QT04116257W</model>
-        <quantity_in_stock>30</quantity_in_stock>
+        <quantity_in_stock>31</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00053607</vendorCode>
         <description>Овальная накладная раковина Qtap Cardinal 600&amp;#215;380&amp;#215;140 мм из керамики, белая глянцевая. Устанавливается на столешницу или тумбу и становится акцентом интерьера. Смеситель устанавливается отдельно на столешницу или стену; гарантия 27 лет на раковину. Версия каталога: P9ECA</description>
@@ -113032,7 +113032,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/7/47415/47415_8.jpg</picture>
         <name>Фильтр самопромывной Thermo Alliance Standart 1/2" тонкой очистки, пластиковая колба TAS128W15</name>
         <model>TAS128W15</model>
-        <quantity_in_stock>13</quantity_in_stock>
+        <quantity_in_stock>8</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00053539</vendorCode>
         <description>Самопромывной фильтр тонкой очистки Thermo Alliance серии Standart (арт. TAS128W15) с пластиковой колбой эффективно задерживает мелкие примеси, защищая систему водоснабжения и бытовые приборы от загрязнений. Функция самопромывки облегчает обслуживание, продлевая срок службы фильтрующего элемента, а прочная пластиковая колба обеспечивает надежность и удобство контроля состояния фильтра. Версия каталога: P9ECA</description>
@@ -113072,7 +113072,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/7/47416/47416_8.jpg</picture>
         <name>Фильтр самопромывной Thermo Alliance Standart 3/4" тонкой очистки, пластиковая колба TAS128W20</name>
         <model>TAS128W20</model>
-        <quantity_in_stock>42</quantity_in_stock>
+        <quantity_in_stock>47</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00053540</vendorCode>
         <description>Самопромывной фильтр тонкой очистки Thermo Alliance серии Standart (арт. TAS128W20) с пластиковой колбой эффективно задерживает мелкие примеси, защищая систему водоснабжения и бытовые приборы от загрязнений. Функция самопромывки облегчает обслуживание, продлевая срок службы фильтрующего элемента, а прочная пластиковая колба обеспечивает надежность и удобство контроля состояния фильтра. Версия каталога: P9ECA</description>
@@ -117105,7 +117105,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/8/48475/48475_5.jpg</picture>
         <name>Комплект Albatross: Раковина врезная мебельная 820x460x180 мм, White, прямоугольная + Донный клапан Pop-up PU02O</name>
         <model>QT01113080CW148475</model>
-        <quantity_in_stock>28</quantity_in_stock>
+        <quantity_in_stock>29</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00054599</vendorCode>
         <description>Набор 2 в 1: прямоугольная врезная раковина Qtap Albatross 820&amp;#215;460&amp;#215;180 мм из керамики и керамический донный клапан &amp;#8212; все для установки в одном комплекте. Монтируется в столешницу мебели, оставляя больше места для хранения. Цвет &amp;#8212; белый, поверхность глянцевая, перелив защищает от переполнения, есть отверстие под смеситель; гарантия 27 лет на раковину. Версия каталога: P9ECA</description>
@@ -117246,7 +117246,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/8/48474/48474_5.jpg</picture>
         <name>Комплект Albatross: Раковина врезная мебельная 720x460x180 мм, White, прямоугольная + Донный клапан Pop-up PU02O</name>
         <model>QT01113070CW148474</model>
-        <quantity_in_stock>43</quantity_in_stock>
+        <quantity_in_stock>42</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00054598</vendorCode>
         <description>Набор 2 в 1: прямоугольная врезная раковина Qtap Albatross 720&amp;#215;460&amp;#215;180 мм из керамики и керамический донный клапан &amp;#8212; все для установки в одном комплекте. Монтируется в столешницу мебели, оставляя больше места для хранения. Цвет &amp;#8212; белый, поверхность глянцевая, перелив защищает от переполнения, есть отверстие под смеситель; гарантия 27 лет на раковину. Версия каталога: P9ECA</description>
@@ -117293,7 +117293,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/8/48464/48464_5.jpg</picture>
         <name>Комплект Qtap Cardinal: Раковина накладная 500×380×140 мм, White, овальная + Донный клапан Pop-up PU02</name>
         <model>QT04116302W48464</model>
-        <quantity_in_stock>10</quantity_in_stock>
+        <quantity_in_stock>11</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00054588</vendorCode>
         <description>Набор 2 в 1: овальная накладная раковина Qtap Cardinal 500&amp;#215;380&amp;#215;140 мм из керамики и керамический донный клапан &amp;#8212; все для установки в одном комплекте. Устанавливается на столешницу или тумбу и становится акцентом интерьера. Цвет &amp;#8212; белый, поверхность глянцевая, смеситель устанавливается отдельно на столешницу или стену; гарантия 27 лет на раковину. Версия каталога: P9ECA</description>
@@ -117340,7 +117340,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/8/48465/48465_5.jpg</picture>
         <name>Комплект Qtap Cardinal: Раковина накладная 600x380x140 мм, White, овальная + Донный клапан Pop-up PU02</name>
         <model>QT04116257W48465</model>
-        <quantity_in_stock>30</quantity_in_stock>
+        <quantity_in_stock>31</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00054589</vendorCode>
         <description>Набор 2 в 1: овальная накладная раковина Qtap Cardinal 600&amp;#215;380&amp;#215;140 мм из керамики и керамический донный клапан &amp;#8212; все для установки в одном комплекте. Устанавливается на столешницу или тумбу и становится акцентом интерьера. Цвет &amp;#8212; белый, поверхность глянцевая, смеситель устанавливается отдельно на столешницу или стену; гарантия 27 лет на раковину. Версия каталога: P9ECA</description>
@@ -119986,7 +119986,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/8/48103/48103_9.jpg</picture>
         <name>Унитаз подвесной Qtap Scorpio безободковый Ultra Quiet с сиденьем Soft-close QT14332380ASW</name>
         <model>QT14332380ASW</model>
-        <quantity_in_stock>37</quantity_in_stock>
+        <quantity_in_stock>38</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00054227</vendorCode>
         <description>Подвесной унитаз Qtap Scorpio размером 490&amp;#215;365&amp;#215;325 мм с тихой системой смыва Ultra Quiet и безободковой чашей &amp;#8212; смыв почти не слышно ночью. В комплекте тонкое сиденье Slim из дюропласта с микролифтом и быстросъемным креплением, а подвесной монтаж облегчает уборку пола. Глянцевая белая керамика подойдет для современной ванной, производитель дает гарантию 27 лет на унитаз. Версия каталога: P9ECA</description>
@@ -120302,7 +120302,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/8/48019/48019_9.jpg</picture>
         <name>Зеркало Qtap Mideya (DC-F614) 700х500 с LED-подсветкой Touch, с антизапотеванием, диммером QT2078NCF07050W</name>
         <model>QT2078NCF07050W</model>
-        <quantity_in_stock>53</quantity_in_stock>
+        <quantity_in_stock>54</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00054143</vendorCode>
         <description>Зеркало для ванной Qtap Mideya (MI2) 700&amp;#215;500 мм, прямоугольное, со встроенной LED-подсветкой. Сенсорное управление, функция антизапотевания &amp;#8212; зеркало не запотевает после душа, подключение через вилку. Гарантия 36 месяцев. Версия каталога: P9ECA</description>
@@ -121365,7 +121365,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/8/48018/48018_12.jpg</picture>
         <name>Зеркало Qtap Mideya (DC-F613) 700х500 с LED-подсветкой Touch, с антизапотеванием, диммером QT2078NCF7050W</name>
         <model>QT2078NCF7050W</model>
-        <quantity_in_stock>4</quantity_in_stock>
+        <quantity_in_stock>3</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00054142</vendorCode>
         <description>Зеркало для ванной Qtap Mideya (MI1) 700&amp;#215;500 мм, прямоугольное, со встроенной LED-подсветкой. Сенсорное управление, функция антизапотевания &amp;#8212; зеркало не запотевает после душа, подключение через вилку. Гарантия 36 месяцев. Версия каталога: P9ECA</description>
@@ -123792,7 +123792,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/8/48171/48171_6.jpg</picture>
         <name>Биде подвесное Qtap Tern 520x350x330 мм, Marble QT17551303GMR</name>
         <model>QT17551303GMR</model>
-        <quantity_in_stock>4</quantity_in_stock>
+        <quantity_in_stock>5</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00054295</vendorCode>
         <description>Подвесное биде Qtap Tern размером 520&amp;#215;350&amp;#215;330 мм крепится на инсталляцию и оставляет пол свободным для уборки. Отверстие под смеситель уже есть, донный клапан и смеситель приобретаются отдельно. Керамика под мрамор добавит ванной благородства, производитель дает гарантию 27 лет. Версия каталога: P9ECA</description>
@@ -128120,7 +128120,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/8/48455/48455_9.jpg</picture>
         <name>Зеркало Qtap Cardinal (CA2) 1000х800 с LED-подсветкой Touch, с антизапотеванием, с диммером, рег. темп. цвета (3000-6500K) QT0478C1008048455</name>
         <model>QT0478C1008048455</model>
-        <quantity_in_stock>46</quantity_in_stock>
+        <quantity_in_stock>45</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00054579</vendorCode>
         <description>Зеркало для ванной Qtap Cardinal (CA2) 1000&amp;#215;800 мм, прямоугольное, со встроенной LED-подсветкой. Сенсорное управление, функция антизапотевания &amp;#8212; зеркало не запотевает после душа, регулировка цвета подсветки: теплый, нейтральный и холодный, подключение через вилку. Гарантия 36 месяцев. Версия каталога: P9ECA</description>
@@ -128231,7 +128231,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/8/48457/48457_6.jpg</picture>
         <name>Зеркало Qtap Cardinal (CA2) 800х600 с LED-подсветкой Touch, с антизапотеванием, с диммером, рег. темп. цвета (3000-6500K) QT0478C806048457</name>
         <model>QT0478C806048457</model>
-        <quantity_in_stock>70</quantity_in_stock>
+        <quantity_in_stock>69</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00054581</vendorCode>
         <description>Зеркало для ванной Qtap Cardinal (CA2) 800&amp;#215;600 мм, прямоугольное, со встроенной LED-подсветкой. Сенсорное управление, функция антизапотевания &amp;#8212; зеркало не запотевает после душа, регулировка цвета подсветки: теплый, нейтральный и холодный, подключение через вилку. Гарантия 36 месяцев. Версия каталога: P9ECA</description>
@@ -128504,7 +128504,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/8/48108/48108_8.jpg</picture>
         <name>Унитаз подвесной Qtap Jay Ultra Quiet 485х360х320 мм, Matt Black, сиденьем Slim Duroplast/ Soft-close/ Quick Relase QT07335177MB</name>
         <model>QT07335177MB</model>
-        <quantity_in_stock>22</quantity_in_stock>
+        <quantity_in_stock>21</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00054232</vendorCode>
         <description>Подвесной унитаз Qtap Jay размером 485&amp;#215;360&amp;#215;320 мм с тихой системой смыва Ultra Quiet и безободковой чашей &amp;#8212; вихревой смыв Tornado 3 промывает всю поверхность. В комплекте тонкое сиденье Slim из дюропласта с микролифтом и быстросъемным креплением, а подвесной монтаж облегчает уборку пола. Матовая черная керамика станет акцентом интерьера, производитель дает гарантию 27 лет на унитаз. Версия каталога: P9ECA</description>
@@ -134854,7 +134854,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/8/48916/48916_4.jpg</picture>
         <name>Qtap Сиденье для унитаза (Robin 520, Scorpio 520) 465x363x60 мм, White, с микролифтом, Slim Duroplast, MagLock QTSC179W48916</name>
         <model>QTSC179W48916</model>
-        <quantity_in_stock>16</quantity_in_stock>
+        <quantity_in_stock>19</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00055040</vendorCode>
         <description>Сиденье для унитаза Qtap (Robin 520, Scorpio 520) &amp;#8212; современное и удобное решение для вашей ванной комнаты. Изготовлено из прочного Slim Duroplast, устойчивого к царапинам и деформации, оснащено системой микролифта для плавного и бесшумного закрытия. Магнитное крепление MagLock обеспечивает надежную фиксацию и легкий монтаж. Размеры 465&amp;#215;363&amp;#215;60 мм и универсальный белый цвет идеально впишутся в любой интерьер. Версия каталога: P9ECA</description>
@@ -137382,7 +137382,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/9/49623/49623_8.jpg</picture>
         <name>Унитаз подвесной Qtap Robin ML Ultra Quiet 520×365×365 мм, с сиденьем Soft-close MagLock, White QTROBML26W49623</name>
         <model>QTROBML26W49623</model>
-        <quantity_in_stock>37</quantity_in_stock>
+        <quantity_in_stock>35</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00055747</vendorCode>
         <description>Подвесной унитаз Qtap Robin ML размером 520&amp;#215;365&amp;#215;365 мм с тихой системой смыва Ultra Quiet и безободковой чашей &amp;#8212; вихревой смыв Tornado 3 промывает всю поверхность. В комплекте тонкое сиденье Slim из дюропласта с микролифтом и быстросъемным креплением, а подвесной монтаж облегчает уборку пола. Глянцевая белая керамика подойдет для современной ванной, производитель дает гарантию 27 лет на унитаз. Версия каталога: P9ECA</description>
@@ -139210,7 +139210,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/8/48957/48957_7.jpg</picture>
         <name>Зеркало Qtap Taurus (TA2) 1000×800 мм с LED-подсветкой Touch, с антизапотеванием, с диммером, рег. темп. цвета (3000-6500K) QTTAU100080048957</name>
         <model>QTTAU100080048957</model>
-        <quantity_in_stock>26</quantity_in_stock>
+        <quantity_in_stock>25</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00055081</vendorCode>
         <description>Зеркало для ванной Qtap Taurus (TA2) 1000&amp;#215;800 мм, прямоугольное, с LED-подсветкой стены за полотном. Сенсорное управление, функция антизапотевания &amp;#8212; зеркало не запотевает после душа, регулировка цвета подсветки: теплый, нейтральный и холодный, подключение через вилку. Гарантия 36 месяцев. Версия каталога: P9ECA</description>
@@ -144137,7 +144137,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/9/49365/49365_4.jpg</picture>
         <name>Гибкая подводка для воды Thermo Alliance Forte ВН 150 см TAF386W150</name>
         <model>TAF386W150</model>
-        <quantity_in_stock>49</quantity_in_stock>
+        <quantity_in_stock>50</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00055489</vendorCode>
         <description>Гибкая подводка для воды Thermo Alliance Forte ВН 150 см для подключения сантехнических приборов. Версия каталога: P9ECA</description>
@@ -145747,7 +145747,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/9/49783/49783_5.jpg</picture>
         <name>Раковина накладная Qtap Dove 415x340x140 мм, Stone grey, овальная, с донным клапаном QTDOV188SG49783</name>
         <model>QTDOV188SG49783</model>
-        <quantity_in_stock>5</quantity_in_stock>
+        <quantity_in_stock>6</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00055907</vendorCode>
         <description>Овальная накладная раковина Qtap Dove 415&amp;#215;340&amp;#215;140 мм из керамики, глянцевая, цвета «каменный серый», с донным клапаном. Устанавливается на столешницу или тумбу и становится акцентом интерьера. Смеситель устанавливается отдельно на столешницу или стену; гарантия 27 лет на раковину. Версия каталога: P9ECA</description>
@@ -152604,7 +152604,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/5/1/51042/51042_4.jpg</picture>
         <name>Труба канализационная Ostendorf-OSMA HT-System PLUS d32×250 мм</name>
         <model />
-        <quantity_in_stock>67</quantity_in_stock>
+        <quantity_in_stock>68</quantity_in_stock>
         <vendor>Ostendorf-OSMA</vendor>
         <vendorCode>SD00057166</vendorCode>
         <description>Труба канализационная Ostendorf-OSMA HT-System PLUS используется в системах внутренней канализации для транспортировки сточных вод. Обеспечивает надежность, герметичность и долговечность эксплуатации. Версия каталога: P9ECA</description>
@@ -153641,7 +153641,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/5/1/51035/51035_5.jpg</picture>
         <name>Тройник канализационный Ostendorf-OSMA HT-System PLUS d110/110/110×67°</name>
         <model />
-        <quantity_in_stock>45</quantity_in_stock>
+        <quantity_in_stock>53</quantity_in_stock>
         <vendor>Ostendorf-OSMA</vendor>
         <vendorCode>SD00057159</vendorCode>
         <description>Тройник канализационный Ostendorf-OSMA HT-System PLUS предназначен для соединения труб и создания ответвления под углом 67&amp;#176;. Отличается устойчивостью к механическим и температурным нагрузкам. Версия каталога: P9ECA</description>
@@ -154763,7 +154763,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/9/49266/49266_7.jpg</picture>
         <name>Зеркало Qtap Mideya (MI2) 1000х800 с часами, с LED-подсветкой Touch, с антизапотеванием, диммером, рег. яркости QTMID100080049266</name>
         <model>QTMID100080049266</model>
-        <quantity_in_stock>9</quantity_in_stock>
+        <quantity_in_stock>5</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00055390</vendorCode>
         <description>Зеркало для ванной Qtap Mideya (MI2) 1000&amp;#215;800 мм, прямоугольное, со встроенной LED-подсветкой и часами. Сенсорное управление, функция антизапотевания &amp;#8212; зеркало не запотевает после душа, подключение через вилку. Гарантия 36 месяцев. Версия каталога: P9ECA</description>
@@ -155095,7 +155095,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/9/49283/49283_9.jpg</picture>
         <name>Зеркало Qtap Gemini 500х1600 напольное QTGE50160049283</name>
         <model>QTGE50160049283</model>
-        <quantity_in_stock>34</quantity_in_stock>
+        <quantity_in_stock>35</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00055407</vendorCode>
         <description>Напольное зеркало Qtap Gemini (GE1) 500&amp;#215;1600 мм, прямоугольное. Алюминиевая основа, крепление на шурупы. Гарантия 36 месяцев. Версия каталога: P9ECA</description>
@@ -156572,7 +156572,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/5/1/51188/51188_4.jpg</picture>
         <name>Крестовина двухплоскостная канализационная Ostendorf-OSMA HT-System PLUS d110/110/110/50×87° (П)</name>
         <model />
-        <quantity_in_stock>32</quantity_in_stock>
+        <quantity_in_stock>33</quantity_in_stock>
         <vendor>Ostendorf-OSMA</vendor>
         <vendorCode>SD00057312</vendorCode>
         <description>Крестовина двухплоскостная канализационная Ostendorf-OSMA HT-System PLUS предназначена для организации разветвления трубопровода в двух плоскостях. Отличается прочностью и устойчивостью к температурным нагрузкам. Версия каталога: P9ECA</description>
@@ -156636,7 +156636,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/5/1/51192/51192_4.jpg</picture>
         <name>Крестовина двухплоскостная канализационная Ostendorf-OSMA HT-System PLUS d110/110/110/110×67° (П)</name>
         <model />
-        <quantity_in_stock>9</quantity_in_stock>
+        <quantity_in_stock>8</quantity_in_stock>
         <vendor>Ostendorf-OSMA</vendor>
         <vendorCode>SD00057316</vendorCode>
         <description>Крестовина двухплоскостная канализационная Ostendorf-OSMA HT-System PLUS предназначена для соединения канализационных труб в двух плоскостях. Обеспечивает герметичность и надежность эксплуатации. Версия каталога: P9ECA</description>
@@ -157712,7 +157712,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/5/1/51471/51471_4.jpg</picture>
         <name>Переход резиновый Ostendorf-OSMA HT-System PLUS d58/50 мм</name>
         <model />
-        <quantity_in_stock>80</quantity_in_stock>
+        <quantity_in_stock>79</quantity_in_stock>
         <vendor>Ostendorf-OSMA</vendor>
         <vendorCode>SD00057595</vendorCode>
         <description>Переход резиновый Ostendorf-OSMA HT-System PLUS d58/50 мм предназначен для герметичного соединения труб и фасонных элементов различных типов. Обеспечивает надежную адаптацию между элементами канализационной системы. Версия каталога: P9ECA</description>
@@ -157837,7 +157837,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/5/1/51454/51454_4.jpg</picture>
         <name>Колено канализационное Ostendorf-OSMA HT-System PLUS d32×15° "Белый"</name>
         <model />
-        <quantity_in_stock>77</quantity_in_stock>
+        <quantity_in_stock>78</quantity_in_stock>
         <vendor>Ostendorf-OSMA</vendor>
         <vendorCode>SD00057578</vendorCode>
         <description>Колено канализационное Ostendorf-OSMA HT-System PLUS d32&amp;#215;15&amp;#176; "Белый" используется для плавного изменения направления трубопровода во внутренних канализационных системах. Отличается надежностью и простотой установки. Версия каталога: P9ECA</description>
@@ -157867,7 +157867,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/5/1/51438/51438_3.jpg</picture>
         <name>Труба канализационная Ostendorf-OSMA HT-System PLUS d75×150 мм</name>
         <model />
-        <quantity_in_stock>19</quantity_in_stock>
+        <quantity_in_stock>20</quantity_in_stock>
         <vendor>Ostendorf-OSMA</vendor>
         <vendorCode>SD00057562</vendorCode>
         <description>Труба канализационная Ostendorf-OSMA HT-System PLUS d75&amp;#215;150 мм предназначена для монтажа внутренних систем канализации в жилых и коммерческих зданиях. Изготовлена из качественного полипропилена, устойчивого к воздействию горячих сточных вод и бытовой химии. Гладкая внутренняя поверхность способствует эффективному отводу стоков и снижает риск образования засоров. Раструбное соединение с уплотнительным кольцом обеспечивает надежную герметичность и удобство монтажа. Версия каталога: P9ECA</description>
@@ -157963,7 +157963,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/5/1/51452/51452_3.jpg</picture>
         <name>Заглушка канализационная Ostendorf-OSMA HT-System PLUS d32 "Белый"</name>
         <model />
-        <quantity_in_stock>75</quantity_in_stock>
+        <quantity_in_stock>77</quantity_in_stock>
         <vendor>Ostendorf-OSMA</vendor>
         <vendorCode>SD00057576</vendorCode>
         <description>Заглушка канализационная Ostendorf-OSMA HT-System PLUS d32 "Белый" предназначена для герметичного закрытия труб и фасонных элементов внутренней канализации. Белый цвет делает изделие оптимальным решением для открытого монтажа. Версия каталога: P9ECA</description>
@@ -158024,7 +158024,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/5/1/51459/51459_4.jpg</picture>
         <name>Редукция канализационная Ostendorf-OSMA HT-System PLUS d40×32 "Белый"</name>
         <model />
-        <quantity_in_stock>11</quantity_in_stock>
+        <quantity_in_stock>10</quantity_in_stock>
         <vendor>Ostendorf-OSMA</vendor>
         <vendorCode>SD00057583</vendorCode>
         <description>Редукция канализационная Ostendorf-OSMA HT-System PLUS d40&amp;#215;32 "Белый" используется для перехода между трубами разного диаметра. Изготовлена из качественного полипропилена и проста в монтаже. Версия каталога: P9ECA</description>
@@ -158815,7 +158815,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/5/1/51480/51480_4.jpg</picture>
         <name>Колено канализационное с отводом вверх Ostendorf-OSMA HT-System PLUS d110/50×87°</name>
         <model />
-        <quantity_in_stock>20</quantity_in_stock>
+        <quantity_in_stock>23</quantity_in_stock>
         <vendor>Ostendorf-OSMA</vendor>
         <vendorCode>SD00057604</vendorCode>
         <description>Колено канализационное с отводом вверх Ostendorf-OSMA HT-System PLUS d110/50&amp;#215;87&amp;#176; используется для создания дополнительного подключения в вертикальном направлении. Обеспечивает герметичность соединения и удобство монтажа. Версия каталога: P9ECA</description>
@@ -160418,7 +160418,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/5/1/51569/51569_6.jpg</picture>
         <name>Готовое решение Qtap для ванной комнаты: подвесной унитаз Scorpio Ultra Quiet 490x365x325 + комплект инсталляции Standard (круглая кнопка Black)</name>
         <model>QT14332380ASW51569</model>
-        <quantity_in_stock>37</quantity_in_stock>
+        <quantity_in_stock>38</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00057693</vendorCode>
         <description>Комплект для ванной комнаты Qtap QT14332380ASW51569, включающий инсталляцию, унитаз (код 48103) и клавишу смыва, &amp;#8212; это идеальное решение для создания стильного, удобного и функционального интерьера. Инсталляция обеспечивает надежное крепление и скрывает коммуникации, создавая ощущение простора и эстетичности. Унитаз выполнен из высококачественного материала с современным дизайном, обеспечивая комфорт и долговечность. Клавиша смыва отличается элегантным внешним видом и легкостью использования, добавляя завершенности всему комплекту. Этот набор идеально подойдет для тех, кто ценит гармонию стиля, простоту установки и надежность в повседневном использовании. Версия каталога: P9ECA</description>
@@ -160547,7 +160547,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/5/1/51570/51570_6.jpg</picture>
         <name>Готовое решение Qtap для ванной комнаты: подвесной унитаз Scorpio Ultra Quiet 490x365x325 + комплект инсталляции Standard (линейная кнопка Chrome)</name>
         <model>QT14332380ASW51570</model>
-        <quantity_in_stock>37</quantity_in_stock>
+        <quantity_in_stock>38</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00057694</vendorCode>
         <description>Комплект для ванной комнаты Qtap QT14332380ASW51570, включающий инсталляцию, унитаз (код 48103) и клавишу смыва, &amp;#8212; это идеальное решение для создания стильного, удобного и функционального интерьера. Инсталляция обеспечивает надежное крепление и скрывает коммуникации, создавая ощущение простора и эстетичности. Унитаз выполнен из высококачественного материала с современным дизайном, обеспечивая комфорт и долговечность. Клавиша смыва отличается элегантным внешним видом и легкостью использования, добавляя завершенности всему комплекту. Этот набор идеально подойдет для тех, кто ценит гармонию стиля, простоту установки и надежность в повседневном использовании. Версия каталога: P9ECA</description>
@@ -160719,7 +160719,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/5/1/51567/51567_6.jpg</picture>
         <name>Готовое решение Qtap для ванной комнаты: подвесной унитаз Scorpio Ultra Quiet 490x365x325 + комплект инсталляции Standard (круглая кнопка Chrome)</name>
         <model>QT14332380ASW51567</model>
-        <quantity_in_stock>37</quantity_in_stock>
+        <quantity_in_stock>38</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00057691</vendorCode>
         <description>Комплект для ванной комнаты Qtap QT14332380ASW51567, включающий инсталляцию, унитаз (код 48103) и клавишу смыва, &amp;#8212; это идеальное решение для создания стильного, удобного и функционального интерьера. Инсталляция обеспечивает надежное крепление и скрывает коммуникации, создавая ощущение простора и эстетичности. Унитаз выполнен из высококачественного материала с современным дизайном, обеспечивая комфорт и долговечность. Клавиша смыва отличается элегантным внешним видом и легкостью использования, добавляя завершенности всему комплекту. Этот набор идеально подойдет для тех, кто ценит гармонию стиля, простоту установки и надежность в повседневном использовании. Версия каталога: P9ECA</description>
@@ -160934,7 +160934,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/5/1/51571/51571_6.jpg</picture>
         <name>Готовое решение Qtap для ванной комнаты: подвесной унитаз Scorpio Ultra Quiet 490x365x325 + комплект инсталляции Standard (линейная кнопка White)</name>
         <model>QT14332380ASW51571</model>
-        <quantity_in_stock>37</quantity_in_stock>
+        <quantity_in_stock>38</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00057695</vendorCode>
         <description>Комплект для ванной комнаты Qtap QT14332380ASW51571, включающий инсталляцию, унитаз (код 48103) и клавишу смыва, &amp;#8212; это идеальное решение для создания стильного, удобного и функционального интерьера. Инсталляция обеспечивает надежное крепление и скрывает коммуникации, создавая ощущение простора и эстетичности. Унитаз выполнен из высококачественного материала с современным дизайном, обеспечивая комфорт и долговечность. Клавиша смыва отличается элегантным внешним видом и легкостью использования, добавляя завершенности всему комплекту. Этот набор идеально подойдет для тех, кто ценит гармонию стиля, простоту установки и надежность в повседневном использовании. Версия каталога: P9ECA</description>
@@ -162553,7 +162553,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/5/1/51635/51635_5.jpg</picture>
         <name>Готовое решение Qtap для ванной комнаты: подвесной унитаз Swan Rimless 520x360x320 + комплект инсталляции Standard (круглая кнопка Black)</name>
         <model>QT16335178W51635</model>
-        <quantity_in_stock>10</quantity_in_stock>
+        <quantity_in_stock>9</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00057759</vendorCode>
         <description>Комплект для ванной комнаты Qtap QT16335178W51635, включающий инсталляцию, унитаз (код 30128) и клавишу смыва, &amp;#8212; это идеальное решение для создания стильного, удобного и функционального интерьера. Инсталляция обеспечивает надежное крепление и скрывает коммуникации, создавая ощущение простора и эстетичности. Унитаз выполнен из высококачественного материала с современным дизайном, обеспечивая комфорт и долговечность. Клавиша смыва отличается элегантным внешним видом и легкостью использования, добавляя завершенности всему комплекту. Этот набор идеально подойдет для тех, кто ценит гармонию стиля, простоту установки и надежность в повседневном использовании. Версия каталога: P9ECA</description>
@@ -162639,7 +162639,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/5/1/51572/51572_6.jpg</picture>
         <name>Готовое решение Qtap для ванной комнаты: подвесной унитаз Scorpio Ultra Quiet 490x365x325 + комплект инсталляции Standard (линейная кнопка Black)</name>
         <model>QT14332380ASW51572</model>
-        <quantity_in_stock>37</quantity_in_stock>
+        <quantity_in_stock>38</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00057696</vendorCode>
         <description>Комплект для ванной комнаты Qtap QT14332380ASW51572, включающий инсталляцию, унитаз (код 48103) и клавишу смыва, &amp;#8212; это идеальное решение для создания стильного, удобного и функционального интерьера. Инсталляция обеспечивает надежное крепление и скрывает коммуникации, создавая ощущение простора и эстетичности. Унитаз выполнен из высококачественного материала с современным дизайном, обеспечивая комфорт и долговечность. Клавиша смыва отличается элегантным внешним видом и легкостью использования, добавляя завершенности всему комплекту. Этот набор идеально подойдет для тех, кто ценит гармонию стиля, простоту установки и надежность в повседневном использовании. Версия каталога: P9ECA</description>
@@ -162894,7 +162894,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/5/1/51637/51637_5.jpg</picture>
         <name>Готовое решение Qtap для ванной комнаты: подвесной унитаз Swan Rimless 520x360x320 + комплект инсталляции Standard (линейная кнопка White)</name>
         <model>QT16335178W51637</model>
-        <quantity_in_stock>10</quantity_in_stock>
+        <quantity_in_stock>9</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00057761</vendorCode>
         <description>Комплект для ванной комнаты Qtap QT16335178W51637, включающий инсталляцию, унитаз (код 30128) и клавишу смыва, &amp;#8212; это идеальное решение для создания стильного, удобного и функционального интерьера. Инсталляция обеспечивает надежное крепление и скрывает коммуникации, создавая ощущение простора и эстетичности. Унитаз выполнен из высококачественного материала с современным дизайном, обеспечивая комфорт и долговечность. Клавиша смыва отличается элегантным внешним видом и легкостью использования, добавляя завершенности всему комплекту. Этот набор идеально подойдет для тех, кто ценит гармонию стиля, простоту установки и надежность в повседневном использовании. Версия каталога: P9ECA</description>
@@ -163581,7 +163581,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/5/1/51634/51634_5.jpg</picture>
         <name>Готовое решение Qtap для ванной комнаты: подвесной унитаз Swan Rimless 520x360x320 + комплект инсталляции Standard (круглая кнопка White)</name>
         <model>QT16335178W51634</model>
-        <quantity_in_stock>10</quantity_in_stock>
+        <quantity_in_stock>9</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00057758</vendorCode>
         <description>Комплект для ванной комнаты Qtap QT16335178W51634, включающий инсталляцию, унитаз (код 30128) и клавишу смыва, &amp;#8212; это идеальное решение для создания стильного, удобного и функционального интерьера. Инсталляция обеспечивает надежное крепление и скрывает коммуникации, создавая ощущение простора и эстетичности. Унитаз выполнен из высококачественного материала с современным дизайном, обеспечивая комфорт и долговечность. Клавиша смыва отличается элегантным внешним видом и легкостью использования, добавляя завершенности всему комплекту. Этот набор идеально подойдет для тех, кто ценит гармонию стиля, простоту установки и надежность в повседневном использовании. Версия каталога: P9ECA</description>
@@ -163623,7 +163623,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/5/1/51638/51638_5.jpg</picture>
         <name>Готовое решение Qtap для ванной комнаты: подвесной унитаз Swan Rimless 520x360x320 + комплект инсталляции Standard (линейная кнопка Black)</name>
         <model>QT16335178W51638</model>
-        <quantity_in_stock>10</quantity_in_stock>
+        <quantity_in_stock>9</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00057762</vendorCode>
         <description>Комплект для ванной комнаты Qtap QT16335178W51638, включающий инсталляцию, унитаз (код 30128) и клавишу смыва, &amp;#8212; это идеальное решение для создания стильного, удобного и функционального интерьера. Инсталляция обеспечивает надежное крепление и скрывает коммуникации, создавая ощущение простора и эстетичности. Унитаз выполнен из высококачественного материала с современным дизайном, обеспечивая комфорт и долговечность. Клавиша смыва отличается элегантным внешним видом и легкостью использования, добавляя завершенности всему комплекту. Этот набор идеально подойдет для тех, кто ценит гармонию стиля, простоту установки и надежность в повседневном использовании. Версия каталога: P9ECA</description>
@@ -164180,7 +164180,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/5/1/51568/51568_6.jpg</picture>
         <name>Готовое решение Qtap для ванной комнаты: подвесной унитаз Scorpio Ultra Quiet 490x365x325 + комплект инсталляции Standard (круглая кнопка White)</name>
         <model>QT14332380ASW51568</model>
-        <quantity_in_stock>37</quantity_in_stock>
+        <quantity_in_stock>38</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00057692</vendorCode>
         <description>Комплект для ванной комнаты Qtap QT14332380ASW51568, включающий инсталляцию, унитаз (код 48103) и клавишу смыва, &amp;#8212; это идеальное решение для создания стильного, удобного и функционального интерьера. Инсталляция обеспечивает надежное крепление и скрывает коммуникации, создавая ощущение простора и эстетичности. Унитаз выполнен из высококачественного материала с современным дизайном, обеспечивая комфорт и долговечность. Клавиша смыва отличается элегантным внешним видом и легкостью использования, добавляя завершенности всему комплекту. Этот набор идеально подойдет для тех, кто ценит гармонию стиля, простоту установки и надежность в повседневном использовании. Версия каталога: P9ECA</description>
@@ -164476,7 +164476,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/5/1/51636/51636_5.jpg</picture>
         <name>Готовое решение Qtap для ванной комнаты: подвесной унитаз Swan Rimless 520x360x320 + комплект инсталляции Standard (линейная кнопка Chrome)</name>
         <model>QT16335178W51636</model>
-        <quantity_in_stock>10</quantity_in_stock>
+        <quantity_in_stock>9</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00057760</vendorCode>
         <description>Комплект для ванной комнаты Qtap QT16335178W51636, включающий инсталляцию, унитаз (код 30128) и клавишу смыва, &amp;#8212; это идеальное решение для создания стильного, удобного и функционального интерьера. Инсталляция обеспечивает надежное крепление и скрывает коммуникации, создавая ощущение простора и эстетичности. Унитаз выполнен из высококачественного материала с современным дизайном, обеспечивая комфорт и долговечность. Клавиша смыва отличается элегантным внешним видом и легкостью использования, добавляя завершенности всему комплекту. Этот набор идеально подойдет для тех, кто ценит гармонию стиля, простоту установки и надежность в повседневном использовании. Версия каталога: P9ECA</description>
@@ -164774,7 +164774,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/5/1/51633/51633_5.jpg</picture>
         <name>Готовое решение Qtap для ванной комнаты: подвесной унитаз Swan Rimless 520x360x320 + комплект инсталляции Standard (круглая кнопка Chrome)</name>
         <model>QT16335178W51633</model>
-        <quantity_in_stock>10</quantity_in_stock>
+        <quantity_in_stock>9</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00057757</vendorCode>
         <description>Комплект для ванной комнаты Qtap QT16335178W51633, включающий инсталляцию, унитаз (код 30128) и клавишу смыва, &amp;#8212; это идеальное решение для создания стильного, удобного и функционального интерьера. Инсталляция обеспечивает надежное крепление и скрывает коммуникации, создавая ощущение простора и эстетичности. Унитаз выполнен из высококачественного материала с современным дизайном, обеспечивая комфорт и долговечность. Клавиша смыва отличается элегантным внешним видом и легкостью использования, добавляя завершенности всему комплекту. Этот набор идеально подойдет для тех, кто ценит гармонию стиля, простоту установки и надежность в повседневном использовании. Версия каталога: P9ECA</description>
@@ -166822,7 +166822,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/5/1/51683/51683_6.jpg</picture>
         <name>Готовое решение Qtap для ванной комнаты: подвесной унитаз Robin ML Ultra Quiet 520x365x365 + комплект инсталляции Standard (круглая кнопка Black)</name>
         <model>QTROBML26W4962351683</model>
-        <quantity_in_stock>37</quantity_in_stock>
+        <quantity_in_stock>35</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00057807</vendorCode>
         <description>Комплект для ванной комнаты Qtap QTROBML26W4962351683, включающий инсталляцию, унитаз (код 49623) и клавишу смыва, &amp;#8212; это идеальное решение для создания стильного, удобного и функционального интерьера. Инсталляция обеспечивает надежное крепление и скрывает коммуникации, создавая ощущение простора и эстетичности. Унитаз выполнен из высококачественного материала с современным дизайном, обеспечивая комфорт и долговечность. Клавиша смыва отличается элегантным внешним видом и легкостью использования, добавляя завершенности всему комплекту. Этот набор идеально подойдет для тех, кто ценит гармонию стиля, простоту установки и надежность в повседневном использовании. Версия каталога: P9ECA</description>
@@ -166865,7 +166865,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/5/1/51685/51685_6.jpg</picture>
         <name>Готовое решение Qtap для ванной комнаты: подвесной унитаз Robin ML Ultra Quiet 520x365x365 + комплект инсталляции Standard (линейная кнопка White)</name>
         <model>QTROBML26W4962351685</model>
-        <quantity_in_stock>37</quantity_in_stock>
+        <quantity_in_stock>35</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00057809</vendorCode>
         <description>Комплект для ванной комнаты Qtap QTROBML26W4962351685, включающий инсталляцию, унитаз (код 49623) и клавишу смыва, &amp;#8212; это идеальное решение для создания стильного, удобного и функционального интерьера. Инсталляция обеспечивает надежное крепление и скрывает коммуникации, создавая ощущение простора и эстетичности. Унитаз выполнен из высококачественного материала с современным дизайном, обеспечивая комфорт и долговечность. Клавиша смыва отличается элегантным внешним видом и легкостью использования, добавляя завершенности всему комплекту. Этот набор идеально подойдет для тех, кто ценит гармонию стиля, простоту установки и надежность в повседневном использовании. Версия каталога: P9ECA</description>
@@ -166951,7 +166951,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/5/1/51682/51682_6.jpg</picture>
         <name>Готовое решение Qtap для ванной комнаты: подвесной унитаз Robin ML Ultra Quiet 520x365x365 + комплект инсталляции Standard (круглая кнопка White)</name>
         <model>QTROBML26W4962351682</model>
-        <quantity_in_stock>37</quantity_in_stock>
+        <quantity_in_stock>35</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00057806</vendorCode>
         <description>Комплект для ванной комнаты Qtap QTROBML26W4962351682, включающий инсталляцию, унитаз (код 49623) и клавишу смыва, &amp;#8212; это идеальное решение для создания стильного, удобного и функционального интерьера. Инсталляция обеспечивает надежное крепление и скрывает коммуникации, создавая ощущение простора и эстетичности. Унитаз выполнен из высококачественного материала с современным дизайном, обеспечивая комфорт и долговечность. Клавиша смыва отличается элегантным внешним видом и легкостью использования, добавляя завершенности всему комплекту. Этот набор идеально подойдет для тех, кто ценит гармонию стиля, простоту установки и надежность в повседневном использовании. Версия каталога: P9ECA</description>
@@ -166994,7 +166994,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/5/1/51691/51691_6.jpg</picture>
         <name>Готовое решение Qtap для ванной комнаты: подвесной унитаз Tern New Ultra Quiet 490x365x325 + комплект инсталляции Standard (линейная кнопка White)</name>
         <model>QT17332303ASMB51691</model>
-        <quantity_in_stock>49</quantity_in_stock>
+        <quantity_in_stock>50</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00057815</vendorCode>
         <description>Комплект для ванной комнаты Qtap QT17332303ASMB51691, включающий инсталляцию, унитаз (код 46448) и клавишу смыва, &amp;#8212; это идеальное решение для создания стильного, удобного и функционального интерьера. Инсталляция обеспечивает надежное крепление и скрывает коммуникации, создавая ощущение простора и эстетичности. Унитаз выполнен из высококачественного материала с современным дизайном, обеспечивая комфорт и долговечность. Клавиша смыва отличается элегантным внешним видом и легкостью использования, добавляя завершенности всему комплекту. Этот набор идеально подойдет для тех, кто ценит гармонию стиля, простоту установки и надежность в повседневном использовании. Версия каталога: P9ECA</description>
@@ -167037,7 +167037,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/5/1/51689/51689_6.jpg</picture>
         <name>Готовое решение Qtap для ванной комнаты: подвесной унитаз Tern New Ultra Quiet 490x365x325 + комплект инсталляции Standard (круглая кнопка Black)</name>
         <model>QT17332303ASMB51689</model>
-        <quantity_in_stock>49</quantity_in_stock>
+        <quantity_in_stock>50</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00057813</vendorCode>
         <description>Комплект для ванной комнаты Qtap QT17332303ASMB51689, включающий инсталляцию, унитаз (код 46448) и клавишу смыва, &amp;#8212; это идеальное решение для создания стильного, удобного и функционального интерьера. Инсталляция обеспечивает надежное крепление и скрывает коммуникации, создавая ощущение простора и эстетичности. Унитаз выполнен из высококачественного материала с современным дизайном, обеспечивая комфорт и долговечность. Клавиша смыва отличается элегантным внешним видом и легкостью использования, добавляя завершенности всему комплекту. Этот набор идеально подойдет для тех, кто ценит гармонию стиля, простоту установки и надежность в повседневном использовании. Версия каталога: P9ECA</description>
@@ -167166,7 +167166,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/5/1/51681/51681_6.jpg</picture>
         <name>Готовое решение Qtap для ванной комнаты: подвесной унитаз Robin ML Ultra Quiet 520x365x365 + комплект инсталляции Standard (круглая кнопка Chrome)</name>
         <model>QTROBML26W4962351681</model>
-        <quantity_in_stock>37</quantity_in_stock>
+        <quantity_in_stock>35</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00057805</vendorCode>
         <description>Комплект для ванной комнаты Qtap QTROBML26W4962351681, включающий инсталляцию, унитаз (код 49623) и клавишу смыва, &amp;#8212; это идеальное решение для создания стильного, удобного и функционального интерьера. Инсталляция обеспечивает надежное крепление и скрывает коммуникации, создавая ощущение простора и эстетичности. Унитаз выполнен из высококачественного материала с современным дизайном, обеспечивая комфорт и долговечность. Клавиша смыва отличается элегантным внешним видом и легкостью использования, добавляя завершенности всему комплекту. Этот набор идеально подойдет для тех, кто ценит гармонию стиля, простоту установки и надежность в повседневном использовании. Версия каталога: P9ECA</description>
@@ -167209,7 +167209,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/5/1/51684/51684_6.jpg</picture>
         <name>Готовое решение Qtap для ванной комнаты: подвесной унитаз Robin ML Ultra Quiet 520x365x365 + комплект инсталляции Standard (линейная кнопка Chrome)</name>
         <model>QTROBML26W4962351684</model>
-        <quantity_in_stock>37</quantity_in_stock>
+        <quantity_in_stock>35</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00057808</vendorCode>
         <description>Комплект для ванной комнаты Qtap QTROBML26W4962351684, включающий инсталляцию, унитаз (код 49623) и клавишу смыва, &amp;#8212; это идеальное решение для создания стильного, удобного и функционального интерьера. Инсталляция обеспечивает надежное крепление и скрывает коммуникации, создавая ощущение простора и эстетичности. Унитаз выполнен из высококачественного материала с современным дизайном, обеспечивая комфорт и долговечность. Клавиша смыва отличается элегантным внешним видом и легкостью использования, добавляя завершенности всему комплекту. Этот набор идеально подойдет для тех, кто ценит гармонию стиля, простоту установки и надежность в повседневном использовании. Версия каталога: P9ECA</description>
@@ -167381,7 +167381,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/5/1/51711/51711_6.jpg</picture>
         <name>Готовое решение Qtap для ванной комнаты: подвесной унитаз Jay Ultra Quiet 485x360x320 + комплект инсталляции Standard (круглая кнопка Chrome)</name>
         <model>QT07335177MB51711</model>
-        <quantity_in_stock>22</quantity_in_stock>
+        <quantity_in_stock>21</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00057835</vendorCode>
         <description>Комплект для ванной комнаты Qtap QT07335177MB51711, включающий инсталляцию, унитаз (код 48108) и клавишу смыва, &amp;#8212; это идеальное решение для создания стильного, удобного и функционального интерьера. Инсталляция обеспечивает надежное крепление и скрывает коммуникации, создавая ощущение простора и эстетичности. Унитаз выполнен из высококачественного материала с современным дизайном, обеспечивая комфорт и долговечность. Клавиша смыва отличается элегантным внешним видом и легкостью использования, добавляя завершенности всему комплекту. Этот набор идеально подойдет для тех, кто ценит гармонию стиля, простоту установки и надежность в повседневном использовании. Версия каталога: P9ECA</description>
@@ -167768,7 +167768,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/5/1/51714/51714_6.jpg</picture>
         <name>Готовое решение Qtap для ванной комнаты: подвесной унитаз Jay Ultra Quiet 485x360x320 + комплект инсталляции Standard (линейная кнопка Chrome)</name>
         <model>QT07335177MB51714</model>
-        <quantity_in_stock>22</quantity_in_stock>
+        <quantity_in_stock>21</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00057838</vendorCode>
         <description>Комплект для ванной комнаты Qtap QT07335177MB51714, включающий инсталляцию, унитаз (код 48108) и клавишу смыва, &amp;#8212; это идеальное решение для создания стильного, удобного и функционального интерьера. Инсталляция обеспечивает надежное крепление и скрывает коммуникации, создавая ощущение простора и эстетичности. Унитаз выполнен из высококачественного материала с современным дизайном, обеспечивая комфорт и долговечность. Клавиша смыва отличается элегантным внешним видом и легкостью использования, добавляя завершенности всему комплекту. Этот набор идеально подойдет для тех, кто ценит гармонию стиля, простоту установки и надежность в повседневном использовании. Версия каталога: P9ECA</description>
@@ -167940,7 +167940,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/5/1/51692/51692_6.jpg</picture>
         <name>Готовое решение Qtap для ванной комнаты: подвесной унитаз Tern New Ultra Quiet 490x365x325 + комплект инсталляции Standard (линейная кнопка Black)</name>
         <model>QT17332303ASMB51692</model>
-        <quantity_in_stock>49</quantity_in_stock>
+        <quantity_in_stock>50</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00057816</vendorCode>
         <description>Комплект для ванной комнаты Qtap QT17332303ASMB51692, включающий инсталляцию, унитаз (код 46448) и клавишу смыва, &amp;#8212; это идеальное решение для создания стильного, удобного и функционального интерьера. Инсталляция обеспечивает надежное крепление и скрывает коммуникации, создавая ощущение простора и эстетичности. Унитаз выполнен из высококачественного материала с современным дизайном, обеспечивая комфорт и долговечность. Клавиша смыва отличается элегантным внешним видом и легкостью использования, добавляя завершенности всему комплекту. Этот набор идеально подойдет для тех, кто ценит гармонию стиля, простоту установки и надежность в повседневном использовании. Версия каталога: P9ECA</description>
@@ -168626,7 +168626,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/5/1/51687/51687_6.jpg</picture>
         <name>Готовое решение Qtap для ванной комнаты: подвесной унитаз Tern New Ultra Quiet 490x365x325 + комплект инсталляции Standard (круглая кнопка Chrome)</name>
         <model>QT17332303ASMB51687</model>
-        <quantity_in_stock>49</quantity_in_stock>
+        <quantity_in_stock>50</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00057811</vendorCode>
         <description>Комплект для ванной комнаты Qtap QT17332303ASMB51687, включающий инсталляцию, унитаз (код 46448) и клавишу смыва, &amp;#8212; это идеальное решение для создания стильного, удобного и функционального интерьера. Инсталляция обеспечивает надежное крепление и скрывает коммуникации, создавая ощущение простора и эстетичности. Унитаз выполнен из высококачественного материала с современным дизайном, обеспечивая комфорт и долговечность. Клавиша смыва отличается элегантным внешним видом и легкостью использования, добавляя завершенности всему комплекту. Этот набор идеально подойдет для тех, кто ценит гармонию стиля, простоту установки и надежность в повседневном использовании. Версия каталога: P9ECA</description>
@@ -168712,7 +168712,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/5/1/51686/51686_6.jpg</picture>
         <name>Готовое решение Qtap для ванной комнаты: подвесной унитаз Robin ML Ultra Quiet 520x365x365 + комплект инсталляции Standard (линейная кнопка Black)</name>
         <model>QTROBML26W4962351686</model>
-        <quantity_in_stock>37</quantity_in_stock>
+        <quantity_in_stock>35</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00057810</vendorCode>
         <description>Комплект для ванной комнаты Qtap QTROBML26W4962351686, включающий инсталляцию, унитаз (код 49623) и клавишу смыва, &amp;#8212; это идеальное решение для создания стильного, удобного и функционального интерьера. Инсталляция обеспечивает надежное крепление и скрывает коммуникации, создавая ощущение простора и эстетичности. Унитаз выполнен из высококачественного материала с современным дизайном, обеспечивая комфорт и долговечность. Клавиша смыва отличается элегантным внешним видом и легкостью использования, добавляя завершенности всему комплекту. Этот набор идеально подойдет для тех, кто ценит гармонию стиля, простоту установки и надежность в повседневном использовании. Версия каталога: P9ECA</description>
@@ -168755,7 +168755,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/5/1/51688/51688_6.jpg</picture>
         <name>Готовое решение Qtap для ванной комнаты: подвесной унитаз Tern New Ultra Quiet 490x365x325 + комплект инсталляции Standard (круглая кнопка White)</name>
         <model>QT17332303ASMB51688</model>
-        <quantity_in_stock>49</quantity_in_stock>
+        <quantity_in_stock>50</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00057812</vendorCode>
         <description>Комплект для ванной комнаты Qtap QT17332303ASMB51688, включающий инсталляцию, унитаз (код 46448) и клавишу смыва, &amp;#8212; это идеальное решение для создания стильного, удобного и функционального интерьера. Инсталляция обеспечивает надежное крепление и скрывает коммуникации, создавая ощущение простора и эстетичности. Унитаз выполнен из высококачественного материала с современным дизайном, обеспечивая комфорт и долговечность. Клавиша смыва отличается элегантным внешним видом и легкостью использования, добавляя завершенности всему комплекту. Этот набор идеально подойдет для тех, кто ценит гармонию стиля, простоту установки и надежность в повседневном использовании. Версия каталога: P9ECA</description>
@@ -168927,7 +168927,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/5/1/51713/51713_6.jpg</picture>
         <name>Готовое решение Qtap для ванной комнаты: подвесной унитаз Jay Ultra Quiet 485x360x320 + комплект инсталляции Standard (круглая кнопка Black)</name>
         <model>QT07335177MB51713</model>
-        <quantity_in_stock>22</quantity_in_stock>
+        <quantity_in_stock>21</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00057837</vendorCode>
         <description>Комплект для ванной комнаты Qtap QT07335177MB51713, включающий инсталляцию, унитаз (код 48108) и клавишу смыва, &amp;#8212; это идеальное решение для создания стильного, удобного и функционального интерьера. Инсталляция обеспечивает надежное крепление и скрывает коммуникации, создавая ощущение простора и эстетичности. Унитаз выполнен из высококачественного материала с современным дизайном, обеспечивая комфорт и долговечность. Клавиша смыва отличается элегантным внешним видом и легкостью использования, добавляя завершенности всему комплекту. Этот набор идеально подойдет для тех, кто ценит гармонию стиля, простоту установки и надежность в повседневном использовании. Версия каталога: P9ECA</description>
@@ -168970,7 +168970,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/5/1/51715/51715_6.jpg</picture>
         <name>Готовое решение Qtap для ванной комнаты: подвесной унитаз Jay Ultra Quiet 485x360x320 + комплект инсталляции Standard (линейная кнопка White)</name>
         <model>QT07335177M51715</model>
-        <quantity_in_stock>22</quantity_in_stock>
+        <quantity_in_stock>21</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00057839</vendorCode>
         <description>Комплект для ванной комнаты Qtap QT07335177M51715, включающий инсталляцию, унитаз (код 48108) и клавишу смыва, &amp;#8212; это идеальное решение для создания стильного, удобного и функционального интерьера. Инсталляция обеспечивает надежное крепление и скрывает коммуникации, создавая ощущение простора и эстетичности. Унитаз выполнен из высококачественного материала с современным дизайном, обеспечивая комфорт и долговечность. Клавиша смыва отличается элегантным внешним видом и легкостью использования, добавляя завершенности всему комплекту. Этот набор идеально подойдет для тех, кто ценит гармонию стиля, простоту установки и надежность в повседневном использовании. Версия каталога: P9ECA</description>
@@ -169013,7 +169013,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/5/1/51716/51716_6.jpg</picture>
         <name>Готовое решение Qtap для ванной комнаты: подвесной унитаз Jay Ultra Quiet 485x360x320 + комплект инсталляции Standard (линейная кнопка Black)</name>
         <model>QT07335177MB51716</model>
-        <quantity_in_stock>22</quantity_in_stock>
+        <quantity_in_stock>21</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00057840</vendorCode>
         <description>Комплект для ванной комнаты Qtap QT07335177MB51716, включающий инсталляцию, унитаз (код 48108) и клавишу смыва, &amp;#8212; это идеальное решение для создания стильного, удобного и функционального интерьера. Инсталляция обеспечивает надежное крепление и скрывает коммуникации, создавая ощущение простора и эстетичности. Унитаз выполнен из высококачественного материала с современным дизайном, обеспечивая комфорт и долговечность. Клавиша смыва отличается элегантным внешним видом и легкостью использования, добавляя завершенности всему комплекту. Этот набор идеально подойдет для тех, кто ценит гармонию стиля, простоту установки и надежность в повседневном использовании. Версия каталога: P9ECA</description>
@@ -169314,7 +169314,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/5/1/51712/51712_6.jpg</picture>
         <name>Готовое решение Qtap для ванной комнаты: подвесной унитаз Jay Ultra Quiet 485x360x320 + комплект инсталляции Standard (круглая кнопка White)</name>
         <model>QT07335177MB51712</model>
-        <quantity_in_stock>22</quantity_in_stock>
+        <quantity_in_stock>21</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00057836</vendorCode>
         <description>Комплект для ванной комнаты Qtap QT07335177MB51712, включающий инсталляцию, унитаз (код 48108) и клавишу смыва, &amp;#8212; это идеальное решение для создания стильного, удобного и функционального интерьера. Инсталляция обеспечивает надежное крепление и скрывает коммуникации, создавая ощущение простора и эстетичности. Унитаз выполнен из высококачественного материала с современным дизайном, обеспечивая комфорт и долговечность. Клавиша смыва отличается элегантным внешним видом и легкостью использования, добавляя завершенности всему комплекту. Этот набор идеально подойдет для тех, кто ценит гармонию стиля, простоту установки и надежность в повседневном использовании. Версия каталога: P9ECA</description>
@@ -174017,7 +174017,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/5/1/51021/51021_9.jpg</picture>
         <name>Унитаз напольный Qtap Presto Quadro безободковый с сиденьем Soft-close QTPRE27W51021</name>
         <model>QTPRE27W51021</model>
-        <quantity_in_stock>82</quantity_in_stock>
+        <quantity_in_stock>83</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00057145</vendorCode>
         <description>Напольный унитаз-компакт Qtap Presto Quadro размером 650&amp;#215;340&amp;#215;790 мм с тихой системой смыва Ultra Quiet и безободковой чашей &amp;#8212; смыв почти не слышно ночью. В комплекте тонкое сиденье Slim из дюропласта с микролифтом и быстросъемным креплением, бачок с двухрежимным смывом экономит воду. Глянцевая белая керамика подойдет для современной ванной, производитель дает гарантию 27 лет на унитаз. Версия каталога: P9ECA</description>
@@ -174126,7 +174126,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/5/1/51022/51022_9.jpg</picture>
         <name>Унитаз напольный Qtap Presto безободковый с сиденьем Soft-close QTPRE27W51022</name>
         <model>QTPRE27W51022</model>
-        <quantity_in_stock>85</quantity_in_stock>
+        <quantity_in_stock>84</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00057146</vendorCode>
         <description>Напольный унитаз-компакт Qtap Presto размером 640&amp;#215;340&amp;#215;790 мм с тихой системой смыва Ultra Quiet и безободковой чашей &amp;#8212; смыв почти не слышно ночью. В комплекте тонкое сиденье Slim из дюропласта с микролифтом и быстросъемным креплением, бачок с двухрежимным смывом экономит воду. Глянцевая белая керамика подойдет для современной ванной, производитель дает гарантию 27 лет на унитаз. Версия каталога: P9ECA</description>
@@ -174180,7 +174180,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/5/1/51030/51030_9.jpg</picture>
         <name>Унитаз напольный Qtap Crow Eco Ultra Quiet безободковый с сиденьем Soft-close QTCRO27W51030</name>
         <model>QTCRO27W51030</model>
-        <quantity_in_stock>17</quantity_in_stock>
+        <quantity_in_stock>16</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00057154</vendorCode>
         <description>Напольный унитаз-компакт Qtap Crow Eco размером 640&amp;#215;360&amp;#215;835 мм с тихой системой смыва Ultra Quiet и безободковой чашей &amp;#8212; вихревой смыв Tornado 3 промывает всю поверхность. В комплекте тонкое сиденье Slim из дюропласта с микролифтом и быстросъемным креплением, бачок с двухрежимным смывом экономит воду. Глянцевая белая керамика подойдет для современной ванной, производитель дает гарантию 27 лет на унитаз. Версия каталога: P9ECA</description>
