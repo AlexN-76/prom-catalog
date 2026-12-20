@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<yml_catalog date="2026-12-20 00:16">
+<yml_catalog date="2026-12-20 07:19">
   <shop>
     <name>PlumberShop Suppliers Catalog</name>
     <company>Сантехник</company>
@@ -283785,7 +283785,7 @@
         <param name="Форма бака" unit="">горизонтальная</param>
         <param name="Размер резьбы, дюйм" unit="">3/4"</param>
         <param name="Тип покрытия" unit="">Краска</param>
-        <param name="Температура жидкости, до" unit="">+90°</param>
+        <param name="Температура жидкости, до" unit="" />
       </offer>
       <offer id="rs4u133" selling_type="r" available="true">
         <name>Бак расширительный отопление плоский 10л 3/4" макс 3 бар EPDM мембрана toНасоси</name>
@@ -283844,7 +283844,7 @@
         <param name="Форма бака" unit="">горизонтальная</param>
         <param name="Размер резьбы, дюйм" unit="">3/4"</param>
         <param name="Тип покрытия" unit="">Краска</param>
-        <param name="Температура жидкости, до" unit="">+90°</param>
+        <param name="Температура жидкости, до" unit="" />
       </offer>
       <offer id="rs4u134" selling_type="r" available="true">
         <name>Бак расширительный отопление плоский  8л  3/4" макс 3 бар EPDM мембрана toНасоси</name>
@@ -283903,7 +283903,7 @@
         <param name="Форма бака" unit="">горизонтальная</param>
         <param name="Размер резьбы, дюйм" unit="">3/4"</param>
         <param name="Тип покрытия" unit="">Краска</param>
-        <param name="Температура жидкости, до" unit="">+90°</param>
+        <param name="Температура жидкости, до" unit="" />
       </offer>
       <offer id="rs4u135" selling_type="r" available="false">
         <name>Бак расширительный отопление плоский  6л  3/4" макс 3 бар EPDM мембрана toНасоси</name>
@@ -283962,7 +283962,7 @@
         <param name="Форма бака" unit="">горизонтальная</param>
         <param name="Размер резьбы, дюйм" unit="">3/4"</param>
         <param name="Тип покрытия" unit="">Краска</param>
-        <param name="Температура жидкости, до" unit="">+90°</param>
+        <param name="Температура жидкости, до" unit="" />
       </offer>
       <offer id="rs4u214" selling_type="r" available="true">
         <name>Сливной механизм двукнопочный + Поплавок с боковым подводом 1/2" 1/18</name>
@@ -286638,7 +286638,7 @@ ISO 2548
         <param name="Комплект поставки" unit="">Кабель, гайки</param>
         <param name="Регистрация бренда" unit="">Украина</param>
         <param name="Вид циркуляционного насоса" unit="">Стандартный</param>
-        <param name="Мощность циркуляционного насоса, Вт" unit="">22</param>
+        <param name="Мощность циркуляционного насоса, Вт" unit="" />
         <param name="Длина корпуса циркул.насоса, мм" unit="">180</param>
         <param name="Напор циркул. насоса, м" unit="">4</param>
         <param name="Напряжение, В" unit="">220</param>
@@ -286730,7 +286730,7 @@ ISO 2548
         <param name="Гарантия" unit="">2 года</param>
         <param name="Комплект поставки" unit="">Кабель, гайки</param>
         <param name="Регистрация бренда" unit="">Украина</param>
-        <param name="Мощность циркуляционного насоса, Вт" unit="">22</param>
+        <param name="Мощность циркуляционного насоса, Вт" unit="" />
         <param name="Длина корпуса циркул.насоса, мм" unit="">130</param>
         <param name="Продуктивность циркул. насоса, л/мин" unit="">40</param>
         <param name="Напор циркул. насоса, м" unit="">4</param>
@@ -286860,7 +286860,7 @@ ISO 2548
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Тип кранбуксы" unit="">Керамика</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="">хром</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u974" selling_type="r" available="true">
         <name>Смеситель для гигиенического душа  MILLZ MRS-15-35-042 черный матовый 1/10</name>
@@ -287025,7 +287025,7 @@ ISO 2548
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">Хром</param>
         <param name="Картридж смесителя" unit="">40 мм</param>
-        <param name="Цвет смесителя" unit="">хром</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u977" selling_type="r" available="true">
         <name>Смеситель для умывальника MILLZ MRS-15-35-041 черный матовый 1/10</name>
@@ -287492,7 +287492,7 @@ ISO 2548
         <param name="Тип гусака" unit="">Литой</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="">хром</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u1037" selling_type="r" available="false">
         <name>Гусак для смесителя MILLZ плоский 35 см MRS-P-022 хром 1/100</name>
@@ -295168,7 +295168,7 @@ ISO 2548
         <param name="Страна" unit="">Китай</param>
         <param name="Назначение" unit="">Отопление</param>
         <param name="Класc товара" unit="">Стандарт</param>
-        <param name="Вес, кг" unit="">2.6</param>
+        <param name="Вес, кг" unit="" />
         <param name="Материал изделия" unit="">Чугун</param>
         <param name="Цвет" unit="">Бордовый</param>
         <param name="Тип упаковки" unit="">Картон</param>
@@ -295629,7 +295629,7 @@ ISO 2548
         <param name="Цвет" unit="">Черный</param>
         <param name="Целевое назначение" unit="">Наружный водопровод</param>
         <param name="Тип упаковки" unit="">Полиэтилен</param>
-        <param name="Размер/диаметр,мм" unit="">40</param>
+        <param name="Размер/диаметр,мм" unit="" />
         <param name="Тип фитинга" unit="">Хомут</param>
         <param name="Тип подключения" unit="">В</param>
         <param name="Размер резьбы, дюйм" unit="">1"</param>
@@ -296019,7 +296019,7 @@ ISO 2548
         <param name="Цвет" unit="">Черный</param>
         <param name="Целевое назначение" unit="">Наружный водопровод</param>
         <param name="Тип упаковки" unit="">Полиэтилен</param>
-        <param name="Размер/диаметр,мм" unit="">40</param>
+        <param name="Размер/диаметр,мм" unit="" />
         <param name="Тип фитинга" unit="">Хомут</param>
         <param name="Тип подключения" unit="">В</param>
         <param name="Размер резьбы, дюйм" unit="">1/2"</param>
@@ -296058,7 +296058,7 @@ ISO 2548
         <param name="Цвет" unit="">Черный</param>
         <param name="Целевое назначение" unit="">Наружный водопровод</param>
         <param name="Тип упаковки" unit="">Полиэтилен</param>
-        <param name="Размер/диаметр,мм" unit="">40</param>
+        <param name="Размер/диаметр,мм" unit="" />
         <param name="Тип фитинга" unit="">Хомут</param>
         <param name="Тип подключения" unit="">В</param>
         <param name="Размер резьбы, дюйм" unit="">3/4"</param>
@@ -333040,7 +333040,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип механизма смешивания" unit="">Картридж</param>
         <param name="Тип гусака" unit="">Литой</param>
         <param name="Тип крепления смесителя" unit="">На борт</param>
-        <param name="Цвет смесителя" unit="">хром</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u37217" selling_type="r" available="true">
         <name>Смеситель для умывальника латунь AIM черный матовый DG01110 (matte black)</name>
@@ -333224,7 +333224,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Литой</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="">хром</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u37220" selling_type="r" available="true">
         <name>Смеситель для ванны латунь AIM черный матовый DG01130 (matte black)</name>
@@ -333408,7 +333408,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип смесителя" unit="">Картриджный</param>
         <param name="Тип механизма смешивания" unit="">Картридж</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
-        <param name="Цвет смесителя" unit="">хром</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u37223" selling_type="r" available="true">
         <name>Смеситель для душевой кабины AIM черный матовый DG01140 (matte black)</name>
@@ -333589,7 +333589,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Высокий</param>
         <param name="Тип крепления смесителя" unit="">На борт</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="">хром</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u37226" selling_type="r" available="true">
         <name>Смеситель для кухонной мойки AIM черный матовый DG01150 (matte black)</name>
@@ -333771,7 +333771,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Длинный</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="">хром</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u37229" selling_type="r" available="true">
         <name>Смеситель для кухонной мойки AIM настенный черный матовый DG01152 (matte black)</name>
@@ -333952,7 +333952,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Литой</param>
         <param name="Тип крепления смесителя" unit="">На борт</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="">хром</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u37232" selling_type="r" available="true">
         <name>Смеситель для умывальника латунь AIM черный матовый DG01114 (matte black)</name>
@@ -334135,7 +334135,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Литой</param>
         <param name="Тип крепления смесителя" unit="">На борт</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="">хром</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u37235" selling_type="r" available="true">
         <name>Смеситель для умывальника AIM удлиненный корпус черный матовый DG01115 (matte black)</name>
@@ -334317,7 +334317,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Поворотный</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="">хром</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u37238" selling_type="r" available="true">
         <name>Смеситель для ванны длинный излив AIM черный матовый DG01153 (matte black)</name>
@@ -334504,7 +334504,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Встроенный</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="">хром</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u37241" selling_type="r" available="true">
         <name>Душевая система AIM в комплекте черный матовый DG01144-5 (matte black)</name>
@@ -334694,7 +334694,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип механизма смешивания" unit="">Картридж</param>
         <param name="Тип гусака" unit="">Литой</param>
         <param name="Тип крепления смесителя" unit="">На борт</param>
-        <param name="Цвет смесителя" unit="">хром</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u37244" selling_type="r" available="true">
         <name>Смеситель для умывальника латунь AIM черный матовый DG08910 (matte black)</name>
@@ -334874,7 +334874,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип механизма смешивания" unit="">Картридж</param>
         <param name="Тип гусака" unit="">Литой</param>
         <param name="Тип крепления смесителя" unit="">На борт</param>
-        <param name="Цвет смесителя" unit="">хром</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u37247" selling_type="r" available="true">
         <name>Смеситель для умывальника AIM удлиненный корпус черный матовый DG08911 (matte black)</name>
@@ -335059,7 +335059,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Литой</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">эмаль </param>
-        <param name="Цвет смесителя" unit="">хром</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u37250" selling_type="r" available="true">
         <name>Смеситель для ванны латунь AIM черный матовый DG08930 (matte black)</name>
@@ -335247,7 +335247,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип смесителя" unit="">Картриджный</param>
         <param name="Тип механизма смешивания" unit="">Картридж</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
-        <param name="Цвет смесителя" unit="">хром</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u37253" selling_type="r" available="true">
         <name>Смеситель для душевой кабины AIM черный матовый DG08940 (matte black)</name>
@@ -335429,7 +335429,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Высокий</param>
         <param name="Тип крепления смесителя" unit="">На борт</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="">хром</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u37256" selling_type="r" available="true">
         <name>Смеситель для кухонной мойки AIM черный матовый DG08950 (matte black)</name>
@@ -335616,7 +335616,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Литой</param>
         <param name="Тип крепления смесителя" unit="">На борт</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="">хром</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u37259" selling_type="r" available="true">
         <name>Смеситель для умывальника латунь AIM черный матовый DG00710 (matte black)</name>
@@ -335787,7 +335787,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип механизма смешивания" unit="">Картридж</param>
         <param name="Тип гусака" unit="">Высокий</param>
         <param name="Тип крепления смесителя" unit="">На борт</param>
-        <param name="Цвет смесителя" unit="">хром</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u37262" selling_type="r" available="true">
         <name>Смеситель для кухонной мойки AIM черный матовый DG00751 (matte black)</name>
@@ -335902,7 +335902,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Высокий</param>
         <param name="Тип крепления смесителя" unit="">На борт</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="">хром</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u37264" selling_type="r" available="true">
         <name>Смеситель для кухонной мойки AIM черный матовый DG00750 (matte black)</name>
@@ -336084,7 +336084,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Литой</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="">хром</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u37268" selling_type="r" available="true">
         <name>Смеситель для ванны латунь AIM черный матовый DG00731 (matte black)</name>
@@ -336211,7 +336211,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Литой</param>
         <param name="Тип крепления смесителя" unit="">На борт</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="">хром</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u37270" selling_type="r" available="true">
         <name>Смеситель для умывальника латунь AIM черный матовый DG01210 (matte black)</name>
@@ -336399,7 +336399,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Литой</param>
         <param name="Тип крепления смесителя" unit="">На борт</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="">хром</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u37273" selling_type="r" available="true">
         <name>Смеситель для биде латунь AIM  черный матовый DG01260 (matte black)</name>
@@ -336524,7 +336524,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Литой</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="">хром</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u37275" selling_type="r" available="true">
         <name>Смеситель для ванны латунь AIM черный матовый DG01230 (matte black)</name>
@@ -336709,7 +336709,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип механизма смешивания" unit="">Картридж</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="">хром</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u37278" selling_type="r" available="true">
         <name>Смеситель для душевой кабины AIM черный матовый DG01240 (matte black)</name>
@@ -336890,7 +336890,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Высокий</param>
         <param name="Тип крепления смесителя" unit="">На борт</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="">хром</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u37281" selling_type="r" available="true">
         <name>Смеситель для кухонной мойки AIM черный матовый DG01250 (matte black)</name>
@@ -337075,7 +337075,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Длинный</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="">хром</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u37284" selling_type="r" available="true">
         <name>Смеситель для кухонной мойки AIM настенный черный матовый DG01252 (matte black)</name>
@@ -337264,7 +337264,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Поворотный</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="">хром</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u37288" selling_type="r" available="true">
         <name>Душевая система AIM в комплекте черный матовый DG01242 (matte black)</name>
@@ -337452,7 +337452,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип механизма смешивания" unit="">Картридж</param>
         <param name="Тип гусака" unit="">Литой</param>
         <param name="Тип крепления смесителя" unit="">На борт</param>
-        <param name="Цвет смесителя" unit="">хром</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u37291" selling_type="r" available="true">
         <name>Смеситель для умывальника латунь AIM черный матовый DG13610 (matte black)</name>
@@ -337569,7 +337569,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип механизма смешивания" unit="">Картридж</param>
         <param name="Тип гусака" unit="">Литой</param>
         <param name="Тип крепления смесителя" unit="">На борт</param>
-        <param name="Цвет смесителя" unit="">хром</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u37293" selling_type="r" available="true">
         <name>Смеситель для умывальника AIM удлиненный корпус черный матовый DG13611 (matte black)</name>
@@ -337691,7 +337691,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Короткий</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="">хром</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u37295" selling_type="r" available="true">
         <name>Смеситель для ванны латунь AIM черный матовий DG13630 (matte black)</name>
@@ -337814,7 +337814,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип смесителя" unit="">Картриджный</param>
         <param name="Тип механизма смешивания" unit="">Картридж</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
-        <param name="Цвет смесителя" unit="">хром</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u37297" selling_type="r" available="true">
         <name>Смеситель для душевой кабины AIM черный матовый DG13690 (matte black)</name>
@@ -337993,7 +337993,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Область применения смесителя" unit="">Душ</param>
         <param name="Тип смесителя" unit="">Картриджный</param>
         <param name="Тип механизма смешивания" unit="">Картридж</param>
-        <param name="Цвет смесителя" unit="">хром</param>
+        <param name="Цвет смесителя" unit="" />
         <param name="Тип крепления смесителя" unit="">Встроенный</param>
       </offer>
       <offer id="rs4u37301" selling_type="r" available="true">
@@ -338179,7 +338179,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Комплект поставки" unit="">крепежи, паспорт, гарантия</param>
         <param name="Область применения смесителя" unit="">Душ</param>
         <param name="Тип гусака" unit="">Длинный</param>
-        <param name="Цвет смесителя" unit="">хром</param>
+        <param name="Цвет смесителя" unit="" />
         <param name="Тип крепления смесителя" unit="">Встроенный</param>
       </offer>
       <offer id="rs4u37304" selling_type="r" available="true">
@@ -338311,7 +338311,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип смесителя" unit="">Картриджный</param>
         <param name="Тип механизма смешивания" unit="">Картридж</param>
         <param name="Тип гусака" unit="">Длинный</param>
-        <param name="Цвет смесителя" unit="">хром</param>
+        <param name="Цвет смесителя" unit="" />
         <param name="Тип крепления смесителя" unit="">Встроенный</param>
       </offer>
       <offer id="rs4u37306" selling_type="r" available="true">
@@ -338431,7 +338431,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип механизма смешивания" unit="">Картридж</param>
         <param name="Тип гусака" unit="">Литой</param>
         <param name="Тип крепления смесителя" unit="">Встроенный</param>
-        <param name="Цвет смесителя" unit="">хром</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u37308" selling_type="r" available="true">
         <name>Смеситель для умывальника скрытого монтажа латунь AIM черный матовый DG503 (matte black)</name>
@@ -338608,7 +338608,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Встроенный</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="">хром</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u37315" selling_type="r" available="false">
         <name>Душевая система AIM со смесителем на 4 функции черная матовая DG10745 (matte black)</name>
@@ -338878,7 +338878,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Встроенный</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="">хром</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u37319" selling_type="r" available="true">
         <name>Душевая система AIM со смесителем на 3 функции  черный матовый DG06344 (matte black)</name>
@@ -339008,7 +339008,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Встроенный</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="">хром</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u37321" selling_type="r" available="true">
         <name>Душевая система AIM со смесителем на 3 функции  черный матовый DG06344-2 (matte black)</name>
@@ -341348,7 +341348,7 @@ ISO 2548
         <param name="Целевое назначение" unit="">Водоснабжение</param>
         <param name="Тип упаковки" unit="">Полиэтилен</param>
         <param name="Регистрация бренда" unit="">Украина</param>
-        <param name="Температура жидкости, до" unit="">+90°</param>
+        <param name="Температура жидкости, до" unit="" />
       </offer>
       <offer id="rs4u37500" selling_type="r" available="true">
         <name>Мембрана для гидроакум. Lemon D.90 24л. с хвостом EPDM toHacocи 1/50</name>
@@ -341403,7 +341403,7 @@ ISO 2548
         <param name="Целевое назначение" unit="">Водоснабжение</param>
         <param name="Тип упаковки" unit="">Полиэтилен</param>
         <param name="Регистрация бренда" unit="">Украина</param>
-        <param name="Температура жидкости, до" unit="">+90°</param>
+        <param name="Температура жидкости, до" unit="" />
       </offer>
       <offer id="rs4u37501" selling_type="r" available="true">
         <name>Мембрана для гидроакум. Lemon D.90 36-60л. EPDM toHacocи с хвостом 1/30</name>
@@ -341459,7 +341459,7 @@ ISO 2548
         <param name="Тип упаковки" unit="">Полиэтилен</param>
         <param name="Регистрация бренда" unit="">Украина</param>
         <param name="Емкость бака (л)" unit="">60 л</param>
-        <param name="Температура жидкости, до" unit="">+90°</param>
+        <param name="Температура жидкости, до" unit="" />
       </offer>
       <offer id="rs4u37502" selling_type="r" available="true">
         <name>Мембрана для гидроакум. Lemon D.90 80-100л. EPDM toHacocи с хвостом 1/20</name>
@@ -341515,7 +341515,7 @@ ISO 2548
         <param name="Целевое назначение" unit="">Водоснабжение</param>
         <param name="Тип упаковки" unit="">Полиэтилен</param>
         <param name="Регистрация бренда" unit="">Украина</param>
-        <param name="Температура жидкости, до" unit="">+90°</param>
+        <param name="Температура жидкости, до" unit="" />
       </offer>
       <offer id="rs4u37539" selling_type="r" available="true">
         <name>D-JSWm-15H Насос центробежный 1,1кВт Qmax 75л/хв, H59m</name>
@@ -346790,7 +346790,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип механизма смешивания" unit="">Картридж</param>
         <param name="Тип гусака" unit="">Литой</param>
         <param name="Тип крепления смесителя" unit="">На борт</param>
-        <param name="Цвет смесителя" unit="">хром</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u37797" selling_type="r" available="false">
         <name>Американка с внутренней резьбой PPR Ø20x1/2" серый цвет ASCO® 1/240 шт</name>
@@ -349743,7 +349743,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип механизма смешивания" unit="">Картридж</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">эмаль </param>
-        <param name="Цвет смесителя" unit="">Чорний/Золото</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u37889" selling_type="r" available="true">
         <name>Смеситель для умывальника MILLZ черный-золото MRS-AL-B-13(Black&amp;Gold) 1/12</name>
@@ -349795,7 +349795,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип механизма смешивания" unit="">Картридж</param>
         <param name="Тип крепления смесителя" unit="">На борт</param>
         <param name="Покрытие" unit="">эмаль </param>
-        <param name="Цвет смесителя" unit="">Чорний/Золото</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u37890" selling_type="r" available="true">
         <name>Смеситель для умывальника MILLZ золото MRS-AL-B-13(Gold) 1/12</name>
@@ -349844,7 +349844,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип механизма смешивания" unit="">Картридж</param>
         <param name="Тип крепления смесителя" unit="">На борт</param>
         <param name="Покрытие" unit="">эмаль </param>
-        <param name="Цвет смесителя" unit="">ЗОЛОТО</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u37891" selling_type="r" available="true">
         <name>Смеситель для кухонной мойки MILLZ черный-золото MRS-AL-A-22(Black&amp;Gold) 1/12</name>
@@ -349898,7 +349898,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип механизма смешивания" unit="">Картридж</param>
         <param name="Тип крепления смесителя" unit="">На борт</param>
         <param name="Покрытие" unit="">эмаль </param>
-        <param name="Цвет смесителя" unit="">Чорний/Золото</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u37892" selling_type="r" available="true">
         <name>Смеситель для кухонной мойки MILLZ золото MRS-AL-A-22(Gold) 1/12</name>
@@ -349947,7 +349947,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип механизма смешивания" unit="">Картридж</param>
         <param name="Тип крепления смесителя" unit="">На борт</param>
         <param name="Покрытие" unit="">эмаль </param>
-        <param name="Цвет смесителя" unit="">ЗОЛОТО</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u37893" selling_type="r" available="true">
         <name>Смеситель для гигиенического душа кран-буксовый MILLZ черный MRS-AL-D2(Black) 1/20</name>
@@ -350257,7 +350257,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип механизма смешивания" unit="">Картридж</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">эмаль </param>
-        <param name="Цвет смесителя" unit="">ЗОЛОТО</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u37900" selling_type="r" available="true">
         <name>Смеситель для ванны короткий гусак  MILLZ черный-золото MRS-AL-F1(Black&amp;Gold) 1/10</name>
@@ -350310,7 +350310,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип механизма смешивания" unit="">Картридж</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">эмаль </param>
-        <param name="Цвет смесителя" unit="">Чорний/Золото</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u37901" selling_type="r" available="true">
         <name>Смеситель для ванны короткий гусак MILLZ черный MRS-AL-F2(Black) 1/10</name>
@@ -350517,7 +350517,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип механизма смешивания" unit="">Картридж</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">эмаль </param>
-        <param name="Цвет смесителя" unit="">ЗОЛОТО</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u37905" selling_type="r" available="true">
         <name>Смеситель для ванны короткий гусак MILLZ черный-золото MRS-AL-F2(Black&amp;Gold) 1/10</name>
@@ -350571,7 +350571,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Литой</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">эмаль </param>
-        <param name="Цвет смесителя" unit="">Чорний/Золото</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u37931" selling_type="r" available="true">
         <name>Гофротруба унитазная армированная 110/410мм для пластиковой канализации MILLZ 1/30</name>
@@ -351906,7 +351906,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Литой</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="">хром</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u37986" selling_type="r" available="true">
         <name>Гигиенический набор MILLZ черный MRS-P-039</name>
@@ -351990,7 +351990,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Литой</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="">хром</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u37988" selling_type="r" available="true">
         <name>Гигиенический набор MILLZ черный MRS-P-041</name>
@@ -355308,7 +355308,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Литой</param>
         <param name="Тип крепления смесителя" unit="">На борт</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="">хром</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u38282" selling_type="r" available="true">
         <name>Смеситель для раковины с бок. ручкой, латунь, черный матовый AIM, DG06514 black matte</name>
@@ -355510,7 +355510,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Литой</param>
         <param name="Тип крепления смесителя" unit="">На борт</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="">хром</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u38286" selling_type="r" available="true">
         <name>Смеситель для раковины, латунь, черный матовый AIM, DG06510-1 black matte</name>
@@ -355710,7 +355710,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Высокий</param>
         <param name="Тип крепления смесителя" unit="">На борт</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="">хром</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u38290" selling_type="r" available="true">
         <name>Смеситель для раковины удлиненный корп, латунь, латунь, черный матовый AIM, DG06511-1 black matte</name>
@@ -355912,7 +355912,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Поворотный</param>
         <param name="Тип крепления смесителя" unit="">На борт</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="">хром</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u38294" selling_type="r" available="true">
         <name>Смеситель для мойки, латунь, черный матовый AIM, DG06550 black matte</name>
@@ -356118,7 +356118,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Короткий</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="">хром</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u38298" selling_type="r" available="true">
         <name>Смеситель для ванны, латунь, черный матовый AIM, DG06530 black matte</name>
@@ -356320,7 +356320,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип механизма смешивания" unit="">Картридж</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="">хром</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u38302" selling_type="r" available="true">
         <name>Смеситель для душ. кабины, латунь, черный матовый AIM, DG06540 black matte</name>
@@ -356523,7 +356523,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Встроенный</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="">хром</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u38306" selling_type="r" available="true">
         <name>Душевая стойка в комплекте, черный матовый AIM,DG06544-1 black matte</name>
@@ -356724,7 +356724,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Поворотный</param>
         <param name="Тип крепления смесителя" unit="">На борт</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="">хром</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u38310" selling_type="r" available="true">
         <name>Смеситель для раковины серии ELEPHANT, поворот 360", латунь, хром AIM,DG04710-2 chrome</name>
@@ -356769,7 +356769,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Поворотный</param>
         <param name="Тип крепления смесителя" unit="">На борт</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="">хром</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u38311" selling_type="r" available="true">
         <name>Смеситель для раковины серии ELEPHANT, поворот 360", латунь, хром AIM,DG04710-3 chrome</name>
@@ -356815,7 +356815,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Поворотный</param>
         <param name="Тип крепления смесителя" unit="">На борт</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="">хром</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u38312" selling_type="r" available="true">
         <name>Смеситель для раковины серии ELEPHANT, поворот 360", латунь, хром AIM,DG04710-4 chrome</name>
@@ -356860,7 +356860,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Поворотный</param>
         <param name="Тип крепления смесителя" unit="">На борт</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="">хром</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u38313" selling_type="r" available="true">
         <name>Смеситель для раковины серии ELEPHANT, удлиненный, поворот 360", латунь, хром AIM,DG04711 chrome</name>
@@ -356908,7 +356908,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Поворотный</param>
         <param name="Тип крепления смесителя" unit="">На борт</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="">хром</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u38314" selling_type="r" available="true">
         <name>Смеситель для душа серии ELEPHANT, латунь, хром AIM,DG04730-2 chrome</name>
@@ -356960,7 +356960,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Поворотный</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="">хром</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u38315" selling_type="r" available="true">
         <name>Смеситель для душа со стойкой серии ELEPHANT, латунь, хром AIM,DG04730-1 chrome</name>
@@ -357010,7 +357010,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Поворотный</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="">хром</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u38316" selling_type="r" available="true">
         <name>Смеситель для умывальника латунь AIM хром DG01810-7 (chrome)</name>
@@ -357054,7 +357054,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Литой</param>
         <param name="Тип крепления смесителя" unit="">На борт</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="">хром</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u38317" selling_type="r" available="true">
         <name>Смеситель для умывальника латунь AIM графитовый DG01810-7 (gun grey)</name>
@@ -357143,7 +357143,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Литой</param>
         <param name="Тип крепления смесителя" unit="">На борт</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="">хром</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u38319" selling_type="r" available="true">
         <name>Смеситель для умывальника AIM удлиненный корпус графитовый DG01811-5 (gun grey)</name>
@@ -357235,7 +357235,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Поворотный</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="">хром</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u38321" selling_type="r" available="true">
         <name>Смеситель для ванны кор. поворот. гусак серии KEYS, латунь, графитовый AIM,DG01730 gun grey</name>
@@ -357329,7 +357329,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип механизма смешивания" unit="">Картридж</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="">хром</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u38323" selling_type="r" available="true">
         <name>Смеситель для душа серии KEYS, латунь, графитовый AIM, DG01740 gun grey</name>
@@ -357420,7 +357420,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип крепления смесителя" unit="">На борт</param>
         <param name="Покрытие" unit="">Хром</param>
         <param name="Особенности" unit="">выдвижная лейка</param>
-        <param name="Цвет смесителя" unit="">хром</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u38325" selling_type="r" available="true">
         <name>Смеситель для мойки вытяжн. лейка, латунь, черный матовый AIM, DG16057- black matte</name>
@@ -357611,7 +357611,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип крепления смесителя" unit="">На борт</param>
         <param name="Покрытие" unit="">Хром</param>
         <param name="Особенности" unit="">выдвижная лейка</param>
-        <param name="Цвет смесителя" unit="">хром</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u38329" selling_type="r" available="true">
         <name>Смеситель для мойки вытяжн. лейка, латунь, черный матовый AIM,DG16057-S black matte</name>
@@ -357815,7 +357815,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип смесителя" unit="">Картриджный</param>
         <param name="Тип механизма смешивания" unit="">Картридж</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="">хром</param>
+        <param name="Цвет смесителя" unit="" />
         <param name="Тип крепления смесителя" unit="">Встроенный</param>
       </offer>
       <offer id="rs4u38333" selling_type="r" available="true">
@@ -357974,7 +357974,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип смесителя" unit="">Картриджный</param>
         <param name="Тип механизма смешивания" unit="">Картридж</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="">хром</param>
+        <param name="Цвет смесителя" unit="" />
         <param name="Тип крепления смесителя" unit="">Встроенный</param>
       </offer>
       <offer id="rs4u38336" selling_type="r" available="true">
@@ -358120,7 +358120,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип механизма смешивания" unit="">Картридж</param>
         <param name="Тип гусака" unit="">Литой</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="">хром</param>
+        <param name="Цвет смесителя" unit="" />
         <param name="Тип крепления смесителя" unit="">Встроенный</param>
       </offer>
       <offer id="rs4u38339" selling_type="r" available="true">
@@ -358275,7 +358275,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип смесителя" unit="">Картриджный</param>
         <param name="Тип механизма смешивания" unit="">Картридж</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="">хром</param>
+        <param name="Цвет смесителя" unit="" />
         <param name="Тип крепления смесителя" unit="">Встроенный</param>
       </offer>
       <offer id="rs4u38342" selling_type="r" available="true">
@@ -358429,7 +358429,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Литой</param>
         <param name="Тип крепления смесителя" unit="">Встроенный</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="">хром</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u38345" selling_type="r" available="true">
         <name>Комплект для раковины (монтир. в стену), графитовый AIM,DG504 gun grey</name>
@@ -358572,7 +358572,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Литой</param>
         <param name="Тип крепления смесителя" unit="">Встроенный</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="">хром</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u38348" selling_type="r" available="true">
         <name>Комплект для раковины (монтир. в стену), графитовый AIM,DG510 gun grey</name>
@@ -358861,7 +358861,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Литой</param>
         <param name="Тип крепления смесителя" unit="">На борт</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="">хром</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u38373" selling_type="r" available="true">
         <name>Смеситель для ванны MILLZ литой корпус MZA 3-A182-40 хром</name>
@@ -358910,7 +358910,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Литой</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="">хром</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u38374" selling_type="r" available="true">
         <name>Смеситель для душевой кабины MILLZ хром MZA 5-A182-40</name>
@@ -358994,7 +358994,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Поворотный</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="">хром</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u38376" selling_type="r" available="true">
         <name>Смеситель для ванны излив поворотный MILLZ хром MZJ 60D-A182-40</name>
@@ -359039,7 +359039,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип смесителя" unit="">Картриджный</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="">хром</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u38377" selling_type="r" available="true">
         <name>Смеситель для кухни, боковая ручка, хром MILLZ</name>
@@ -359615,7 +359615,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Поворотный</param>
         <param name="Тип крепления смесителя" unit="">Гайка</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="">хром</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u38391" selling_type="r" available="true">
         <name>Смеситель для умывальника MILLZ хром MZ11A-В045-35</name>
@@ -359706,7 +359706,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Поворотный</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="">хром</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u38393" selling_type="r" available="true">
         <name>Смеситель для душевой кабины MILLZ хром MZH 5-В045-35</name>
@@ -359793,7 +359793,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Поворотный</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="">хром</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u38395" selling_type="r" available="true">
         <name>Смеситель для кухонной мойки MILLZ боковая ручка MZH 7-В045-35 хром</name>
@@ -360045,7 +360045,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Поворотный</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="">хром</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u38401" selling_type="r" available="true">
         <name>Смеситель для кухонной мойки MILLZ буксовый ручки-крестики MZA A7-C102  хром 2/20</name>
@@ -360165,7 +360165,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Поворотный</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="">хром</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u38404" selling_type="r" available="true">
         <name>Смеситель для кухонной мойки MILLZ буксовый ручки-крестики MZA B7-C005  хром 2/20</name>
@@ -360209,7 +360209,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип кранбуксы" unit="">Керамика</param>
         <param name="Покрытие" unit="">Хром</param>
         <param name="Особенности" unit="">2 шт в коробке</param>
-        <param name="Цвет смесителя" unit="">хром</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u38405" selling_type="r" available="true">
         <name>Монокран для умывальника MILLZ хром MZA B10-C005 2/20</name>
@@ -360331,7 +360331,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Поворотный</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="">хром</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u38408" selling_type="r" available="true">
         <name>Смеситель для ванны излив поворотный MILLZ хром MZX G6-C027</name>
@@ -360374,7 +360374,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип механизма смешивания" unit="">Кранбукса</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="">хром</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u38409" selling_type="r" available="true">
         <name>Смеситель для кухонной мойки MILLZ боковая ручка MZX G7B-C027 хром</name>
@@ -360498,7 +360498,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Поворотный</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="">хром</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u38412" selling_type="r" available="true">
         <name>Смеситель для ванны излив поворотный MILLZ хром MZX I6-C027</name>
@@ -360539,7 +360539,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Поворотный</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="">хром</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u38413" selling_type="r" available="true">
         <name>Смеситель для умывальника MILLZ хром MZ-NOG1</name>
@@ -360582,7 +360582,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Литой</param>
         <param name="Тип крепления смесителя" unit="">Гайка</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="">хром</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u38415" selling_type="r" available="true">
         <name>Смеситель для кухонной мойки MILLZ боковая ручка MZ-NOG4-A хром</name>
@@ -360670,7 +360670,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Короткий</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="">хром</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u38417" selling_type="r" available="true">
         <name>Смеситель для ванны излив поворотный MILLZ хром MZ-NOG-7</name>
@@ -360717,7 +360717,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Поворотный</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="">хром</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u38418" selling_type="r" available="true">
         <name>Смеситель для умывальника MILLZ хром MZ-KTB1-168</name>
@@ -360849,7 +360849,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Литой</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="">хром</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u38421" selling_type="r" available="true">
         <name>Смеситель для душевой кабины MILLZ хром MZ-KTB5-168</name>
@@ -360934,7 +360934,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Плоский</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="">хром</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u38423" selling_type="r" available="true">
         <name>Смеситель для умывальника MILLZ хром MZ-KTC1-168</name>
@@ -360977,7 +360977,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Литой</param>
         <param name="Тип крепления смесителя" unit="">Гайка</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="">хром</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u38424" selling_type="r" available="true">
         <name>Смеситель для кухонной мойки MILLZ боковая ручка MZ-KTC2-168 хром</name>
@@ -361068,7 +361068,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Литой</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="">хром</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u38426" selling_type="r" available="true">
         <name>Смеситель для душевой кабины MILLZ хром MZ-KTC5-168</name>
@@ -361152,7 +361152,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Поворотный</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="">хром</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u38428" selling_type="r" available="true">
         <name>Смеситель для ванны излив поворотный MILLZ черный матовый MZ-JXE 6-B046KB-40</name>
@@ -361199,7 +361199,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Поворотный</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">эмаль </param>
-        <param name="Цвет смесителя" unit="">хром</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u38430" selling_type="r" available="true">
         <name>Сварочный аппарат плоский 650вт Ø20-32 с регул.нагрева ASCO</name>
@@ -361597,7 +361597,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Длинный</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">эмаль </param>
-        <param name="Цвет смесителя" unit="">ЗОЛОТО</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u38470" selling_type="r" available="true">
         <name>Смеситель для ванны MILLZ черный-золото MRS-AL-F10 (Black&amp;Gold) 1/10</name>
@@ -361644,7 +361644,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Длинный</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">эмаль </param>
-        <param name="Цвет смесителя" unit="">Чорний/Золото</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u38475" selling_type="r" available="true">
         <name>Реле давления с защитой сухого хода toНасосы гайка 1/4"В 1,4-2,8bar 10.26.RS.PС-2А</name>
@@ -362416,7 +362416,7 @@ ISO 2548</description_ua>
         <param name="Страна" unit="">Китай</param>
         <param name="Назначение" unit="">Вода</param>
         <param name="Класc товара" unit="">Премиум</param>
-        <param name="Вес, кг" unit="">29</param>
+        <param name="Вес, кг" unit="" />
         <param name="Материал изделия" unit="">Сталь с эмалевым покрытием </param>
         <param name="Цвет" unit="">Белый</param>
         <param name="Целевое назначение" unit="">Водоснабжение/отопление</param>
@@ -362664,7 +362664,7 @@ ISO 2548</description_ua>
         <param name="Большая упаковка" unit="" />
         <param name="Назначение" unit="">Вода</param>
         <param name="Класc товара" unit="">Премиум</param>
-        <param name="Вес, кг" unit="">24</param>
+        <param name="Вес, кг" unit="" />
         <param name="Материал изделия" unit="">Сталь с эмалевым покрытием </param>
         <param name="Цвет" unit="">Белый</param>
         <param name="Целевое назначение" unit="">Водоснабжение/отопление</param>
@@ -362726,7 +362726,7 @@ ISO 2548</description_ua>
         <param name="Тип бойлера" unit="">мокрый тэн</param>
         <param name="Время нагрева, ч" unit="">0,22</param>
         <param name="Объём, л" unit="">10</param>
-        <param name="Габариты (ВхШхГ)" unit="">324х324х315</param>
+        <param name="Габариты (ВхШхГ)" unit="" />
         <param name="Количество тэнов" unit="" />
         <param name="Тип управления" unit="">Механический</param>
         <param name="Толщина изоляционного слоя, мм" unit="" />
@@ -365775,7 +365775,7 @@ ISO 2548
         <param name="Водородный показатель воды (рН)" unit="">4-10</param>
         <param name="Общая минерализация воды, г/м³" unit="">1500</param>
         <param name="Тип питания" unit="">Сеть</param>
-        <param name="Модель насоса" unit="">WQD</param>
+        <param name="Модель насоса" unit="" />
       </offer>
       <offer id="rs4u38667" selling_type="r" available="true">
         <name>WQD10-7-0.75kW Насос дренажно-фекальный с ножом H11(7) Q308(160)л/мин., кабель 7м. toНасоси</name>
@@ -365856,7 +365856,7 @@ ISO 2548
         <param name="Водородный показатель воды (рН)" unit="">4-10</param>
         <param name="Общая минерализация воды, г/м³" unit="">1500</param>
         <param name="Тип питания" unit="">Сеть</param>
-        <param name="Модель насоса" unit="">WQD</param>
+        <param name="Модель насоса" unit="" />
       </offer>
       <offer id="rs4u38668" selling_type="r" available="false">
         <name>WQD10-10-1.1kW Насос дренажно-фекальный H15(10) Q415(167)л/мин., кабель 7м. toНасоси</name>
@@ -365937,7 +365937,7 @@ ISO 2548
         <param name="Водородный показатель воды (рН)" unit="">4-10</param>
         <param name="Общая минерализация воды, г/м³" unit="">1500</param>
         <param name="Тип питания" unit="">Сеть</param>
-        <param name="Модель насоса" unit="">WQD</param>
+        <param name="Модель насоса" unit="" />
       </offer>
       <offer id="rs4u38669" selling_type="r" available="true">
         <name>WQD12-13-1.5kW Насос дренажно-фекальный H18(12) Q380(217)л/мин., кабель 7м. toНасоси</name>
@@ -366018,7 +366018,7 @@ ISO 2548
         <param name="Водородный показатель воды (рН)" unit="">4-10</param>
         <param name="Общая минерализация воды, г/м³" unit="">1500</param>
         <param name="Тип питания" unit="">Сеть</param>
-        <param name="Модель насоса" unit="">WQD</param>
+        <param name="Модель насоса" unit="" />
       </offer>
       <offer id="rs4u38670" selling_type="r" available="true">
         <name>QDP750B Насос дренажный H9(6) Q135(75)л/мин, 0.75кВт,кабель 5м toНасосы</name>
@@ -366200,7 +366200,7 @@ ISO 2548
         <param name="Водородный показатель воды (рН)" unit="">4-10</param>
         <param name="Общая минерализация воды, г/м³" unit="">1500</param>
         <param name="Тип питания" unit="">Сеть</param>
-        <param name="Модель насоса" unit="">WQD</param>
+        <param name="Модель насоса" unit="" />
       </offer>
       <offer id="rs4u38672" selling_type="r" available="true">
         <name>3SDm2/8B Насос скважин. центр.,0,25kW (1.8m3/ч.,29m.), 25м каб.+ 25м.шнур toHacocи</name>
@@ -367024,7 +367024,7 @@ ISO 2548
         <param name="Большая упаковка" unit="" />
         <param name="Назначение" unit="">Вода</param>
         <param name="Класc товара" unit="">Стандарт</param>
-        <param name="Вес, кг" unit="">24</param>
+        <param name="Вес, кг" unit="" />
         <param name="Материал изделия" unit="">Сталь с эмалевым покрытием </param>
         <param name="Цвет" unit="">Белый</param>
         <param name="Целевое назначение" unit="">Водоснабжение/отопление</param>
@@ -367076,7 +367076,7 @@ ISO 2548
         <param name="Тип смесителя" unit="">Картриджный</param>
         <param name="Тип механизма смешивания" unit="">Картридж</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="">хром</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u38842" selling_type="r" available="true">
         <name>Электр. реле давления 1,5кВт с двойной защитой + кабель toHacocы</name>
@@ -367284,7 +367284,7 @@ ISO 2548
         <param name="Страна" unit="">Китай</param>
         <param name="Назначение" unit="">Вода</param>
         <param name="Класc товара" unit="">Премиум</param>
-        <param name="Вес, кг" unit="">18</param>
+        <param name="Вес, кг" unit="" />
         <param name="Материал изделия" unit="">Сталь с эмалевым покрытием </param>
         <param name="Цвет" unit="">Белый</param>
         <param name="Целевое назначение" unit="">Водоснабжение/отопление</param>
@@ -367334,7 +367334,7 @@ ISO 2548
         <param name="Страна" unit="">Китай</param>
         <param name="Назначение" unit="">Вода</param>
         <param name="Класc товара" unit="">Премиум</param>
-        <param name="Вес, кг" unit="">28</param>
+        <param name="Вес, кг" unit="" />
         <param name="Материал изделия" unit="">Сталь с эмалевым покрытием </param>
         <param name="Цвет" unit="">Белый</param>
         <param name="Целевое назначение" unit="">Водоснабжение/отопление</param>
@@ -387352,7 +387352,7 @@ ISO 2548
         <personal_price>9.47</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>0</stock_quantity>
-        <main_stock_quantity>3</main_stock_quantity>
+        <main_stock_quantity>5</main_stock_quantity>
         <name>Смеситель для умывальника EcoMix ENERGO E-GEZ-101</name>
         <description>Смеситель для умывальника EcoMIX E-GEZ-101 серия Energo&lt;br&gt;Смесители EcoMIX отличаются своим облегченным дизайном, удобством в использовании и доступны в цене.&lt;br&gt;Комплектация:&lt;br&gt;Смеситель&lt;br&gt;Шланги для подключения&lt;br&gt;Картридж 40 диаметр&lt;br&gt;Тип крепления - шпильки</description>
         <param name="Страна происхождения">Китай</param>
@@ -402749,7 +402749,7 @@ ISO 2548
         <personal_price>41.77</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>1</stock_quantity>
-        <main_stock_quantity>8</main_stock_quantity>
+        <main_stock_quantity>10</main_stock_quantity>
         <name>Смеситель гигиенический Globus Lux Niagara GLN-0-106MIX</name>
         <description>Смеситель гигиенический для биде Globus Lux GLN-0-106MIX&lt;br&gt;Страна-производитель товара: Китай&lt;br&gt;Вид монтажа: Настенный&lt;br&gt;Вид смесителя: Однорычажный&lt;br&gt;Тип излива: без излива&lt;br&gt;Длина шланга: 100 см&lt;br&gt;Кол-во типов струи: 1&lt;br&gt;Материал: Латунь&lt;br&gt;Цвет изделия: Хром&lt;br&gt;Габариты упаковки (ВхШхГ): 28х18х8 см&lt;br&gt;Вес в упаковке: 1,5 кг&lt;br&gt;Вес: 1,25  кг&lt;br&gt;Гарантия: 24 месяца официальной гарантии от производителя.&lt;br&gt;&lt;br&gt;Преимущества смесителей Globus Lux:&lt;br&gt;1. Долговечность и безотказность в эксплуатации&lt;br&gt;2. Элегантность форм, прочность и надежность&lt;br&gt;3. Высокая функциональность&lt;br&gt;4. Использование качественных экологически чистых материалов&lt;br&gt;5. Инновационные технологии производства&lt;br&gt;6. Корпуса изготовлены из латуни с содержанием меди не менее 70%</description>
         <param name="Страна происхождения">Китай</param>
@@ -458110,7 +458110,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Поворотный</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="">хром</param>
+        <param name="Цвет смесителя" unit="" />
       </offer>
       <offer id="rs4u37340" selling_type="r" available="true">
         <name>Сифон Перламутр Тюльпан эконом. пластиковый выпуск L800  COS 1/25</name>
@@ -458340,7 +458340,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип бойлера" unit="">мокрый тэн</param>
         <param name="Время нагрева, ч" unit="">0,22</param>
         <param name="Объём, л" unit="">10</param>
-        <param name="Габариты (ВхШхГ)" unit="">324х324х315</param>
+        <param name="Габариты (ВхШхГ)" unit="" />
         <param name="Количество тэнов" unit="" />
         <param name="Тип управления" unit="">Механический</param>
         <param name="Толщина изоляционного слоя, мм" unit="" />
@@ -493842,7 +493842,7 @@ AIM - це відомий завод-виробник, що має високи�
         <personal_price>17.12</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>0</stock_quantity>
-        <main_stock_quantity>0</main_stock_quantity>
+        <main_stock_quantity>2</main_stock_quantity>
         <name>Смеситель для кухни DOMINO BLITZ DBC-104</name>
         <description>Смеситель для кухни DOMINO BLITZ DBC-104 со стены&lt;br&gt;&lt;br&gt;Комплектация:&lt;br&gt;Смеситель&lt;br&gt;Экцентрики&lt;br&gt;Декоративные чашки&lt;br&gt;&lt;br&gt;ТМ «Domino» - это производство качественных смесителей для ванной и кухни.&lt;br&gt;Отличительной чертой изделий ТМ «Domino» является качество материалов и мастерство дизайнеров, которые передают через свои изделия атмосферу надежности и одновременно изысканности.&lt;br&gt;Компания всегда идет в ногу со временем, в результате смесители Domino соответствуют современным технологиям и качества материалов.&lt;br&gt;Достаточно купить продукцию ТМ «Domino» для собственного дома и можно забыть о проблеме неудобных смесителей или душевых систем на многие годы.&lt;br&gt;Продукция ТМ «Domino» является образцом баланса сравнительно невысокой цены и высокого качества.&lt;br&gt;&lt;br&gt;Преимущества смесителей DOMINO:&lt;br&gt;1. Удобство в эксплуатации.&lt;br&gt;2. Сверхлегкое управление.&lt;br&gt;3. Элегантность форм и надежность.&lt;br&gt;4. Керамический узел смешивания.&lt;br&gt;5. Современный картридж.&lt;br&gt;6. Подходит для проточных нагревателей.&lt;br&gt;7. Аэратор с пластиковой сеткой.&lt;br&gt;8. Высокая функциональность.</description>
         <param name="Страна происхождения">Китай</param>
@@ -595473,7 +595473,7 @@ AIM - це відомий завод-виробник, що має високи�
         <picture>https://cdn.olinfrastructure.com/productfile/1639c177-4051-47a7-8626-b96f90e53beb/image_01.jpg</picture>
         <vendor>EUROPRODUCT</vendor>
         <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
+        <availabilityStatus>Малий залишок</availabilityStatus>
         <name>Змішувач для ванни EP MF 143 (EP0070)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>EP0070</vendorCode>
