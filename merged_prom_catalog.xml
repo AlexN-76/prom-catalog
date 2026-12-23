@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<yml_catalog date="2026-12-23 00:02">
+<yml_catalog date="2026-12-23 08:02">
   <shop>
     <name>PlumberShop Suppliers Catalog</name>
     <company>Сантехник</company>
@@ -73,6 +73,8 @@
       <category id="c1_367" parentId="c1_224">Зеркала напольные</category>
       <category id="c1_390" parentId="c1_367" portal_id="130102">Зеркала напольные с подсветкой</category>
       <category id="c1_417" parentId="c1_367" portal_id="130102">Зеркала напольные без подсветки</category>
+      <category id="c1_451">Полотенцесушители</category>
+      <category id="c1_476" parentId="c1_451" portal_id="13240205">Сушилки для полотенец электрические</category>
       <category id="c1_468">Душевые кабины и боксы</category>
       <category id="c1_69" parentId="c1_468">Душевые перегородки и двери в нишу</category>
       <category id="c1_722" parentId="c1_69" portal_id="154006">Шторы на ванну</category>
@@ -1399,7 +1401,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/1/6/16939/16939_7.jpg</picture>
         <name>Душевая стойка универсальная Qtap Plava на два потребителя 1015 мм прямоугольная QT1001CRM Chrome</name>
         <model>QT1001CRM</model>
-        <quantity_in_stock>88</quantity_in_stock>
+        <quantity_in_stock>87</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00023036</vendorCode>
         <description>Душевая стойка Qtap Plava (QT1001CRM) &amp;#8212; настенная, на два потребителя. В комплекте: шланг 1500 мм. Высота стойки 1015 мм. Материал &amp;#8212; латунь и ABS-пластик, цвет &amp;#8212; хром / белый, поверхность глянцевая. Гарантия 5 лет. Версия каталога: P9ECA</description>
@@ -12849,7 +12851,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/7/5/7598/7598_2.jpg</picture>
         <name>Клапан теплового сброса Icma 3/4" №267, 607</name>
         <model>90267AE05</model>
-        <quantity_in_stock>10</quantity_in_stock>
+        <quantity_in_stock>9</quantity_in_stock>
         <vendor>Icma</vendor>
         <vendorCode>SD00005048</vendorCode>
         <description>Клапан теплового сброса предохраняет котлы (к примеру, твердотопливные) от перегревания. При достижении значений рабочей температуры клапан открывается, и сливает горячую воду из котла, подмешивая в него холодную воду. Благодаря парафиновому элементу при достижении 95&amp;#176;C клапан открывает одновременно слив горячей воды из котла, и вход холодной воды необходимой для снижения рабочей температуры до установленных рабочих значений. Версия каталога: P9ECA</description>
@@ -17693,7 +17695,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/9/5/9562/9562_6.jpg</picture>
         <name>Предохранительный клапан Thermo Alliance Standart 1/2" ВР 2 бар SD2442</name>
         <model>SD2442</model>
-        <quantity_in_stock>85</quantity_in_stock>
+        <quantity_in_stock>83</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00007423</vendorCode>
         <description>Предохранительный клапан Thermo Alliance Standar 1/2" ВР 2 бар SD2442 применяется для контроля давления в системах отопления и водоснабжения. При достижении настроенного давления клапан срабатывает и не позволяет давлению в системе достичь опасных значений. Версия каталога: P9ECA</description>
@@ -17729,7 +17731,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/9/5/9563/9563_6.jpg</picture>
         <name>Предохранительный клапан Thermo Alliance Standart 1/2" ВР 2,5 бар SD24425</name>
         <model>SD24425</model>
-        <quantity_in_stock>70</quantity_in_stock>
+        <quantity_in_stock>68</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00007424</vendorCode>
         <description>Предохранительный клапан Thermo Alliance Standar 1/2" ВР 2,5 бар SD24425 применяется для контроля давления в системах отопления и водоснабжения. При достижении настроенного давления клапан срабатывает и не позволяет давлению в системе достичь опасных значений. Версия каталога: P9ECA</description>
@@ -17765,7 +17767,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/9/5/9564/9564_6.jpg</picture>
         <name>Предохранительный клапан Thermo Alliance Standart 1/2" ВР 3 бар SD2443</name>
         <model>SD2443</model>
-        <quantity_in_stock>53</quantity_in_stock>
+        <quantity_in_stock>51</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00007425</vendorCode>
         <description>Предохранительный клапан Thermo Alliance Standart 1/2" ВР 3 бар SD2443 применяется для контроля давления в системах отопления и водоснабжения. При достижении настроенного давления клапан срабатывает и не позволяет давлению в системе достичь опасных значений. Версия каталога: P9ECA</description>
@@ -19168,7 +19170,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/1/0/10135/10135_1.jpg</picture>
         <name>Шланг слив Thermo Alliance Standart для стиральной машины 500 см SD096W500</name>
         <model>SD096W500</model>
-        <quantity_in_stock>75</quantity_in_stock>
+        <quantity_in_stock>74</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00008523</vendorCode>
         <description>Шланг слив Thermo Alliance Standart для стиральной машины 500 см SD096W500 - гофрированный шланг из полипропилена, применяется для слива воды из стриральной машины. Версия каталога: P9ECA</description>
@@ -31213,7 +31215,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/1/8/18451/18451_9.jpg</picture>
         <name>Колонка газовая дымоходная Thermo Alliance JSD20-10QB 10 л EURO</name>
         <model>JSD2010QBEURO</model>
-        <quantity_in_stock>72</quantity_in_stock>
+        <quantity_in_stock>67</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00024548</vendorCode>
         <description>Газовая колонка Thermo Alliance дымоходная JSD20-10QB EURO 10 л &amp;#8212; это проточный водонагреватель, предназначенный для нагрева воды для хозяйственно-бытового использования. Среди преимуществ модели: высокое качество сборки, электронный дисплей, контроль дымоудаления и наличия пламени, защита от перегрева, автоматическая работа. Подробная инструкция содержит все необходимые сведения. Все работы по установке и введению в эксплуатацию должен выполнять только уполномоченный на это специалист. Версия каталога: P9ECA</description>
@@ -45119,7 +45121,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/3/4/34283/34283_7.jpg</picture>
         <name>Биде подвесное Qtap Crow 520х360х290 White QT05555370W</name>
         <model>QT05555370W</model>
-        <quantity_in_stock>30</quantity_in_stock>
+        <quantity_in_stock>29</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00040387</vendorCode>
         <description>Подвесное биде Qtap Crow размером 520&amp;#215;360&amp;#215;290 мм крепится на инсталляцию и оставляет пол свободным для уборки. Отверстие под смеситель уже есть, донный клапан и смеситель приобретаются отдельно. Глянцевая белая керамика гигиенична, легко моется и подойдет к унитазу этой же серии, производитель дает гарантию 27 лет. Версия каталога: P9ECA</description>
@@ -48214,7 +48216,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/3/4/34950/34950_7.jpg</picture>
         <name>Смеситель для кухни Lidz Aria 015F (k35) LDARI015FGRE34950 Grey</name>
         <model>LDARI015FGRE34950</model>
-        <quantity_in_stock>95</quantity_in_stock>
+        <quantity_in_stock>94</quantity_in_stock>
         <vendor>Lidz</vendor>
         <vendorCode>SD00041054</vendorCode>
         <description>Модель Lidz Aria 015F &amp;#8212; смеситель для кухни с поворотным изливом и удобной регулировкой температуры и напора одним рычагом. Поворотный излив длиной 205 мм обслуживает всю площадь мойки, а корпус из пищевой нержавеющей стали 304 гигиеничен и не боится коррозии. Серый оттенок гармонирует с мойками из искусственного камня, а производитель дает гарантию 20 лет. Версия каталога: P9ECA</description>
@@ -70742,7 +70744,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/3/43257/43257_3.jpg</picture>
         <name>Сиденье для унитаза Qtap Presto с микролифтом Slim QT26991217AW</name>
         <model>QT26991217AW</model>
-        <quantity_in_stock>43</quantity_in_stock>
+        <quantity_in_stock>41</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00049379</vendorCode>
         <description>Сиденье для унитаза Qtap Presto с микролифтом Slim QT26991217AW изготовлено из дюропласта, в состав которого входит специальный компонент, предотвращающий рост и размножение бактерий, поэтому эксплуатация унитаза будет гигиеничной и безопасной. Сиденье выполнено в белом цвете с гладкой глянцевой поверхностью, имеет удобную форму. Благодаря быстросъемным креплениям установить сиденье будет легко без использования каких-либо инструментов. Версия каталога: P9ECA</description>
@@ -83765,7 +83767,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/5/45186/45186_2.jpg</picture>
         <name>Сифон LK16 для кухонной мойки Bruch PVD, выпуск 115 мм колбовый с квадратным переливом Grey (выход гофры 40/50мм) Lidz</name>
         <model>LIDZLK16GRPVD</model>
-        <quantity_in_stock>70</quantity_in_stock>
+        <quantity_in_stock>69</quantity_in_stock>
         <vendor>Lidz</vendor>
         <vendorCode>SD00051310</vendorCode>
         <description>Сифон Lidz LK16 Brush Grey PVD для кухонной мойки в сером цвете с выпуском 115 мм и квадратным переливом &amp;#8212; для кухонь с мойками в серых и стальных оттенках. Колбовая конструкция с мокрым гидрозатвором защищает от запахов, гофра 40/50 мм. Гарантия 5 лет. Версия каталога: P9ECA</description>
@@ -90553,7 +90555,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/5/45956/45956_3.jpg</picture>
         <name>Лейка для ручного душа Qtap Rucni 130x130 мм QTRUC125CRM45956 Chrome</name>
         <model>QTRUC125CRM45956</model>
-        <quantity_in_stock>60</quantity_in_stock>
+        <quantity_in_stock>59</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00052080</vendorCode>
         <description>Лейка для ручного душа Qtap Rucni (QTRUC125CRM45956) размером 130&amp;#215;130 мм, 3 режима струи. Корпус из ABS-пластика, цвет хром / черный. Гарантия 12 месяцев. Версия каталога: P9ECA</description>
@@ -93609,7 +93611,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/6/46783/46783_4.jpg</picture>
         <name>Раковина-чаша Qtap Dove 415x340x140 White QT06116062AW</name>
         <model>QT06116062AW</model>
-        <quantity_in_stock>4</quantity_in_stock>
+        <quantity_in_stock>3</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00052907</vendorCode>
         <description>Овальная накладная раковина Qtap Dove 415&amp;#215;340&amp;#215;140 мм из керамики, белая глянцевая. Устанавливается на столешницу или тумбу и становится акцентом интерьера. Смеситель устанавливается отдельно на столешницу или стену; гарантия 27 лет на раковину. Версия каталога: P9ECA</description>
@@ -94189,7 +94191,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/6/46799/46799_4.jpg</picture>
         <name>Раковина-чаша Qtap Tern 600x400x110 White QT171180841W</name>
         <model>QT171180841W</model>
-        <quantity_in_stock>22</quantity_in_stock>
+        <quantity_in_stock>21</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00052923</vendorCode>
         <description>Прямоугольная накладная раковина Qtap Tern 600&amp;#215;400&amp;#215;110 мм из керамики, белая глянцевая. Устанавливается на столешницу или тумбу и становится акцентом интерьера. Смеситель устанавливается отдельно на столешницу или стену; гарантия 27 лет на раковину. Версия каталога: P9ECA</description>
@@ -95572,7 +95574,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/5/45641/45641_3.jpg</picture>
         <name>Смеситель для раковины Qtap Vlasta New QTVLA270GMB45641 Gunmetal Black PVD</name>
         <model>QTVLA270GMB45641</model>
-        <quantity_in_stock>77</quantity_in_stock>
+        <quantity_in_stock>76</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00051765</vendorCode>
         <description>Qtap Vlasta New &amp;#8212; низкий смеситель для раковины с матовым покрытием «оружейная сталь», который позволяет регулировать температуру и напор одним рычагом. Латунный корпус &amp;#8212; это прочность и долгий срок службы, а гибкая подводка уже входит в комплект. Компактная модель подходит для большинства стандартных раковин, графитовый оттенок подойдет для интерьера в темных тонах, а производитель дает гарантию 5 лет. Версия каталога: P9ECA</description>
@@ -95776,7 +95778,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/5/45645/45645_8.jpg</picture>
         <name>Смеситель для ванны Qtap Vlasta New с длинным поворотным изливом (c душевым гарнитуром) QTVLA260GMB45645 Gunmetal Black PVD</name>
         <model>QTVLA260GMB45645</model>
-        <quantity_in_stock>68</quantity_in_stock>
+        <quantity_in_stock>66</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00051769</vendorCode>
         <description>Смеситель для ванны с длинным поворотным изливом Qtap Vlasta New QTVLA260GMB45645 в исполнении Gunmetal Black PVD &amp;#8212; это современное и практичное решение для ванной комнаты. Смеситель оснащен душевым гарнитуром и длинным поворотным изливом, что обеспечивает гибкость и удобство в использовании. Покрытие Gunmetal Black PVD отличается высокой устойчивостью к коррозии и механическим повреждениям. Версия каталога: P9ECA</description>
@@ -101157,7 +101159,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/7/47303/47303_5.jpg</picture>
         <name>Комплект Qtap Tern: Раковина накладная прямоугольная 600x400x110 мм WHITE + Донный клапан PU02</name>
         <model>QT17112174WN47303</model>
-        <quantity_in_stock>22</quantity_in_stock>
+        <quantity_in_stock>21</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00053427</vendorCode>
         <description>Набор 2 в 1: прямоугольная накладная раковина Qtap Tern 600&amp;#215;400&amp;#215;110 мм из керамики и керамический донный клапан &amp;#8212; все для установки в одном комплекте. Устанавливается на столешницу или тумбу и становится акцентом интерьера. Цвет &amp;#8212; белый, поверхность глянцевая, смеситель устанавливается отдельно на столешницу или стену; гарантия 27 лет на раковину. Версия каталога: P9ECA</description>
@@ -101337,7 +101339,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/7/47308/47308_5.jpg</picture>
         <name>Комплект Qtap Dove: Раковина накладная овальная 415x340x140 мм White + Донный клапан PU02</name>
         <model>QT06113078WN47308</model>
-        <quantity_in_stock>4</quantity_in_stock>
+        <quantity_in_stock>3</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00053432</vendorCode>
         <description>Набор 2 в 1: овальная накладная раковина Qtap Dove 420&amp;#215;330&amp;#215;150 мм из керамики и керамический донный клапан &amp;#8212; все для установки в одном комплекте. Устанавливается на столешницу или тумбу и становится акцентом интерьера. Цвет &amp;#8212; белый, поверхность глянцевая, смеситель устанавливается отдельно на столешницу или стену; гарантия 27 лет на раковину. Версия каталога: P9ECA</description>
@@ -104134,7 +104136,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/7/47434/47434_6.jpg</picture>
         <name>Комплект Qtap Crow 2 в 1: унитаз подвесной Rimless + биде подвесное</name>
         <model>QT05335170W47434</model>
-        <quantity_in_stock>30</quantity_in_stock>
+        <quantity_in_stock>29</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00053558</vendorCode>
         <description>Комплект Qtap Crow 2 в 1 сочетает стиль и современные технологии. В набор входит подвесной унитаз с технологией Rimless и подвесное биде, выполненные в едином лаконичном дизайне. Безободковая конструкция унитаза повышает гигиеничность, предотвращая скопление загрязнений и облегчая уход. Подвесное крепление обоих изделий делает уборку более удобной и добавляет визуальной легкости интерьеру. Отличный выбор для стильной ванной комнаты с акцентом на комфорт и простоту ухода. Версия каталога: P9ECA</description>
@@ -107847,7 +107849,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/7/47047/47047_7.jpg</picture>
         <name>Смеситель для раковины Brinex Pure 001F низкий  Gunmetal Black BRIPUR001FGRP</name>
         <model>BRIPUR001FGRP</model>
-        <quantity_in_stock>25</quantity_in_stock>
+        <quantity_in_stock>24</quantity_in_stock>
         <vendor>Brinex</vendor>
         <vendorCode>SD00053171</vendorCode>
         <description>Низкий смеситель для раковины Brinex Pure с матовым покрытием «оружейная сталь» обеспечивает удобную регулировку температуры и напора одним рычагом. Корпус из нержавеющей стали 201 не боится влаги, а монтаж выполняется в одно отверстие. Компактная модель подходит для большинства стандартных раковин, графитовый оттенок подойдет для интерьера в темных тонах, а производитель дает гарантию 12 месяцев. Версия каталога: P9ECA</description>
@@ -107954,7 +107956,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/7/47049/47049_8.jpg</picture>
         <name>Смеситель для ванны Brinex Pure 005 с длинным поворотным изливом (с душевым гарнитуром) Nickel BRIPUR005NKL</name>
         <model>BRIPUR005NKL</model>
-        <quantity_in_stock>57</quantity_in_stock>
+        <quantity_in_stock>56</quantity_in_stock>
         <vendor>Brinex</vendor>
         <vendorCode>SD00053173</vendorCode>
         <description>Смеситель для ванны с длинным поворотным изливом и душевым гарнитуром Brinex Pure обеспечивает удобную регулировку температуры и напора одним рычагом. Лейка, душевой шланг и держатель уже в комплекте &amp;#8212; душем можно пользоваться сразу, а корпус из нержавеющей стали 201 не боится влаги. Никелевый оттенок смотрится благородно и в современной, и в классической ванной, а производитель дает гарантию 12 месяцев. Версия каталога: P9ECA</description>
@@ -110541,7 +110543,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/7/47344/47344_9.jpg</picture>
         <name>Унитаз подвесной Qtap Crow Ultra Quiet безободковый с сиденьем Soft-close QT05335170W</name>
         <model>QT05335172W</model>
-        <quantity_in_stock>12</quantity_in_stock>
+        <quantity_in_stock>11</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00053468</vendorCode>
         <description>Подвесной унитаз Qtap Crow размером 520&amp;#215;360&amp;#215;290 мм с тихой системой смыва Ultra Quiet и безободковой чашей &amp;#8212; смыв почти не слышно ночью. В комплекте тонкое сиденье Slim из дюропласта с микролифтом и быстросъемным креплением, а подвесной монтаж облегчает уборку пола. Глянцевая белая керамика подойдет для современной ванной, производитель дает гарантию 27 лет на унитаз. Версия каталога: P9ECA</description>
@@ -111849,7 +111851,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/8/48181/48181_8.jpg</picture>
         <name>Готовое решение Qtap для ванной комнаты: подвесной унитаз Crow Ultra Quiet 520×360×290 + комплект инсталляции Nest 4 в 1 (линейная клавиша White)</name>
         <model>QT05335172W48181</model>
-        <quantity_in_stock>12</quantity_in_stock>
+        <quantity_in_stock>11</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00054305</vendorCode>
         <description>Готовый комплект Qtap: белый подвесной унитаз Crow 360&amp;#215;520&amp;#215;290 мм с сиденьем и инсталляция Nest 4 в 1 с линейной белой клавишей смыва. Тихая система смыва Ultra Quiet не мешает домашним, а скрытый бачок экономит место в санузле. Гарантия: 27 лет на унитаз и 10 лет на инсталляцию. Версия каталога: P9ECA</description>
@@ -111984,7 +111986,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/8/48187/48187_8.jpg</picture>
         <name>Готовое решение Qtap для ванной комнаты: подвесной унитаз Crow Ultra Quiet 520×360×290 + комплект инсталляции Nest 4 в 1 (квадратная клавиша Chrome)</name>
         <model>QT05335172W48187</model>
-        <quantity_in_stock>12</quantity_in_stock>
+        <quantity_in_stock>11</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00054311</vendorCode>
         <description>Готовый комплект Qtap: белый подвесной унитаз Crow 360&amp;#215;520&amp;#215;290 мм с сиденьем и инсталляция Nest 4 в 1 с квадратной хромированной клавишей смыва. Тихая система смыва Ultra Quiet не мешает домашним, а скрытый бачок экономит место в санузле. Гарантия: 27 лет на унитаз и 10 лет на инсталляцию. Версия каталога: P9ECA</description>
@@ -112389,7 +112391,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/8/48196/48196_8.jpg</picture>
         <name>Готовое решение Qtap для ванной комнаты: подвесной унитаз Crow Ultra Quiet 520×360×290 + комплект инсталляции Nest 4 в 1 (линейная клавиша Matt Black)</name>
         <model>QT05335172W48196</model>
-        <quantity_in_stock>12</quantity_in_stock>
+        <quantity_in_stock>11</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00054320</vendorCode>
         <description>Готовый комплект Qtap: белый подвесной унитаз Crow 360&amp;#215;520&amp;#215;290 мм с сиденьем и инсталляция Nest 4 в 1 с линейной черной клавишей смыва. Тихая система смыва Ultra Quiet не мешает домашним, а скрытый бачок экономит место в санузле. Гарантия: 27 лет на унитаз и 10 лет на инсталляцию. Версия каталога: P9ECA</description>
@@ -112659,7 +112661,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/8/48202/48202_8.jpg</picture>
         <name>Готовое решение Qtap для ванной комнаты: подвесной унитаз Crow Ultra Quiet 520×360×290 + комплект инсталляции Nest 4 в 1 (круглая клавиша Chrome)</name>
         <model>QT05335172W48202</model>
-        <quantity_in_stock>12</quantity_in_stock>
+        <quantity_in_stock>11</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00054326</vendorCode>
         <description>Готовый комплект Qtap: белый подвесной унитаз Crow 360&amp;#215;520&amp;#215;290 мм с сиденьем и инсталляция Nest 4 в 1 с круглой хромированной клавишей смыва. Тихая система смыва Ultra Quiet не мешает домашним, а скрытый бачок экономит место в санузле. Гарантия: 27 лет на унитаз и 10 лет на инсталляцию. Версия каталога: P9ECA</description>
@@ -118515,7 +118517,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/7/47977/47977_9.jpg</picture>
         <name>Кухонная мойка Brinex 5080-L 0,6 мм Satin (BRIN5080LSAT06)</name>
         <model>BRIN5080LSAT06</model>
-        <quantity_in_stock>38</quantity_in_stock>
+        <quantity_in_stock>37</quantity_in_stock>
         <vendor>Brinex</vendor>
         <vendorCode>SD00054101</vendorCode>
         <description>Накладная прямоугольная мойка для кухни Brinex 5080-L из нержавеющей стали толщиной 0,6 мм, поверхность Satin. Ставится сверху на кухонную тумбу вместо столешницы, крыло справа для сушки посуды. В комплекте сифон и слив-перелив; гарантия 36 месяцев. Версия каталога: P9ECA</description>
@@ -121873,7 +121875,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/8/48048/48048_5.jpg</picture>
         <name>Предохранительный клапан Thermo Alliance Standart 1/2"ВН 3 бар TAS2443</name>
         <model>TAS2443</model>
-        <quantity_in_stock>67</quantity_in_stock>
+        <quantity_in_stock>62</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00054172</vendorCode>
         <description>Предохранительный клапан Thermo Alliance Standart 1/2"ВН (3 бар) TAS2443 предназначен для защиты систем отопления и водоснабжения от избыточного давления, обеспечивая безопасную и стабильную работу оборудования. Изготовленный из высококачественной латуни, он отличается надежностью, долговечностью и устойчивостью к коррозии. Версия каталога: P9ECA</description>
@@ -121939,7 +121941,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/8/48049/48049_5.jpg</picture>
         <name>Предохранительный клапан Thermo Alliance Standart 1/2"ВН 6 бар TAS2446</name>
         <model>TAS2446</model>
-        <quantity_in_stock>79</quantity_in_stock>
+        <quantity_in_stock>77</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00054173</vendorCode>
         <description>Предохранительный клапан Thermo Alliance Standart 1/2"ВН (6 бар) TTAS2446 предназначен для защиты систем отопления и водоснабжения от избыточного давления, обеспечивая безопасную и стабильную работу оборудования. Изготовленный из высококачественной латуни, он отличается надежностью, долговечностью и устойчивостью к коррозии. Версия каталога: P9ECA</description>
@@ -162468,7 +162470,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/5/1/51619/51619_6.jpg</picture>
         <name>Готовое решение Qtap для ванной комнаты: подвесной унитаз Crow Ultra Quiet 520x360x290 + комплект инсталляции Standard (линейная кнопка White)</name>
         <model>QT05335172W51619</model>
-        <quantity_in_stock>12</quantity_in_stock>
+        <quantity_in_stock>11</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00057743</vendorCode>
         <description>Комплект для ванной комнаты Qtap QT05335172W51619, включающий инсталляцию, унитаз (код 47344) и клавишу смыва, &amp;#8212; это идеальное решение для создания стильного, удобного и функционального интерьера. Инсталляция обеспечивает надежное крепление и скрывает коммуникации, создавая ощущение простора и эстетичности. Унитаз выполнен из высококачественного материала с современным дизайном, обеспечивая комфорт и долговечность. Клавиша смыва отличается элегантным внешним видом и легкостью использования, добавляя завершенности всему комплекту. Этот набор идеально подойдет для тех, кто ценит гармонию стиля, простоту установки и надежность в повседневном использовании. Версия каталога: P9ECA</description>
@@ -162810,7 +162812,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/5/1/51615/51615_6.jpg</picture>
         <name>Готовое решение Qtap для ванной комнаты: подвесной унитаз Crow Ultra Quiet 520x360x290 + комплект инсталляции Standard (круглая кнопка Chrome)</name>
         <model>QT05335172W51615</model>
-        <quantity_in_stock>12</quantity_in_stock>
+        <quantity_in_stock>11</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00057739</vendorCode>
         <description>Комплект для ванной комнаты Qtap QT05335172W51615, включающий инсталляцию, унитаз (код 47344) и клавишу смыва, &amp;#8212; это идеальное решение для создания стильного, удобного и функционального интерьера. Инсталляция обеспечивает надежное крепление и скрывает коммуникации, создавая ощущение простора и эстетичности. Унитаз выполнен из высококачественного материала с современным дизайном, обеспечивая комфорт и долговечность. Клавиша смыва отличается элегантным внешним видом и легкостью использования, добавляя завершенности всему комплекту. Этот набор идеально подойдет для тех, кто ценит гармонию стиля, простоту установки и надежность в повседневном использовании. Версия каталога: P9ECA</description>
@@ -163410,7 +163412,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/5/1/51617/51617_6.jpg</picture>
         <name>Готовое решение Qtap для ванной комнаты: подвесной унитаз Crow Ultra Quiet 520x360x290 + комплект инсталляции Standard (круглая кнопка Black)</name>
         <model>QT05335172W51617</model>
-        <quantity_in_stock>12</quantity_in_stock>
+        <quantity_in_stock>11</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00057741</vendorCode>
         <description>Комплект для ванной комнаты Qtap QT05335172W51617, включающий инсталляцию, унитаз (код 47344) и клавишу смыва, &amp;#8212; это идеальное решение для создания стильного, удобного и функционального интерьера. Инсталляция обеспечивает надежное крепление и скрывает коммуникации, создавая ощущение простора и эстетичности. Унитаз выполнен из высококачественного материала с современным дизайном, обеспечивая комфорт и долговечность. Клавиша смыва отличается элегантным внешним видом и легкостью использования, добавляя завершенности всему комплекту. Этот набор идеально подойдет для тех, кто ценит гармонию стиля, простоту установки и надежность в повседневном использовании. Версия каталога: P9ECA</description>
@@ -163453,7 +163455,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/5/1/51620/51620_6.jpg</picture>
         <name>Готовое решение Qtap для ванной комнаты: подвесной унитаз Crow Ultra Quiet 520x360x290 + комплект инсталляции Standard (линейная кнопка Black)</name>
         <model>QT05335172W51620</model>
-        <quantity_in_stock>12</quantity_in_stock>
+        <quantity_in_stock>11</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00057744</vendorCode>
         <description>Комплект для ванной комнаты Qtap QT05335172W51620, включающий инсталляцию, унитаз (код 47344) и клавишу смыва, &amp;#8212; это идеальное решение для создания стильного, удобного и функционального интерьера. Инсталляция обеспечивает надежное крепление и скрывает коммуникации, создавая ощущение простора и эстетичности. Унитаз выполнен из высококачественного материала с современным дизайном, обеспечивая комфорт и долговечность. Клавиша смыва отличается элегантным внешним видом и легкостью использования, добавляя завершенности всему комплекту. Этот набор идеально подойдет для тех, кто ценит гармонию стиля, простоту установки и надежность в повседневном использовании. Версия каталога: P9ECA</description>
@@ -164648,7 +164650,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/5/1/51618/51618_6.jpg</picture>
         <name>Готовое решение Qtap для ванной комнаты: подвесной унитаз Crow Ultra Quiet 520x360x290 + комплект инсталляции Standard (линейная кнопка Chrome)</name>
         <model>QT05335172W51618</model>
-        <quantity_in_stock>12</quantity_in_stock>
+        <quantity_in_stock>11</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00057742</vendorCode>
         <description>Комплект для ванной комнаты Qtap QT05335172W51618, включающий инсталляцию, унитаз (код 47344) и клавишу смыва, &amp;#8212; это идеальное решение для создания стильного, удобного и функционального интерьера. Инсталляция обеспечивает надежное крепление и скрывает коммуникации, создавая ощущение простора и эстетичности. Унитаз выполнен из высококачественного материала с современным дизайном, обеспечивая комфорт и долговечность. Клавиша смыва отличается элегантным внешним видом и легкостью использования, добавляя завершенности всему комплекту. Этот набор идеально подойдет для тех, кто ценит гармонию стиля, простоту установки и надежность в повседневном использовании. Версия каталога: P9ECA</description>
@@ -165289,7 +165291,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/5/1/51616/51616_6.jpg</picture>
         <name>Готовое решение Qtap для ванной комнаты: подвесной унитаз Crow Ultra Quiet 520x360x290 + комплект инсталляции Standard (круглая кнопка White)</name>
         <model>QT05335172W51616</model>
-        <quantity_in_stock>12</quantity_in_stock>
+        <quantity_in_stock>11</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00057740</vendorCode>
         <description>Комплект для ванной комнаты Qtap QT05335172W51616, включающий инсталляцию, унитаз (код 47344) и клавишу смыва, &amp;#8212; это идеальное решение для создания стильного, удобного и функционального интерьера. Инсталляция обеспечивает надежное крепление и скрывает коммуникации, создавая ощущение простора и эстетичности. Унитаз выполнен из высококачественного материала с современным дизайном, обеспечивая комфорт и долговечность. Клавиша смыва отличается элегантным внешним видом и легкостью использования, добавляя завершенности всему комплекту. Этот набор идеально подойдет для тех, кто ценит гармонию стиля, простоту установки и надежность в повседневном использовании. Версия каталога: P9ECA</description>
@@ -368872,7 +368874,7 @@ ISO 2548
         <vendor>ITAP</vendor>
         <personal_price>3.89</personal_price>
         <personal_currency>EUR</personal_currency>
-        <stock_quantity>9</stock_quantity>
+        <stock_quantity>8</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
         <name>Фильтр грубой очистки ITAP 1/2″ 192</name>
         <description>Фильтр грубой очистки   угловой   1/2″ ITAP 192&lt;br&gt;Страна производитель – Италия&lt;br&gt;Производитель – ITAP&lt;br&gt;Компания  Itap  уже много лет является одним из признанных международных лидеров по производству запорной и предохранительной арматуры для систем водоснабжения и отопления. &lt;br&gt;Вся продукция компании производится в Италии и отвечает всем европейским и украинским стандартам качества.&lt;br&gt;Угловой сетчатый фильтр Itap предназначен для использования в системах горячего и холодного водоснабжения, отопления.  &lt;br&gt;Данная модель является весьма эффективным средством, препятствующим попаданию инородных частиц в такие важные элементы трубопроводных систем, как форсунки, клапаны, насосы, расходомеры и т.д.  Сетчатый фильтр улавливает различные нерастворимые примеси (ржавчина, обломки шлака, песок, окалина, металлическая стружка и т.д.). &lt;br&gt;Фильтр устанавливается на трубопроводах таким образом, чтобы направление потока совпадало с направлением стрелки на корпусе. Для монтажа/демонтажа данной модели не требуются специальные инструменты. &lt;br&gt;Срок службы фильтра 20 - 30 лет!!! &lt;br&gt;&lt;br&gt;Корпус фильтра создан из высококачественных материалов.&lt;br&gt;Фильтры ITAP  по своей конструкции  пригодны для использования в сетях питьевой воды. &lt;br&gt;Все фильтры ITAP  тестируются на производстве!&lt;br&gt;          &lt;br&gt;1.- Втулка -  латунь CW617N&lt;br&gt;2.- Корпус - латунь CW617N&lt;br&gt;3.-Уплотнительное кольцо - NBR&lt;br&gt;4.-Фильтр -  Нержавеющая сталь AISI 304&lt;br&gt;                                                     &lt;br&gt;    Технические характеристики фильтра ITAP&lt;br&gt;•-Номинальное давление:  20 бар&lt;br&gt;•-Тип соединения: резьба внутренняя-внутренняя 1/2″ &lt;br&gt;•-Минимальная и максимальная рабочие температуры: -20°C, 110°C в отсутствии пара&lt;br&gt;•-Сетчатая сетка: из нержавеющей стали&lt;br&gt;•-Степень фильтрации:   500μ&lt;br&gt;•-Резьбы: ISO228 (эквивалентно DIN EN ISO 228 и BS EN ISO 228)&lt;br&gt;•-Вес: 0.135 кг&lt;br&gt;&lt;br&gt;    Преимущества:&lt;br&gt;•-Срок службы фильтра 20 - 30 лет.&lt;br&gt;•-Материалы компонентов и корпуса, а так же их покрытие позволяют использовать фильтр давления в системах питьевой воды.&lt;br&gt;•-Материал корпуса и колпачка - латунь.&lt;br&gt;•-Материал сетки -  нержавеющая сталь.&lt;br&gt;•-Очень компактные  размеры.&lt;br&gt;•-Отсутствие шума при работе.&lt;br&gt;•-Все фильтра  ITAP  тестируются на производстве.&lt;br&gt;•-Прочность и длительная эксплуатационная пригодность.&lt;br&gt;•-Незначительное изнашивание при активных амортизационных действиях.&lt;br&gt;•-Обеспечивает надёжное функционирование системы различных видов водоснабжения.&lt;br&gt;•-Повышенная герметичность.&lt;br&gt;•-Оптимальное соотношение качество – цена.</description>
@@ -371309,7 +371311,7 @@ ISO 2548
         <vendor>Solomon</vendor>
         <personal_price>0.57</personal_price>
         <personal_currency>USD</personal_currency>
-        <stock_quantity>5</stock_quantity>
+        <stock_quantity>4</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
         <name>Заглушка с внутренней резьбой SOLOMON 1/2″ хром 4002</name>
         <description>Заглушка хромированная  1/2″  внутренняя 4002 Solomon&lt;br&gt;Заглушка  производится  на польском  оборудовании для европейских компаний в Китае на  основе  новейших технологий, лучших материалов, благодаря чему  является надежными и прочными в процессе их эксплуатации.&lt;br&gt;Для изготовления заглушек Solomon используется хромированная латунь марки CW 617N.   Хромированные заглушки подвергаются алмазной шлифовке, исключающей прилипание чужеродных механических частиц к поверхности, предотвращая коррозию и увеличивая срок эксплуатации.&lt;br&gt;Продукция бренда Solomon отлично зарекомендовала себя на рынке Украины как изделия, отвечающие европейским стандартам качества.&lt;br&gt;Заглушка  Solomon — многофункциональное приспособление, которое служит важным техническим элементом трубопроводных систем. Эта деталь предназначена для закрытия концевых отверстий трубопровода. Используют их или для перекрытия концевых отверстий трубопроводов, или для того, чтобы перекрыть их просвет. Также заглушка придает любой конструкции завершенный декоративный вид.&lt;br&gt;&lt;br&gt;Заглушки Solomon выполняют следующие функции:&lt;br&gt;-Защищают внутреннюю полость трубы от влаги и загрязнения.&lt;br&gt;-Используются при вводе коммуникаций в жилые и производственные здания для предотвращения попадания внутрь труб посторонних предметов. Такая необходимость возникает, если не планируется устройство разводки в ближайшее время. Если на водопроводную арматуру существует возможность установки запорной арматуры, то  трубы приходится глушить.&lt;br&gt;-При демонтаже отдельных участков трубопроводов позволяют выполнять работы по разборке отдельных веток без нарушения работы основных магистралей.&lt;br&gt;-Для выполнения аварийных ремонтов в системах разного назначения (газопровод, водопровод и т.д.).&lt;br&gt;-Декоративные функции - придают любой конструкции завершенный декоративный вид.&lt;br&gt;       &lt;br&gt;Особенность заглушек  Solomon  заключается в удобстве эксплуатации - они не требуют дополнительного  ухода&lt;br&gt;Заглушки имеют  диапазон диаметров от 1/2″ до 1″. &lt;br&gt;&lt;br&gt;Конструктивные особенности и преимущества заглушок Solomon :&lt;br&gt;▪ материал: высокопрочная горячепрессованная хромированная латунь CW617N;&lt;br&gt;▪ резьба: трубная цилиндрическая, класс ″В″;&lt;br&gt;▪ специальная насечка на наружных резьбах для более эффективного удержания уплотнительного материала;&lt;br&gt;▪ могут несколько раз проходить цикл монтаж-демонтаж без потери эксплуатационных характеристик;&lt;br&gt;▪ легко устанавливаются и снимаются, не требуя при этом каких-либо специального прибора;&lt;br&gt;▪ обеспечивает надёжное функционирование системы различных видов;&lt;br&gt;▪ оптимальное соотношение качество - цена.</description>
@@ -377648,7 +377650,7 @@ ISO 2548
         <categoryId>c4_111</categoryId>
         <price>186.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>2.27</personal_price>
+        <personal_price>2.38</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -377676,7 +377678,7 @@ ISO 2548
         <categoryId>c4_111</categoryId>
         <price>197.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>2.39</personal_price>
+        <personal_price>2.53</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -377704,7 +377706,7 @@ ISO 2548
         <categoryId>c4_111</categoryId>
         <price>218.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>2.65</personal_price>
+        <personal_price>2.79</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>8</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -377732,7 +377734,7 @@ ISO 2548
         <categoryId>c4_111</categoryId>
         <price>231.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>2.80</personal_price>
+        <personal_price>2.96</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -377760,7 +377762,7 @@ ISO 2548
         <categoryId>c4_111</categoryId>
         <price>248.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>3.00</personal_price>
+        <personal_price>3.16</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -377788,7 +377790,7 @@ ISO 2548
         <categoryId>c4_111</categoryId>
         <price>269.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>3.26</personal_price>
+        <personal_price>3.45</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>8</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -377816,7 +377818,7 @@ ISO 2548
         <categoryId>c4_111</categoryId>
         <price>287.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>3.49</personal_price>
+        <personal_price>3.68</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -377844,7 +377846,7 @@ ISO 2548
         <categoryId>c4_111</categoryId>
         <price>317.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>3.84</personal_price>
+        <personal_price>4.07</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -377872,7 +377874,7 @@ ISO 2548
         <categoryId>c4_111</categoryId>
         <price>351.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>4.27</personal_price>
+        <personal_price>4.50</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>5</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -377900,7 +377902,7 @@ ISO 2548
         <categoryId>c4_111</categoryId>
         <price>396.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>4.81</personal_price>
+        <personal_price>5.07</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>10</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -377928,7 +377930,7 @@ ISO 2548
         <categoryId>c4_111</categoryId>
         <price>443.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>5.40</personal_price>
+        <personal_price>5.70</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -377956,7 +377958,7 @@ ISO 2548
         <categoryId>c4_111</categoryId>
         <price>186.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>2.27</personal_price>
+        <personal_price>2.38</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>1</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -377983,7 +377985,7 @@ ISO 2548
         <categoryId>c4_111</categoryId>
         <price>197.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>2.39</personal_price>
+        <personal_price>2.53</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -378011,7 +378013,7 @@ ISO 2548
         <categoryId>c4_111</categoryId>
         <price>218.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>2.65</personal_price>
+        <personal_price>2.79</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>10</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -378038,7 +378040,7 @@ ISO 2548
         <categoryId>c4_111</categoryId>
         <price>231.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>2.80</personal_price>
+        <personal_price>2.96</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -378065,7 +378067,7 @@ ISO 2548
         <categoryId>c4_111</categoryId>
         <price>247.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>3.00</personal_price>
+        <personal_price>3.16</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -378092,7 +378094,7 @@ ISO 2548
         <categoryId>c4_111</categoryId>
         <price>269.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>3.26</personal_price>
+        <personal_price>3.45</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -378119,7 +378121,7 @@ ISO 2548
         <categoryId>c4_111</categoryId>
         <price>287.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>3.49</personal_price>
+        <personal_price>3.68</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -378146,7 +378148,7 @@ ISO 2548
         <categoryId>c4_111</categoryId>
         <price>317.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>3.84</personal_price>
+        <personal_price>4.07</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>10</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -378173,7 +378175,7 @@ ISO 2548
         <categoryId>c4_111</categoryId>
         <price>351.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>4.20</personal_price>
+        <personal_price>4.50</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>10</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -378200,7 +378202,7 @@ ISO 2548
         <categoryId>c4_111</categoryId>
         <price>396.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>4.81</personal_price>
+        <personal_price>5.07</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>10</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -378227,7 +378229,7 @@ ISO 2548
         <categoryId>c4_111</categoryId>
         <price>442.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>5.40</personal_price>
+        <personal_price>5.70</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>10</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -378254,9 +378256,9 @@ ISO 2548
         <categoryId>c4_111</categoryId>
         <price>218.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>2.65</personal_price>
+        <personal_price>2.79</personal_price>
         <personal_currency>EUR</personal_currency>
-        <stock_quantity>9</stock_quantity>
+        <stock_quantity>8</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
         <name>Шланг водяной TUCAI 3/8″x1/2″ ВВ 0,4м TAQ HG-3812-400 200171</name>
         <description>Шланг водяной 3/8″х1/2″ ВВ 0,4м нержавейка TAQ HG-3812-400 TUCAI made in Spain&lt;br&gt;Производитель – Компания  TUCAI&lt;br&gt;Страна производства - Испания&lt;br&gt;Диаметр подключения - 1/2″ х3/8″       &lt;br&gt;Резьба: внутренняя/внутренняя&lt;br&gt;Длина: 40 см                                                                                         &lt;br&gt;Срок службы – 10 лет &lt;br&gt;• -Шланг - EPDM &lt;br&gt;• Латунні фітинги  CW617N&lt;br&gt;• Втулка і обплетення з нержавіючої сталі  AISI304&lt;br&gt;&lt;br&gt;КОМПАНИЯ TUCAI - мировой лидер в производстве гибких соединений для воды, газа и масла. Фабрика TUCAI расположена в Барселоне. &lt;br&gt;Основываясь на более чем 40-ти летнем опыте работы в области производства гибких соединений, компания постоянно увеличивает производство продукции для удовлетворения запросов. Сегодня продукцию торговой марки TUCAI можно встретить во многих строительных магазинах по всему миру. Высокое качество продукции подтверждено сертификатом качества ISO 9002. Соответствие Европейским Нормам подтверждено декларациями соответствия и гигиеническими аттестатами.&lt;br&gt;Шланг резиновый TUCAI (нержавейка) гибкая подводка с внешней оплеткой из нержавеющей стали и внутренним диаметром 8 mm для подключения санитарных приборов.      &lt;br&gt;Шланг резиновый TUCAI (нержавейка)   изготовлен из качественных и экологичных материалов, что позволяет подключать ее в водопроводные системы с питьевой водой. Также он не теряет своих качественных характеристик при использовании в технических системах, в системах горячего водоснабжения.&lt;br&gt;Компоненты шланга ( см. рис. )&lt;br&gt;Шланг применим в устройстве водопроводных систем в жилых домах, общественных зданиях, офисах, в производственных цехах. Материал изделия не склонен к накоплению примесей, содержащихся в воде. Пропускная способность остается неизменной в течении всего срока эксплуатации.&lt;br&gt;&lt;br&gt;Шланг  устойчив к агрессивным средам, к перепадам температур, гибкий и имеет повышенный срок службы. &lt;br&gt;Продукция бренда TUCAI отлично зарекомендовала себя на рынке Украины как изделия, отвечающие европейским стандартам качества.&lt;br&gt;&lt;br&gt;Конструктивная особенность шланга для подводки воды TUCAI  состоит в том, что поверхность покрыта нержавеющей сталью, которая не боится влажности и каких-либо воздействий. Резиновый шланг не боится температурных перепадов. Фитинги - прочные и надежные. &lt;br&gt;Внешний диаметр: 12 mm &lt;br&gt;Внутр. диаметр: 8 mm  &lt;br&gt;Диаметр отверстия: 6 mm &lt;br&gt;Номин. поток: 29 л/мин&lt;br&gt;Радиус изгиба: 30 мм &lt;br&gt;Рабочее давление: 10 bar &lt;br&gt;Температура: 90°С</description>
@@ -378281,7 +378283,7 @@ ISO 2548
         <categoryId>c4_111</categoryId>
         <price>231.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>2.80</personal_price>
+        <personal_price>2.96</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>7</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -378308,7 +378310,7 @@ ISO 2548
         <categoryId>c4_111</categoryId>
         <price>248.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>3.00</personal_price>
+        <personal_price>3.16</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>7</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -378335,7 +378337,7 @@ ISO 2548
         <categoryId>c4_111</categoryId>
         <price>287.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>3.49</personal_price>
+        <personal_price>3.68</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>5</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -378362,7 +378364,7 @@ ISO 2548
         <categoryId>c4_111</categoryId>
         <price>317.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>3.84</personal_price>
+        <personal_price>4.07</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -378389,7 +378391,7 @@ ISO 2548
         <categoryId>c4_112</categoryId>
         <price>193.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>2.34</personal_price>
+        <personal_price>2.46</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>2</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -378414,7 +378416,7 @@ ISO 2548
         <categoryId>c4_112</categoryId>
         <price>215.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>2.61</personal_price>
+        <personal_price>2.77</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>10</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -378439,7 +378441,7 @@ ISO 2548
         <categoryId>c4_112</categoryId>
         <price>209.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>2.53</personal_price>
+        <personal_price>2.67</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>10</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -378464,7 +378466,7 @@ ISO 2548
         <categoryId>c4_112</categoryId>
         <price>228.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>2.79</personal_price>
+        <personal_price>2.94</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -378489,7 +378491,7 @@ ISO 2548
         <categoryId>c4_112</categoryId>
         <price>228.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>2.79</personal_price>
+        <personal_price>2.94</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -378514,7 +378516,7 @@ ISO 2548
         <categoryId>c4_112</categoryId>
         <price>252.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>3.07</personal_price>
+        <personal_price>3.25</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>6</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -378539,7 +378541,7 @@ ISO 2548
         <categoryId>c4_112</categoryId>
         <price>269.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>3.26</personal_price>
+        <personal_price>3.45</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>10</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -378564,7 +378566,7 @@ ISO 2548
         <categoryId>c4_112</categoryId>
         <price>294.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>3.58</personal_price>
+        <personal_price>3.78</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -378589,7 +378591,7 @@ ISO 2548
         <categoryId>c4_112</categoryId>
         <price>295.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>3.60</personal_price>
+        <personal_price>3.79</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -378614,7 +378616,7 @@ ISO 2548
         <categoryId>c4_112</categoryId>
         <price>325.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>3.98</personal_price>
+        <personal_price>4.18</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>3</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -378639,7 +378641,7 @@ ISO 2548
         <categoryId>c4_108</categoryId>
         <price>1057.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>13.12</personal_price>
+        <personal_price>13.82</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>2</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -378665,7 +378667,7 @@ ISO 2548
         <categoryId>c4_62</categoryId>
         <price>873.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>10.44</personal_price>
+        <personal_price>12.54</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>2</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -378686,7 +378688,7 @@ ISO 2548
         <categoryId>c4_62</categoryId>
         <price>936.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>11.61</personal_price>
+        <personal_price>13.96</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>2</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -378707,7 +378709,7 @@ ISO 2548
         <categoryId>c4_62</categoryId>
         <price>1147.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>13.09</personal_price>
+        <personal_price>15.61</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>1</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -378728,7 +378730,7 @@ ISO 2548
         <categoryId>c4_62</categoryId>
         <price>456.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>5.54</personal_price>
+        <personal_price>5.84</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>10</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -379669,7 +379671,7 @@ ISO 2548
         <categoryId>c4_109</categoryId>
         <price>580.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>6.54</personal_price>
+        <personal_price>7.01</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>1</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -380185,7 +380187,7 @@ ISO 2548
         <categoryId>c4_111</categoryId>
         <price>204.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>2.39</personal_price>
+        <personal_price>2.53</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>3</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -380212,7 +380214,7 @@ ISO 2548
         <categoryId>c4_111</categoryId>
         <price>186.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>2.27</personal_price>
+        <personal_price>2.38</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -380239,7 +380241,7 @@ ISO 2548
         <categoryId>c4_112</categoryId>
         <price>182.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>2.23</personal_price>
+        <personal_price>2.34</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>10</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -380264,7 +380266,7 @@ ISO 2548
         <categoryId>c4_112</categoryId>
         <price>199.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>2.43</personal_price>
+        <personal_price>2.56</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>10</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -380289,7 +380291,7 @@ ISO 2548
         <categoryId>c4_112</categoryId>
         <price>356.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>4.33</personal_price>
+        <personal_price>4.56</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>10</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -380314,7 +380316,7 @@ ISO 2548
         <categoryId>c4_112</categoryId>
         <price>328.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>4.01</personal_price>
+        <personal_price>4.22</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>7</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -380759,7 +380761,7 @@ ISO 2548
         <personal_price>20.94</personal_price>
         <personal_currency>UAH</personal_currency>
         <stock_quantity>6</stock_quantity>
-        <main_stock_quantity>1</main_stock_quantity>
+        <main_stock_quantity>0</main_stock_quantity>
         <name>Муфта ПНД Vsplast 25*3/4 &amp;apos;&amp;apos; ** Н 2003</name>
         <description>Муфта «VS Plast» зажимная с наружной резьбой   25х3/4″&lt;br&gt;&lt;br&gt;&lt;br&gt;Страна производитель – Украина&lt;br&gt;Торговая марка «VS Plast»&lt;br&gt;Материал корпуса - полипропилен&lt;br&gt;Рабочее давление - PN16 (16 атмосфер )&lt;br&gt;&lt;br&gt;  Муфты зажимные с наружной резьбой  «VS Plast» применяется  для прямого соединения полиэтиленовых труб,  монтажа водопроводных сетей питьевого и технического водоснабжения , обустройства скважин, оросительных систем. Также часто используются для подачи питьевой воды в жилые дома и хозяйственные помещения, подачи жидкостей в производственном цикле,  для соединения полиэтиленовых труб применяемых для изоляции электрического кабеля или кабеля связи. &lt;br&gt;Муфты «VS Plast» универсальны,  то есть  совместимы с  полиэтиленовыми  трубами разных  производителей. Муфты обладают высокой сопротивляемостью к различным химическим веществам.&lt;br&gt;&lt;br&gt;&lt;br&gt;Преимущества соединительных муфт «VS  Plast» &lt;br&gt;•-простые в монтаже – не нужно каких-либо инструментов или специальных навыков, изделия поставляются в готовом виде;&lt;br&gt;•-надежное герметическое соединение благодаря системе уплотнения&lt;br&gt;•-несложные в ремонте – поменять любую деталь в компрессионном фитинге не составит большого труда;&lt;br&gt;•-многоразовое использование – их можно снимать и ставить много раз;&lt;br&gt;•-химическая устойчивость и устойчивость к коррозии;&lt;br&gt;•-возможность соединения с металлическими элементами.&lt;br&gt;•-экологически безопасны&lt;br&gt;•-устойчивость к внешнему воздействию и перепадам температур, морозостойкость</description>
         <param name="Страна происхождения">Украина</param>
@@ -381915,7 +381917,7 @@ ISO 2548
         <categoryId>c4_112</categoryId>
         <price>421.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>5.12</personal_price>
+        <personal_price>5.41</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -381940,7 +381942,7 @@ ISO 2548
         <categoryId>c4_112</categoryId>
         <price>389.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>4.75</personal_price>
+        <personal_price>5.00</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>7</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -381965,7 +381967,7 @@ ISO 2548
         <categoryId>c4_112</categoryId>
         <price>451.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>5.47</personal_price>
+        <personal_price>5.76</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -381990,7 +381992,7 @@ ISO 2548
         <categoryId>c4_112</categoryId>
         <price>497.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>6.05</personal_price>
+        <personal_price>6.38</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -382015,7 +382017,7 @@ ISO 2548
         <categoryId>c4_112</categoryId>
         <price>577.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>7.02</personal_price>
+        <personal_price>7.39</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -382040,7 +382042,7 @@ ISO 2548
         <categoryId>c4_112</categoryId>
         <price>635.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>7.72</personal_price>
+        <personal_price>8.12</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -382235,7 +382237,7 @@ ISO 2548
         <categoryId>c4_111</categoryId>
         <price>805.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>9.19</personal_price>
+        <personal_price>10.51</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>1</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -382261,7 +382263,7 @@ ISO 2548
         <categoryId>c4_111</categoryId>
         <price>1430.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>15.86</personal_price>
+        <personal_price>17.89</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>1</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -382697,7 +382699,7 @@ ISO 2548
         <categoryId>c4_112</categoryId>
         <price>451.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>5.47</personal_price>
+        <personal_price>5.76</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>10</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -382722,7 +382724,7 @@ ISO 2548
         <categoryId>c4_112</categoryId>
         <price>497.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>6.05</personal_price>
+        <personal_price>6.38</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -384055,7 +384057,7 @@ ISO 2548
         <categoryId>c4_60</categoryId>
         <price>122.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>1.58</personal_price>
+        <personal_price>1.64</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -384076,7 +384078,7 @@ ISO 2548
         <categoryId>c4_60</categoryId>
         <price>102.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>1.33</personal_price>
+        <personal_price>1.39</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>10</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -384145,7 +384147,7 @@ ISO 2548
         <categoryId>c4_112</categoryId>
         <price>373.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>4.52</personal_price>
+        <personal_price>4.76</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>1</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -384170,7 +384172,7 @@ ISO 2548
         <categoryId>c4_112</categoryId>
         <price>403.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>4.90</personal_price>
+        <personal_price>5.15</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>3</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -384221,7 +384223,7 @@ ISO 2548
         <categoryId>c4_111</categoryId>
         <price>217.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>2.65</personal_price>
+        <personal_price>2.79</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>5</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -384364,7 +384366,7 @@ ISO 2548
         <categoryId>c4_62</categoryId>
         <price>1014.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>12.31</personal_price>
+        <personal_price>12.97</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>1</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -385189,7 +385191,7 @@ ISO 2548
         <categoryId>c4_111</categoryId>
         <price>270.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>3.29</personal_price>
+        <personal_price>3.47</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -385216,7 +385218,7 @@ ISO 2548
         <categoryId>c4_111</categoryId>
         <price>436.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>5.32</personal_price>
+        <personal_price>5.61</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>2</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -385243,7 +385245,7 @@ ISO 2548
         <categoryId>c4_111</categoryId>
         <price>319.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>3.86</personal_price>
+        <personal_price>4.08</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -385270,7 +385272,7 @@ ISO 2548
         <categoryId>c4_111</categoryId>
         <price>345.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>4.21</personal_price>
+        <personal_price>4.43</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>1</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -385297,7 +385299,7 @@ ISO 2548
         <categoryId>c4_112</categoryId>
         <price>216.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>2.64</personal_price>
+        <personal_price>2.78</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>10</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -385322,7 +385324,7 @@ ISO 2548
         <categoryId>c4_112</categoryId>
         <price>227.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>2.78</personal_price>
+        <personal_price>2.93</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -385347,7 +385349,7 @@ ISO 2548
         <categoryId>c4_112</categoryId>
         <price>254.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>3.09</personal_price>
+        <personal_price>3.26</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -385372,7 +385374,7 @@ ISO 2548
         <categoryId>c4_112</categoryId>
         <price>295.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>3.60</personal_price>
+        <personal_price>3.79</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -385397,7 +385399,7 @@ ISO 2548
         <categoryId>c4_112</categoryId>
         <price>308.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>3.75</personal_price>
+        <personal_price>3.94</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>10</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -385422,7 +385424,7 @@ ISO 2548
         <categoryId>c4_112</categoryId>
         <price>342.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>4.16</personal_price>
+        <personal_price>4.38</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -386026,7 +386028,7 @@ ISO 2548
         <categoryId>c4_111</categoryId>
         <price>203.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>2.47</personal_price>
+        <personal_price>2.60</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>1</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -386053,7 +386055,7 @@ ISO 2548
         <categoryId>c4_111</categoryId>
         <price>218.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>2.65</personal_price>
+        <personal_price>2.79</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -386080,7 +386082,7 @@ ISO 2548
         <categoryId>c4_111</categoryId>
         <price>240.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>2.91</personal_price>
+        <personal_price>3.07</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>10</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -386107,7 +386109,7 @@ ISO 2548
         <categoryId>c4_111</categoryId>
         <price>255.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>3.10</personal_price>
+        <personal_price>3.27</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>10</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -386134,7 +386136,7 @@ ISO 2548
         <categoryId>c4_111</categoryId>
         <price>270.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>3.29</personal_price>
+        <personal_price>3.47</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>50</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -386161,7 +386163,7 @@ ISO 2548
         <categoryId>c4_111</categoryId>
         <price>319.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>3.86</personal_price>
+        <personal_price>4.08</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -386188,7 +386190,7 @@ ISO 2548
         <categoryId>c4_111</categoryId>
         <price>346.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>4.21</personal_price>
+        <personal_price>4.43</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -386215,7 +386217,7 @@ ISO 2548
         <categoryId>c4_111</categoryId>
         <price>203.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>2.47</personal_price>
+        <personal_price>2.60</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>10</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -386242,7 +386244,7 @@ ISO 2548
         <categoryId>c4_111</categoryId>
         <price>218.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>2.65</personal_price>
+        <personal_price>2.79</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -386269,7 +386271,7 @@ ISO 2548
         <categoryId>c4_111</categoryId>
         <price>240.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>2.91</personal_price>
+        <personal_price>3.07</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -386296,7 +386298,7 @@ ISO 2548
         <categoryId>c4_111</categoryId>
         <price>255.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>3.10</personal_price>
+        <personal_price>3.27</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>2</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -386323,7 +386325,7 @@ ISO 2548
         <categoryId>c4_111</categoryId>
         <price>387.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>4.72</personal_price>
+        <personal_price>4.97</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>5</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -386351,7 +386353,7 @@ ISO 2548
         <categoryId>c4_111</categoryId>
         <price>388.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>4.72</personal_price>
+        <personal_price>4.97</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -386378,7 +386380,7 @@ ISO 2548
         <categoryId>c4_111</categoryId>
         <price>489.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>5.95</personal_price>
+        <personal_price>6.27</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>1</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -386405,7 +386407,7 @@ ISO 2548
         <categoryId>c4_111</categoryId>
         <price>428.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>5.32</personal_price>
+        <personal_price>5.61</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>2</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -386432,7 +386434,7 @@ ISO 2548
         <categoryId>c4_111</categoryId>
         <price>481.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>5.49</personal_price>
+        <personal_price>6.27</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>1</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -386459,7 +386461,7 @@ ISO 2548
         <categoryId>c4_112</categoryId>
         <price>324.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>3.93</personal_price>
+        <personal_price>4.14</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -386484,7 +386486,7 @@ ISO 2548
         <categoryId>c4_112</categoryId>
         <price>265.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>3.21</personal_price>
+        <personal_price>3.40</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -386509,7 +386511,7 @@ ISO 2548
         <categoryId>c4_112</categoryId>
         <price>224.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>2.75</personal_price>
+        <personal_price>2.89</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -386534,7 +386536,7 @@ ISO 2548
         <categoryId>c4_112</categoryId>
         <price>243.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>2.94</personal_price>
+        <personal_price>3.11</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -388729,7 +388731,7 @@ ISO 2548
         <personal_price>2.71</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>8</stock_quantity>
-        <main_stock_quantity>10</main_stock_quantity>
+        <main_stock_quantity>9</main_stock_quantity>
         <name>Шланг душевой DOMINO NH-71C-150-200</name>
         <description>Шланг душевой DOMINO NH-71C-150-200&lt;br&gt;Длина - 150-200 см&lt;br&gt;Подключение - 1/2″ x 1/2″&lt;br&gt;Особенности:&lt;br&gt;- Серцевина латунь&lt;br&gt;- Ростягивающийся&lt;br&gt;- Нержавеющая сталь&lt;br&gt;- Антибактериальное покрытие&lt;br&gt;- Соединение Double Lоck&lt;br&gt;Материал - Металл/EPDM&lt;br&gt;Цвет - Хром&lt;br&gt;Вес - 0.265 кг&lt;br&gt;Производитель - Китай</description>
         <param name="Страна происхождения">Китай</param>
@@ -388964,7 +388966,7 @@ ISO 2548
         <categoryId>c4_62</categoryId>
         <price>867.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>10.55</personal_price>
+        <personal_price>11.10</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -390791,7 +390793,7 @@ ISO 2548
         <categoryId>c4_62</categoryId>
         <price>393.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>4.71</personal_price>
+        <personal_price>5.05</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>10</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -391662,7 +391664,7 @@ ISO 2548
         <categoryId>c4_112</categoryId>
         <price>390.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>4.75</personal_price>
+        <personal_price>5.00</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -391687,7 +391689,7 @@ ISO 2548
         <categoryId>c4_112</categoryId>
         <price>421.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>5.12</personal_price>
+        <personal_price>5.41</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -391712,7 +391714,7 @@ ISO 2548
         <categoryId>c4_112</categoryId>
         <price>451.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>5.47</personal_price>
+        <personal_price>5.76</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -391737,7 +391739,7 @@ ISO 2548
         <categoryId>c4_112</categoryId>
         <price>497.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>6.05</personal_price>
+        <personal_price>6.38</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -391762,7 +391764,7 @@ ISO 2548
         <categoryId>c4_112</categoryId>
         <price>577.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>7.02</personal_price>
+        <personal_price>7.39</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -391787,7 +391789,7 @@ ISO 2548
         <categoryId>c4_112</categoryId>
         <price>633.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>7.72</personal_price>
+        <personal_price>8.12</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -392716,7 +392718,7 @@ ISO 2548
         <categoryId>c4_105</categoryId>
         <price>281.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>3.41</personal_price>
+        <personal_price>3.60</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -392739,7 +392741,7 @@ ISO 2548
         <categoryId>c4_105</categoryId>
         <price>316.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>3.84</personal_price>
+        <personal_price>4.04</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -392762,7 +392764,7 @@ ISO 2548
         <categoryId>c4_105</categoryId>
         <price>268.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>3.21</personal_price>
+        <personal_price>3.30</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -392840,7 +392842,7 @@ ISO 2548
         <personal_price>21.00</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>2</stock_quantity>
-        <main_stock_quantity>6</main_stock_quantity>
+        <main_stock_quantity>3</main_stock_quantity>
         <name>Смеситель для умывальника Globus Lux Koln GLK-0101</name>
         <description>Cмеситель для умывальника Globus Lux KOLN GLK-101 &lt;br&gt;&lt;br&gt;Новая серия смесителей KOLN восхищает своим изысканным дизайном, при этом не теряя своей надежности в  качестве, &lt;br&gt;Смеситель для умывальника идеально впишется в любой интерьер ванной комнаты.&lt;br&gt;Преимущества смесителей Globus Lux:&lt;br&gt;1 Долговечность и безотказность в эксплуатации&lt;br&gt;2 Элегантность форм, прочность и надежность&lt;br&gt;3 Высокая функциональность&lt;br&gt;4 Использование качественных экологически чистых материалов&lt;br&gt;5 Инновационные технологии производства&lt;br&gt;6 Корпус изготовлен из латуни с содержанием меди не менее 70%&lt;br&gt;&lt;br&gt;Комплектация:&lt;br&gt;Смеситель латунный&lt;br&gt;Шланг М10*1/2″-2шт&lt;br&gt;Крепление для смесителя - шпильки</description>
         <param name="Страна происхождения">Китай</param>
@@ -394094,7 +394096,7 @@ ISO 2548
         <categoryId>c4_112</categoryId>
         <price>229.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>2.79</personal_price>
+        <personal_price>2.94</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>2</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -394373,7 +394375,7 @@ ISO 2548
         <categoryId>c4_111</categoryId>
         <price>591.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>7.19</personal_price>
+        <personal_price>7.58</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -394399,7 +394401,7 @@ ISO 2548
         <categoryId>c4_111</categoryId>
         <price>660.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>8.03</personal_price>
+        <personal_price>8.45</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>3</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -398390,7 +398392,7 @@ ISO 2548
         <categoryId>c4_105</categoryId>
         <price>361.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>4.38</personal_price>
+        <personal_price>4.61</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -398413,7 +398415,7 @@ ISO 2548
         <categoryId>c4_111</categoryId>
         <price>531.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>6.59</personal_price>
+        <personal_price>6.95</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -399792,7 +399794,7 @@ ISO 2548
         <categoryId>c4_105</categoryId>
         <price>396.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>4.83</personal_price>
+        <personal_price>5.09</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -399815,7 +399817,7 @@ ISO 2548
         <categoryId>c4_105</categoryId>
         <price>479.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>5.81</personal_price>
+        <personal_price>6.13</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>4</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -399838,7 +399840,7 @@ ISO 2548
         <categoryId>c4_105</categoryId>
         <price>563.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>6.85</personal_price>
+        <personal_price>7.20</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>10</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -399861,7 +399863,7 @@ ISO 2548
         <categoryId>c4_111</categoryId>
         <price>769.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>9.33</personal_price>
+        <personal_price>9.84</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -400666,7 +400668,7 @@ ISO 2548
         <categoryId>c4_111</categoryId>
         <price>1010.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>11.52</personal_price>
+        <personal_price>13.16</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>10</main_stock_quantity>
@@ -401358,7 +401360,7 @@ ISO 2548
         <categoryId>c4_112</categoryId>
         <price>357.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>4.34</personal_price>
+        <personal_price>4.58</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -401383,7 +401385,7 @@ ISO 2548
         <categoryId>c4_112</categoryId>
         <price>496.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>6.04</personal_price>
+        <personal_price>6.37</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -401408,7 +401410,7 @@ ISO 2548
         <categoryId>c4_112</categoryId>
         <price>575.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>7.02</personal_price>
+        <personal_price>7.39</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -405101,7 +405103,7 @@ ISO 2548
         <categoryId>c4_105</categoryId>
         <price>240.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>2.93</personal_price>
+        <personal_price>3.08</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -408310,7 +408312,7 @@ ISO 2548
         <picture>https://b2b-sklad.com/storage/img/products/21762/1.jpeg</picture>
         <picture>https://b2b-sklad.com/storage/img/products/21762/2.jpeg</picture>
       <portal_category_id>13240409</portal_category_id></offer>
-      <offer id="21806" available="true">
+      <offer id="21806" available="">
         <currencyId>UAH</currencyId>
         <article>9694900304196363</article>
         <barcode>2880000218067</barcode>
@@ -408320,7 +408322,7 @@ ISO 2548
         <vendor>ECOSTAR</vendor>
         <personal_price>510.00</personal_price>
         <personal_currency>UAH</personal_currency>
-        <stock_quantity>50</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
         <name>Счетчик горячей воды ECOSTAR DN15 1/2″ L110 E-C 2,5</name>
         <description>Счетчик воды ECOSTAR E-C 2,5 для горячей воды со штуцером - предназначен для измерения объема горячей воды, протекающей по напорному трубопроводу.&lt;br&gt;Счетчик применяется для учета воды, в том числе коммерческом, на объектах коммунально-бытовой сферы.&lt;br&gt;Дополнительные характеристики:&lt;br&gt;Область применения счетчика: коммунально-бытовая сфера.&lt;br&gt;Тип счетчика: Механический.&lt;br&gt;Тип присоединения: Резьбовое.&lt;br&gt;Вид счетчика: Крыльчатый одноструйный.&lt;br&gt;Гарантийный срок: 48 месяцев.&lt;br&gt;Условный проход: DN15&lt;br&gt;Монтaжнaя длинa: 110 мм&lt;br&gt;Межповерочный интервал: 4 года&lt;br&gt;Номинальный расход, Q3: 2,5 м3/час&lt;br&gt;Страна-производитель товара: Украина&lt;br&gt;&lt;br&gt;Допольнительные характеристики:&lt;br&gt;Высота: 70 мм&lt;br&gt;Ширина: 70 мм&lt;br&gt;Длина: 110 мм&lt;br&gt;Сфера примененния : Комунально-бытовая сфера Размер резьбы: ½ дюйма Вид счетчика: Крыльчатый одноструйный.&lt;br&gt;Номинальный объемный расход Q3 (м3 /час ): 2,5 Минимальный объемный расход Q1 (м3 /час ) при горизонтальном положении: &lt;br&gt;0,025&lt;br&gt;Минимальный объемный расход Q1 (м3 /час ) при вертикальном положении: &lt;br&gt;0,04&lt;br&gt;Динамический диапазон Q3/Q1= R H при горизонтальном положении: 100 Динамический диапазон Q3/Q1= R V при вертикальном положении: 63 Класс точности: 2 Температурный класс: Т30 или Т90 Максимально допустимая погрешность :&lt;br&gt;&lt;br&gt;- в интервале диапазона объемного расхода от Q1 (включительно) до Q2 - ±&lt;br&gt;5 %;&lt;br&gt;&lt;br&gt;- в интервале диапазона объемного расхода от Q2 (включительно) до Q4&lt;br&gt;(включительно) - ± 2 % (при температуре воды от 0,1 до 30 С) та ± 3 % (при температуре воды выше 30 С).&lt;br&gt;&lt;br&gt;&lt;br&gt;Тип установки: Вертикальный/горизонтальный Максимальное допустимое давление: МАР 16 Цифровой индикатор целых едениц (м3): 99999 Аналоговый индикатор наименьших частиц (м3): 0,00005&lt;br&gt;Комплектация:&lt;br&gt;- Счетчик горячей воды, ECOSTAR E-C – 1шт;&lt;br&gt;- Комплект монтажных часей – 1 комплект;&lt;br&gt;- Руководство по эксплуатации – 1 шт;&lt;br&gt;- Упаковка – 1комп.</description>
@@ -409890,7 +409892,7 @@ ISO 2548
         <personal_price>22.49</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>0</stock_quantity>
-        <main_stock_quantity>5</main_stock_quantity>
+        <main_stock_quantity>8</main_stock_quantity>
         <name>Смеситель для кухни со стены Globus Lux Laguna GLA-0104</name>
         <description>Cмеситель для кухни со стены Globus Lux Laguna GLA-0104&lt;br&gt;&lt;br&gt;Преимущества смесителей Globus Lux:&lt;br&gt;1 Долговечность и безотказность в эксплуатации&lt;br&gt;2 Элегантность форм, прочность и надежность&lt;br&gt;3 Высокая функциональность&lt;br&gt;4 Использование качественных экологически чистых материалов&lt;br&gt;5 Инновационные технологии производства&lt;br&gt;6 Корпус изготовлен из латуни с содержанием меди не менее 70%&lt;br&gt;&lt;br&gt;Комплектация:&lt;br&gt;Смеситель латунный&lt;br&gt;Декоративные чашки&lt;br&gt;Эксцентрики</description>
         <param name="Страна происхождения">Китай</param>
@@ -410275,7 +410277,7 @@ ISO 2548
         <personal_price>21.05</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>2</stock_quantity>
-        <main_stock_quantity>7</main_stock_quantity>
+        <main_stock_quantity>4</main_stock_quantity>
         <name>Смеситель для умывальника Globus Lux Sorento SQ-101HR</name>
         <description>Смеситель для умывальника Globus Lux  Sorento SQ-101HR, SUS304&lt;br&gt;&lt;br&gt;Преимущества моделей смесителей Globus Lux из нержавейки:&lt;br&gt;1. Корпус моделей изготовлен из пищевой нержавеющей стали SUS304&lt;br&gt;2. Долговечность и безотказность в эксплуатации&lt;br&gt;3. Элегантность форм, прочность и надежность&lt;br&gt;4. Высокая функциональность&lt;br&gt;5. Использование качественных экологически чистых материалов&lt;br&gt;6. Инновационные технологии производства&lt;br&gt;&lt;br&gt;Комплектация:&lt;br&gt;Смеситель из нержавейки&lt;br&gt;Шланг М10*1/2″-2шт&lt;br&gt;Крепление для смесителя - гайка из нержавейки</description>
         <param name="Страна происхождения">Китай</param>
@@ -411267,7 +411269,7 @@ ISO 2548
         <categoryId>c4_105</categoryId>
         <price>353.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>4.22</personal_price>
+        <personal_price>4.33</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -413040,7 +413042,7 @@ ISO 2548
         <categoryId>c4_105</categoryId>
         <price>437.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>5.31</personal_price>
+        <personal_price>5.58</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>2</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -414137,7 +414139,7 @@ ISO 2548
         <personal_price>18.84</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>0</stock_quantity>
-        <main_stock_quantity>2</main_stock_quantity>
+        <main_stock_quantity>0</main_stock_quantity>
         <name>Смеситель для кухни Domino PRESTIGE DPS-203SA-K15</name>
         <description>Смеситель для кухни Domino PRESTIGE DPS-203SA-K15, бежевый гофрогусак с душевой насадкой&lt;br&gt;&lt;br&gt;Страна-производитель товара: Китай&lt;br&gt;Вид монтажа: Врезной&lt;br&gt;Вид смесителя: Однорычажный&lt;br&gt;Габариты (ВхГ): 36,5 х 24 см&lt;br&gt;Тип излива: Поворотный, 360°&lt;br&gt;Длина излива: 20 см&lt;br&gt;Подключение к водопроводу&lt;br&gt;Цвет изделия: Бежевый, хром&lt;br&gt;Дополнительные характеристики:&lt;br&gt;- Монтаж на одно отверстие&lt;br&gt;- Металлический, боковой рычаг&lt;br&gt;- Система быстрого монтажа&lt;br&gt;&lt;br&gt;&lt;br&gt;Комплектация:&lt;br&gt;- Смеситель &lt;br&gt;- Шланг М10*1/2-2шт&lt;br&gt;- Крепление для смесителя - гайка&lt;br&gt;&lt;br&gt;Страна регистрации бренда:  Украина&lt;br&gt;Гарантия: 12 месяцев официальной гарантии от производителя.</description>
         <param name="Страна происхождения">Китай</param>
@@ -415657,7 +415659,7 @@ ISO 2548
         <personal_price>8.20</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>1</stock_quantity>
-        <main_stock_quantity>4</main_stock_quantity>
+        <main_stock_quantity>1</main_stock_quantity>
         <name>Смеситель для умывальника EcoMIX AISI-101</name>
         <description>Смеситель для умывальника EcoMIX AISI-101  нержавейка, Шланги Пара М10*1/2″(гарантия 14дней)&lt;br&gt;Страна-производитель товара - Китай&lt;br&gt;Преимущества моделей смесителей EcoMIX из нержавейки:&lt;br&gt;1. Корпуса моделей изготовлены из пищевой нержавеющей стали &lt;br&gt;2. Долговечность и безотказность в эксплуатации&lt;br&gt;3. Элегантность форм, прочность и надежность&lt;br&gt;4. Высокая функциональность&lt;br&gt;5. Использование качественных экологически чистых материалов&lt;br&gt;6. Инновационные технологии производства&lt;br&gt;&lt;br&gt;Комплектация:&lt;br&gt;Смеситель из нержавейки&lt;br&gt;Шланги для подключения воды&lt;br&gt;Крепление-гайка&lt;br&gt;Гарантия_14 дней с даты продажи.</description>
         <param name="Страна происхождения">Китай</param>
@@ -416111,7 +416113,7 @@ ISO 2548
         <personal_price>16.29</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>0</stock_quantity>
-        <main_stock_quantity>10</main_stock_quantity>
+        <main_stock_quantity>9</main_stock_quantity>
         <name>Смеситель для умывальника DOMINO Dionis DDD-401</name>
         <description>Смеситель для умывальника DOMINO Dionis DDD-401&lt;br&gt;Комплектация:&lt;br&gt;Смеситель латунный&lt;br&gt;Шланг М10х 1/2″-2шт&lt;br&gt;Крепление для смесителя - гайка&lt;br&gt;&lt;br&gt;ТМ «Domino» - это производство качественных смесителей для ванной и кухни.&lt;br&gt;Отличительной чертой изделий ТМ «Domino» является качество материалов и мастерство дизайнеров, которые передают через свои изделия атмосферу надежности и одновременно изысканности.&lt;br&gt;Компания всегда идет в ногу со временем, в результате смесители Domino соответствуют современным технологиям и качества материалов.&lt;br&gt;Достаточно купить продукцию ТМ «Domino» для собственного дома и можно забыть о проблеме неудобных смесителей или душевых систем на многие годы.&lt;br&gt;Продукция ТМ «Domino» является образцом баланса сравнительно невысокой цены и высокого качества.&lt;br&gt;&lt;br&gt;Преимущества смесителей DOMINO:&lt;br&gt;1. Удобство в эксплуатации.&lt;br&gt;2. Сверхлегкое управление.&lt;br&gt;3. Элегантность форм и надежность.&lt;br&gt;4. Керамический узел смешивания.&lt;br&gt;5. Современный картридж.&lt;br&gt;6. Подходит для проточных нагревателей.&lt;br&gt;7. Аэратор с пластиковой сеткой.&lt;br&gt;8. Высокая функциональность.</description>
         <param name="Страна происхождения">Китай</param>
@@ -416353,7 +416355,7 @@ ISO 2548
         <vendor>!NoName</vendor>
         <personal_price>1.11</personal_price>
         <personal_currency>USD</personal_currency>
-        <stock_quantity>2</stock_quantity>
+        <stock_quantity>1</stock_quantity>
         <main_stock_quantity>10</main_stock_quantity>
         <name>New Ключ для колбы OasisPro BSL2</name>
         <description>New Ключ для колбы OasisPro BSL2</description>
@@ -418163,7 +418165,7 @@ ISO 2548
         <categoryId>c4_111</categoryId>
         <price>530.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>6.61</personal_price>
+        <personal_price>7.58</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>1</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -418188,7 +418190,7 @@ ISO 2548
         <categoryId>c4_111</categoryId>
         <price>593.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>7.40</personal_price>
+        <personal_price>8.45</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>1</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -418213,7 +418215,7 @@ ISO 2548
         <categoryId>c4_111</categoryId>
         <price>688.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>8.59</personal_price>
+        <personal_price>9.84</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>1</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -418263,7 +418265,7 @@ ISO 2548
         <categoryId>c4_111</categoryId>
         <price>807.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>10.70</personal_price>
+        <personal_price>11.27</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>1</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -418288,7 +418290,7 @@ ISO 2548
         <categoryId>c4_111</categoryId>
         <price>844.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>10.53</personal_price>
+        <personal_price>12.06</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>1</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -418313,7 +418315,7 @@ ISO 2548
         <categoryId>c4_111</categoryId>
         <price>914.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>11.40</personal_price>
+        <personal_price>12.85</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -418338,7 +418340,7 @@ ISO 2548
         <categoryId>c4_111</categoryId>
         <price>807.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>10.07</personal_price>
+        <personal_price>11.27</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -418363,7 +418365,7 @@ ISO 2548
         <categoryId>c4_111</categoryId>
         <price>899.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>11.21</personal_price>
+        <personal_price>12.85</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>2</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -419450,7 +419452,7 @@ ISO 2548
         <categoryId>c4_112</categoryId>
         <price>312.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>3.90</personal_price>
+        <personal_price>4.12</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>2</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -419474,7 +419476,7 @@ ISO 2548
         <categoryId>c4_112</categoryId>
         <price>328.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>4.12</personal_price>
+        <personal_price>4.33</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>1</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -419498,7 +419500,7 @@ ISO 2548
         <categoryId>c4_112</categoryId>
         <price>358.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>4.48</personal_price>
+        <personal_price>4.72</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>6</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -420257,7 +420259,7 @@ ISO 2548
         <personal_price>14.02</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>0</stock_quantity>
-        <main_stock_quantity>9</main_stock_quantity>
+        <main_stock_quantity>6</main_stock_quantity>
         <name>Смеситель для умывальника DOMINO VITO DVO-401</name>
         <description>Змішувач для умивальника DOMINO VITO DVO-401 На Гайці&lt;br&gt;Комплектация:&lt;br&gt;Смеситель латунный&lt;br&gt;Шланг М10х1/2″ - 2шт&lt;br&gt;Крепление для смесителя - гайка&lt;br&gt;&lt;br&gt;ТМ «Domino» - это производство качественных смесителей для ванной и кухни.&lt;br&gt;Отличительной чертой изделий ТМ «Domino» является качество материалов и мастерство дизайнеров, которые передают через свои изделия атмосферу надежности и одновременно изысканности.&lt;br&gt;Компания всегда идет в ногу со временем, в результате смесители Domino соответствуют современным технологиям и качества материалов.&lt;br&gt;Достаточно купить продукцию ТМ «Domino» для собственного дома и можно забыть о проблеме неудобных смесителей или душевых систем на многие годы.&lt;br&gt;Продукция ТМ «Domino» является образцом баланса сравнительно невысокой цены и высокого качества.&lt;br&gt;&lt;br&gt;Преимущества смесителей DOMINO:&lt;br&gt;1. Удобство в эксплуатации.&lt;br&gt;2. Сверхлегкое управление.&lt;br&gt;3. Элегантность форм и надежность.&lt;br&gt;4. Керамический узел смешивания.&lt;br&gt;5. Современный картридж.&lt;br&gt;6. Подходит для проточных нагревателей.&lt;br&gt;7. Аэратор с пластиковой сеткой.&lt;br&gt;8. Высокая функциональность.</description>
         <param name="Страна происхождения">Китай</param>
@@ -422421,7 +422423,7 @@ ISO 2548
         <categoryId>c4_109</categoryId>
         <price>614.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>8.08</personal_price>
+        <personal_price>8.65</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>2</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -465671,7 +465673,7 @@ AIM - це відомий завод-виробник, що має високи�
         <categoryId>c4_111</categoryId>
         <price>269.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>3.22</personal_price>
+        <personal_price>3.45</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -466862,7 +466864,7 @@ AIM - це відомий завод-виробник, що має високи�
         <categoryId>c4_111</categoryId>
         <price>624.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>7.11</personal_price>
+        <personal_price>8.08</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -466888,7 +466890,7 @@ AIM - це відомий завод-виробник, що має високи�
         <categoryId>c4_111</categoryId>
         <price>654.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>7.46</personal_price>
+        <personal_price>8.54</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -466914,7 +466916,7 @@ AIM - це відомий завод-виробник, що має високи�
         <categoryId>c4_111</categoryId>
         <price>722.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>8.23</personal_price>
+        <personal_price>9.42</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -467663,7 +467665,7 @@ AIM - це відомий завод-виробник, що має високи�
         <categoryId>c4_111</categoryId>
         <price>698.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>8.34</personal_price>
+        <personal_price>9.42</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -467689,7 +467691,7 @@ AIM - це відомий завод-виробник, що має високи�
         <categoryId>c4_111</categoryId>
         <price>700.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>8.54</personal_price>
+        <personal_price>9.01</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -467715,7 +467717,7 @@ AIM - це відомий завод-виробник, що має високи�
         <categoryId>c4_111</categoryId>
         <price>691.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>8.54</personal_price>
+        <personal_price>9.01</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -467742,7 +467744,7 @@ AIM - це відомий завод-виробник, що має високи�
         <categoryId>c4_111</categoryId>
         <price>818.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>9.97</personal_price>
+        <personal_price>10.51</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -467768,7 +467770,7 @@ AIM - це відомий завод-виробник, що має високи�
         <categoryId>c4_111</categoryId>
         <price>1143.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>13.71</personal_price>
+        <personal_price>14.44</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -467794,7 +467796,7 @@ AIM - це відомий завод-виробник, що має високи�
         <categoryId>c4_111</categoryId>
         <price>1317.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>15.26</personal_price>
+        <personal_price>16.89</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -471019,7 +471021,7 @@ AIM - це відомий завод-виробник, що має високи�
         <categoryId>c4_60</categoryId>
         <price>126.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>1.63</personal_price>
+        <personal_price>1.64</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>10</main_stock_quantity>
@@ -471042,7 +471044,7 @@ AIM - це відомий завод-виробник, що має високи�
         <categoryId>c4_60</categoryId>
         <price>109.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>1.22</personal_price>
+        <personal_price>1.26</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -471064,7 +471066,7 @@ AIM - це відомий завод-виробник, що має високи�
         <categoryId>c4_60</categoryId>
         <price>453.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>5.87</personal_price>
+        <personal_price>6.27</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>100</main_stock_quantity>
@@ -471106,7 +471108,7 @@ AIM - це відомий завод-виробник, що має високи�
         <categoryId>c4_111</categoryId>
         <price>230.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>2.80</personal_price>
+        <personal_price>2.96</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -471132,7 +471134,7 @@ AIM - це відомий завод-виробник, що має високи�
         <categoryId>c4_111</categoryId>
         <price>197.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>2.36</personal_price>
+        <personal_price>2.53</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -471159,7 +471161,7 @@ AIM - це відомий завод-виробник, що має високи�
         <categoryId>c4_111</categoryId>
         <price>186.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>2.24</personal_price>
+        <personal_price>2.38</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -471431,7 +471433,7 @@ AIM - це відомий завод-виробник, що має високи�
         <categoryId>c4_111</categoryId>
         <price>779.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>8.89</personal_price>
+        <personal_price>10.22</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -471457,7 +471459,7 @@ AIM - це відомий завод-виробник, що має високи�
         <categoryId>c4_111</categoryId>
         <price>850.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>9.70</personal_price>
+        <personal_price>11.09</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -472933,7 +472935,7 @@ AIM - це відомий завод-виробник, що має високи�
         <categoryId>c4_60</categoryId>
         <price>344.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>4.49</personal_price>
+        <personal_price>4.72</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -481787,7 +481789,7 @@ AIM - це відомий завод-виробник, що має високи�
         <categoryId>c4_112</categoryId>
         <price>206.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>2.50</personal_price>
+        <personal_price>2.64</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -481812,7 +481814,7 @@ AIM - це відомий завод-виробник, що має високи�
         <categoryId>c4_112</categoryId>
         <price>252.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>4.75</personal_price>
+        <personal_price>3.25</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -482251,7 +482253,7 @@ AIM - це відомий завод-виробник, що має високи�
         <categoryId>c4_108</categoryId>
         <price>1132.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>13.75</personal_price>
+        <personal_price>14.48</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -482277,7 +482279,7 @@ AIM - це відомий завод-виробник, що має високи�
         <categoryId>c4_108</categoryId>
         <price>1337.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>16.29</personal_price>
+        <personal_price>17.15</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -483172,7 +483174,7 @@ AIM - це відомий завод-виробник, що має високи�
         <personal_price>13.24</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>2</stock_quantity>
-        <main_stock_quantity>9</main_stock_quantity>
+        <main_stock_quantity>6</main_stock_quantity>
         <name>Смеситель для умывальника Globus Lux MAIN SM-101</name>
         <description>Смеситель для умывальника Globus Lux SM-101 SUS304&lt;br&gt;Характеристики:&lt;br&gt;Назначение - Для умывальника&lt;br&gt;Вид монтажа - Врезной&lt;br&gt;Вид смесителя - Однорычажный&lt;br&gt;Длина излива - 10.8 см&lt;br&gt;Высота 10.5 см&lt;br&gt;Тип излива - Стационарный&lt;br&gt;Комплектация:   &lt;br&gt;- смеситель  из пищевой нержавеющей стали&lt;br&gt;- шланги М10 * 1/2″ - 2шт&lt;br&gt;- крепление для смесителя - гайка из нержавейки&lt;br&gt;Термостат - Нет&lt;br&gt;Дополнительные характеристики:    &lt;br&gt;- Керамический картридж&lt;br&gt;- Металлический рычаг&lt;br&gt;- Быстрый монтаж&lt;br&gt;Способ монтажа - на 1 отверстие&lt;br&gt;Материал - Нержавеющая сталь&lt;br&gt;Цвет - Нержавеющая сталь&lt;br&gt;Диаметр подключения шлангов 1/2″&lt;br&gt;Вес в упаковке - 1.39 кг&lt;br&gt;Вес - 0.98 кг&lt;br&gt;Страна производитель товара - Китай&lt;br&gt;Гарантия - 12 месяцев официальной гарантии от производителя.</description>
         <param name="Страна происхождения">Китай</param>
@@ -485834,7 +485836,7 @@ AIM - це відомий завод-виробник, що має високи�
         <categoryId>c4_111</categoryId>
         <price>592.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>7.24</personal_price>
+        <personal_price>7.62</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -487742,7 +487744,7 @@ AIM - це відомий завод-виробник, що має високи�
         <categoryId>c4_111</categoryId>
         <price>847.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>10.13</personal_price>
+        <personal_price>10.81</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -487768,7 +487770,7 @@ AIM - це відомий завод-виробник, що має високи�
         <categoryId>c4_111</categoryId>
         <price>992.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>11.86</personal_price>
+        <personal_price>12.66</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -493658,7 +493660,7 @@ AIM - це відомий завод-виробник, що має високи�
         <personal_price>17.28</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>0</stock_quantity>
-        <main_stock_quantity>8</main_stock_quantity>
+        <main_stock_quantity>5</main_stock_quantity>
         <name>Смеситель для кухни Globus Lux MAIN SM-203S</name>
         <description>Смеситель для кухни Globus Lux  MAIN SM-203S, SUS304&lt;br&gt;&lt;br&gt;Преимущества моделей смесителей Globus Lux из нержавейки:&lt;br&gt;1. Корпус моделей изготовлен из пищевой нержавеющей стали SUS304&lt;br&gt;2. Долговечность и безотказность в эксплуатации&lt;br&gt;3. Элегантность форм, прочность и надежность&lt;br&gt;4. Высокая функциональность&lt;br&gt;5. Использование качественных экологически чистых материалов&lt;br&gt;6. Инновационные технологии производства&lt;br&gt;&lt;br&gt;Комплектация:&lt;br&gt;Смеситель из нержавейки&lt;br&gt;Шланг М10*1/2″-2шт&lt;br&gt;Крепление для смесителя - гайка из нержавейки&lt;br&gt;&lt;br&gt;&lt;br&gt;Размер упаковки ШхГхВ: 32х19х6 см&lt;br&gt;Вес нетто: 0,74 кг&lt;br&gt;Вес брутто: 1,08 кг</description>
         <param name="Страна происхождения">Китай</param>
@@ -495535,7 +495537,7 @@ AIM - це відомий завод-виробник, що має високи�
         <categoryId>c4_108</categoryId>
         <price>1348.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>15.81</personal_price>
+        <personal_price>16.65</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -499556,7 +499558,7 @@ AIM - це відомий завод-виробник, що має високи�
         <categoryId>c4_111</categoryId>
         <price>646.00</price>
         <vendor>TUCAI</vendor>
-        <personal_price>7.73</personal_price>
+        <personal_price>8.30</personal_price>
         <personal_currency>EUR</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -510064,7 +510066,7 @@ AIM - це відомий завод-виробник, що має високи�
         <personal_price>20.28</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>0</stock_quantity>
-        <main_stock_quantity>5</main_stock_quantity>
+        <main_stock_quantity>3</main_stock_quantity>
         <name>Смеситель для кухни Domino PRESTIGE DPS-203SA-G03</name>
         <description>Смеситель для кухни Domino PRESTIGE DPS-203SA-G03, серый гофроизлив с душевой насадкой&lt;br&gt;&lt;br&gt;Страна-производитель товара: Китай&lt;br&gt;Вид монтажа: Врезной&lt;br&gt;Вид смесителя: Однорычажный&lt;br&gt;Габариты (ВхГ): 36,5 х 24 см&lt;br&gt;Тип излива: Поворотный, 360°&lt;br&gt;Длина излива: 20 см&lt;br&gt;Подключение к водопроводу&lt;br&gt;Цвет изделия: Серый, хром&lt;br&gt;Дополнительные характеристики:&lt;br&gt;- Монтаж на одно отверстие&lt;br&gt;- Металлический, боковой рычаг&lt;br&gt;- Система быстрого монтажа&lt;br&gt;&lt;br&gt;Комплектация:&lt;br&gt;- Смеситель &lt;br&gt;- Шланг М10*1/2-2шт&lt;br&gt;- Крепление для смесителя - гайка&lt;br&gt;&lt;br&gt;Страна регистрации бренда:  Украина&lt;br&gt;Гарантия: 12 месяцев официальной гарантии от производителя.</description>
         <param name="Страна происхождения">Китай</param>
@@ -513755,7 +513757,7 @@ AIM - це відомий завод-виробник, що має високи�
         <personal_price>20.74</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>0</stock_quantity>
-        <main_stock_quantity>2</main_stock_quantity>
+        <main_stock_quantity>0</main_stock_quantity>
         <name>Смеситель для кухни DOMINO Dionis DDD-203SM-00</name>
         <description>Смеситель для кухни DOMINO Dionis DDD-203SM-00, хром/черный гофроизлив с душевой насадкой, на гайке&lt;br&gt;Комплектация:&lt;br&gt;Смеситель &lt;br&gt;Гофроизлив&lt;br&gt;Шланг М10х 1/2″-2шт&lt;br&gt;Крепление для смесителя - гайка&lt;br&gt;ТМ «Domino» - это производство качественных смесителей для ванной и кухни.&lt;br&gt;Отличительной чертой изделий ТМ «Domino» является качество материалов и мастерство дизайнеров, которые передают через свои изделия атмосферу надежности и одновременно изысканности.&lt;br&gt;Компания всегда идет в ногу со временем, в результате смесители Domino соответствуют современным технологиям и качества материалов.&lt;br&gt;Достаточно купить продукцию ТМ «Domino» для собственного дома и можно забыть о проблеме неудобных смесителей или душевых систем на многие годы.&lt;br&gt;Продукция ТМ «Domino» является образцом баланса сравнительно невысокой цены и высокого качества.&lt;br&gt;&lt;br&gt;Преимущества смесителей DOMINO:&lt;br&gt;1. Удобство в эксплуатации.&lt;br&gt;2. Сверхлегкое управление.&lt;br&gt;3. Элегантность форм и надежность.&lt;br&gt;4. Керамический узел смешивания.&lt;br&gt;5. Современный картридж.&lt;br&gt;6. Подходит для проточных нагревателей.&lt;br&gt;7. Аэратор с пластиковой сеткой.&lt;br&gt;8. Высокая функциональность.</description>
         <param name="Страна происхождения">Китай</param>
@@ -531805,8 +531807,8 @@ AIM - це відомий завод-виробник, що має високи�
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>AC3601</vendorCode>
         <param name="Од. в упак.">24</param>
-        <param name="Об'єм ящ.">0</param>
-        <param name="Вага ящ.">0</param>
+        <param name="Об'єм ящ.">0.037</param>
+        <param name="Вага ящ.">9.5</param>
         <param name="Торгова марка">MIXXUS</param>
       </offer>
       <offer id="1b8fde0c-a2a2-4c4b-9b98-e56225d30e8a" available="true">
@@ -548831,8 +548833,8 @@ AIM - це відомий завод-виробник, що має високи�
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>AC3602</vendorCode>
         <param name="Од. в упак.">24</param>
-        <param name="Об'єм ящ.">0</param>
-        <param name="Вага ящ.">0</param>
+        <param name="Об'єм ящ.">0.036</param>
+        <param name="Вага ящ.">9.7</param>
         <param name="Торгова марка">MIXXUS</param>
       </offer>
       <offer id="54b8e352-8e5c-4836-b8a7-d65e35087946" available="true">
@@ -557923,8 +557925,8 @@ AIM - це відомий завод-виробник, що має високи�
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>AC3600</vendorCode>
         <param name="Од. в упак.">24</param>
-        <param name="Об'єм ящ.">0</param>
-        <param name="Вага ящ.">0</param>
+        <param name="Об'єм ящ.">0.037</param>
+        <param name="Вага ящ.">9.6</param>
         <param name="Торгова марка">MIXXUS</param>
       </offer>
       <offer id="eaaf410f-3536-49ce-8fb8-247ca73aad24" available="true">
@@ -559495,7 +559497,7 @@ AIM - це відомий завод-виробник, що має високи�
         <picture>https://cdn.olinfrastructure.com/productfile/640ce6f3-a98d-4af7-8ccd-8416f6bbb57e/image_04.jpg</picture>
         <vendor>KOER</vendor>
         <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
+        <availabilityStatus>Малий залишок</availabilityStatus>
         <name>Радіатор трубчастий дизайнерський KOER ORBIS-UC2-180-14-BL універсальне підключення (Колір чорний) (KR6555)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>KR6555</vendorCode>
@@ -570326,8 +570328,8 @@ AIM - це відомий завод-виробник, що має високи�
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>AC3604</vendorCode>
         <param name="Од. в упак.">24</param>
-        <param name="Об'єм ящ.">0</param>
-        <param name="Вага ящ.">0</param>
+        <param name="Об'єм ящ.">0.036</param>
+        <param name="Вага ящ.">9.3</param>
         <param name="Торгова марка">MIXXUS</param>
       </offer>
       <offer id="ab33bb82-0f11-40c8-8119-ae55bb81f0fc" available="true">
@@ -586154,8 +586156,8 @@ AIM - це відомий завод-виробник, що має високи�
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>AC3605</vendorCode>
         <param name="Од. в упак.">24</param>
-        <param name="Об'єм ящ.">0</param>
-        <param name="Вага ящ.">0</param>
+        <param name="Об'єм ящ.">0.036</param>
+        <param name="Вага ящ.">9.3</param>
         <param name="Торгова марка">MIXXUS</param>
       </offer>
       <offer id="8f843847-5f45-4e7c-903c-56f8ee3a78bd" available="true">
@@ -588453,7 +588455,7 @@ AIM - це відомий завод-виробник, що має високи�
         <picture>https://cdn.olinfrastructure.com/productfile/0a176310-e8bd-42c5-bbd4-d8517353643e/image_04.jpg</picture>
         <vendor>KOER</vendor>
         <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
+        <availabilityStatus>Малий залишок</availabilityStatus>
         <name>Радіатор трубчастий дизайнерський KOER ORBIS-UC3-180-08-AN універсальне підключення (Колір антрацит) (KR6568)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>KR6568</vendorCode>
@@ -604610,13 +604612,13 @@ AIM - це відомий завод-виробник, що має високи�
         <picture>https://cdn.olinfrastructure.com/productfile/54b56b22-a163-46b4-9567-633023ae5917/image_04.jpg</picture>
         <vendor>KOER</vendor>
         <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
+        <availabilityStatus>Малий залишок</availabilityStatus>
         <name>Радіатор трубчастий дизайнерський KOER ORBIS-SC3-050-10-WH бокове підключення (Колір білий) (KR6556)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>KR6556</vendorCode>
         <param name="Од. в упак.">1</param>
-        <param name="Об'єм ящ.">0</param>
-        <param name="Вага ящ.">0</param>
+        <param name="Об'єм ящ.">0.031</param>
+        <param name="Вага ящ.">15.8</param>
         <param name="Торгова марка">KOER</param>
         <param name="Призначення">Для опалення</param>
         <param name="Тип виробу">Дизайнерські радіатори</param>
@@ -626526,7 +626528,7 @@ AIM - це відомий завод-виробник, що має високи�
         <picture>https://ol.partners/Products/Photo/DD984D0C-A5E1-4EA1-B869-3D7B669EEF83</picture>
         <vendor>EUROPRODUCT</vendor>
         <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Немає в наявності</availabilityStatus>
+        <availabilityStatus>Малий залишок</availabilityStatus>
         <name>Сушка для рушників водяна EP (драбина-полка) 32 4х4 800/6/400 (PS0240)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>PS0240</vendorCode>
@@ -628513,8 +628515,8 @@ AIM - це відомий завод-виробник, що має високи�
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>AC3603</vendorCode>
         <param name="Од. в упак.">24</param>
-        <param name="Об'єм ящ.">0</param>
-        <param name="Вага ящ.">0</param>
+        <param name="Об'єм ящ.">0.036</param>
+        <param name="Вага ящ.">9.5</param>
         <param name="Торгова марка">MIXXUS</param>
       </offer>
       <offer id="f7d20353-3343-470d-8581-5a499e0923ca" available="true">
