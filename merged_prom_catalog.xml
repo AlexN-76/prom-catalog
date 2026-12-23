@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<yml_catalog date="2026-12-22 18:27">
+<yml_catalog date="2026-12-23 00:02">
   <shop>
     <name>PlumberShop Suppliers Catalog</name>
     <company>Сантехник</company>
@@ -397505,7 +397505,7 @@ ISO 2548
         <vendor>VSplast</vendor>
         <personal_price>9.88</personal_price>
         <personal_currency>UAH</personal_currency>
-        <stock_quantity>100</stock_quantity>
+        <stock_quantity>50</stock_quantity>
         <main_stock_quantity>1000</main_stock_quantity>
         <name>Заглушка VSplast  50мм*</name>
         <description>Заглушка VSplast 50мм&lt;br&gt;Назначение - Для внутренней канализации&lt;br&gt;Тип - Заглушка &lt;br&gt;Диаметр - 50мм&lt;br&gt;Материал - ПП (полипропилен)&lt;br&gt;Комплект поставки:    &lt;br&gt;- Заглушка&lt;br&gt;Страна-производитель товара - Украина&lt;br&gt;&lt;br&gt;Высокое качество продукции гарантировано не только качественным сырьем, но и современным автоматизированным оборудованием. &lt;br&gt;Вся продукция изготовлена в соответствии с высокими требованиями европейских стандартов качества и конкурирует с изделиями ведущих мировых производителей.</description>
@@ -533032,50 +533032,6 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Комплектація">Шланг 150 см, ручна лійка на 3 режими, тримач для лійки, аератор, ексцентрики, чашки, гумові прокладки</param>
         <param name="Особливості">Розміри стельової лійки - 25 см</param>
       </offer>
-      <offer id="c3356093-5201-4579-b693-1c3513aa18d9" available="true">
-        <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-gigiyenichnogo-dushu/zmishuvach-dlya-gigiyenichnogo-dushu-mixxus-premium-bend-002-inner-kolir-khrom-mi6924</url>
-        <price>2143.00</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>c5_23c6d203-11f7-4053-af59-6b254d5b6662</categoryId>
-        <picture>https://ol.partners/Products/Photo/0E0BC276-A324-496A-AA7B-BF738A586B6E</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/c3356093-5201-4579-b693-1c3513aa18d9/image_01.jpg</picture>
-        <vendor>MIXXUS PREMIUM</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
-        <name>Змішувач для гігієнічного душу MIXXUS PREMIUM BEND 002 INNER (Колір хром) (MI6924)</name>
-        <description>&lt;![CDATA[]]&gt;</description>
-        <vendorCode>MI6924</vendorCode>
-        <param name="Од. в упак.">10</param>
-        <param name="Об'єм ящ.">0.043</param>
-        <param name="Вага ящ.">16</param>
-        <param name="Мінімальний тиск (бар)">0,50</param>
-        <param name="Мінімальна температура води (°C)">5</param>
-        <param name="MAX різниця тиску гарячої та холодної води (бар)">1,50</param>
-        <param name="Максимальний тиск (бар)">10,00</param>
-        <param name="Довжина шланга (см)">120</param>
-        <param name="Картридж чи кран букса">Картридж</param>
-        <param name="Максимальна температура води (°C)">90</param>
-        <param name="Матеріал виробу">Латунь</param>
-        <param name="Діаметр картриджа (мм)">25</param>
-        <param name="Тип керування">Одноважільні</param>
-        <param name="Робочий тиск (бар)">1-5</param>
-        <param name="Серія">BEND</param>
-        <param name="Країна бренду">Німеччина</param>
-        <param name="Торгова марка">MIXXUS PREMIUM</param>
-        <param name="Група товару">Змішувачі</param>
-        <param name="Модель">002</param>
-        <param name="Країна виробник">Китай</param>
-        <param name="Тип виробу">Змішувачі для гігієнічного душу</param>
-        <param name="Вид виробу">Змішувачі для гігієнічного душу прихованого монтажу</param>
-        <param name="Тип монтажу">Вбудовані</param>
-        <param name="Гарантія на корпус змішувача (міс)">60</param>
-        <param name="Особливості">Декоративна накладка 9х9 см</param>
-        <param name="Комплектація">Шланг 120 см, лійка для гігієнічного душу 4,5х11 см, декоративна накладка, внутрішній блок, кріплення, посібник з експлуатації та гарантійний талон</param>
-        <param name="Гарантія на деталі змішувача (міс)">12</param>
-        <param name="Стиль">Модерн</param>
-        <param name="Колір">Хром</param>
-        <param name="Покриття">З покриттям</param>
-      </offer>
       <offer id="c527536e-4074-466a-b9dd-806c8d93a35f" available="true">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-kukhni/dvokhventilni-zmishuvachi-dlya-kukhni/zmishuvach-dlya-kukhni-mixxus-premium-retro-273-kolir-khrom-mi1674</url>
         <price>1682.00</price>
@@ -533127,6 +533083,50 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Покриття">З покриттям</param>
         <param name="Колір">Хром</param>
         <param name="Тип виливу">Поворотний</param>
+      </offer>
+      <offer id="c3356093-5201-4579-b693-1c3513aa18d9" available="true">
+        <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-gigiyenichnogo-dushu/zmishuvach-dlya-gigiyenichnogo-dushu-mixxus-premium-bend-002-inner-kolir-khrom-mi6924</url>
+        <price>2143.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>c5_23c6d203-11f7-4053-af59-6b254d5b6662</categoryId>
+        <picture>https://ol.partners/Products/Photo/0E0BC276-A324-496A-AA7B-BF738A586B6E</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/c3356093-5201-4579-b693-1c3513aa18d9/image_01.jpg</picture>
+        <vendor>MIXXUS PREMIUM</vendor>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
+        <name>Змішувач для гігієнічного душу MIXXUS PREMIUM BEND 002 INNER (Колір хром) (MI6924)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>MI6924</vendorCode>
+        <param name="Од. в упак.">10</param>
+        <param name="Об'єм ящ.">0.043</param>
+        <param name="Вага ящ.">16</param>
+        <param name="Мінімальний тиск (бар)">0,50</param>
+        <param name="Мінімальна температура води (°C)">5</param>
+        <param name="MAX різниця тиску гарячої та холодної води (бар)">1,50</param>
+        <param name="Максимальний тиск (бар)">10,00</param>
+        <param name="Довжина шланга (см)">120</param>
+        <param name="Картридж чи кран букса">Картридж</param>
+        <param name="Максимальна температура води (°C)">90</param>
+        <param name="Матеріал виробу">Латунь</param>
+        <param name="Діаметр картриджа (мм)">25</param>
+        <param name="Тип керування">Одноважільні</param>
+        <param name="Робочий тиск (бар)">1-5</param>
+        <param name="Серія">BEND</param>
+        <param name="Країна бренду">Німеччина</param>
+        <param name="Торгова марка">MIXXUS PREMIUM</param>
+        <param name="Група товару">Змішувачі</param>
+        <param name="Модель">002</param>
+        <param name="Країна виробник">Китай</param>
+        <param name="Тип виробу">Змішувачі для гігієнічного душу</param>
+        <param name="Вид виробу">Змішувачі для гігієнічного душу прихованого монтажу</param>
+        <param name="Тип монтажу">Вбудовані</param>
+        <param name="Гарантія на корпус змішувача (міс)">60</param>
+        <param name="Особливості">Декоративна накладка 9х9 см</param>
+        <param name="Комплектація">Шланг 120 см, лійка для гігієнічного душу 4,5х11 см, декоративна накладка, внутрішній блок, кріплення, посібник з експлуатації та гарантійний талон</param>
+        <param name="Гарантія на деталі змішувача (міс)">12</param>
+        <param name="Стиль">Модерн</param>
+        <param name="Колір">Хром</param>
+        <param name="Покриття">З покриттям</param>
       </offer>
       <offer id="35dfc8d8-1ec6-40ba-ba08-d4e482879136" available="true">
         <url>https://ol.partners/products/radiatori-opalennya/stalevi-radiatori/radiator-staleviy-koer-22-x-300-x-1400b-1886-vt-2145-kg-nizhnye-pidklyuchennya-z-termoklapanom-z-universalnim-kriplennyam-kr6203</url>
@@ -533623,6 +533623,49 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Колір">Візерунок рожевий</param>
         <param name="Форма">Квадратна</param>
       </offer>
+      <offer id="bfb7c5d0-2082-4729-ac21-ef1507390915" available="true">
+        <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-dusha/zmishuvachi-odnovazhilni-dlya-dusha/zmishuvach-dlya-dushu-mixxus-premium-loren-003-kolir-khrom-mi6798</url>
+        <price>2143.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>c5_23c6d203-11f7-4053-af59-6b254d5b6662</categoryId>
+        <picture>https://ol.partners/Products/Photo/1F61D84C-C1C8-4310-A480-6AF353BDAFB1</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/bfb7c5d0-2082-4729-ac21-ef1507390915/image_01.jpg</picture>
+        <vendor>MIXXUS PREMIUM</vendor>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
+        <name>Змішувач для душу MIXXUS PREMIUM LOREN 003 (Колір хром) (MI6798)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>MI6798</vendorCode>
+        <param name="Од. в упак.">10</param>
+        <param name="Об'єм ящ.">0.05</param>
+        <param name="Вага ящ.">15.5</param>
+        <param name="Максимальна температура води (°C)">90</param>
+        <param name="Картридж чи кран букса">Картридж</param>
+        <param name="Максимальний тиск (бар)">10,00</param>
+        <param name="Діаметр картриджа (мм)">35</param>
+        <param name="Матеріал виробу">Латунь</param>
+        <param name="Мінімальна температура води (°C)">5</param>
+        <param name="Довжина шланга (см)">150</param>
+        <param name="Мінімальний тиск (бар)">0,50</param>
+        <param name="Тип керування">Одноважільні</param>
+        <param name="MAX різниця тиску гарячої та холодної води (бар)">1,50</param>
+        <param name="Робочий тиск (бар)">1-5</param>
+        <param name="Країна виробник">Китай</param>
+        <param name="Серія">LOREN</param>
+        <param name="Торгова марка">MIXXUS PREMIUM</param>
+        <param name="Група товару">Змішувачі</param>
+        <param name="Тип виробу">Змішувачі для душу</param>
+        <param name="Вид виробу">Змішувачі для душу</param>
+        <param name="Країна бренду">Німеччина</param>
+        <param name="Модель">003</param>
+        <param name="Тип монтажу">Настінні</param>
+        <param name="Колір">Хром</param>
+        <param name="Покриття">З покриттям</param>
+        <param name="Стиль">Класичний</param>
+        <param name="Гарантія на деталі змішувача (міс)">12</param>
+        <param name="Комплектація">Шланг 150 см, ручна лійка, тримач для лійки, ексцентрики, чашки, гумові прокладки</param>
+        <param name="Гарантія на корпус змішувача (міс)">60</param>
+      </offer>
       <offer id="bc6d526e-c84d-4419-9209-5a81617acbda" available="true">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-umivalnika/dvokhventilni-zmishuvachi-dlya-umivalnika/zmishuvach-dlya-umivalnika-mixxus-premium-apollo-161-kolir-khrom-mi0604</url>
         <price>1882.00</price>
@@ -533674,49 +533717,6 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Покриття">З покриттям</param>
         <param name="Колір">Хром</param>
         <param name="Тип виливу">Литий</param>
-      </offer>
-      <offer id="bfb7c5d0-2082-4729-ac21-ef1507390915" available="true">
-        <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-dusha/zmishuvachi-odnovazhilni-dlya-dusha/zmishuvach-dlya-dushu-mixxus-premium-loren-003-kolir-khrom-mi6798</url>
-        <price>2143.00</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>c5_23c6d203-11f7-4053-af59-6b254d5b6662</categoryId>
-        <picture>https://ol.partners/Products/Photo/1F61D84C-C1C8-4310-A480-6AF353BDAFB1</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/bfb7c5d0-2082-4729-ac21-ef1507390915/image_01.jpg</picture>
-        <vendor>MIXXUS PREMIUM</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
-        <name>Змішувач для душу MIXXUS PREMIUM LOREN 003 (Колір хром) (MI6798)</name>
-        <description>&lt;![CDATA[]]&gt;</description>
-        <vendorCode>MI6798</vendorCode>
-        <param name="Од. в упак.">10</param>
-        <param name="Об'єм ящ.">0.05</param>
-        <param name="Вага ящ.">15.5</param>
-        <param name="Максимальна температура води (°C)">90</param>
-        <param name="Картридж чи кран букса">Картридж</param>
-        <param name="Максимальний тиск (бар)">10,00</param>
-        <param name="Діаметр картриджа (мм)">35</param>
-        <param name="Матеріал виробу">Латунь</param>
-        <param name="Мінімальна температура води (°C)">5</param>
-        <param name="Довжина шланга (см)">150</param>
-        <param name="Мінімальний тиск (бар)">0,50</param>
-        <param name="Тип керування">Одноважільні</param>
-        <param name="MAX різниця тиску гарячої та холодної води (бар)">1,50</param>
-        <param name="Робочий тиск (бар)">1-5</param>
-        <param name="Країна виробник">Китай</param>
-        <param name="Серія">LOREN</param>
-        <param name="Торгова марка">MIXXUS PREMIUM</param>
-        <param name="Група товару">Змішувачі</param>
-        <param name="Тип виробу">Змішувачі для душу</param>
-        <param name="Вид виробу">Змішувачі для душу</param>
-        <param name="Країна бренду">Німеччина</param>
-        <param name="Модель">003</param>
-        <param name="Тип монтажу">Настінні</param>
-        <param name="Колір">Хром</param>
-        <param name="Покриття">З покриттям</param>
-        <param name="Стиль">Класичний</param>
-        <param name="Гарантія на деталі змішувача (міс)">12</param>
-        <param name="Комплектація">Шланг 150 см, ручна лійка, тримач для лійки, ексцентрики, чашки, гумові прокладки</param>
-        <param name="Гарантія на корпус змішувача (міс)">60</param>
       </offer>
       <offer id="e0339ff7-1d15-4015-bec9-6c1c305821d4" available="true">
         <url>https://ol.partners/products/truboprovodi-ta-zyednannya/gnuchka-pidvodka/gnuchke-pidvedennya-koer-kh02ff121000-v-silikonoviy-obolontsi-kr3517</url>
@@ -538205,6 +538205,32 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Колір">Хром</param>
         <param name="Форма">Універсальна</param>
       </offer>
+      <offer id="ea6ddafd-42c1-43ca-a0eb-20efbed038a2" available="true">
+        <url>https://ol.partners/products/poliv/fiting-dlya-polivu/konektori-ta-adapteri-dlya-shlangu/mufta-dlya-shlangu-remontna-12-absppr-plamix-pl413-pm6087</url>
+        <price>22.04</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>c5_5adab046-a28f-4ef5-824e-e977336b9bf8</categoryId>
+        <picture>https://ol.partners/Products/Photo/9343C5F0-DE16-48C8-90A0-34B399C3167C</picture>
+        <vendor>PLAMIX</vendor>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
+        <name>Муфта для шлангу ремонтна 1/2" (ABS+PPR) PLAMIX PL-413 (PM6087)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>PM6087</vendorCode>
+        <param name="Од. в упак.">240</param>
+        <param name="Об'єм ящ.">0.028</param>
+        <param name="Вага ящ.">5.1</param>
+        <param name="Призначення">Для з'єднання двох відрізків шлангів або ремонту пошкоджених ділянок</param>
+        <param name="Країна виробник">Китай</param>
+        <param name="Вид виробу">Муфта</param>
+        <param name="Модель">PL-413</param>
+        <param name="Країна бренду">Китай</param>
+        <param name="Торгова марка">PLAMIX</param>
+        <param name="Установка">У розрив шлангу (для з'єднання)</param>
+        <param name="Тип виробу">Фітинг для поливу</param>
+        <param name="Діаметр підключення (дюйм)">1/2</param>
+        <param name="Матеріал">ABS-пластик, поліпропілен</param>
+      </offer>
       <offer id="9c38ce0b-5eea-417a-9a71-b1795ff38a44" available="true">
         <url>https://ol.partners/products/poliv/fiting-dlya-polivu/konektori-ta-adapteri-dlya-shlangu/adapter-dlya-konektora-rizba-vnutrishnya-12-abs-plamix-pl442-pm6090</url>
         <price>13.06</price>
@@ -538231,32 +538257,6 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Країна виробник">Китай</param>
         <param name="Тип виробу">Фітинг для поливу</param>
         <param name="Діаметр підключення (дюйм)">1/2</param>
-      </offer>
-      <offer id="ea6ddafd-42c1-43ca-a0eb-20efbed038a2" available="true">
-        <url>https://ol.partners/products/poliv/fiting-dlya-polivu/konektori-ta-adapteri-dlya-shlangu/mufta-dlya-shlangu-remontna-12-absppr-plamix-pl413-pm6087</url>
-        <price>22.04</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>c5_5adab046-a28f-4ef5-824e-e977336b9bf8</categoryId>
-        <picture>https://ol.partners/Products/Photo/9343C5F0-DE16-48C8-90A0-34B399C3167C</picture>
-        <vendor>PLAMIX</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
-        <name>Муфта для шлангу ремонтна 1/2" (ABS+PPR) PLAMIX PL-413 (PM6087)</name>
-        <description>&lt;![CDATA[]]&gt;</description>
-        <vendorCode>PM6087</vendorCode>
-        <param name="Од. в упак.">240</param>
-        <param name="Об'єм ящ.">0.028</param>
-        <param name="Вага ящ.">5.1</param>
-        <param name="Призначення">Для з'єднання двох відрізків шлангів або ремонту пошкоджених ділянок</param>
-        <param name="Країна виробник">Китай</param>
-        <param name="Вид виробу">Муфта</param>
-        <param name="Модель">PL-413</param>
-        <param name="Країна бренду">Китай</param>
-        <param name="Торгова марка">PLAMIX</param>
-        <param name="Установка">У розрив шлангу (для з'єднання)</param>
-        <param name="Тип виробу">Фітинг для поливу</param>
-        <param name="Діаметр підключення (дюйм)">1/2</param>
-        <param name="Матеріал">ABS-пластик, поліпропілен</param>
       </offer>
       <offer id="db5da223-85ae-42f7-adbb-dc40ffc29a95" available="true">
         <url>https://ol.partners/products/zapirnoregulyuyucha-armatura/krani/kran-z-amerikankoyu-polusgin/kran-z-amerikankoyu-34-antiprotechka-koer-kr227gi-kr0191</url>
@@ -544703,6 +544703,32 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип виробу">Змішувачі для гігієнічного душу</param>
         <param name="Вид виробу">Змішувачі для гігієнічного душу прихованого монтажу</param>
       </offer>
+      <offer id="937dafd6-4000-4b94-b466-dd738a8a19f2" available="false">
+        <url>https://ol.partners/products/zapchastini-dlya-zmishuvacha/vilivi-dlya-zmishuvacha/viliv-dlya-zmishuvacha-gnuchkiy-mixxus-premium-spout-rainbow-gray-kolir-khromviliv-siriy-mi0561</url>
+        <price>539.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>c5_23c6d203-11f7-4053-af59-6b254d5b6662</categoryId>
+        <picture>https://ol.partners/Products/Photo/04E35F0E-3034-44DD-8DD7-EA2569FE1EAC</picture>
+        <vendor>MIXXUS PREMIUM</vendor>
+        <stock_quantity>0</stock_quantity>
+        <availabilityStatus>Немає в наявності</availabilityStatus>
+        <name>Вилив для змішувача гнучкий MIXXUS PREMIUM SPOUT RAINBOW GRAY (Колір хром+вилив сірий) (MI0561)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>MI0561</vendorCode>
+        <param name="Од. в упак.">30</param>
+        <param name="Об'єм ящ.">0.023</param>
+        <param name="Вага ящ.">18.3</param>
+        <param name="Довжина виливу (мм)">550</param>
+        <param name="Колір">Сірий/хром</param>
+        <param name="Покриття">З покриттям</param>
+        <param name="Тип виробу">Комплектуючі для змішувачів</param>
+        <param name="Країна бренду">Німеччина</param>
+        <param name="Торгова марка">MIXXUS PREMIUM</param>
+        <param name="Вид виробу">Виливи для змішувача</param>
+        <param name="Група товару">Комплектуючі для змішувачів</param>
+        <param name="Країна виробник">Китай</param>
+        <param name="Матеріал виробу">Силікон/нержавіюча сталь</param>
+      </offer>
       <offer id="111918e3-ffc6-4d54-8828-488af29838b7" available="true">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-gigiyenichnogo-dushu/zmishuvach-dlya-gigiyenichnogo-dushu-z-liykoyu-mixxus-premium-ares-024-mi8259</url>
         <price>2458.00</price>
@@ -544749,32 +544775,6 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Гарантія на корпус змішувача (міс)">60</param>
         <param name="Комплектація">Шланг 120 см, лійка для гігієнічного душу 4,5х13,7 см, чашки, ексцентрики, гумові прокладки, посібник з експлуатації та гарантійний талон</param>
         <param name="Гарантія на деталі змішувача (міс)">12</param>
-      </offer>
-      <offer id="937dafd6-4000-4b94-b466-dd738a8a19f2" available="false">
-        <url>https://ol.partners/products/zapchastini-dlya-zmishuvacha/vilivi-dlya-zmishuvacha/viliv-dlya-zmishuvacha-gnuchkiy-mixxus-premium-spout-rainbow-gray-kolir-khromviliv-siriy-mi0561</url>
-        <price>539.00</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>c5_23c6d203-11f7-4053-af59-6b254d5b6662</categoryId>
-        <picture>https://ol.partners/Products/Photo/04E35F0E-3034-44DD-8DD7-EA2569FE1EAC</picture>
-        <vendor>MIXXUS PREMIUM</vendor>
-        <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Немає в наявності</availabilityStatus>
-        <name>Вилив для змішувача гнучкий MIXXUS PREMIUM SPOUT RAINBOW GRAY (Колір хром+вилив сірий) (MI0561)</name>
-        <description>&lt;![CDATA[]]&gt;</description>
-        <vendorCode>MI0561</vendorCode>
-        <param name="Од. в упак.">30</param>
-        <param name="Об'єм ящ.">0.023</param>
-        <param name="Вага ящ.">18.3</param>
-        <param name="Довжина виливу (мм)">550</param>
-        <param name="Колір">Сірий/хром</param>
-        <param name="Покриття">З покриттям</param>
-        <param name="Тип виробу">Комплектуючі для змішувачів</param>
-        <param name="Країна бренду">Німеччина</param>
-        <param name="Торгова марка">MIXXUS PREMIUM</param>
-        <param name="Вид виробу">Виливи для змішувача</param>
-        <param name="Група товару">Комплектуючі для змішувачів</param>
-        <param name="Країна виробник">Китай</param>
-        <param name="Матеріал виробу">Силікон/нержавіюча сталь</param>
       </offer>
       <offer id="f77d80dc-6cc2-424a-9b42-011042ef58ba" available="true">
         <url>https://ol.partners/products/radiatori-opalennya/komplektuyuchi-do-radiatoriv/komplekt-radiatorniy/komplekt-dlya-radiatora-34-koer-set02-bez-kriplen-kr1562</url>
@@ -544994,51 +544994,6 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Гарантія на деталі змішувача (міс)">12</param>
         <param name="Гарантія на корпус змішувача (міс)">60</param>
       </offer>
-      <offer id="9ec3f2c3-1ead-45d4-a88a-5dacf28b25e2" available="true">
-        <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-vanni/liti-zmishuvachi-dlya-vannoi/zmishuvach-dlya-vanni-mixxus-premium-edem-009-white-kolir-biliykhrom-mi5845</url>
-        <price>3065.00</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>c5_23c6d203-11f7-4053-af59-6b254d5b6662</categoryId>
-        <picture>https://ol.partners/Products/Photo/CA4E8C51-AF16-48D4-9A70-F22010A078DE</picture>
-        <vendor>MIXXUS PREMIUM</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Малий залишок</availabilityStatus>
-        <name>Змішувач для ванни MIXXUS PREMIUM EDEM 009 WHITE (Колір білий/хром) (MI5845)</name>
-        <description>&lt;![CDATA[]]&gt;</description>
-        <vendorCode>MI5845</vendorCode>
-        <param name="Од. в упак.">10</param>
-        <param name="Об'єм ящ.">0.067</param>
-        <param name="Вага ящ.">21.2</param>
-        <param name="Довжина виливу (см)">11-15</param>
-        <param name="Загальна довжина (мм)">170</param>
-        <param name="Довжина виливу (мм)">130</param>
-        <param name="Максимальний тиск (бар)">10,00</param>
-        <param name="Довжина шланга (см)">150</param>
-        <param name="Максимальна температура води (°C)">90</param>
-        <param name="Робочий тиск (бар)">1-5</param>
-        <param name="Матеріал виробу">Латунь</param>
-        <param name="Тип керування">Одноважільні</param>
-        <param name="Мінімальний тиск (бар)">0,50</param>
-        <param name="Картридж чи кран букса">Картридж</param>
-        <param name="Мінімальна температура води (°C)">5</param>
-        <param name="Діаметр картриджа (мм)">35</param>
-        <param name="Гарантія на корпус змішувача (міс)">60</param>
-        <param name="Гарантія на деталі змішувача (міс)">12</param>
-        <param name="Комплектація">Шланг 150 см, ручна лійка на 3 режими 10,5х24 см, чашки, ексцентрики, гумові прокладки, тримач для лійки, посібник з експлуатації та гарантійний талон</param>
-        <param name="Країна бренду">Німеччина</param>
-        <param name="Тип виробу">Змішувачі для ванни</param>
-        <param name="Країна виробник">Китай</param>
-        <param name="Тип монтажу">Настінні</param>
-        <param name="Торгова марка">MIXXUS PREMIUM</param>
-        <param name="Вид виробу">Змішувачі для ванни з коротким зливом</param>
-        <param name="Модель">009</param>
-        <param name="Група товару">Змішувачі</param>
-        <param name="Серія">EDEM</param>
-        <param name="Стиль">Класичний</param>
-        <param name="Колір">Білий матовий/хром</param>
-        <param name="Тип виливу">Литий</param>
-        <param name="Покриття">З покриттям</param>
-      </offer>
       <offer id="87e4147d-678b-4ab6-8f7a-f694a7340b74" available="true">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-umivalnika/odnovazhilniy-zmishuvach-dlya-rakovini/zmishuvach-dlya-umivalnika-mixxus-premium-medea-55515cm-nut-kolir-khrom-mi0580</url>
         <price>1248.00</price>
@@ -545090,6 +545045,51 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Висота змішувача (см)">10-15</param>
         <param name="Довжина виливу (см)">11-15</param>
         <param name="Висота до виливу (мм)">100</param>
+      </offer>
+      <offer id="9ec3f2c3-1ead-45d4-a88a-5dacf28b25e2" available="true">
+        <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-vanni/liti-zmishuvachi-dlya-vannoi/zmishuvach-dlya-vanni-mixxus-premium-edem-009-white-kolir-biliykhrom-mi5845</url>
+        <price>3065.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>c5_23c6d203-11f7-4053-af59-6b254d5b6662</categoryId>
+        <picture>https://ol.partners/Products/Photo/CA4E8C51-AF16-48D4-9A70-F22010A078DE</picture>
+        <vendor>MIXXUS PREMIUM</vendor>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Малий залишок</availabilityStatus>
+        <name>Змішувач для ванни MIXXUS PREMIUM EDEM 009 WHITE (Колір білий/хром) (MI5845)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>MI5845</vendorCode>
+        <param name="Од. в упак.">10</param>
+        <param name="Об'єм ящ.">0.067</param>
+        <param name="Вага ящ.">21.2</param>
+        <param name="Довжина виливу (см)">11-15</param>
+        <param name="Загальна довжина (мм)">170</param>
+        <param name="Довжина виливу (мм)">130</param>
+        <param name="Максимальний тиск (бар)">10,00</param>
+        <param name="Довжина шланга (см)">150</param>
+        <param name="Максимальна температура води (°C)">90</param>
+        <param name="Робочий тиск (бар)">1-5</param>
+        <param name="Матеріал виробу">Латунь</param>
+        <param name="Тип керування">Одноважільні</param>
+        <param name="Мінімальний тиск (бар)">0,50</param>
+        <param name="Картридж чи кран букса">Картридж</param>
+        <param name="Мінімальна температура води (°C)">5</param>
+        <param name="Діаметр картриджа (мм)">35</param>
+        <param name="Гарантія на корпус змішувача (міс)">60</param>
+        <param name="Гарантія на деталі змішувача (міс)">12</param>
+        <param name="Комплектація">Шланг 150 см, ручна лійка на 3 режими 10,5х24 см, чашки, ексцентрики, гумові прокладки, тримач для лійки, посібник з експлуатації та гарантійний талон</param>
+        <param name="Країна бренду">Німеччина</param>
+        <param name="Тип виробу">Змішувачі для ванни</param>
+        <param name="Країна виробник">Китай</param>
+        <param name="Тип монтажу">Настінні</param>
+        <param name="Торгова марка">MIXXUS PREMIUM</param>
+        <param name="Вид виробу">Змішувачі для ванни з коротким зливом</param>
+        <param name="Модель">009</param>
+        <param name="Група товару">Змішувачі</param>
+        <param name="Серія">EDEM</param>
+        <param name="Стиль">Класичний</param>
+        <param name="Колір">Білий матовий/хром</param>
+        <param name="Тип виливу">Литий</param>
+        <param name="Покриття">З покриттям</param>
       </offer>
       <offer id="da786e5e-3bc8-47a8-8048-d3c7679cd796" available="false">
         <url>https://ol.partners/products/rushnikosushki/vodyani-rushnikosushki/sushka-dlya-rushnikiv-vodyana-ep-vira-4kh4-700x8x500-ps0181</url>
@@ -548565,6 +548565,42 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Колір ручки / метелика">Червоний</param>
         <param name="Тип ручки">Метелик</param>
       </offer>
+      <offer id="7a883829-a314-4a4b-b23f-dda9708ca42a" available="true">
+        <url>https://ol.partners/products/radiatori-opalennya/komplektuyuchi-do-radiatoriv/komplekt-radiatorniy/komplekt-dlya-pidklyuchennya-radiatora-pryamiy-z-termogolovkoyu-12-koer-set30-kr5717</url>
+        <price>726.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>c5_271f5959-3c31-47d1-81a4-4ed3ce39cde4</categoryId>
+        <picture>https://ol.partners/Products/Photo/A90CC016-B353-4F47-AE42-C66064189DEF</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/7a883829-a314-4a4b-b23f-dda9708ca42a/image_02.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/7a883829-a314-4a4b-b23f-dda9708ca42a/image_03.jpg</picture>
+        <vendor>KOER</vendor>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
+        <name>Комплект для підключення радіатора (прямий) з термоголовкою 1/2'' ( KOER SET-30 ) (KR5717)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>KR5717</vendorCode>
+        <param name="Од. в упак.">30</param>
+        <param name="Об'єм ящ.">0.059</param>
+        <param name="Вага ящ.">17</param>
+        <param name="Особливості">Прямий комплект для нижнього підключення радіатора з термоголовкою, що забезпечує точне регулювання температури, високу міцність корпусу до 100 Н·м та герметичність з'єднань 0–5 см³/хв при 1 кПа.</param>
+        <param name="Макс. температура навколишнього середовища (°C)">55</param>
+        <param name="Гарантійний період (міс)">12</param>
+        <param name="Призначення">Для опалення</param>
+        <param name="Модель">SET-30</param>
+        <param name="Вид виробу">Термокомплекти</param>
+        <param name="Тип виробу">Радіаторна арматура</param>
+        <param name="Тип">Прямий</param>
+        <param name="Країна бренду">Чехія</param>
+        <param name="Торгова марка">KOER</param>
+        <param name="Країна виробник">Китай</param>
+        <param name="Колір">Білий/Сталевий</param>
+        <param name="Покриття">Нікель</param>
+        <param name="Робочий тиск (бар)">до 10</param>
+        <param name="Максимальний робочий тиск (бар)">10</param>
+        <param name="Тип приєднання">Різьбове</param>
+        <param name="Матеріал виробу">Пластик/Латунь CW617N нікельована</param>
+        <param name="Діаметр підключення (дюйм)">1/2</param>
+      </offer>
       <offer id="e9465f51-ac54-41c0-9597-28591aa3fed9" available="true">
         <url>https://ol.partners/products/zapirnoregulyuyucha-armatura/krani/krani-ventilni/ventil-kutoviy-34x34-koer-kr901-kr0138</url>
         <price>538.00</price>
@@ -548605,42 +548641,6 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Колір">Сталевий</param>
         <param name="Покриття">Нікель</param>
         <param name="Тип ручки">Вентиль</param>
-      </offer>
-      <offer id="7a883829-a314-4a4b-b23f-dda9708ca42a" available="true">
-        <url>https://ol.partners/products/radiatori-opalennya/komplektuyuchi-do-radiatoriv/komplekt-radiatorniy/komplekt-dlya-pidklyuchennya-radiatora-pryamiy-z-termogolovkoyu-12-koer-set30-kr5717</url>
-        <price>726.00</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>c5_271f5959-3c31-47d1-81a4-4ed3ce39cde4</categoryId>
-        <picture>https://ol.partners/Products/Photo/A90CC016-B353-4F47-AE42-C66064189DEF</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/7a883829-a314-4a4b-b23f-dda9708ca42a/image_02.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/7a883829-a314-4a4b-b23f-dda9708ca42a/image_03.jpg</picture>
-        <vendor>KOER</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
-        <name>Комплект для підключення радіатора (прямий) з термоголовкою 1/2'' ( KOER SET-30 ) (KR5717)</name>
-        <description>&lt;![CDATA[]]&gt;</description>
-        <vendorCode>KR5717</vendorCode>
-        <param name="Од. в упак.">30</param>
-        <param name="Об'єм ящ.">0.059</param>
-        <param name="Вага ящ.">17</param>
-        <param name="Особливості">Прямий комплект для нижнього підключення радіатора з термоголовкою, що забезпечує точне регулювання температури, високу міцність корпусу до 100 Н·м та герметичність з'єднань 0–5 см³/хв при 1 кПа.</param>
-        <param name="Макс. температура навколишнього середовища (°C)">55</param>
-        <param name="Гарантійний період (міс)">12</param>
-        <param name="Призначення">Для опалення</param>
-        <param name="Модель">SET-30</param>
-        <param name="Вид виробу">Термокомплекти</param>
-        <param name="Тип виробу">Радіаторна арматура</param>
-        <param name="Тип">Прямий</param>
-        <param name="Країна бренду">Чехія</param>
-        <param name="Торгова марка">KOER</param>
-        <param name="Країна виробник">Китай</param>
-        <param name="Колір">Білий/Сталевий</param>
-        <param name="Покриття">Нікель</param>
-        <param name="Робочий тиск (бар)">до 10</param>
-        <param name="Максимальний робочий тиск (бар)">10</param>
-        <param name="Тип приєднання">Різьбове</param>
-        <param name="Матеріал виробу">Пластик/Латунь CW617N нікельована</param>
-        <param name="Діаметр підключення (дюйм)">1/2</param>
       </offer>
       <offer id="929b221a-b799-430c-83dc-26857ebdf63b" available="true">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-kukhni/zmishuvachi-odnovazhilni-dlya-kukhni/zmishuvach-dlya-kukhni-z-nerzhaviyuchoi-stali-sus304-koer-ki7004007-kolir-grafit-kr6626</url>
@@ -550215,6 +550215,36 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Довжина (мм)">1000</param>
         <param name="Вага (кг)">15,65</param>
       </offer>
+      <offer id="2b08da1b-979a-4326-a829-b35816397197" available="true">
+        <url>https://ol.partners/products/zapchastini-dlya-zmishuvacha/liyki-dlya-dushu/liyka-dlya-dushu-stelova-koer-kp040307oh-300-mm-kolir-grafit-kr4998</url>
+        <price>2904.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>c5_23c6d203-11f7-4053-af59-6b254d5b6662</categoryId>
+        <picture>https://ol.partners/Products/Photo/6DF1802F-F99A-4170-95C3-AA60D06F7C94</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/2b08da1b-979a-4326-a829-b35816397197/image_01.jpg</picture>
+        <vendor>KOER</vendor>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
+        <name>Лійка для душу стельова KOER KP-0403-07-OH, 300 мм (Колір графіт) (KR4998)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>KR4998</vendorCode>
+        <param name="Од. в упак.">10</param>
+        <param name="Об'єм ящ.">0.124</param>
+        <param name="Вага ящ.">14</param>
+        <param name="Країна виробник">Китай</param>
+        <param name="Тип лійки">Стельова</param>
+        <param name="Модель">0403-07-OH</param>
+        <param name="Вид виробу">Лійки для душу</param>
+        <param name="Країна бренду">Чехія</param>
+        <param name="Тип виробу">Комплектуючі для змішувачів</param>
+        <param name="Торгова марка">KOER</param>
+        <param name="Група товару">Комплектуючі для змішувачів</param>
+        <param name="Кількість режимів струменя">1</param>
+        <param name="Матеріал виробу">ABS-пластик</param>
+        <param name="Колір">Графіт</param>
+        <param name="Покриття">З покриттям</param>
+        <param name="З'єднувальний діаметр (дюйм)">1/2</param>
+      </offer>
       <offer id="0a5cd674-4c33-4987-87be-208363809094" available="true">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-kukhni/zmishuvach-na-kukhnyu-z-gnuchkim-silikonovim-vilivom/zmishuvach-dlya-kukhni-koer-ki7002202-z-nerzh-stali-sus304-kolir-nerzhaviyucha-stalsilikonoviy-viliv-chorniy-kr4799</url>
         <price>3672.00</price>
@@ -550273,36 +550303,6 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Картридж чи кран букса">Картридж</param>
         <param name="Мінімальний тиск (бар)">0,50</param>
         <param name="Максимальна температура води (°C)">90</param>
-      </offer>
-      <offer id="2b08da1b-979a-4326-a829-b35816397197" available="true">
-        <url>https://ol.partners/products/zapchastini-dlya-zmishuvacha/liyki-dlya-dushu/liyka-dlya-dushu-stelova-koer-kp040307oh-300-mm-kolir-grafit-kr4998</url>
-        <price>2904.00</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>c5_23c6d203-11f7-4053-af59-6b254d5b6662</categoryId>
-        <picture>https://ol.partners/Products/Photo/6DF1802F-F99A-4170-95C3-AA60D06F7C94</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/2b08da1b-979a-4326-a829-b35816397197/image_01.jpg</picture>
-        <vendor>KOER</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
-        <name>Лійка для душу стельова KOER KP-0403-07-OH, 300 мм (Колір графіт) (KR4998)</name>
-        <description>&lt;![CDATA[]]&gt;</description>
-        <vendorCode>KR4998</vendorCode>
-        <param name="Од. в упак.">10</param>
-        <param name="Об'єм ящ.">0.124</param>
-        <param name="Вага ящ.">14</param>
-        <param name="Країна виробник">Китай</param>
-        <param name="Тип лійки">Стельова</param>
-        <param name="Модель">0403-07-OH</param>
-        <param name="Вид виробу">Лійки для душу</param>
-        <param name="Країна бренду">Чехія</param>
-        <param name="Тип виробу">Комплектуючі для змішувачів</param>
-        <param name="Торгова марка">KOER</param>
-        <param name="Група товару">Комплектуючі для змішувачів</param>
-        <param name="Кількість режимів струменя">1</param>
-        <param name="Матеріал виробу">ABS-пластик</param>
-        <param name="Колір">Графіт</param>
-        <param name="Покриття">З покриттям</param>
-        <param name="З'єднувальний діаметр (дюйм)">1/2</param>
       </offer>
       <offer id="e89bb372-c03a-49e9-971b-542fc75e059e" available="true">
         <url>https://ol.partners/products/zapirnoregulyuyucha-armatura/krani/krani-kulovi/kran-kuloviy-gsh-z-plastikovoyu-ruchkoyu-12-fm-koer-kr24215-kr6651</url>
@@ -558847,6 +558847,47 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип виливу">Литий</param>
         <param name="Колір">Хром</param>
       </offer>
+      <offer id="d563f417-6047-483d-9b6e-c3cf78d9b272" available="true">
+        <url>https://ol.partners/products/radiatori-opalennya/stalevi-radiatori/radiator-staleviy-koer-22-x-300-x-800b-1078-vt-1329-kg-nizhnye-pidklyuchennya-z-termoklapanom-z-universalnim-kriplennyam-kr6199</url>
+        <price>5637.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>c5_271f5959-3c31-47d1-81a4-4ed3ce39cde4</categoryId>
+        <picture>https://ol.partners/Products/Photo/3F45921E-3E9D-4E00-B759-76822425680F</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/d563f417-6047-483d-9b6e-c3cf78d9b272/image_02.jpg</picture>
+        <vendor>KOER</vendor>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
+        <name>Радіатор сталевий KOER 22 x 300 x 800B (1078 Вт, 13,29 кг, нижнє підключення, з термоклапаном, з універсальним кріпленням) (KR6199)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>KR6199</vendorCode>
+        <param name="Од. в упак.">1</param>
+        <param name="Об'єм ящ.">0</param>
+        <param name="Вага ящ.">0</param>
+        <param name="Тип виробу">Сталеві радіатори</param>
+        <param name="Країна бренду">Чехія</param>
+        <param name="Торгова марка">KOER</param>
+        <param name="Тип (Клас)">22</param>
+        <param name="Модель">22 x 300 x 800B</param>
+        <param name="Теплоносій">Вода та незамерзаючі рідини</param>
+        <param name="pH теплоносія">8-9,5</param>
+        <param name="Матеріал виробу">Сталь</param>
+        <param name="Тип різби">Внутрішня</param>
+        <param name="Тепловіддача (Вт)">1078</param>
+        <param name="Тиск (бар)">10,00</param>
+        <param name="Максимальний робочий тиск (атм)">10</param>
+        <param name="Жорсткість води (мг-екв/л)">&lt;7</param>
+        <param name="Вміст зважених речовин (мг/л)">&lt;5</param>
+        <param name="Підключення">Нижнє</param>
+        <param name="Вміст кисню (мкг/л)">&lt;20</param>
+        <param name="Об'єм (л)">2,88</param>
+        <param name="Вага (кг)">13,29</param>
+        <param name="Довжина (мм)">800</param>
+        <param name="Висота (мм)">300</param>
+        <param name="Комплектація">Термоклапан, кронштейна для кріплення, відвідник повітря (кран Маєвського), заглушки, шурупи з дюбелями</param>
+        <param name="Упаковка">Термоусаджувальна плівка і фірмова упаковка</param>
+        <param name="Гарантійний період (міс)">120</param>
+        <param name="Колір">Білий (RAL 9016)</param>
+      </offer>
       <offer id="d0648557-3635-4d05-8321-0d0bdf0ff270" available="true">
         <url>https://ol.partners/products/radiatori-opalennya/stalevi-radiatori/staleviy-radiator-koer-22x500x700s-1351-vt-1787-kg-bokove-pidklyuchennya-rad055</url>
         <price>4891.00</price>
@@ -558891,47 +558932,6 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Упаковка">Термоусаджувальна плівка і фірмова упаковка</param>
         <param name="Гарантійний період (міс)">120</param>
         <param name="Комплектація">2 кронштейна для кріплення, відведення повітря (кран Маєвського), заглушка, 4 шурупа з дюбелем, 4 пластикових фіксатора-прокладки</param>
-        <param name="Колір">Білий (RAL 9016)</param>
-      </offer>
-      <offer id="d563f417-6047-483d-9b6e-c3cf78d9b272" available="true">
-        <url>https://ol.partners/products/radiatori-opalennya/stalevi-radiatori/radiator-staleviy-koer-22-x-300-x-800b-1078-vt-1329-kg-nizhnye-pidklyuchennya-z-termoklapanom-z-universalnim-kriplennyam-kr6199</url>
-        <price>5637.00</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>c5_271f5959-3c31-47d1-81a4-4ed3ce39cde4</categoryId>
-        <picture>https://ol.partners/Products/Photo/3F45921E-3E9D-4E00-B759-76822425680F</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/d563f417-6047-483d-9b6e-c3cf78d9b272/image_02.jpg</picture>
-        <vendor>KOER</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
-        <name>Радіатор сталевий KOER 22 x 300 x 800B (1078 Вт, 13,29 кг, нижнє підключення, з термоклапаном, з універсальним кріпленням) (KR6199)</name>
-        <description>&lt;![CDATA[]]&gt;</description>
-        <vendorCode>KR6199</vendorCode>
-        <param name="Од. в упак.">1</param>
-        <param name="Об'єм ящ.">0</param>
-        <param name="Вага ящ.">0</param>
-        <param name="Тип виробу">Сталеві радіатори</param>
-        <param name="Країна бренду">Чехія</param>
-        <param name="Торгова марка">KOER</param>
-        <param name="Тип (Клас)">22</param>
-        <param name="Модель">22 x 300 x 800B</param>
-        <param name="Теплоносій">Вода та незамерзаючі рідини</param>
-        <param name="pH теплоносія">8-9,5</param>
-        <param name="Матеріал виробу">Сталь</param>
-        <param name="Тип різби">Внутрішня</param>
-        <param name="Тепловіддача (Вт)">1078</param>
-        <param name="Тиск (бар)">10,00</param>
-        <param name="Максимальний робочий тиск (атм)">10</param>
-        <param name="Жорсткість води (мг-екв/л)">&lt;7</param>
-        <param name="Вміст зважених речовин (мг/л)">&lt;5</param>
-        <param name="Підключення">Нижнє</param>
-        <param name="Вміст кисню (мкг/л)">&lt;20</param>
-        <param name="Об'єм (л)">2,88</param>
-        <param name="Вага (кг)">13,29</param>
-        <param name="Довжина (мм)">800</param>
-        <param name="Висота (мм)">300</param>
-        <param name="Комплектація">Термоклапан, кронштейна для кріплення, відвідник повітря (кран Маєвського), заглушки, шурупи з дюбелями</param>
-        <param name="Упаковка">Термоусаджувальна плівка і фірмова упаковка</param>
-        <param name="Гарантійний період (міс)">120</param>
         <param name="Колір">Білий (RAL 9016)</param>
       </offer>
       <offer id="5102927d-9539-4a1b-a1c5-44facf273c3a" available="true">
@@ -559819,6 +559819,64 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Довжина виливу (см)">31-35</param>
         <param name="Довжина виливу (мм)">315</param>
       </offer>
+      <offer id="459cdf39-f45e-4a34-85ff-0bcde107fca4" available="true">
+        <url>https://ol.partners/products/dushovi-koloni-ta-sistemi/dushovi-koloni/dushova-kolona-zi-zmishuvachem-koer-kb5600907-3-funktsii-kolir-grafit-kr5988</url>
+        <price>19544.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>c5_23c6d203-11f7-4053-af59-6b254d5b6662</categoryId>
+        <picture>https://ol.partners/Products/Photo/F862EF33-D024-49EC-B005-4772A8ACB3AC</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/459cdf39-f45e-4a34-85ff-0bcde107fca4/image_07.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/459cdf39-f45e-4a34-85ff-0bcde107fca4/image_01.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/459cdf39-f45e-4a34-85ff-0bcde107fca4/image_11.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/459cdf39-f45e-4a34-85ff-0bcde107fca4/image_05.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/459cdf39-f45e-4a34-85ff-0bcde107fca4/image_02.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/459cdf39-f45e-4a34-85ff-0bcde107fca4/image_10.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/459cdf39-f45e-4a34-85ff-0bcde107fca4/image_06.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/459cdf39-f45e-4a34-85ff-0bcde107fca4/image_08.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/459cdf39-f45e-4a34-85ff-0bcde107fca4/image_03.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/459cdf39-f45e-4a34-85ff-0bcde107fca4/image_04.jpg</picture>
+        <vendor>KOER</vendor>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
+        <name>Душова колона зі змішувачем KOER KB-56009-07, 3 функціі (Колір графіт) (KR5988)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>KR5988</vendorCode>
+        <param name="Од. в упак.">3</param>
+        <param name="Об'єм ящ.">0.001</param>
+        <param name="Вага ящ.">25.2</param>
+        <param name="Максимальна температура води (°C)">90</param>
+        <param name="Картридж чи кран букса">Картридж</param>
+        <param name="Довжина шланга (см)">150</param>
+        <param name="Робочий тиск (бар)">1-5</param>
+        <param name="Діаметр картриджа (мм)">35</param>
+        <param name="Матеріал виробу">Латунь</param>
+        <param name="Мінімальний тиск (бар)">0,50</param>
+        <param name="Максимальний тиск (бар)">10,00</param>
+        <param name="Міжосьова відстань кріплень (мм)">985</param>
+        <param name="Мінімальна температура води (°C)">5</param>
+        <param name="Тип керування">Одноважільні</param>
+        <param name="MAX різниця тиску гарячої та холодної води (бар)">1,50</param>
+        <param name="Довжина виливу (см)">16-20</param>
+        <param name="Максимальна висота (см)">162</param>
+        <param name="Довжина виливу (мм)">130</param>
+        <param name="Особливості">Розміри ручної лійки: 24,5х12 см. Розміри стельової лійки: 30х30 см. Максимальна висота 1620 мм. Мінімальна висота 1100 мм.</param>
+        <param name="Гарантія на деталі змішувача (міс)">12</param>
+        <param name="Гарантія на корпус змішувача (міс)">60</param>
+        <param name="Комплектація">Шланг 150 см, ручна лійка, стельова лійка, чашки, ексцентрики, гумові прокладки, тримач для лійки, кріплення</param>
+        <param name="Тип виробу">Душові колони</param>
+        <param name="Група товару">Змішувачі</param>
+        <param name="Торгова марка">KOER</param>
+        <param name="Вид виробу">Душові колони на 3 режими</param>
+        <param name="Серія">009 GRAPHITE</param>
+        <param name="Модель">KB-56009-07</param>
+        <param name="Тип монтажу">Настінні</param>
+        <param name="Країна виробник">Китай</param>
+        <param name="Країна бренду">Чехія</param>
+        <param name="Покриття">З покриттям</param>
+        <param name="Вилив">Короткий вилив</param>
+        <param name="Стиль">Модерн</param>
+        <param name="Колір">Графіт</param>
+      </offer>
       <offer id="8ce651ee-8db1-4158-b71d-d57a1532baf0" available="true">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-kukhni/zmishuvach-dlya-kukhni-na-dvi-vodi/zmishuvach-dlya-kukhni-z-vikhodom-dlya-pitnoi-vodi-koer-kb7200107-kolir-grafit-kr3393</url>
         <price>5876.00</price>
@@ -559878,64 +559936,6 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Довжина виливу (мм)">200</param>
         <param name="Висота змішувача (мм)">300</param>
         <param name="Висота змішувача (см)">26-30</param>
-      </offer>
-      <offer id="459cdf39-f45e-4a34-85ff-0bcde107fca4" available="true">
-        <url>https://ol.partners/products/dushovi-koloni-ta-sistemi/dushovi-koloni/dushova-kolona-zi-zmishuvachem-koer-kb5600907-3-funktsii-kolir-grafit-kr5988</url>
-        <price>19544.00</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>c5_23c6d203-11f7-4053-af59-6b254d5b6662</categoryId>
-        <picture>https://ol.partners/Products/Photo/F862EF33-D024-49EC-B005-4772A8ACB3AC</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/459cdf39-f45e-4a34-85ff-0bcde107fca4/image_07.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/459cdf39-f45e-4a34-85ff-0bcde107fca4/image_01.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/459cdf39-f45e-4a34-85ff-0bcde107fca4/image_11.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/459cdf39-f45e-4a34-85ff-0bcde107fca4/image_05.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/459cdf39-f45e-4a34-85ff-0bcde107fca4/image_02.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/459cdf39-f45e-4a34-85ff-0bcde107fca4/image_10.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/459cdf39-f45e-4a34-85ff-0bcde107fca4/image_06.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/459cdf39-f45e-4a34-85ff-0bcde107fca4/image_08.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/459cdf39-f45e-4a34-85ff-0bcde107fca4/image_03.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/459cdf39-f45e-4a34-85ff-0bcde107fca4/image_04.jpg</picture>
-        <vendor>KOER</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
-        <name>Душова колона зі змішувачем KOER KB-56009-07, 3 функціі (Колір графіт) (KR5988)</name>
-        <description>&lt;![CDATA[]]&gt;</description>
-        <vendorCode>KR5988</vendorCode>
-        <param name="Од. в упак.">3</param>
-        <param name="Об'єм ящ.">0.001</param>
-        <param name="Вага ящ.">25.2</param>
-        <param name="Максимальна температура води (°C)">90</param>
-        <param name="Картридж чи кран букса">Картридж</param>
-        <param name="Довжина шланга (см)">150</param>
-        <param name="Робочий тиск (бар)">1-5</param>
-        <param name="Діаметр картриджа (мм)">35</param>
-        <param name="Матеріал виробу">Латунь</param>
-        <param name="Мінімальний тиск (бар)">0,50</param>
-        <param name="Максимальний тиск (бар)">10,00</param>
-        <param name="Міжосьова відстань кріплень (мм)">985</param>
-        <param name="Мінімальна температура води (°C)">5</param>
-        <param name="Тип керування">Одноважільні</param>
-        <param name="MAX різниця тиску гарячої та холодної води (бар)">1,50</param>
-        <param name="Довжина виливу (см)">16-20</param>
-        <param name="Максимальна висота (см)">162</param>
-        <param name="Довжина виливу (мм)">130</param>
-        <param name="Особливості">Розміри ручної лійки: 24,5х12 см. Розміри стельової лійки: 30х30 см. Максимальна висота 1620 мм. Мінімальна висота 1100 мм.</param>
-        <param name="Гарантія на деталі змішувача (міс)">12</param>
-        <param name="Гарантія на корпус змішувача (міс)">60</param>
-        <param name="Комплектація">Шланг 150 см, ручна лійка, стельова лійка, чашки, ексцентрики, гумові прокладки, тримач для лійки, кріплення</param>
-        <param name="Тип виробу">Душові колони</param>
-        <param name="Група товару">Змішувачі</param>
-        <param name="Торгова марка">KOER</param>
-        <param name="Вид виробу">Душові колони на 3 режими</param>
-        <param name="Серія">009 GRAPHITE</param>
-        <param name="Модель">KB-56009-07</param>
-        <param name="Тип монтажу">Настінні</param>
-        <param name="Країна виробник">Китай</param>
-        <param name="Країна бренду">Чехія</param>
-        <param name="Покриття">З покриттям</param>
-        <param name="Вилив">Короткий вилив</param>
-        <param name="Стиль">Модерн</param>
-        <param name="Колір">Графіт</param>
       </offer>
       <offer id="3056ec0f-f3be-497f-bc67-afd443e57100" available="true">
         <url>https://ol.partners/products/sifoni-trapi-dlya-dushu/sifoni/sifon-dlya-umivalnika-mixxus-su21-1-14x32-z-gnuchkoyu-trubkoyu-324050-ta-clickclack-mi8518</url>
@@ -562706,49 +562706,6 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Покриття">З покриттям</param>
         <param name="Упаковка">Блістер</param>
       </offer>
-      <offer id="3597d5a5-b044-43cf-883c-242f01368967" available="true">
-        <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-dusha/zmishuvachi-odnovazhilni-dlya-dusha/zmishuvach-dlya-dusha-plamix-mario003-black-bez-shlanga-ta-liyki-kolir-chorniy-pm0604</url>
-        <price>432.00</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>c5_23c6d203-11f7-4053-af59-6b254d5b6662</categoryId>
-        <picture>https://ol.partners/Products/Photo/C65EB495-2242-4B36-8FAD-6357EF9DC992</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/3597d5a5-b044-43cf-883c-242f01368967/image_02.jpg</picture>
-        <vendor>PLAMIX</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
-        <name>Змішувач для душа PLAMIX MARIO-003 BLACK (без шланга та лійки) (Колір чорний) (PM0604)</name>
-        <description>&lt;![CDATA[]]&gt;</description>
-        <vendorCode>PM0604</vendorCode>
-        <param name="Од. в упак.">30</param>
-        <param name="Об'єм ящ.">0.093</param>
-        <param name="Вага ящ.">16</param>
-        <param name="Покриття">Без покриття</param>
-        <param name="Колір">Чорний глянцевий</param>
-        <param name="Стиль">Класичний</param>
-        <param name="Модель">3</param>
-        <param name="Тип монтажу">Настінні</param>
-        <param name="Країна виробник">Китай</param>
-        <param name="Група товару">Змішувачі</param>
-        <param name="Серія">MARIO</param>
-        <param name="Тип виробу">Змішувачі для душу</param>
-        <param name="Вид виробу">Змішувачі для душу</param>
-        <param name="Торгова марка">PLAMIX</param>
-        <param name="Країна бренду">Китай</param>
-        <param name="Картридж чи кран букса">Картридж</param>
-        <param name="Тип керування">Одноважільні</param>
-        <param name="Мінімальний тиск (бар)">0,50</param>
-        <param name="Матеріал виробу">ABS-пластик</param>
-        <param name="Діаметр картриджа (мм)">40</param>
-        <param name="Максимальна температура води (°C)">90</param>
-        <param name="Мінімальна температура води (°C)">5</param>
-        <param name="MAX різниця тиску гарячої та холодної води (бар)">1,50</param>
-        <param name="Робочий тиск (бар)">1-5</param>
-        <param name="Максимальний тиск (бар)">10,00</param>
-        <param name="Гарантія на корпус змішувача (міс)">24</param>
-        <param name="Гарантія на деталі змішувача (міс)">12</param>
-        <param name="Комплектація">Ексцентрики, чашки, гумові прокладки</param>
-        <param name="Загальна довжина (мм)">130</param>
-      </offer>
       <offer id="f5062f82-3ed3-429b-a34c-7716ea2d52b3" available="true">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-vanni/zmishuvach-dlya-vanni-z-povorotnim-vilivom/zmishuvach-dlya-vanni-plamix-kubus006-euro-set-white-z-shlangom-liykoyu-ta-kronshteynom-pm0738</url>
         <price>1098.00</price>
@@ -562799,6 +562756,49 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Колір">Білий глянцевий</param>
         <param name="Стиль">Класичний</param>
         <param name="Тип виливу">Поворотний</param>
+      </offer>
+      <offer id="3597d5a5-b044-43cf-883c-242f01368967" available="true">
+        <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-dusha/zmishuvachi-odnovazhilni-dlya-dusha/zmishuvach-dlya-dusha-plamix-mario003-black-bez-shlanga-ta-liyki-kolir-chorniy-pm0604</url>
+        <price>432.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>c5_23c6d203-11f7-4053-af59-6b254d5b6662</categoryId>
+        <picture>https://ol.partners/Products/Photo/C65EB495-2242-4B36-8FAD-6357EF9DC992</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/3597d5a5-b044-43cf-883c-242f01368967/image_02.jpg</picture>
+        <vendor>PLAMIX</vendor>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
+        <name>Змішувач для душа PLAMIX MARIO-003 BLACK (без шланга та лійки) (Колір чорний) (PM0604)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>PM0604</vendorCode>
+        <param name="Од. в упак.">30</param>
+        <param name="Об'єм ящ.">0.093</param>
+        <param name="Вага ящ.">16</param>
+        <param name="Покриття">Без покриття</param>
+        <param name="Колір">Чорний глянцевий</param>
+        <param name="Стиль">Класичний</param>
+        <param name="Модель">3</param>
+        <param name="Тип монтажу">Настінні</param>
+        <param name="Країна виробник">Китай</param>
+        <param name="Група товару">Змішувачі</param>
+        <param name="Серія">MARIO</param>
+        <param name="Тип виробу">Змішувачі для душу</param>
+        <param name="Вид виробу">Змішувачі для душу</param>
+        <param name="Торгова марка">PLAMIX</param>
+        <param name="Країна бренду">Китай</param>
+        <param name="Картридж чи кран букса">Картридж</param>
+        <param name="Тип керування">Одноважільні</param>
+        <param name="Мінімальний тиск (бар)">0,50</param>
+        <param name="Матеріал виробу">ABS-пластик</param>
+        <param name="Діаметр картриджа (мм)">40</param>
+        <param name="Максимальна температура води (°C)">90</param>
+        <param name="Мінімальна температура води (°C)">5</param>
+        <param name="MAX різниця тиску гарячої та холодної води (бар)">1,50</param>
+        <param name="Робочий тиск (бар)">1-5</param>
+        <param name="Максимальний тиск (бар)">10,00</param>
+        <param name="Гарантія на корпус змішувача (міс)">24</param>
+        <param name="Гарантія на деталі змішувача (міс)">12</param>
+        <param name="Комплектація">Ексцентрики, чашки, гумові прокладки</param>
+        <param name="Загальна довжина (мм)">130</param>
       </offer>
       <offer id="52f45f8f-622e-4ed4-8a87-ccb8a2f5d942" available="true">
         <url>https://ol.partners/products/radiatori-opalennya/stalevi-radiatori/radiator-staleviy-korado-22vk-300x600-z-nizhnim-pidklyuchennyam-ko1087</url>
@@ -563095,6 +563095,53 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Гарантія на деталі змішувача (міс)">12</param>
         <param name="Комплектація">Аератор, ексцентрики, чашки, гумові прокладки</param>
       </offer>
+      <offer id="3385cfc8-3eec-48c3-9661-1d7a07e98412" available="true">
+        <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-vanni/zmishuvach-dlya-vanni-z-povorotnim-vilivom/zmishuvach-dlya-vanni-mixxus-premium-dali-006-euro-brushed-gold-kolir-matove-zoloto-mi6764</url>
+        <price>3664.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>c5_23c6d203-11f7-4053-af59-6b254d5b6662</categoryId>
+        <picture>https://ol.partners/Products/Photo/1826B8AE-38EA-4E31-8E5B-AA54C7B96D6C</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/3385cfc8-3eec-48c3-9661-1d7a07e98412/image_01.jpg</picture>
+        <vendor>MIXXUS PREMIUM</vendor>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
+        <name>Змішувач для ванни MIXXUS PREMIUM DALI 006 EURO BRUSHED GOLD (Колір матове золото) (MI6764)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>MI6764</vendorCode>
+        <param name="Од. в упак.">10</param>
+        <param name="Об'єм ящ.">0.078</param>
+        <param name="Вага ящ.">22</param>
+        <param name="Гарантія на корпус змішувача (міс)">60</param>
+        <param name="Гарантія на деталі змішувача (міс)">12</param>
+        <param name="Комплектація">Шланг 150 см, ручна лійка розміром 8х25,5 см, тримач для лійки, ексцентрики, чашки, гумові прокладки, посібник з експлуатації та гарантійний талон</param>
+        <param name="Тип виробу">Змішувачі для ванни</param>
+        <param name="Тип монтажу">Настінні</param>
+        <param name="Торгова марка">MIXXUS PREMIUM</param>
+        <param name="Країна бренду">Німеччина</param>
+        <param name="Серія">DALI</param>
+        <param name="Модель">006</param>
+        <param name="Група товару">Змішувачі</param>
+        <param name="Країна виробник">Китай</param>
+        <param name="Вид виробу">Змішувачі для ванни з довгим виливом</param>
+        <param name="Діаметр картриджа (мм)">35</param>
+        <param name="Робочий тиск (бар)">1-5</param>
+        <param name="Максимальна температура води (°C)">90</param>
+        <param name="Картридж чи кран букса">Картридж</param>
+        <param name="Довжина шланга (см)">150</param>
+        <param name="Мінімальний тиск (бар)">0,50</param>
+        <param name="Мінімальна температура води (°C)">5</param>
+        <param name="Тип керування">Одноважільні</param>
+        <param name="Максимальний тиск (бар)">10,00</param>
+        <param name="MAX різниця тиску гарячої та холодної води (бар)">1,50</param>
+        <param name="Матеріал виробу">Латунь</param>
+        <param name="Довжина виливу (см)">31-35</param>
+        <param name="Довжина виливу (мм)">320</param>
+        <param name="Загальна довжина (мм)">370</param>
+        <param name="Колір">Золото матове</param>
+        <param name="Покриття">З покриттям</param>
+        <param name="Тип виливу">Поворотний</param>
+        <param name="Стиль">Класичний</param>
+      </offer>
       <offer id="1a5671a2-4001-4109-bcca-98abbd198dfe" available="true">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-umivalnika/odnovazhilniy-zmishuvach-dlya-rakovini/zmishuvach-dlya-umivalnika-visokiy-mixxus-premium-ofelio-001-high-kolir-khrom-mi5947</url>
         <price>3264.00</price>
@@ -563149,53 +563196,6 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Стиль">Модерн</param>
         <param name="Колір">Хром</param>
         <param name="Покриття">З покриттям</param>
-      </offer>
-      <offer id="3385cfc8-3eec-48c3-9661-1d7a07e98412" available="true">
-        <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-vanni/zmishuvach-dlya-vanni-z-povorotnim-vilivom/zmishuvach-dlya-vanni-mixxus-premium-dali-006-euro-brushed-gold-kolir-matove-zoloto-mi6764</url>
-        <price>3664.00</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>c5_23c6d203-11f7-4053-af59-6b254d5b6662</categoryId>
-        <picture>https://ol.partners/Products/Photo/1826B8AE-38EA-4E31-8E5B-AA54C7B96D6C</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/3385cfc8-3eec-48c3-9661-1d7a07e98412/image_01.jpg</picture>
-        <vendor>MIXXUS PREMIUM</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
-        <name>Змішувач для ванни MIXXUS PREMIUM DALI 006 EURO BRUSHED GOLD (Колір матове золото) (MI6764)</name>
-        <description>&lt;![CDATA[]]&gt;</description>
-        <vendorCode>MI6764</vendorCode>
-        <param name="Од. в упак.">10</param>
-        <param name="Об'єм ящ.">0.078</param>
-        <param name="Вага ящ.">22</param>
-        <param name="Гарантія на корпус змішувача (міс)">60</param>
-        <param name="Гарантія на деталі змішувача (міс)">12</param>
-        <param name="Комплектація">Шланг 150 см, ручна лійка розміром 8х25,5 см, тримач для лійки, ексцентрики, чашки, гумові прокладки, посібник з експлуатації та гарантійний талон</param>
-        <param name="Тип виробу">Змішувачі для ванни</param>
-        <param name="Тип монтажу">Настінні</param>
-        <param name="Торгова марка">MIXXUS PREMIUM</param>
-        <param name="Країна бренду">Німеччина</param>
-        <param name="Серія">DALI</param>
-        <param name="Модель">006</param>
-        <param name="Група товару">Змішувачі</param>
-        <param name="Країна виробник">Китай</param>
-        <param name="Вид виробу">Змішувачі для ванни з довгим виливом</param>
-        <param name="Діаметр картриджа (мм)">35</param>
-        <param name="Робочий тиск (бар)">1-5</param>
-        <param name="Максимальна температура води (°C)">90</param>
-        <param name="Картридж чи кран букса">Картридж</param>
-        <param name="Довжина шланга (см)">150</param>
-        <param name="Мінімальний тиск (бар)">0,50</param>
-        <param name="Мінімальна температура води (°C)">5</param>
-        <param name="Тип керування">Одноважільні</param>
-        <param name="Максимальний тиск (бар)">10,00</param>
-        <param name="MAX різниця тиску гарячої та холодної води (бар)">1,50</param>
-        <param name="Матеріал виробу">Латунь</param>
-        <param name="Довжина виливу (см)">31-35</param>
-        <param name="Довжина виливу (мм)">320</param>
-        <param name="Загальна довжина (мм)">370</param>
-        <param name="Колір">Золото матове</param>
-        <param name="Покриття">З покриттям</param>
-        <param name="Тип виливу">Поворотний</param>
-        <param name="Стиль">Класичний</param>
       </offer>
       <offer id="076d43a3-f149-4689-9973-5142ac75dc2c" available="true">
         <url>https://ol.partners/products/radiatori-opalennya/stalevi-radiatori/radiator-trubchastiy-dizaynerskiy-koer-orbisuc318014an-universalne-pidklyuchennya-kolir-antratsit-kr6571</url>
@@ -567241,59 +567241,6 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Робочий тиск (бар)">1-5</param>
         <param name="Максимальна температура води (°C)">90</param>
       </offer>
-      <offer id="50147faf-e46e-41b4-8480-705dcf56f625" available="true">
-        <url>https://ol.partners/products/dushovi-koloni-ta-sistemi/vbudovani-dushovi-sistemi/dushova-sistema-vbudovana-vodospad-koer-kb6800705-3-funktsii-kolir-chorniy-kr3467</url>
-        <price>12485.00</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>c5_23c6d203-11f7-4053-af59-6b254d5b6662</categoryId>
-        <picture>https://ol.partners/Products/Photo/4827279C-1C3F-4B6C-B5D0-04DE82E9F232</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/50147faf-e46e-41b4-8480-705dcf56f625/image_07.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/50147faf-e46e-41b4-8480-705dcf56f625/image_03.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/50147faf-e46e-41b4-8480-705dcf56f625/image_05.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/50147faf-e46e-41b4-8480-705dcf56f625/image_01.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/50147faf-e46e-41b4-8480-705dcf56f625/image_02.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/50147faf-e46e-41b4-8480-705dcf56f625/image_09.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/50147faf-e46e-41b4-8480-705dcf56f625/image_08.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/50147faf-e46e-41b4-8480-705dcf56f625/image_04.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/50147faf-e46e-41b4-8480-705dcf56f625/image_10.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/50147faf-e46e-41b4-8480-705dcf56f625/image_06.jpg</picture>
-        <vendor>KOER</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Малий залишок</availabilityStatus>
-        <name>Душова система вбудована водоспад KOER KB-68007-05, 3 функції (Колір чорний) (KR3467)</name>
-        <description>&lt;![CDATA[]]&gt;</description>
-        <vendorCode>KR3467</vendorCode>
-        <param name="Од. в упак.">3</param>
-        <param name="Об'єм ящ.">0.06</param>
-        <param name="Вага ящ.">19.3</param>
-        <param name="Особливості">Розміри стельової лійки: 30х30 см. Вилив &amp;quot;Водоспад&amp;quot; (каскадний)</param>
-        <param name="Гарантія на деталі змішувача (міс)">12</param>
-        <param name="Гарантія на корпус змішувача (міс)">60</param>
-        <param name="Комплектація">Шланг 150 см, ручна лійка, стельова лійка, тримач для лійки</param>
-        <param name="Мінімальний тиск (бар)">0,50</param>
-        <param name="Картридж чи кран букса">Картридж</param>
-        <param name="Діаметр картриджа (мм)">35</param>
-        <param name="Максимальна температура води (°C)">90</param>
-        <param name="Матеріал виробу">Латунь</param>
-        <param name="Тип керування">Одноважільні</param>
-        <param name="MAX різниця тиску гарячої та холодної води (бар)">1,50</param>
-        <param name="Максимальний тиск (бар)">10,00</param>
-        <param name="Мінімальна температура води (°C)">5</param>
-        <param name="Довжина шланга (см)">150</param>
-        <param name="Країна виробник">Китай</param>
-        <param name="Країна бренду">Чехія</param>
-        <param name="Тип монтажу">Вбудовані</param>
-        <param name="Серія">007 BLACK</param>
-        <param name="Група товару">Змішувачі</param>
-        <param name="Тип виробу">Душові системи вбудованого монтажу</param>
-        <param name="Модель">KB-68007-05</param>
-        <param name="Вид виробу">Душові системи вбудованого монтажу на 3 режими</param>
-        <param name="Торгова марка">KOER</param>
-        <param name="Стиль">Модерн</param>
-        <param name="Колір">Чорний матовий</param>
-        <param name="Тип виливу">Литий</param>
-        <param name="Покриття">З покриттям</param>
-      </offer>
       <offer id="067c68fd-a4b8-4251-abfc-1ef20eaafdc7" available="false">
         <url>https://ol.partners/products/dushovi-koloni-ta-sistemi/vbudovani-dushovi-sistemi/dushova-sistema-vbudovana-koer-kb6602907-3-funktsii-kolir-grafit-kr5954</url>
         <price>16524.00</price>
@@ -567352,6 +567299,59 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Гарантія на корпус змішувача (міс)">60</param>
         <param name="Гарантія на деталі змішувача (міс)">12</param>
         <param name="Особливості">Розміри ручної лійки: 13,5х25 см. Розміри стельової лійки: 30х30 см. Довжина кронштейна для тропічного душу 22,2 см</param>
+      </offer>
+      <offer id="50147faf-e46e-41b4-8480-705dcf56f625" available="true">
+        <url>https://ol.partners/products/dushovi-koloni-ta-sistemi/vbudovani-dushovi-sistemi/dushova-sistema-vbudovana-vodospad-koer-kb6800705-3-funktsii-kolir-chorniy-kr3467</url>
+        <price>12485.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>c5_23c6d203-11f7-4053-af59-6b254d5b6662</categoryId>
+        <picture>https://ol.partners/Products/Photo/4827279C-1C3F-4B6C-B5D0-04DE82E9F232</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/50147faf-e46e-41b4-8480-705dcf56f625/image_07.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/50147faf-e46e-41b4-8480-705dcf56f625/image_03.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/50147faf-e46e-41b4-8480-705dcf56f625/image_05.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/50147faf-e46e-41b4-8480-705dcf56f625/image_01.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/50147faf-e46e-41b4-8480-705dcf56f625/image_02.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/50147faf-e46e-41b4-8480-705dcf56f625/image_09.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/50147faf-e46e-41b4-8480-705dcf56f625/image_08.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/50147faf-e46e-41b4-8480-705dcf56f625/image_04.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/50147faf-e46e-41b4-8480-705dcf56f625/image_10.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/50147faf-e46e-41b4-8480-705dcf56f625/image_06.jpg</picture>
+        <vendor>KOER</vendor>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Малий залишок</availabilityStatus>
+        <name>Душова система вбудована водоспад KOER KB-68007-05, 3 функції (Колір чорний) (KR3467)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>KR3467</vendorCode>
+        <param name="Од. в упак.">3</param>
+        <param name="Об'єм ящ.">0.06</param>
+        <param name="Вага ящ.">19.3</param>
+        <param name="Особливості">Розміри стельової лійки: 30х30 см. Вилив &amp;quot;Водоспад&amp;quot; (каскадний)</param>
+        <param name="Гарантія на деталі змішувача (міс)">12</param>
+        <param name="Гарантія на корпус змішувача (міс)">60</param>
+        <param name="Комплектація">Шланг 150 см, ручна лійка, стельова лійка, тримач для лійки</param>
+        <param name="Мінімальний тиск (бар)">0,50</param>
+        <param name="Картридж чи кран букса">Картридж</param>
+        <param name="Діаметр картриджа (мм)">35</param>
+        <param name="Максимальна температура води (°C)">90</param>
+        <param name="Матеріал виробу">Латунь</param>
+        <param name="Тип керування">Одноважільні</param>
+        <param name="MAX різниця тиску гарячої та холодної води (бар)">1,50</param>
+        <param name="Максимальний тиск (бар)">10,00</param>
+        <param name="Мінімальна температура води (°C)">5</param>
+        <param name="Довжина шланга (см)">150</param>
+        <param name="Країна виробник">Китай</param>
+        <param name="Країна бренду">Чехія</param>
+        <param name="Тип монтажу">Вбудовані</param>
+        <param name="Серія">007 BLACK</param>
+        <param name="Група товару">Змішувачі</param>
+        <param name="Тип виробу">Душові системи вбудованого монтажу</param>
+        <param name="Модель">KB-68007-05</param>
+        <param name="Вид виробу">Душові системи вбудованого монтажу на 3 режими</param>
+        <param name="Торгова марка">KOER</param>
+        <param name="Стиль">Модерн</param>
+        <param name="Колір">Чорний матовий</param>
+        <param name="Тип виливу">Литий</param>
+        <param name="Покриття">З покриттям</param>
       </offer>
       <offer id="b5cb5c71-992f-45ad-bb77-3c10b679fdba" available="true">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-kukhni/zmishuvach-na-kukhnyu-z-gnuchkim-silikonovim-vilivom/zmishuvach-dlya-kukhni-z-funktsiyeyu-vodospad-koer-kb7402707-kolir-grafitsilikonoviy-viliv-chorniy-kr5203</url>
@@ -568070,58 +568070,6 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Комплектація">Гнучка підводка, аератор, кріпильна гайка</param>
         <param name="Гарантія на деталі змішувача (міс)">12</param>
       </offer>
-      <offer id="e6d0c4a2-2953-454b-b271-2520dcc9ee59" available="true">
-        <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-kukhni/dvokhventilni-zmishuvachi-dlya-kukhni/zmishuvach-dlya-kukhni-mixxus-premium-apollo-271-kolir-khrom-mi0608</url>
-        <price>1114.00</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>c5_23c6d203-11f7-4053-af59-6b254d5b6662</categoryId>
-        <picture>https://ol.partners/Products/Photo/B27ECCCD-1037-48B0-800D-8148F59D86AE</picture>
-        <vendor>MIXXUS PREMIUM</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
-        <name>Змішувач для кухні MIXXUS PREMIUM APOLLO 271 (Колір хром) (MI0608)</name>
-        <description>&lt;![CDATA[]]&gt;</description>
-        <vendorCode>MI0608</vendorCode>
-        <param name="Од. в упак.">10</param>
-        <param name="Об'єм ящ.">0.03</param>
-        <param name="Вага ящ.">9</param>
-        <param name="Довжина виливу (см)">11-15</param>
-        <param name="Висота змішувача (см)">21-25</param>
-        <param name="Загальна довжина (мм)">160</param>
-        <param name="Висота змішувача (мм)">225</param>
-        <param name="Висота до виливу (мм)">160</param>
-        <param name="Довжина виливу (мм)">140</param>
-        <param name="Покриття">З покриттям</param>
-        <param name="Колір">Хром</param>
-        <param name="Стиль">Класичний</param>
-        <param name="Тип виливу">Поворотний</param>
-        <param name="Група товару">Змішувачі</param>
-        <param name="Серія">APOLLO</param>
-        <param name="Тип виробу">Змішувачі для кухні</param>
-        <param name="Країна бренду">Німеччина</param>
-        <param name="Торгова марка">MIXXUS PREMIUM</param>
-        <param name="Вид виробу">Змішувачі для кухні високі</param>
-        <param name="Тип монтажу">Врізні</param>
-        <param name="Країна виробник">Китай</param>
-        <param name="Модель">271</param>
-        <param name="Матеріал виробу">Латунь</param>
-        <param name="Робочий тиск (бар)">1-5</param>
-        <param name="Мінімальний тиск (бар)">0,50</param>
-        <param name="MAX різниця тиску гарячої та холодної води (бар)">1,50</param>
-        <param name="Картридж чи кран букса">Кран букса</param>
-        <param name="Тип кран букси">Керамічна на пів оберту (180°)</param>
-        <param name="Розмір кран букси (дюйм)">1/2</param>
-        <param name="Мінімальна температура води (°C)">5</param>
-        <param name="Максимальний тиск (бар)">10,00</param>
-        <param name="Діаметр шланга підключення">1/2</param>
-        <param name="Довжина шланга підключення">50 см</param>
-        <param name="Тип кріплення">Шпилька</param>
-        <param name="Тип керування">Двохвентильні</param>
-        <param name="Максимальна температура води (°C)">90</param>
-        <param name="Комплектація">Гнучка підводка, аератор, кріпильна шпилька</param>
-        <param name="Гарантія на деталі змішувача (міс)">12</param>
-        <param name="Гарантія на корпус змішувача (міс)">60</param>
-      </offer>
       <offer id="6d689b15-a146-4ea5-9e38-83d773f406dd" available="true">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-umivalnika/odnovazhilniy-zmishuvach-dlya-rakovini/zmishuvach-dlya-umivalnika-mixxus-premium-verdi-001-nut-mi8240</url>
         <price>1575.00</price>
@@ -568223,6 +568171,58 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Довжина виливу (мм)">125</param>
         <param name="Довжина виливу (см)">11-15</param>
         <param name="Загальна довжина (мм)">165</param>
+      </offer>
+      <offer id="e6d0c4a2-2953-454b-b271-2520dcc9ee59" available="true">
+        <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-kukhni/dvokhventilni-zmishuvachi-dlya-kukhni/zmishuvach-dlya-kukhni-mixxus-premium-apollo-271-kolir-khrom-mi0608</url>
+        <price>1114.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>c5_23c6d203-11f7-4053-af59-6b254d5b6662</categoryId>
+        <picture>https://ol.partners/Products/Photo/B27ECCCD-1037-48B0-800D-8148F59D86AE</picture>
+        <vendor>MIXXUS PREMIUM</vendor>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
+        <name>Змішувач для кухні MIXXUS PREMIUM APOLLO 271 (Колір хром) (MI0608)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>MI0608</vendorCode>
+        <param name="Од. в упак.">10</param>
+        <param name="Об'єм ящ.">0.03</param>
+        <param name="Вага ящ.">9</param>
+        <param name="Довжина виливу (см)">11-15</param>
+        <param name="Висота змішувача (см)">21-25</param>
+        <param name="Загальна довжина (мм)">160</param>
+        <param name="Висота змішувача (мм)">225</param>
+        <param name="Висота до виливу (мм)">160</param>
+        <param name="Довжина виливу (мм)">140</param>
+        <param name="Покриття">З покриттям</param>
+        <param name="Колір">Хром</param>
+        <param name="Стиль">Класичний</param>
+        <param name="Тип виливу">Поворотний</param>
+        <param name="Група товару">Змішувачі</param>
+        <param name="Серія">APOLLO</param>
+        <param name="Тип виробу">Змішувачі для кухні</param>
+        <param name="Країна бренду">Німеччина</param>
+        <param name="Торгова марка">MIXXUS PREMIUM</param>
+        <param name="Вид виробу">Змішувачі для кухні високі</param>
+        <param name="Тип монтажу">Врізні</param>
+        <param name="Країна виробник">Китай</param>
+        <param name="Модель">271</param>
+        <param name="Матеріал виробу">Латунь</param>
+        <param name="Робочий тиск (бар)">1-5</param>
+        <param name="Мінімальний тиск (бар)">0,50</param>
+        <param name="MAX різниця тиску гарячої та холодної води (бар)">1,50</param>
+        <param name="Картридж чи кран букса">Кран букса</param>
+        <param name="Тип кран букси">Керамічна на пів оберту (180°)</param>
+        <param name="Розмір кран букси (дюйм)">1/2</param>
+        <param name="Мінімальна температура води (°C)">5</param>
+        <param name="Максимальний тиск (бар)">10,00</param>
+        <param name="Діаметр шланга підключення">1/2</param>
+        <param name="Довжина шланга підключення">50 см</param>
+        <param name="Тип кріплення">Шпилька</param>
+        <param name="Тип керування">Двохвентильні</param>
+        <param name="Максимальна температура води (°C)">90</param>
+        <param name="Комплектація">Гнучка підводка, аератор, кріпильна шпилька</param>
+        <param name="Гарантія на деталі змішувача (міс)">12</param>
+        <param name="Гарантія на корпус змішувача (міс)">60</param>
       </offer>
       <offer id="dbd2001b-5698-42cd-bfa7-ebbd05db2d4e" available="true">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-kukhni/zmishuvachi-odnovazhilni-dlya-kukhni/zmishuvach-dlya-kukhni-koer-kb7001005-kolir-chorniy-kr3489</url>
@@ -573802,40 +573802,6 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Комплектація">Гігієнічна лійка, тримач для лійки, шланг</param>
         <param name="Гарантія на корпус змішувача (міс)">60</param>
       </offer>
-      <offer id="d9c468bc-c780-4bb5-8e86-53312c43c51d" available="true">
-        <url>https://ol.partners/products/radiatori-opalennya/komplektuyuchi-do-radiatoriv/termogolovka-ta-kran-termostatichniy/kran-termostatichniy-osoviy-z-sistemoyu-antiprotikannya-kutoviy-koer-kr931gi-12x12-kr3064</url>
-        <price>449.00</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>c5_271f5959-3c31-47d1-81a4-4ed3ce39cde4</categoryId>
-        <picture>https://ol.partners/Products/Photo/4494F8F0-B5AD-4E75-BBD2-C980F54DDFF4</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/d9c468bc-c780-4bb5-8e86-53312c43c51d/image_01.jpg</picture>
-        <vendor>KOER</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
-        <name>Кран термостатичний осьовий з системою "антипротікання" кутовий Koer KR.931-Gi - 1/2x1/2 (KR3064)</name>
-        <description>&lt;![CDATA[]]&gt;</description>
-        <vendorCode>KR3064</vendorCode>
-        <param name="Од. в упак.">48</param>
-        <param name="Об'єм ящ.">0.014</param>
-        <param name="Вага ящ.">13</param>
-        <param name="Країна бренду">Чехія</param>
-        <param name="Тип виробу">Радіаторна арматура</param>
-        <param name="Торгова марка">KOER</param>
-        <param name="Призначення">Для опалення</param>
-        <param name="Модель">KR.931-Gi</param>
-        <param name="Вид виробу">Кран термостатичний</param>
-        <param name="Тип">Кутовий</param>
-        <param name="Покриття">Нікель</param>
-        <param name="Колір">Сталевий</param>
-        <param name="Робочий тиск (бар)">до 10</param>
-        <param name="Максимальний робочий тиск (бар)">10</param>
-        <param name="Тип приєднання">Різьбове</param>
-        <param name="Матеріал виробу">Пластик/Латунь CW617N нікельована</param>
-        <param name="Особливості">Забезпечує точне регулювання потоку, високу герметичність 0–5 см?/хв при 1 кПа та міцність корпусу до 100 Н·м.</param>
-        <param name="Макс. температура навколишнього середовища (°C)">55</param>
-        <param name="Гарантійний період (міс)">12</param>
-        <param name="Діаметр підключення (дюйм)">1/2</param>
-      </offer>
       <offer id="c43465a5-9d8f-4cc5-af7a-820eab1e447e" available="false">
         <url>https://ol.partners/products/radiatori-opalennya/stalevi-radiatori/staleviy-radiator-koer-22x300x2000b-2552-vt-2966-kg-nizhnye-pidklyuchennya-z-termoklapanom-rad111</url>
         <price>9070.00</price>
@@ -573881,6 +573847,40 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Торгова марка">KOER</param>
         <param name="Тип виробу">Сталеві радіатори</param>
         <param name="Країна бренду">Чехія</param>
+      </offer>
+      <offer id="d9c468bc-c780-4bb5-8e86-53312c43c51d" available="true">
+        <url>https://ol.partners/products/radiatori-opalennya/komplektuyuchi-do-radiatoriv/termogolovka-ta-kran-termostatichniy/kran-termostatichniy-osoviy-z-sistemoyu-antiprotikannya-kutoviy-koer-kr931gi-12x12-kr3064</url>
+        <price>449.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>c5_271f5959-3c31-47d1-81a4-4ed3ce39cde4</categoryId>
+        <picture>https://ol.partners/Products/Photo/4494F8F0-B5AD-4E75-BBD2-C980F54DDFF4</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/d9c468bc-c780-4bb5-8e86-53312c43c51d/image_01.jpg</picture>
+        <vendor>KOER</vendor>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
+        <name>Кран термостатичний осьовий з системою "антипротікання" кутовий Koer KR.931-Gi - 1/2x1/2 (KR3064)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>KR3064</vendorCode>
+        <param name="Од. в упак.">48</param>
+        <param name="Об'єм ящ.">0.014</param>
+        <param name="Вага ящ.">13</param>
+        <param name="Країна бренду">Чехія</param>
+        <param name="Тип виробу">Радіаторна арматура</param>
+        <param name="Торгова марка">KOER</param>
+        <param name="Призначення">Для опалення</param>
+        <param name="Модель">KR.931-Gi</param>
+        <param name="Вид виробу">Кран термостатичний</param>
+        <param name="Тип">Кутовий</param>
+        <param name="Покриття">Нікель</param>
+        <param name="Колір">Сталевий</param>
+        <param name="Робочий тиск (бар)">до 10</param>
+        <param name="Максимальний робочий тиск (бар)">10</param>
+        <param name="Тип приєднання">Різьбове</param>
+        <param name="Матеріал виробу">Пластик/Латунь CW617N нікельована</param>
+        <param name="Особливості">Забезпечує точне регулювання потоку, високу герметичність 0–5 см?/хв при 1 кПа та міцність корпусу до 100 Н·м.</param>
+        <param name="Макс. температура навколишнього середовища (°C)">55</param>
+        <param name="Гарантійний період (міс)">12</param>
+        <param name="Діаметр підключення (дюйм)">1/2</param>
       </offer>
       <offer id="4f91fee0-aab7-42c9-9dd4-ae29673d711f" available="true">
         <url>https://ol.partners/products/zapirnoregulyuyucha-armatura/krani/kran-z-amerikankoyu-polusgin/kran-z-amerikankoyu-12-koer-kr227w-biliy-kr0015</url>
@@ -576553,32 +576553,6 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Покриття">Без покриття</param>
         <param name="Колір">Білий глянцевий</param>
       </offer>
-      <offer id="9e688cdc-33dc-43fc-9ff0-0df02ead0104" available="true">
-        <url>https://ol.partners/products/truboprovodi-ta-zyednannya/gnuchka-pidvodka/gnuchke-pidvedennya-koer-kh01fm12-600-nerzhaviyka-gsh060-sm-kr0265</url>
-        <price>111.00</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>c5_85089059-b2ea-414c-a0f0-0cb7187f4e74</categoryId>
-        <picture>https://ol.partners/Products/Photo/A2B84AB5-1CA3-4E15-B098-5A10A22A74A6</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/9e688cdc-33dc-43fc-9ff0-0df02ead0104/image_01.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/9e688cdc-33dc-43fc-9ff0-0df02ead0104/image_04.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/9e688cdc-33dc-43fc-9ff0-0df02ead0104/image_03.jpg</picture>
-        <vendor>KOER</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
-        <name>Гнучке підведення KOER KH-01-FM1/2"- 600 нержавійка ГШ-060 см (KR0265)</name>
-        <description>&lt;![CDATA[]]&gt;</description>
-        <vendorCode>KR0265</vendorCode>
-        <param name="Од. в упак.">120</param>
-        <param name="Об'єм ящ.">0.038</param>
-        <param name="Вага ящ.">14.9</param>
-        <param name="Країна бренду">Чехія</param>
-        <param name="Вид виробу">Шланги в оплетенні</param>
-        <param name="Торгова марка">KOER</param>
-        <param name="Тип виробу">Шланги та гнучкі підведення</param>
-        <param name="Кількість (шт)">1</param>
-        <param name="Гарантійний період (міс)">96</param>
-        <param name="Тип з'єднання">Гайка-Штуцер 1/2x1/2</param>
-      </offer>
       <offer id="0f4964be-d075-4138-8cb9-6d8732d9a2f3" available="true">
         <url>https://ol.partners/products/truboprovodi-ta-zyednannya/gnuchka-pidvodka/gnuchke-pidvedennya-koer-kh02ff12500-v-silikonoviy-obolontsi-kr3514</url>
         <price>118.00</price>
@@ -576604,6 +576578,32 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Вид виробу">Шланги в оплетенні</param>
         <param name="Гарантійний період (міс)">96</param>
         <param name="Максимальна температура робочої рідини (°C)">90</param>
+      </offer>
+      <offer id="9e688cdc-33dc-43fc-9ff0-0df02ead0104" available="true">
+        <url>https://ol.partners/products/truboprovodi-ta-zyednannya/gnuchka-pidvodka/gnuchke-pidvedennya-koer-kh01fm12-600-nerzhaviyka-gsh060-sm-kr0265</url>
+        <price>111.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>c5_85089059-b2ea-414c-a0f0-0cb7187f4e74</categoryId>
+        <picture>https://ol.partners/Products/Photo/A2B84AB5-1CA3-4E15-B098-5A10A22A74A6</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/9e688cdc-33dc-43fc-9ff0-0df02ead0104/image_01.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/9e688cdc-33dc-43fc-9ff0-0df02ead0104/image_04.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/9e688cdc-33dc-43fc-9ff0-0df02ead0104/image_03.jpg</picture>
+        <vendor>KOER</vendor>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
+        <name>Гнучке підведення KOER KH-01-FM1/2"- 600 нержавійка ГШ-060 см (KR0265)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>KR0265</vendorCode>
+        <param name="Од. в упак.">120</param>
+        <param name="Об'єм ящ.">0.038</param>
+        <param name="Вага ящ.">14.9</param>
+        <param name="Країна бренду">Чехія</param>
+        <param name="Вид виробу">Шланги в оплетенні</param>
+        <param name="Торгова марка">KOER</param>
+        <param name="Тип виробу">Шланги та гнучкі підведення</param>
+        <param name="Кількість (шт)">1</param>
+        <param name="Гарантійний період (міс)">96</param>
+        <param name="Тип з'єднання">Гайка-Штуцер 1/2x1/2</param>
       </offer>
       <offer id="971f82ec-70ed-4717-9dab-b4cfa84be12f" available="true">
         <url>https://ol.partners/products/radiatori-opalennya/komplektuyuchi-do-radiatoriv/kriplennya-dlya-radiatora/komplekt-kronshteyniv-do-stini-dlya-stalevogo-panelnogo-radiatora-koer-set09-kr5039</url>
@@ -578585,6 +578585,47 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Стиль">Класичний</param>
         <param name="Колір">Хром</param>
       </offer>
+      <offer id="f7938b8e-b3b7-4dc8-91b7-1e0f6b44a1c9" available="true">
+        <url>https://ol.partners/products/radiatori-opalennya/komplektuyuchi-do-radiatoriv/ventilniy-kran/ventil-radiatorniy-kutoviy-12x12-koer-kr905-kr2846</url>
+        <price>307.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>c5_271f5959-3c31-47d1-81a4-4ed3ce39cde4</categoryId>
+        <picture>https://ol.partners/Products/Photo/89A72B45-E6FF-4FB2-B79D-8CA7A7836638</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/f7938b8e-b3b7-4dc8-91b7-1e0f6b44a1c9/image_03_KR2846.jpg</picture>
+        <vendor>KOER</vendor>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
+        <name>Вентиль радіаторний кутовий 1/2x1/2 (Koer KR.905) (KR2846)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>KR2846</vendorCode>
+        <param name="Од. в упак.">64</param>
+        <param name="Об'єм ящ.">0.014</param>
+        <param name="Вага ящ.">12</param>
+        <param name="Країна бренду">Чехія</param>
+        <param name="Торгова марка">KOER</param>
+        <param name="Тип">Кутовий</param>
+        <param name="Модель">KR.905</param>
+        <param name="Призначення">Для опалення</param>
+        <param name="Тип виробу">Радіаторна арматура</param>
+        <param name="Вид виробу">Вентель регулюючий радіатора</param>
+        <param name="Гарантійний період (міс)">12</param>
+        <param name="Особливості">Допустимий згинальний момент на корпус вентиля: до 100 Н.м; Витрата через закритий вентиль при різниці тиску 1 кПа: 0 ? 5 см3/хв</param>
+        <param name="Макс. температура навколишнього середовища (°C)">55</param>
+        <param name="Максимальна температура робочої рідини (°C)">110</param>
+        <param name="Матеріал виробу">Латунь CW617N нікельована</param>
+        <param name="Мінімальна температура робочої рідини (°C)">0</param>
+        <param name="Тип приєднання">Різьбове</param>
+        <param name="Максимальний робочий тиск (бар)">10</param>
+        <param name="Максимальний тиск (бар)">15,00</param>
+        <param name="Робочий тиск (бар)">до 10</param>
+        <param name="A (мм)">49,00</param>
+        <param name="C (мм)">46,00</param>
+        <param name="B (мм)">21,50</param>
+        <param name="G (дюйм)">1/2</param>
+        <param name="Діаметр підключення (дюйм)">1/2</param>
+        <param name="Колір">Сталевий</param>
+        <param name="Покриття">Нікель</param>
+      </offer>
       <offer id="a9604fa7-c2af-4952-b40e-95795bf8e27a" available="false">
         <url>https://ol.partners/products/radiatori-opalennya/stalevi-radiatori/staleviy-radiator-koer-22x300x1400b-1786-vt-2117-kg-nizhnye-pidklyuchennya-z-termoklapanom-rad107</url>
         <price>7683.00</price>
@@ -578630,47 +578671,6 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Висота (мм)">300</param>
         <param name="Об'єм (л)">5,04</param>
         <param name="Колір">Білий (RAL 9016)</param>
-      </offer>
-      <offer id="f7938b8e-b3b7-4dc8-91b7-1e0f6b44a1c9" available="true">
-        <url>https://ol.partners/products/radiatori-opalennya/komplektuyuchi-do-radiatoriv/ventilniy-kran/ventil-radiatorniy-kutoviy-12x12-koer-kr905-kr2846</url>
-        <price>307.00</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>c5_271f5959-3c31-47d1-81a4-4ed3ce39cde4</categoryId>
-        <picture>https://ol.partners/Products/Photo/89A72B45-E6FF-4FB2-B79D-8CA7A7836638</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/f7938b8e-b3b7-4dc8-91b7-1e0f6b44a1c9/image_03_KR2846.jpg</picture>
-        <vendor>KOER</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
-        <name>Вентиль радіаторний кутовий 1/2x1/2 (Koer KR.905) (KR2846)</name>
-        <description>&lt;![CDATA[]]&gt;</description>
-        <vendorCode>KR2846</vendorCode>
-        <param name="Од. в упак.">64</param>
-        <param name="Об'єм ящ.">0.014</param>
-        <param name="Вага ящ.">12</param>
-        <param name="Країна бренду">Чехія</param>
-        <param name="Торгова марка">KOER</param>
-        <param name="Тип">Кутовий</param>
-        <param name="Модель">KR.905</param>
-        <param name="Призначення">Для опалення</param>
-        <param name="Тип виробу">Радіаторна арматура</param>
-        <param name="Вид виробу">Вентель регулюючий радіатора</param>
-        <param name="Гарантійний період (міс)">12</param>
-        <param name="Особливості">Допустимий згинальний момент на корпус вентиля: до 100 Н.м; Витрата через закритий вентиль при різниці тиску 1 кПа: 0 ? 5 см3/хв</param>
-        <param name="Макс. температура навколишнього середовища (°C)">55</param>
-        <param name="Максимальна температура робочої рідини (°C)">110</param>
-        <param name="Матеріал виробу">Латунь CW617N нікельована</param>
-        <param name="Мінімальна температура робочої рідини (°C)">0</param>
-        <param name="Тип приєднання">Різьбове</param>
-        <param name="Максимальний робочий тиск (бар)">10</param>
-        <param name="Максимальний тиск (бар)">15,00</param>
-        <param name="Робочий тиск (бар)">до 10</param>
-        <param name="A (мм)">49,00</param>
-        <param name="C (мм)">46,00</param>
-        <param name="B (мм)">21,50</param>
-        <param name="G (дюйм)">1/2</param>
-        <param name="Діаметр підключення (дюйм)">1/2</param>
-        <param name="Колір">Сталевий</param>
-        <param name="Покриття">Нікель</param>
       </offer>
       <offer id="880b2a42-b6ab-4c0b-bf19-a7ce57be6bda" available="true">
         <url>https://ol.partners/products/zapirnoregulyuyucha-armatura/krani/krani-kulovi/kran-kuloviy-koer-1-gshm-kr218-kr0028</url>
@@ -578820,6 +578820,46 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Комплектація">Гнучка підводка, аератор, кріпильна гайка</param>
         <param name="Гарантія на деталі змішувача (міс)">12</param>
       </offer>
+      <offer id="539c6a6b-6435-482f-8de8-39382decf29b" available="true">
+        <url>https://ol.partners/products/aksesuari-dlya-vannoi/paperotrimach/trimach-dlya-paperovikh-rushnikiv-koer-as010807-pivkiltse-kolir-grafit-kr6180</url>
+        <price>2122.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>c5_98cef2a4-d106-4da2-9b4c-f8e66696fd13</categoryId>
+        <picture>https://ol.partners/Products/Photo/C266083F-2E63-469D-AFA0-417A5F382D82</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/539c6a6b-6435-482f-8de8-39382decf29b/image_01.jpg</picture>
+        <vendor>KOER</vendor>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
+        <name>Тримач для паперових рушників KOER AS-0108-07 півкільце (колір графіт) (KR6180)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>KR6180</vendorCode>
+        <param name="Од. в упак.">10</param>
+        <param name="Об'єм ящ.">0.023</param>
+        <param name="Вага ящ.">4.6</param>
+        <param name="Країна виробник">Китай</param>
+        <param name="Модель">AS-0108-07</param>
+        <param name="Вид виробу">Тримач для паперових рушників</param>
+        <param name="Тип виробу">Тримачі</param>
+        <param name="Тип монтажу">Настінний</param>
+        <param name="Серія">AS-01</param>
+        <param name="Торгова марка">KOER</param>
+        <param name="Призначення">Для паперових рушників</param>
+        <param name="Країна бренду">Чехія</param>
+        <param name="Колір">Графіт</param>
+        <param name="Антипалець">Так</param>
+        <param name="Форма">Півкільце</param>
+        <param name="Поверхня">Матова</param>
+        <param name="Ширина (мм)">189</param>
+        <param name="Розміри виробу (ВхШхГ)">133x189x130</param>
+        <param name="Глибина (мм)">130</param>
+        <param name="Висота (мм)">133</param>
+        <param name="Комплектація">Тримач для паперових рушників, кріплення</param>
+        <param name="Гарантійний період (міс)">12</param>
+        <param name="Тип конструкції">Форма тримача півкільце</param>
+        <param name="Матеріал">Нержавіюча сталь SUS 304</param>
+        <param name="Матеріал комплектуючих">Нержавіюча сталь SUS304, цинковий сплав</param>
+        <param name="Тип фіксації до поверхні">Гвинтове кріплення (на дюбелі)</param>
+      </offer>
       <offer id="e30dc2b8-3d5d-418d-8f68-ecac7d44cfaf" available="true">
         <url>https://ol.partners/products/aksesuari-dlya-vannoi/gachki-dlya-rushnikiv/gachok-podviyniy-koer-as0101212-kolir-matove-zoloto-kr6155</url>
         <price>1469.00</price>
@@ -578867,46 +578907,6 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Глибина (мм)">37</param>
         <param name="Висота (мм)">21</param>
         <param name="Розміри виробу (ВхШхГ)">21x66x37</param>
-      </offer>
-      <offer id="539c6a6b-6435-482f-8de8-39382decf29b" available="true">
-        <url>https://ol.partners/products/aksesuari-dlya-vannoi/paperotrimach/trimach-dlya-paperovikh-rushnikiv-koer-as010807-pivkiltse-kolir-grafit-kr6180</url>
-        <price>2122.00</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>c5_98cef2a4-d106-4da2-9b4c-f8e66696fd13</categoryId>
-        <picture>https://ol.partners/Products/Photo/C266083F-2E63-469D-AFA0-417A5F382D82</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/539c6a6b-6435-482f-8de8-39382decf29b/image_01.jpg</picture>
-        <vendor>KOER</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
-        <name>Тримач для паперових рушників KOER AS-0108-07 півкільце (колір графіт) (KR6180)</name>
-        <description>&lt;![CDATA[]]&gt;</description>
-        <vendorCode>KR6180</vendorCode>
-        <param name="Од. в упак.">10</param>
-        <param name="Об'єм ящ.">0.023</param>
-        <param name="Вага ящ.">4.6</param>
-        <param name="Країна виробник">Китай</param>
-        <param name="Модель">AS-0108-07</param>
-        <param name="Вид виробу">Тримач для паперових рушників</param>
-        <param name="Тип виробу">Тримачі</param>
-        <param name="Тип монтажу">Настінний</param>
-        <param name="Серія">AS-01</param>
-        <param name="Торгова марка">KOER</param>
-        <param name="Призначення">Для паперових рушників</param>
-        <param name="Країна бренду">Чехія</param>
-        <param name="Колір">Графіт</param>
-        <param name="Антипалець">Так</param>
-        <param name="Форма">Півкільце</param>
-        <param name="Поверхня">Матова</param>
-        <param name="Ширина (мм)">189</param>
-        <param name="Розміри виробу (ВхШхГ)">133x189x130</param>
-        <param name="Глибина (мм)">130</param>
-        <param name="Висота (мм)">133</param>
-        <param name="Комплектація">Тримач для паперових рушників, кріплення</param>
-        <param name="Гарантійний період (міс)">12</param>
-        <param name="Тип конструкції">Форма тримача півкільце</param>
-        <param name="Матеріал">Нержавіюча сталь SUS 304</param>
-        <param name="Матеріал комплектуючих">Нержавіюча сталь SUS304, цинковий сплав</param>
-        <param name="Тип фіксації до поверхні">Гвинтове кріплення (на дюбелі)</param>
       </offer>
       <offer id="f648fd59-9ddc-49cf-8755-87fd3b8e6fa9" available="true">
         <url>https://ol.partners/products/zapirnoregulyuyucha-armatura/kolektori/kolektor-dlya-teploi-pidlogi-koer-kr11273-1x3-34-ways-yevrokonusploschina-kr4947</url>
@@ -581518,34 +581518,6 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Гарантія на деталі змішувача (міс)">12</param>
         <param name="Комплектація">Гнучка підводка, аератор, елемент кріплення</param>
       </offer>
-      <offer id="9c152985-a87b-4886-b254-53b194104a6d" available="true">
-        <url>https://ol.partners/products/zapchastini-dlya-zmishuvacha/liyki-dlya-dushu/liyka-dlya-dushu-koer-kp041401-4-funktsii-kolir-khrom-kr5569</url>
-        <price>1244.00</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>c5_23c6d203-11f7-4053-af59-6b254d5b6662</categoryId>
-        <picture>https://ol.partners/Products/Photo/44B56443-9AD0-4235-9D25-E613833D9FD6</picture>
-        <vendor>KOER</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
-        <name>Лійка для душу KOER KP-0414-01, 4 функції (Колір хром) (KR5569)</name>
-        <description>&lt;![CDATA[]]&gt;</description>
-        <vendorCode>KR5569</vendorCode>
-        <param name="Од. в упак.">30</param>
-        <param name="Об'єм ящ.">0.092</param>
-        <param name="Вага ящ.">13.5</param>
-        <param name="Матеріал виробу">ABS-пластик</param>
-        <param name="Кількість режимів струменя">4</param>
-        <param name="Країна бренду">Чехія</param>
-        <param name="Країна виробник">Китай</param>
-        <param name="Модель">0414-01</param>
-        <param name="Тип виробу">Комплектуючі для змішувачів</param>
-        <param name="Група товару">Комплектуючі для змішувачів</param>
-        <param name="Тип лійки">Ручна</param>
-        <param name="Вид виробу">Лійки для душу</param>
-        <param name="Торгова марка">KOER</param>
-        <param name="Колір">Хром</param>
-        <param name="Покриття">З покриттям</param>
-      </offer>
       <offer id="2203a55c-b900-4b14-a13d-d895085821c8" available="true">
         <url>https://ol.partners/products/dushovi-koloni-ta-sistemi/dushovi-koloni/dushova-kolona-zi-zmishuvachem-koer-kb5601005-3-funktsii-kolir-chorniy-kr3495</url>
         <price>20319.00</price>
@@ -581600,6 +581572,34 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Група товару">Змішувачі</param>
         <param name="Країна виробник">Китай</param>
         <param name="Торгова марка">KOER</param>
+      </offer>
+      <offer id="9c152985-a87b-4886-b254-53b194104a6d" available="true">
+        <url>https://ol.partners/products/zapchastini-dlya-zmishuvacha/liyki-dlya-dushu/liyka-dlya-dushu-koer-kp041401-4-funktsii-kolir-khrom-kr5569</url>
+        <price>1244.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>c5_23c6d203-11f7-4053-af59-6b254d5b6662</categoryId>
+        <picture>https://ol.partners/Products/Photo/44B56443-9AD0-4235-9D25-E613833D9FD6</picture>
+        <vendor>KOER</vendor>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
+        <name>Лійка для душу KOER KP-0414-01, 4 функції (Колір хром) (KR5569)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>KR5569</vendorCode>
+        <param name="Од. в упак.">30</param>
+        <param name="Об'єм ящ.">0.092</param>
+        <param name="Вага ящ.">13.5</param>
+        <param name="Матеріал виробу">ABS-пластик</param>
+        <param name="Кількість режимів струменя">4</param>
+        <param name="Країна бренду">Чехія</param>
+        <param name="Країна виробник">Китай</param>
+        <param name="Модель">0414-01</param>
+        <param name="Тип виробу">Комплектуючі для змішувачів</param>
+        <param name="Група товару">Комплектуючі для змішувачів</param>
+        <param name="Тип лійки">Ручна</param>
+        <param name="Вид виробу">Лійки для душу</param>
+        <param name="Торгова марка">KOER</param>
+        <param name="Колір">Хром</param>
+        <param name="Покриття">З покриттям</param>
       </offer>
       <offer id="4a12136e-6c6f-4cb5-a796-ba98987eeb5a" available="true">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-vanni/liti-zmishuvachi-dlya-vannoi/zmishuvach-dlya-vanni-z-korotkim-vilivom-koer-kb4103901-kolir-khrom-kr5996</url>
@@ -587100,6 +587100,56 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Максимальна висота (см)">115</param>
         <param name="Довжина виливу (мм)">10</param>
       </offer>
+      <offer id="95f353bc-5ef0-4e3b-acb2-da4d159aa671" available="true">
+        <url>https://ol.partners/products/dushovi-koloni-ta-sistemi/dushovi-koloni/dushova-kolona-zi-zmishuvachem-mixxus-premium-vintage-bronze-009j-kolir-bronza-mi2865</url>
+        <price>13824.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>c5_23c6d203-11f7-4053-af59-6b254d5b6662</categoryId>
+        <picture>https://ol.partners/Products/Photo/F216BF16-535F-433C-8B8D-38F741D99461</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/95f353bc-5ef0-4e3b-acb2-da4d159aa671/image_04_MIXXUS_PREMIUMVINTAGE009J.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/95f353bc-5ef0-4e3b-acb2-da4d159aa671/image_01.jpg</picture>
+        <vendor>MIXXUS PREMIUM</vendor>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
+        <name>Душова колона зі змішувачем MIXXUS PREMIUM VINTAGE BRONZE 009-J (Колір бронза) (MI2865)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>MI2865</vendorCode>
+        <param name="Од. в упак.">2</param>
+        <param name="Об'єм ящ.">0.288</param>
+        <param name="Вага ящ.">29</param>
+        <param name="Максимальний тиск (бар)">10,00</param>
+        <param name="Максимальна температура води (°C)">90</param>
+        <param name="Робочий тиск (бар)">1-5</param>
+        <param name="Матеріал виробу">Латунь</param>
+        <param name="Мінімальна температура води (°C)">5</param>
+        <param name="Міжосьова відстань кріплень (мм)">980</param>
+        <param name="Мінімальний тиск (бар)">0,50</param>
+        <param name="MAX різниця тиску гарячої та холодної води (бар)">1,50</param>
+        <param name="Довжина шланга (см)">150</param>
+        <param name="Діаметр картриджа (мм)">35</param>
+        <param name="Картридж чи кран букса">Картридж</param>
+        <param name="Тип керування">Одноважільні</param>
+        <param name="Комплектація">Шланг 150 см, ручна лійка, стельова лійка, чашки, ексцентрики, гумові прокладки, тримач для лійки</param>
+        <param name="Особливості">Розміри ручної лійки: 24х10 см. Розміри стельової лійки: 23х23 см. Максимальна висота 195 см. Мінімальна 135 см.</param>
+        <param name="Гарантія на корпус змішувача (міс)">60</param>
+        <param name="Гарантія на деталі змішувача (міс)">12</param>
+        <param name="Загальна довжина (мм)">390</param>
+        <param name="Максимальна висота (см)">195</param>
+        <param name="Довжина виливу (мм)">130</param>
+        <param name="Покриття">З покриттям</param>
+        <param name="Вилив">Короткий вилив</param>
+        <param name="Колір">Бронза</param>
+        <param name="Тип виливу">Поворотний</param>
+        <param name="Вид виробу">Душові колони на 3 режими</param>
+        <param name="Країна виробник">Китай</param>
+        <param name="Тип монтажу">Настінні</param>
+        <param name="Тип виробу">Душові колони</param>
+        <param name="Країна бренду">Німеччина</param>
+        <param name="Група товару">Змішувачі</param>
+        <param name="Модель">009 -J</param>
+        <param name="Торгова марка">MIXXUS PREMIUM</param>
+        <param name="Серія">VINTAGE</param>
+      </offer>
       <offer id="4b51796b-b905-4df7-a65b-2973dbe4f9d1" available="true">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-kukhni/zmishuvachi-odnovazhilni-dlya-kukhni/zmishuvach-dlya-kukhni-mixxus-premium-eva-017-white-kolir-biliy-mi5810</url>
         <price>3337.00</price>
@@ -587153,56 +587203,6 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Довжина виливу (мм)">210</param>
         <param name="Висота до виливу (мм)">290</param>
         <param name="Довжина виливу (см)">21-25</param>
-      </offer>
-      <offer id="95f353bc-5ef0-4e3b-acb2-da4d159aa671" available="true">
-        <url>https://ol.partners/products/dushovi-koloni-ta-sistemi/dushovi-koloni/dushova-kolona-zi-zmishuvachem-mixxus-premium-vintage-bronze-009j-kolir-bronza-mi2865</url>
-        <price>13824.00</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>c5_23c6d203-11f7-4053-af59-6b254d5b6662</categoryId>
-        <picture>https://ol.partners/Products/Photo/F216BF16-535F-433C-8B8D-38F741D99461</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/95f353bc-5ef0-4e3b-acb2-da4d159aa671/image_04_MIXXUS_PREMIUMVINTAGE009J.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/95f353bc-5ef0-4e3b-acb2-da4d159aa671/image_01.jpg</picture>
-        <vendor>MIXXUS PREMIUM</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
-        <name>Душова колона зі змішувачем MIXXUS PREMIUM VINTAGE BRONZE 009-J (Колір бронза) (MI2865)</name>
-        <description>&lt;![CDATA[]]&gt;</description>
-        <vendorCode>MI2865</vendorCode>
-        <param name="Од. в упак.">2</param>
-        <param name="Об'єм ящ.">0.288</param>
-        <param name="Вага ящ.">29</param>
-        <param name="Максимальний тиск (бар)">10,00</param>
-        <param name="Максимальна температура води (°C)">90</param>
-        <param name="Робочий тиск (бар)">1-5</param>
-        <param name="Матеріал виробу">Латунь</param>
-        <param name="Мінімальна температура води (°C)">5</param>
-        <param name="Міжосьова відстань кріплень (мм)">980</param>
-        <param name="Мінімальний тиск (бар)">0,50</param>
-        <param name="MAX різниця тиску гарячої та холодної води (бар)">1,50</param>
-        <param name="Довжина шланга (см)">150</param>
-        <param name="Діаметр картриджа (мм)">35</param>
-        <param name="Картридж чи кран букса">Картридж</param>
-        <param name="Тип керування">Одноважільні</param>
-        <param name="Комплектація">Шланг 150 см, ручна лійка, стельова лійка, чашки, ексцентрики, гумові прокладки, тримач для лійки</param>
-        <param name="Особливості">Розміри ручної лійки: 24х10 см. Розміри стельової лійки: 23х23 см. Максимальна висота 195 см. Мінімальна 135 см.</param>
-        <param name="Гарантія на корпус змішувача (міс)">60</param>
-        <param name="Гарантія на деталі змішувача (міс)">12</param>
-        <param name="Загальна довжина (мм)">390</param>
-        <param name="Максимальна висота (см)">195</param>
-        <param name="Довжина виливу (мм)">130</param>
-        <param name="Покриття">З покриттям</param>
-        <param name="Вилив">Короткий вилив</param>
-        <param name="Колір">Бронза</param>
-        <param name="Тип виливу">Поворотний</param>
-        <param name="Вид виробу">Душові колони на 3 режими</param>
-        <param name="Країна виробник">Китай</param>
-        <param name="Тип монтажу">Настінні</param>
-        <param name="Тип виробу">Душові колони</param>
-        <param name="Країна бренду">Німеччина</param>
-        <param name="Група товару">Змішувачі</param>
-        <param name="Модель">009 -J</param>
-        <param name="Торгова марка">MIXXUS PREMIUM</param>
-        <param name="Серія">VINTAGE</param>
       </offer>
       <offer id="3fdf6621-0582-49da-a9c5-3e128a7ac025" available="true">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-gigiyenichnogo-dushu/zmishuvach-dlya-gigiyenichnogo-dushu-koer-kb2403707-kolir-grafit-kr6006</url>
@@ -589701,6 +589701,51 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Об'єм (л)">9,00</param>
         <param name="Розміри виробу (ВхШхГ)">346x250x250</param>
       </offer>
+      <offer id="68a61647-e67e-40cb-b6c5-1c0044c3c753" available="true">
+        <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-vanni/liti-zmishuvachi-dlya-vannoi/zmishuvach-dlya-vanni-mixxus-premium-walter-009-euro-whitechrome-kolir-biliymatoviy-khrom-mi6621</url>
+        <price>4570.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>c5_23c6d203-11f7-4053-af59-6b254d5b6662</categoryId>
+        <picture>https://ol.partners/Products/Photo/68D3CF3C-A889-4273-AD81-050CF3D967B3</picture>
+        <vendor>MIXXUS PREMIUM</vendor>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
+        <name>Змішувач для ванни MIXXUS PREMIUM WALTER 009 EURO WHITE-CHROME (Колір білий/матовий хром) (MI6621)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>MI6621</vendorCode>
+        <param name="Од. в упак.">10</param>
+        <param name="Об'єм ящ.">0</param>
+        <param name="Вага ящ.">0</param>
+        <param name="Стиль">Модерн</param>
+        <param name="Покриття">З покриттям</param>
+        <param name="Тип виливу">Литий</param>
+        <param name="Колір">Білий матовий/хром</param>
+        <param name="Вид виробу">Змішувачі для ванни з коротким зливом</param>
+        <param name="Тип виробу">Змішувачі для ванни</param>
+        <param name="Модель">009</param>
+        <param name="Країна бренду">Німеччина</param>
+        <param name="Країна виробник">Китай</param>
+        <param name="Тип монтажу">Настінні</param>
+        <param name="Торгова марка">MIXXUS PREMIUM</param>
+        <param name="Серія">WALTER</param>
+        <param name="Група товару">Змішувачі</param>
+        <param name="Робочий тиск (бар)">1-5</param>
+        <param name="Діаметр картриджа (мм)">35</param>
+        <param name="Тип керування">Одноважільні</param>
+        <param name="Максимальний тиск (бар)">10,00</param>
+        <param name="Максимальна температура води (°C)">90</param>
+        <param name="Довжина шланга (см)">150</param>
+        <param name="Мінімальна температура води (°C)">5</param>
+        <param name="Картридж чи кран букса">Картридж</param>
+        <param name="Мінімальний тиск (бар)">0,50</param>
+        <param name="Матеріал виробу">Латунь</param>
+        <param name="Гарантія на корпус змішувача (міс)">60</param>
+        <param name="Комплектація">Шланг 150 см, ручна лійка розміром 10х25,5 см, тримач для лійки, ексцентрики, чашки, гумові прокладки, посібник з експлуатації та гарантійний талон</param>
+        <param name="Гарантія на деталі змішувача (міс)">12</param>
+        <param name="Довжина виливу (мм)">130</param>
+        <param name="Загальна довжина (мм)">180</param>
+        <param name="Довжина виливу (см)">11-15</param>
+      </offer>
       <offer id="da810a4c-1fb1-4851-ae2f-a4b98bd3b554" available="false">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-kukhni/dvokhventilni-zmishuvachi-dlya-kukhni/zmishuvach-dlya-kukhni-mixxus-premium-galaxy-273-nut-kolir-khrom-mi0624</url>
         <price>1421.00</price>
@@ -589752,51 +589797,6 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Гарантія на корпус змішувача (міс)">60</param>
         <param name="Комплектація">Гнучка підводка, аератор, кріпильна гайка</param>
         <param name="Гарантія на деталі змішувача (міс)">12</param>
-      </offer>
-      <offer id="68a61647-e67e-40cb-b6c5-1c0044c3c753" available="true">
-        <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-vanni/liti-zmishuvachi-dlya-vannoi/zmishuvach-dlya-vanni-mixxus-premium-walter-009-euro-whitechrome-kolir-biliymatoviy-khrom-mi6621</url>
-        <price>4570.00</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>c5_23c6d203-11f7-4053-af59-6b254d5b6662</categoryId>
-        <picture>https://ol.partners/Products/Photo/68D3CF3C-A889-4273-AD81-050CF3D967B3</picture>
-        <vendor>MIXXUS PREMIUM</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
-        <name>Змішувач для ванни MIXXUS PREMIUM WALTER 009 EURO WHITE-CHROME (Колір білий/матовий хром) (MI6621)</name>
-        <description>&lt;![CDATA[]]&gt;</description>
-        <vendorCode>MI6621</vendorCode>
-        <param name="Од. в упак.">10</param>
-        <param name="Об'єм ящ.">0</param>
-        <param name="Вага ящ.">0</param>
-        <param name="Стиль">Модерн</param>
-        <param name="Покриття">З покриттям</param>
-        <param name="Тип виливу">Литий</param>
-        <param name="Колір">Білий матовий/хром</param>
-        <param name="Вид виробу">Змішувачі для ванни з коротким зливом</param>
-        <param name="Тип виробу">Змішувачі для ванни</param>
-        <param name="Модель">009</param>
-        <param name="Країна бренду">Німеччина</param>
-        <param name="Країна виробник">Китай</param>
-        <param name="Тип монтажу">Настінні</param>
-        <param name="Торгова марка">MIXXUS PREMIUM</param>
-        <param name="Серія">WALTER</param>
-        <param name="Група товару">Змішувачі</param>
-        <param name="Робочий тиск (бар)">1-5</param>
-        <param name="Діаметр картриджа (мм)">35</param>
-        <param name="Тип керування">Одноважільні</param>
-        <param name="Максимальний тиск (бар)">10,00</param>
-        <param name="Максимальна температура води (°C)">90</param>
-        <param name="Довжина шланга (см)">150</param>
-        <param name="Мінімальна температура води (°C)">5</param>
-        <param name="Картридж чи кран букса">Картридж</param>
-        <param name="Мінімальний тиск (бар)">0,50</param>
-        <param name="Матеріал виробу">Латунь</param>
-        <param name="Гарантія на корпус змішувача (міс)">60</param>
-        <param name="Комплектація">Шланг 150 см, ручна лійка розміром 10х25,5 см, тримач для лійки, ексцентрики, чашки, гумові прокладки, посібник з експлуатації та гарантійний талон</param>
-        <param name="Гарантія на деталі змішувача (міс)">12</param>
-        <param name="Довжина виливу (мм)">130</param>
-        <param name="Загальна довжина (мм)">180</param>
-        <param name="Довжина виливу (см)">11-15</param>
       </offer>
       <offer id="0885d6d7-48b5-41b2-92ad-e3746e2c2570" available="true">
         <url>https://ol.partners/products/zapirnoregulyuyucha-armatura/krani/krani-kulovi/kran-kuloviy-ggm-koer-extreme-ke21725-1-ff-ruchka-metelik-chervona-kr5758</url>
@@ -593819,6 +593819,45 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Країна виробник">Китай</param>
         <param name="Тип виробу">Змішувачі для кухні</param>
       </offer>
+      <offer id="bff24a0f-019a-4104-aa47-ef671a89f045" available="true">
+        <url>https://ol.partners/products/radiatori-opalennya/komplektuyuchi-do-radiatoriv/termogolovka-ta-kran-termostatichniy/kran-termostatichniy-pryamiy-12-koer-kr923gi-kr2684</url>
+        <price>286.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>c5_271f5959-3c31-47d1-81a4-4ed3ce39cde4</categoryId>
+        <picture>https://ol.partners/Products/Photo/7121E77C-21BF-4A7C-823C-2967E6120085</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/bff24a0f-019a-4104-aa47-ef671a89f045/image_03_KR2684.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/bff24a0f-019a-4104-aa47-ef671a89f045/image_01.jpg</picture>
+        <vendor>KOER</vendor>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
+        <name>Кран термостатичний прямий 1/2" Koer KR.923-GI (KR2684)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>KR2684</vendorCode>
+        <param name="Од. в упак.">60</param>
+        <param name="Об'єм ящ.">0.017</param>
+        <param name="Вага ящ.">14.6</param>
+        <param name="Країна бренду">Чехія</param>
+        <param name="Тип">Прямий</param>
+        <param name="Тип виробу">Радіаторна арматура</param>
+        <param name="Вид виробу">Кран термостатичний</param>
+        <param name="Призначення">Для опалення</param>
+        <param name="Торгова марка">KOER</param>
+        <param name="Модель">KR.923-GI</param>
+        <param name="Максимальний робочий тиск (бар)">10</param>
+        <param name="Робочий тиск (бар)">до 16</param>
+        <param name="Матеріал виробу">Латунь CW617N нікельована</param>
+        <param name="Тип приєднання">Різьбове</param>
+        <param name="Гарантійний період (міс)">12</param>
+        <param name="Макс. температура навколишнього середовища (°C)">55</param>
+        <param name="Особливості">Допустима температура середовища навколишній клапан - +5 ? +55 ?; Різьблення для приєднання термоголовки - М30 ? 1,5 мм</param>
+        <param name="B (мм)">42,00</param>
+        <param name="C (мм)">68,50</param>
+        <param name="Діаметр підключення (дюйм)">1/2</param>
+        <param name="D (мм)">35,00</param>
+        <param name="A (дюйм)">1/2</param>
+        <param name="Покриття">Нікель</param>
+        <param name="Колір">Сталевий</param>
+      </offer>
       <offer id="d884a072-37c3-4df5-b862-043d6235f51f" available="true">
         <url>https://ol.partners/products/radiatori-opalennya/stalevi-radiatori/radiator-trubchastiy-dizaynerskiy-koer-orbisuc218012an-universalne-pidklyuchennya-kolir-antratsit-kr6549</url>
         <price>16666.00</price>
@@ -593864,45 +593903,6 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Кількість секцій">12</param>
         <param name="Підключення">Універсальне</param>
         <param name="Колір">Антрацит</param>
-      </offer>
-      <offer id="bff24a0f-019a-4104-aa47-ef671a89f045" available="true">
-        <url>https://ol.partners/products/radiatori-opalennya/komplektuyuchi-do-radiatoriv/termogolovka-ta-kran-termostatichniy/kran-termostatichniy-pryamiy-12-koer-kr923gi-kr2684</url>
-        <price>286.00</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>c5_271f5959-3c31-47d1-81a4-4ed3ce39cde4</categoryId>
-        <picture>https://ol.partners/Products/Photo/7121E77C-21BF-4A7C-823C-2967E6120085</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/bff24a0f-019a-4104-aa47-ef671a89f045/image_03_KR2684.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/bff24a0f-019a-4104-aa47-ef671a89f045/image_01.jpg</picture>
-        <vendor>KOER</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
-        <name>Кран термостатичний прямий 1/2" Koer KR.923-GI (KR2684)</name>
-        <description>&lt;![CDATA[]]&gt;</description>
-        <vendorCode>KR2684</vendorCode>
-        <param name="Од. в упак.">60</param>
-        <param name="Об'єм ящ.">0.017</param>
-        <param name="Вага ящ.">14.6</param>
-        <param name="Країна бренду">Чехія</param>
-        <param name="Тип">Прямий</param>
-        <param name="Тип виробу">Радіаторна арматура</param>
-        <param name="Вид виробу">Кран термостатичний</param>
-        <param name="Призначення">Для опалення</param>
-        <param name="Торгова марка">KOER</param>
-        <param name="Модель">KR.923-GI</param>
-        <param name="Максимальний робочий тиск (бар)">10</param>
-        <param name="Робочий тиск (бар)">до 16</param>
-        <param name="Матеріал виробу">Латунь CW617N нікельована</param>
-        <param name="Тип приєднання">Різьбове</param>
-        <param name="Гарантійний період (міс)">12</param>
-        <param name="Макс. температура навколишнього середовища (°C)">55</param>
-        <param name="Особливості">Допустима температура середовища навколишній клапан - +5 ? +55 ?; Різьблення для приєднання термоголовки - М30 ? 1,5 мм</param>
-        <param name="B (мм)">42,00</param>
-        <param name="C (мм)">68,50</param>
-        <param name="Діаметр підключення (дюйм)">1/2</param>
-        <param name="D (мм)">35,00</param>
-        <param name="A (дюйм)">1/2</param>
-        <param name="Покриття">Нікель</param>
-        <param name="Колір">Сталевий</param>
       </offer>
       <offer id="10708a59-6706-4f30-93a8-e38bae6e0808" available="true">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-kukhni/dvokhventilni-zmishuvachi-dlya-kukhni/zmishuvach-dlya-kukhni-ep-smes-271-ep0082</url>
@@ -595975,6 +595975,30 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Колір">Графіт</param>
         <param name="Покриття">З покриттям</param>
       </offer>
+      <offer id="3a4eefdb-f027-4c5d-b027-6305c07a6826" available="true">
+        <url>https://ol.partners/products/zapchastini-dlya-zmishuvacha/kran-buksa/kran-buksa-dlya-zmishuvacha-ep-kb002cer-12-kvadrat-shiroka-spidnitsya-ac0530</url>
+        <price>70.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>c5_23c6d203-11f7-4053-af59-6b254d5b6662</categoryId>
+        <picture>https://ol.partners/Products/Photo/3740821E-2E21-46F3-AB4F-2C6115E748AA</picture>
+        <vendor>EUROPRODUCT</vendor>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
+        <name>Кран букса для змішувача EP KB-002-CER 1/2" (квадрат, широка спідниця) (AC0530)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>AC0530</vendorCode>
+        <param name="Од. в упак.">300</param>
+        <param name="Об'єм ящ.">0.019</param>
+        <param name="Вага ящ.">12.95</param>
+        <param name="Країна бренду">Чехія</param>
+        <param name="Країна виробник">Китай</param>
+        <param name="Група товару">Комплектуючі для змішувачів</param>
+        <param name="Торгова марка">EUROPRODUCT</param>
+        <param name="Тип виробу">Комплектуючі для змішувачів</param>
+        <param name="Вид виробу">Кран-букси</param>
+        <param name="Матеріал виробу">Латунь</param>
+        <param name="Покриття">З покриттям</param>
+      </offer>
       <offer id="5b32df97-75cd-4a28-a4de-ae4046eb70ec" available="false">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-vanni/zmishuvach-dlya-vanni-z-povorotnim-vilivom/zmishuvach-dlya-vanni-ep-mf-140-ep0069</url>
         <price>2136.00</price>
@@ -596019,30 +596043,6 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Довжина виливу (мм)">350</param>
         <param name="Гарантія на деталі змішувача (міс)">6</param>
         <param name="Гарантія на корпус змішувача (міс)">24</param>
-      </offer>
-      <offer id="3a4eefdb-f027-4c5d-b027-6305c07a6826" available="true">
-        <url>https://ol.partners/products/zapchastini-dlya-zmishuvacha/kran-buksa/kran-buksa-dlya-zmishuvacha-ep-kb002cer-12-kvadrat-shiroka-spidnitsya-ac0530</url>
-        <price>70.00</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>c5_23c6d203-11f7-4053-af59-6b254d5b6662</categoryId>
-        <picture>https://ol.partners/Products/Photo/3740821E-2E21-46F3-AB4F-2C6115E748AA</picture>
-        <vendor>EUROPRODUCT</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
-        <name>Кран букса для змішувача EP KB-002-CER 1/2" (квадрат, широка спідниця) (AC0530)</name>
-        <description>&lt;![CDATA[]]&gt;</description>
-        <vendorCode>AC0530</vendorCode>
-        <param name="Од. в упак.">300</param>
-        <param name="Об'єм ящ.">0.019</param>
-        <param name="Вага ящ.">12.95</param>
-        <param name="Країна бренду">Чехія</param>
-        <param name="Країна виробник">Китай</param>
-        <param name="Група товару">Комплектуючі для змішувачів</param>
-        <param name="Торгова марка">EUROPRODUCT</param>
-        <param name="Тип виробу">Комплектуючі для змішувачів</param>
-        <param name="Вид виробу">Кран-букси</param>
-        <param name="Матеріал виробу">Латунь</param>
-        <param name="Покриття">З покриттям</param>
       </offer>
       <offer id="c16b48f8-1f6e-4659-be9d-e67562bb8709" available="true">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-umivalnika/odnovazhilniy-zmishuvach-dlya-rakovini/zmishuvach-dlya-umivalnika-mixxus-premium-dali-001-nut-brushed-gold-kolir-matove-zoloto-mi6762</url>
@@ -608896,51 +608896,6 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="B (мм)">49,00</param>
         <param name="C (мм)">63,00</param>
       </offer>
-      <offer id="450efebf-766e-4eaf-97fd-795ce1bf9ed7" available="true">
-        <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-vanni/zmishuvach-dlya-vanni-z-povorotnim-vilivom/zmishuvach-dlya-vanni-mixxus-premium-derby-006-euro-kolir-khrom-mi6596</url>
-        <price>2658.00</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>c5_23c6d203-11f7-4053-af59-6b254d5b6662</categoryId>
-        <picture>https://ol.partners/Products/Photo/6786DD2A-6121-48AA-B715-E32E11B0EEA5</picture>
-        <vendor>MIXXUS PREMIUM</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
-        <name>Змішувач для ванни MIXXUS PREMIUM DERBY 006 EURO (Колір хром) (MI6596)</name>
-        <description>&lt;![CDATA[]]&gt;</description>
-        <vendorCode>MI6596</vendorCode>
-        <param name="Од. в упак.">10</param>
-        <param name="Об'єм ящ.">0.056</param>
-        <param name="Вага ящ.">21</param>
-        <param name="Довжина виливу (мм)">320</param>
-        <param name="Довжина виливу (см)">31-35</param>
-        <param name="Загальна довжина (мм)">380</param>
-        <param name="Торгова марка">MIXXUS PREMIUM</param>
-        <param name="Тип виробу">Змішувачі для ванни</param>
-        <param name="Вид виробу">Змішувачі для ванни з довгим виливом</param>
-        <param name="Модель">006</param>
-        <param name="Країна виробник">Китай</param>
-        <param name="Країна бренду">Німеччина</param>
-        <param name="Тип монтажу">Настінні</param>
-        <param name="Група товару">Змішувачі</param>
-        <param name="Серія">DERBY</param>
-        <param name="Картридж чи кран букса">Картридж</param>
-        <param name="Мінімальний тиск (бар)">0,50</param>
-        <param name="Максимальний тиск (бар)">10,00</param>
-        <param name="Матеріал виробу">Латунь</param>
-        <param name="Мінімальна температура води (°C)">5</param>
-        <param name="Діаметр картриджа (мм)">35</param>
-        <param name="Довжина шланга (см)">150</param>
-        <param name="Тип керування">Одноважільні</param>
-        <param name="Максимальна температура води (°C)">90</param>
-        <param name="Робочий тиск (бар)">1-5</param>
-        <param name="Гарантія на деталі змішувача (міс)">12</param>
-        <param name="Комплектація">Шланг 150 см, ручна лійка на 3 режими 12х24 см, чашки, ексцентрики, гумові прокладки, тримач для лійки, посібник з експлуатації та гарантійний талон</param>
-        <param name="Гарантія на корпус змішувача (міс)">60</param>
-        <param name="Стиль">Модерн</param>
-        <param name="Колір">Хром</param>
-        <param name="Тип виливу">Поворотний</param>
-        <param name="Покриття">З покриттям</param>
-      </offer>
       <offer id="dd8a64bf-49e0-4133-b7e7-67cd26d10534" available="true">
         <url>https://ol.partners/products/dushovi-koloni-ta-sistemi/dushovi-koloni/dushova-kolona-mixxus-premium-derby-009j-black-zi-zmishuvachem-kolir-chorniy-mi6604</url>
         <price>8372.00</price>
@@ -608993,6 +608948,51 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Комплектація">Шланг 150 см, ручна лійка 3 режими, стельова лійка, чашки, ексцентрики, гумові прокладки, тримач для лійки</param>
         <param name="Максимальна висота (см)">145</param>
         <param name="Довжина виливу (мм)">120</param>
+      </offer>
+      <offer id="450efebf-766e-4eaf-97fd-795ce1bf9ed7" available="true">
+        <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-vanni/zmishuvach-dlya-vanni-z-povorotnim-vilivom/zmishuvach-dlya-vanni-mixxus-premium-derby-006-euro-kolir-khrom-mi6596</url>
+        <price>2658.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>c5_23c6d203-11f7-4053-af59-6b254d5b6662</categoryId>
+        <picture>https://ol.partners/Products/Photo/6786DD2A-6121-48AA-B715-E32E11B0EEA5</picture>
+        <vendor>MIXXUS PREMIUM</vendor>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
+        <name>Змішувач для ванни MIXXUS PREMIUM DERBY 006 EURO (Колір хром) (MI6596)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>MI6596</vendorCode>
+        <param name="Од. в упак.">10</param>
+        <param name="Об'єм ящ.">0.056</param>
+        <param name="Вага ящ.">21</param>
+        <param name="Довжина виливу (мм)">320</param>
+        <param name="Довжина виливу (см)">31-35</param>
+        <param name="Загальна довжина (мм)">380</param>
+        <param name="Торгова марка">MIXXUS PREMIUM</param>
+        <param name="Тип виробу">Змішувачі для ванни</param>
+        <param name="Вид виробу">Змішувачі для ванни з довгим виливом</param>
+        <param name="Модель">006</param>
+        <param name="Країна виробник">Китай</param>
+        <param name="Країна бренду">Німеччина</param>
+        <param name="Тип монтажу">Настінні</param>
+        <param name="Група товару">Змішувачі</param>
+        <param name="Серія">DERBY</param>
+        <param name="Картридж чи кран букса">Картридж</param>
+        <param name="Мінімальний тиск (бар)">0,50</param>
+        <param name="Максимальний тиск (бар)">10,00</param>
+        <param name="Матеріал виробу">Латунь</param>
+        <param name="Мінімальна температура води (°C)">5</param>
+        <param name="Діаметр картриджа (мм)">35</param>
+        <param name="Довжина шланга (см)">150</param>
+        <param name="Тип керування">Одноважільні</param>
+        <param name="Максимальна температура води (°C)">90</param>
+        <param name="Робочий тиск (бар)">1-5</param>
+        <param name="Гарантія на деталі змішувача (міс)">12</param>
+        <param name="Комплектація">Шланг 150 см, ручна лійка на 3 режими 12х24 см, чашки, ексцентрики, гумові прокладки, тримач для лійки, посібник з експлуатації та гарантійний талон</param>
+        <param name="Гарантія на корпус змішувача (міс)">60</param>
+        <param name="Стиль">Модерн</param>
+        <param name="Колір">Хром</param>
+        <param name="Тип виливу">Поворотний</param>
+        <param name="Покриття">З покриттям</param>
       </offer>
       <offer id="208a0fb2-6dbf-46d4-ad95-090fef72077d" available="true">
         <url>https://ol.partners/products/radiatori-opalennya/stalevi-radiatori/staleviy-radiator-koer-22x500x1500s-2895-vt-3673-kg-bokove-pidklyuchennya-rad063</url>
@@ -611799,6 +611799,49 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Гарантійний період (міс)">12</param>
         <param name="Комплектація">Сифон, перехідна труба, розетка.</param>
       </offer>
+      <offer id="cbdf3e46-1d88-4a2b-9b02-092ec8fc4d17" available="true">
+        <url>https://ol.partners/products/dushovi-koloni-ta-sistemi/dushovi-koloni/dushova-kolona-mixxus-premium-patrick-009j-zi-zmishuvachem-kolir-khrom-mi1661</url>
+        <price>8986.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>c5_23c6d203-11f7-4053-af59-6b254d5b6662</categoryId>
+        <picture>https://ol.partners/Products/Photo/AE976625-3106-4110-9B7B-8D573106BFD1</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/cbdf3e46-1d88-4a2b-9b02-092ec8fc4d17/image_04_MIXXUS_PREMIUMPATRICK009J.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/cbdf3e46-1d88-4a2b-9b02-092ec8fc4d17/image_01.jpg</picture>
+        <vendor>MIXXUS PREMIUM</vendor>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
+        <name>Душова колона MIXXUS PREMIUM PATRICK 009-J зі змішувачем (Колір хром) (MI1661)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>MI1661</vendorCode>
+        <param name="Од. в упак.">6</param>
+        <param name="Об'єм ящ.">0.297</param>
+        <param name="Вага ящ.">33.5</param>
+        <param name="Довжина виливу (мм)">110</param>
+        <param name="Максимальна висота (см)">155</param>
+        <param name="Загальна довжина (мм)">370</param>
+        <param name="Тип виливу">Поворотний</param>
+        <param name="Колір">Хром</param>
+        <param name="Вилив">Короткий вилив</param>
+        <param name="Покриття">З покриттям</param>
+        <param name="Особливості">Розміри ручної лійки: 9х21 см. Розміри стельової лійки: 20х20 см. Максимальна висота 155 см. Мінімальна 90 см.</param>
+        <param name="Комплектація">Шланг 150 см, ручна лійка, стельова лійка, чашки, ексцентрики, гумові прокладки, тримач для лійки</param>
+        <param name="Гарантія на корпус змішувача (міс)">60</param>
+        <param name="Гарантія на деталі змішувача (міс)">12</param>
+        <param name="Діаметр картриджа (мм)">35</param>
+        <param name="Матеріал виробу">Латунь</param>
+        <param name="Тип керування">Одноважільні</param>
+        <param name="Міжосьова відстань кріплень (мм)">715</param>
+        <param name="Картридж чи кран букса">Картридж</param>
+        <param name="Довжина шланга (см)">150</param>
+        <param name="Країна виробник">Китай</param>
+        <param name="Тип виробу">Душові колони</param>
+        <param name="Тип монтажу">Настінні</param>
+        <param name="Вид виробу">Душові колони на 3 режими</param>
+        <param name="Торгова марка">MIXXUS PREMIUM</param>
+        <param name="Серія">PATRICK</param>
+        <param name="Країна бренду">Німеччина</param>
+        <param name="Група товару">Змішувачі</param>
+      </offer>
       <offer id="d5b99d66-8dc4-4eb9-8f06-cd3f1cd9329a" available="true">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-vanni/liti-zmishuvachi-dlya-vannoi/zmishuvach-dlya-vanni-mixxus-premium-dante-009-euro-kolir-khrom-mi6790</url>
         <price>3303.00</price>
@@ -611845,49 +611888,6 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Стиль">Модерн</param>
         <param name="Покриття">З покриттям</param>
         <param name="Тип виливу">Литий</param>
-      </offer>
-      <offer id="cbdf3e46-1d88-4a2b-9b02-092ec8fc4d17" available="true">
-        <url>https://ol.partners/products/dushovi-koloni-ta-sistemi/dushovi-koloni/dushova-kolona-mixxus-premium-patrick-009j-zi-zmishuvachem-kolir-khrom-mi1661</url>
-        <price>8986.00</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>c5_23c6d203-11f7-4053-af59-6b254d5b6662</categoryId>
-        <picture>https://ol.partners/Products/Photo/AE976625-3106-4110-9B7B-8D573106BFD1</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/cbdf3e46-1d88-4a2b-9b02-092ec8fc4d17/image_04_MIXXUS_PREMIUMPATRICK009J.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/cbdf3e46-1d88-4a2b-9b02-092ec8fc4d17/image_01.jpg</picture>
-        <vendor>MIXXUS PREMIUM</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
-        <name>Душова колона MIXXUS PREMIUM PATRICK 009-J зі змішувачем (Колір хром) (MI1661)</name>
-        <description>&lt;![CDATA[]]&gt;</description>
-        <vendorCode>MI1661</vendorCode>
-        <param name="Од. в упак.">6</param>
-        <param name="Об'єм ящ.">0.297</param>
-        <param name="Вага ящ.">33.5</param>
-        <param name="Довжина виливу (мм)">110</param>
-        <param name="Максимальна висота (см)">155</param>
-        <param name="Загальна довжина (мм)">370</param>
-        <param name="Тип виливу">Поворотний</param>
-        <param name="Колір">Хром</param>
-        <param name="Вилив">Короткий вилив</param>
-        <param name="Покриття">З покриттям</param>
-        <param name="Особливості">Розміри ручної лійки: 9х21 см. Розміри стельової лійки: 20х20 см. Максимальна висота 155 см. Мінімальна 90 см.</param>
-        <param name="Комплектація">Шланг 150 см, ручна лійка, стельова лійка, чашки, ексцентрики, гумові прокладки, тримач для лійки</param>
-        <param name="Гарантія на корпус змішувача (міс)">60</param>
-        <param name="Гарантія на деталі змішувача (міс)">12</param>
-        <param name="Діаметр картриджа (мм)">35</param>
-        <param name="Матеріал виробу">Латунь</param>
-        <param name="Тип керування">Одноважільні</param>
-        <param name="Міжосьова відстань кріплень (мм)">715</param>
-        <param name="Картридж чи кран букса">Картридж</param>
-        <param name="Довжина шланга (см)">150</param>
-        <param name="Країна виробник">Китай</param>
-        <param name="Тип виробу">Душові колони</param>
-        <param name="Тип монтажу">Настінні</param>
-        <param name="Вид виробу">Душові колони на 3 режими</param>
-        <param name="Торгова марка">MIXXUS PREMIUM</param>
-        <param name="Серія">PATRICK</param>
-        <param name="Країна бренду">Німеччина</param>
-        <param name="Група товару">Змішувачі</param>
       </offer>
       <offer id="e7efbc35-e0c3-48de-87b7-2bf805666208" available="false">
         <url>https://ol.partners/products/sifoni-trapi-dlya-dushu/zlivni-trapi/dushoviy-trap-koer-fd2070x450-z-nerzh-stali-sus304-70x450mm-kr4741</url>
@@ -614037,6 +614037,61 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Розтяжний шланг">Ні</param>
         <param name="Упаковка">Коробка</param>
       </offer>
+      <offer id="3da3b619-0280-4447-be37-0b51a8474d95" available="true">
+        <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-umivalnika/odnovazhilniy-zmishuvach-dlya-rakovini/zmishuvach-dlya-umivalnika-mixxus-premium-derby-001-nut-graphite-kolir-grafit-mi6607</url>
+        <price>2343.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>c5_23c6d203-11f7-4053-af59-6b254d5b6662</categoryId>
+        <picture>https://ol.partners/Products/Photo/5B25F2D1-C1C6-47BC-9E44-3411B06157B1</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/3da3b619-0280-4447-be37-0b51a8474d95/image_05.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/3da3b619-0280-4447-be37-0b51a8474d95/image_06.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/3da3b619-0280-4447-be37-0b51a8474d95/image_02.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/3da3b619-0280-4447-be37-0b51a8474d95/image_03.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/3da3b619-0280-4447-be37-0b51a8474d95/image_04.jpg</picture>
+        <vendor>MIXXUS PREMIUM</vendor>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
+        <name>Змішувач для умивальника MIXXUS PREMIUM DERBY 001 NUT GRAPHITE (Колір графіт) (MI6607)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>MI6607</vendorCode>
+        <param name="Од. в упак.">10</param>
+        <param name="Об'єм ящ.">0.032</param>
+        <param name="Вага ящ.">14</param>
+        <param name="Довжина виливу (см)">11-15</param>
+        <param name="Довжина виливу (мм)">125</param>
+        <param name="Загальна довжина (мм)">180</param>
+        <param name="Висота змішувача (см)">16-20</param>
+        <param name="Висота змішувача (мм)">160</param>
+        <param name="Висота до виливу (мм)">110</param>
+        <param name="Країна виробник">Китай</param>
+        <param name="Країна бренду">Німеччина</param>
+        <param name="Модель">001</param>
+        <param name="Торгова марка">MIXXUS PREMIUM</param>
+        <param name="Вид виробу">Змішувачі для умивальника низькі</param>
+        <param name="Серія">DERBY</param>
+        <param name="Тип виробу">Змішувачі для умивальника</param>
+        <param name="Група товару">Змішувачі</param>
+        <param name="Тип монтажу">Врізні</param>
+        <param name="Довжина шланга підключення">50 см</param>
+        <param name="Діаметр шланга підключення">1/2</param>
+        <param name="Картридж чи кран букса">Картридж</param>
+        <param name="Матеріал виробу">Латунь</param>
+        <param name="Тип кріплення">Гайка</param>
+        <param name="Максимальна температура води (°C)">90</param>
+        <param name="Мінімальна температура води (°C)">5</param>
+        <param name="Діаметр картриджа (мм)">35</param>
+        <param name="Робочий тиск (бар)">1-5</param>
+        <param name="Максимальний тиск (бар)">10,00</param>
+        <param name="Мінімальний тиск (бар)">0,50</param>
+        <param name="Тип керування">Одноважільні</param>
+        <param name="Гарантія на корпус змішувача (міс)">60</param>
+        <param name="Гарантія на деталі змішувача (міс)">12</param>
+        <param name="Комплектація">Гнучка підводка, аератор, елемент кріплення</param>
+        <param name="Стиль">Модерн</param>
+        <param name="Покриття">З покриттям</param>
+        <param name="Колір">Графіт</param>
+        <param name="Тип виливу">Литий</param>
+      </offer>
       <offer id="9930dc26-60e6-4187-9a54-c0dceefd9bd1" available="true">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-umivalnika/odnovazhilniy-zmishuvach-dlya-rakovini/zmishuvach-dlya-umivalnika-mixxus-premium-terra-001-nut-kolir-khrom-mi8378</url>
         <price>2112.00</price>
@@ -614092,61 +614147,6 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Висота до виливу (мм)">124</param>
         <param name="Висота змішувача (мм)">147</param>
         <param name="Висота змішувача (см)">10-15</param>
-      </offer>
-      <offer id="3da3b619-0280-4447-be37-0b51a8474d95" available="true">
-        <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-umivalnika/odnovazhilniy-zmishuvach-dlya-rakovini/zmishuvach-dlya-umivalnika-mixxus-premium-derby-001-nut-graphite-kolir-grafit-mi6607</url>
-        <price>2343.00</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>c5_23c6d203-11f7-4053-af59-6b254d5b6662</categoryId>
-        <picture>https://ol.partners/Products/Photo/5B25F2D1-C1C6-47BC-9E44-3411B06157B1</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/3da3b619-0280-4447-be37-0b51a8474d95/image_05.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/3da3b619-0280-4447-be37-0b51a8474d95/image_06.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/3da3b619-0280-4447-be37-0b51a8474d95/image_02.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/3da3b619-0280-4447-be37-0b51a8474d95/image_03.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/3da3b619-0280-4447-be37-0b51a8474d95/image_04.jpg</picture>
-        <vendor>MIXXUS PREMIUM</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
-        <name>Змішувач для умивальника MIXXUS PREMIUM DERBY 001 NUT GRAPHITE (Колір графіт) (MI6607)</name>
-        <description>&lt;![CDATA[]]&gt;</description>
-        <vendorCode>MI6607</vendorCode>
-        <param name="Од. в упак.">10</param>
-        <param name="Об'єм ящ.">0.032</param>
-        <param name="Вага ящ.">14</param>
-        <param name="Довжина виливу (см)">11-15</param>
-        <param name="Довжина виливу (мм)">125</param>
-        <param name="Загальна довжина (мм)">180</param>
-        <param name="Висота змішувача (см)">16-20</param>
-        <param name="Висота змішувача (мм)">160</param>
-        <param name="Висота до виливу (мм)">110</param>
-        <param name="Країна виробник">Китай</param>
-        <param name="Країна бренду">Німеччина</param>
-        <param name="Модель">001</param>
-        <param name="Торгова марка">MIXXUS PREMIUM</param>
-        <param name="Вид виробу">Змішувачі для умивальника низькі</param>
-        <param name="Серія">DERBY</param>
-        <param name="Тип виробу">Змішувачі для умивальника</param>
-        <param name="Група товару">Змішувачі</param>
-        <param name="Тип монтажу">Врізні</param>
-        <param name="Довжина шланга підключення">50 см</param>
-        <param name="Діаметр шланга підключення">1/2</param>
-        <param name="Картридж чи кран букса">Картридж</param>
-        <param name="Матеріал виробу">Латунь</param>
-        <param name="Тип кріплення">Гайка</param>
-        <param name="Максимальна температура води (°C)">90</param>
-        <param name="Мінімальна температура води (°C)">5</param>
-        <param name="Діаметр картриджа (мм)">35</param>
-        <param name="Робочий тиск (бар)">1-5</param>
-        <param name="Максимальний тиск (бар)">10,00</param>
-        <param name="Мінімальний тиск (бар)">0,50</param>
-        <param name="Тип керування">Одноважільні</param>
-        <param name="Гарантія на корпус змішувача (міс)">60</param>
-        <param name="Гарантія на деталі змішувача (міс)">12</param>
-        <param name="Комплектація">Гнучка підводка, аератор, елемент кріплення</param>
-        <param name="Стиль">Модерн</param>
-        <param name="Покриття">З покриттям</param>
-        <param name="Колір">Графіт</param>
-        <param name="Тип виливу">Литий</param>
       </offer>
       <offer id="90a85a5f-10d4-48af-8921-6b56af015915" available="true">
         <url>https://ol.partners/products/aksesuari-dlya-vannoi/paperotrimach/trimach-dlya-paperovikh-rushnikiv-koer-as010801-pivkiltse-kolir-khrom-glyanets-kr6181</url>
@@ -614346,53 +614346,6 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Колір виливу">Чорний</param>
         <param name="Колір">Бронза</param>
       </offer>
-      <offer id="bece7393-0861-446a-905e-a3ce8e3c6dc2" available="true">
-        <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-vanni/liti-zmishuvachi-dlya-vannoi/zmishuvach-dlya-vanni-mixxus-premium-mone-009-euro-graphite-kolir-grafit-mi6782</url>
-        <price>3372.00</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>c5_23c6d203-11f7-4053-af59-6b254d5b6662</categoryId>
-        <picture>https://ol.partners/Products/Photo/473A2348-06EB-46EF-B757-716F92617318</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/bece7393-0861-446a-905e-a3ce8e3c6dc2/image_01.jpg</picture>
-        <vendor>MIXXUS PREMIUM</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
-        <name>Змішувач для ванни MIXXUS PREMIUM MONE 009 EURO GRAPHITE (Колір графіт) (MI6782)</name>
-        <description>&lt;![CDATA[]]&gt;</description>
-        <vendorCode>MI6782</vendorCode>
-        <param name="Од. в упак.">10</param>
-        <param name="Об'єм ящ.">0.072</param>
-        <param name="Вага ящ.">20</param>
-        <param name="Модель">009</param>
-        <param name="Вид виробу">Змішувачі для ванни з коротким зливом</param>
-        <param name="Країна бренду">Німеччина</param>
-        <param name="Група товару">Змішувачі</param>
-        <param name="Торгова марка">MIXXUS PREMIUM</param>
-        <param name="Тип монтажу">Настінні</param>
-        <param name="Країна виробник">Китай</param>
-        <param name="Тип виробу">Змішувачі для ванни</param>
-        <param name="Серія">MONE</param>
-        <param name="Довжина виливу (мм)">125</param>
-        <param name="Загальна довжина (мм)">170</param>
-        <param name="Довжина виливу (см)">11-15</param>
-        <param name="Тип керування">Одноважільні</param>
-        <param name="Довжина шланга (см)">150</param>
-        <param name="Максимальна температура води (°C)">90</param>
-        <param name="MAX різниця тиску гарячої та холодної води (бар)">1,50</param>
-        <param name="Діаметр картриджа (мм)">35</param>
-        <param name="Мінімальна температура води (°C)">5</param>
-        <param name="Картридж чи кран букса">Картридж</param>
-        <param name="Максимальний тиск (бар)">10,00</param>
-        <param name="Мінімальний тиск (бар)">0,50</param>
-        <param name="Матеріал виробу">Латунь</param>
-        <param name="Робочий тиск (бар)">1-5</param>
-        <param name="Комплектація">Шланг 150 см, ручна лійка 3 режими розміром 10х23,5 см, тримач для лійки, ексцентрики, чашки, гумові прокладки, посібник з експлуатації та гарантійний талон</param>
-        <param name="Гарантія на деталі змішувача (міс)">12</param>
-        <param name="Гарантія на корпус змішувача (міс)">60</param>
-        <param name="Стиль">Модерн</param>
-        <param name="Колір">Графіт</param>
-        <param name="Тип виливу">Литий</param>
-        <param name="Покриття">З покриттям</param>
-      </offer>
       <offer id="699273a4-877f-4a5b-847b-4e8b83c660d3" available="true">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-kukhni/zmishuvachi-odnovazhilni-dlya-kukhni/zmishuvach-dlya-kukhni-mixxus-premium-donna-777-nut-kolir-khrom-mi0585</url>
         <price>1629.00</price>
@@ -614446,6 +614399,53 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Висота до виливу (мм)">200</param>
         <param name="Висота змішувача (см)">21-25</param>
         <param name="Довжина виливу (см)">21-25</param>
+      </offer>
+      <offer id="bece7393-0861-446a-905e-a3ce8e3c6dc2" available="true">
+        <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-vanni/liti-zmishuvachi-dlya-vannoi/zmishuvach-dlya-vanni-mixxus-premium-mone-009-euro-graphite-kolir-grafit-mi6782</url>
+        <price>3372.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>c5_23c6d203-11f7-4053-af59-6b254d5b6662</categoryId>
+        <picture>https://ol.partners/Products/Photo/473A2348-06EB-46EF-B757-716F92617318</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/bece7393-0861-446a-905e-a3ce8e3c6dc2/image_01.jpg</picture>
+        <vendor>MIXXUS PREMIUM</vendor>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
+        <name>Змішувач для ванни MIXXUS PREMIUM MONE 009 EURO GRAPHITE (Колір графіт) (MI6782)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>MI6782</vendorCode>
+        <param name="Од. в упак.">10</param>
+        <param name="Об'єм ящ.">0.072</param>
+        <param name="Вага ящ.">20</param>
+        <param name="Модель">009</param>
+        <param name="Вид виробу">Змішувачі для ванни з коротким зливом</param>
+        <param name="Країна бренду">Німеччина</param>
+        <param name="Група товару">Змішувачі</param>
+        <param name="Торгова марка">MIXXUS PREMIUM</param>
+        <param name="Тип монтажу">Настінні</param>
+        <param name="Країна виробник">Китай</param>
+        <param name="Тип виробу">Змішувачі для ванни</param>
+        <param name="Серія">MONE</param>
+        <param name="Довжина виливу (мм)">125</param>
+        <param name="Загальна довжина (мм)">170</param>
+        <param name="Довжина виливу (см)">11-15</param>
+        <param name="Тип керування">Одноважільні</param>
+        <param name="Довжина шланга (см)">150</param>
+        <param name="Максимальна температура води (°C)">90</param>
+        <param name="MAX різниця тиску гарячої та холодної води (бар)">1,50</param>
+        <param name="Діаметр картриджа (мм)">35</param>
+        <param name="Мінімальна температура води (°C)">5</param>
+        <param name="Картридж чи кран букса">Картридж</param>
+        <param name="Максимальний тиск (бар)">10,00</param>
+        <param name="Мінімальний тиск (бар)">0,50</param>
+        <param name="Матеріал виробу">Латунь</param>
+        <param name="Робочий тиск (бар)">1-5</param>
+        <param name="Комплектація">Шланг 150 см, ручна лійка 3 режими розміром 10х23,5 см, тримач для лійки, ексцентрики, чашки, гумові прокладки, посібник з експлуатації та гарантійний талон</param>
+        <param name="Гарантія на деталі змішувача (міс)">12</param>
+        <param name="Гарантія на корпус змішувача (міс)">60</param>
+        <param name="Стиль">Модерн</param>
+        <param name="Колір">Графіт</param>
+        <param name="Тип виливу">Литий</param>
+        <param name="Покриття">З покриттям</param>
       </offer>
       <offer id="04725df2-76c0-416e-8652-4d4f92e212ae" available="false">
         <url>https://ol.partners/products/radiatori-opalennya/stalevi-radiatori/staleviy-radiator-koer-33x500x900s-2496-vt-3933-kg-bokove-pidklyuchennya-rad121</url>
@@ -624193,6 +624193,57 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Стиль">Класичний</param>
         <param name="Колір">Хром</param>
       </offer>
+      <offer id="fdcd9eec-aeb1-4d7c-aab2-81aad84f6f7a" available="true">
+        <url>https://ol.partners/products/dushovi-koloni-ta-sistemi/dushovi-koloni/dushova-kolona-mixxus-premium-vintage-009j-zi-zmishuvachem-kolir-khrom-mi2856</url>
+        <price>10814.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>c5_23c6d203-11f7-4053-af59-6b254d5b6662</categoryId>
+        <picture>https://ol.partners/Products/Photo/D7BF4050-4700-469F-A045-BE2F41DEE92B</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/fdcd9eec-aeb1-4d7c-aab2-81aad84f6f7a/image_04_MIXXUS_PREMIUMVINTAGE009J.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/fdcd9eec-aeb1-4d7c-aab2-81aad84f6f7a/image_02.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/fdcd9eec-aeb1-4d7c-aab2-81aad84f6f7a/image_01.jpg</picture>
+        <vendor>MIXXUS PREMIUM</vendor>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Малий залишок</availabilityStatus>
+        <name>Душова колона MIXXUS PREMIUM VINTAGE 009-J зі змішувачем (Колір хром) (MI2856)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>MI2856</vendorCode>
+        <param name="Од. в упак.">2</param>
+        <param name="Об'єм ящ.">0.173</param>
+        <param name="Вага ящ.">13.5</param>
+        <param name="Діаметр картриджа (мм)">35</param>
+        <param name="Мінімальний тиск (бар)">0,50</param>
+        <param name="Максимальний тиск (бар)">10,00</param>
+        <param name="Довжина шланга (см)">150</param>
+        <param name="Максимальна температура води (°C)">90</param>
+        <param name="Мінімальна температура води (°C)">5</param>
+        <param name="Тип керування">Одноважільні</param>
+        <param name="Робочий тиск (бар)">1-5</param>
+        <param name="Картридж чи кран букса">Картридж</param>
+        <param name="Матеріал виробу">Латунь</param>
+        <param name="Міжосьова відстань кріплень (мм)">980</param>
+        <param name="MAX різниця тиску гарячої та холодної води (бар)">1,50</param>
+        <param name="Гарантія на корпус змішувача (міс)">60</param>
+        <param name="Комплектація">Шланг 150 см, ручна лійка, стельова лійка, чашки, ексцентрики, гумові прокладки, тримач для лійки</param>
+        <param name="Особливості">Розміри ручної лійки: 20х10 см. Розміри стельової лійки: 23х23 см. Максимальна висота 195 см. Мінімальна 135 см.</param>
+        <param name="Гарантія на деталі змішувача (міс)">12</param>
+        <param name="Тип виливу">Поворотний</param>
+        <param name="Покриття">З покриттям</param>
+        <param name="Вилив">Короткий вилив</param>
+        <param name="Колір">Хром</param>
+        <param name="Країна бренду">Німеччина</param>
+        <param name="Серія">VINTAGE</param>
+        <param name="Модель">009 -J</param>
+        <param name="Вид виробу">Душові колони на 3 режими</param>
+        <param name="Тип монтажу">Настінні</param>
+        <param name="Країна виробник">Китай</param>
+        <param name="Тип виробу">Душові колони</param>
+        <param name="Торгова марка">MIXXUS PREMIUM</param>
+        <param name="Група товару">Змішувачі</param>
+        <param name="Загальна довжина (мм)">390</param>
+        <param name="Максимальна висота (см)">195</param>
+        <param name="Довжина виливу (мм)">130</param>
+      </offer>
       <offer id="139fc622-3e89-4c39-952d-235974c0687a" available="true">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-umivalnika/odnovazhilniy-zmishuvach-dlya-rakovini/zmishuvach-dlya-umivalnika-mixxus-premium-benedict-001-kolir-khrom-mi5827</url>
         <price>1728.00</price>
@@ -624246,57 +624297,6 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип виливу">Литий</param>
         <param name="Колір">Хром</param>
         <param name="Покриття">З покриттям</param>
-      </offer>
-      <offer id="fdcd9eec-aeb1-4d7c-aab2-81aad84f6f7a" available="true">
-        <url>https://ol.partners/products/dushovi-koloni-ta-sistemi/dushovi-koloni/dushova-kolona-mixxus-premium-vintage-009j-zi-zmishuvachem-kolir-khrom-mi2856</url>
-        <price>10814.00</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>c5_23c6d203-11f7-4053-af59-6b254d5b6662</categoryId>
-        <picture>https://ol.partners/Products/Photo/D7BF4050-4700-469F-A045-BE2F41DEE92B</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/fdcd9eec-aeb1-4d7c-aab2-81aad84f6f7a/image_04_MIXXUS_PREMIUMVINTAGE009J.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/fdcd9eec-aeb1-4d7c-aab2-81aad84f6f7a/image_02.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/fdcd9eec-aeb1-4d7c-aab2-81aad84f6f7a/image_01.jpg</picture>
-        <vendor>MIXXUS PREMIUM</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Малий залишок</availabilityStatus>
-        <name>Душова колона MIXXUS PREMIUM VINTAGE 009-J зі змішувачем (Колір хром) (MI2856)</name>
-        <description>&lt;![CDATA[]]&gt;</description>
-        <vendorCode>MI2856</vendorCode>
-        <param name="Од. в упак.">2</param>
-        <param name="Об'єм ящ.">0.173</param>
-        <param name="Вага ящ.">13.5</param>
-        <param name="Діаметр картриджа (мм)">35</param>
-        <param name="Мінімальний тиск (бар)">0,50</param>
-        <param name="Максимальний тиск (бар)">10,00</param>
-        <param name="Довжина шланга (см)">150</param>
-        <param name="Максимальна температура води (°C)">90</param>
-        <param name="Мінімальна температура води (°C)">5</param>
-        <param name="Тип керування">Одноважільні</param>
-        <param name="Робочий тиск (бар)">1-5</param>
-        <param name="Картридж чи кран букса">Картридж</param>
-        <param name="Матеріал виробу">Латунь</param>
-        <param name="Міжосьова відстань кріплень (мм)">980</param>
-        <param name="MAX різниця тиску гарячої та холодної води (бар)">1,50</param>
-        <param name="Гарантія на корпус змішувача (міс)">60</param>
-        <param name="Комплектація">Шланг 150 см, ручна лійка, стельова лійка, чашки, ексцентрики, гумові прокладки, тримач для лійки</param>
-        <param name="Особливості">Розміри ручної лійки: 20х10 см. Розміри стельової лійки: 23х23 см. Максимальна висота 195 см. Мінімальна 135 см.</param>
-        <param name="Гарантія на деталі змішувача (міс)">12</param>
-        <param name="Тип виливу">Поворотний</param>
-        <param name="Покриття">З покриттям</param>
-        <param name="Вилив">Короткий вилив</param>
-        <param name="Колір">Хром</param>
-        <param name="Країна бренду">Німеччина</param>
-        <param name="Серія">VINTAGE</param>
-        <param name="Модель">009 -J</param>
-        <param name="Вид виробу">Душові колони на 3 режими</param>
-        <param name="Тип монтажу">Настінні</param>
-        <param name="Країна виробник">Китай</param>
-        <param name="Тип виробу">Душові колони</param>
-        <param name="Торгова марка">MIXXUS PREMIUM</param>
-        <param name="Група товару">Змішувачі</param>
-        <param name="Загальна довжина (мм)">390</param>
-        <param name="Максимальна висота (см)">195</param>
-        <param name="Довжина виливу (мм)">130</param>
       </offer>
       <offer id="20a3d88e-b59e-42c4-b193-9f8279d7b0df" available="true">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-umivalnika/odnovazhilniy-zmishuvach-dlya-rakovini/zmishuvach-dlya-umivalnika-visokiy-mixxus-premium-eva-001-high-white-kolir-biliy-mi5809</url>
