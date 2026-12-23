@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<yml_catalog date="2026-12-23 15:33">
+<yml_catalog date="2026-12-23 20:58">
   <shop>
     <name>PlumberShop Suppliers Catalog</name>
     <company>Сантехник</company>
@@ -1232,7 +1232,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/1/6/16215/16215_3.jpg</picture>
         <name>Термоголовка Icma 30х1,5 №1101</name>
         <model>821101AC20</model>
-        <quantity_in_stock>52</quantity_in_stock>
+        <quantity_in_stock>49</quantity_in_stock>
         <vendor>Icma</vendor>
         <vendorCode>SD00022312</vendorCode>
         <description>Термостатические вентили с установленной термостатической головкой ICMA созданы специально для автоматического поддержания заданной температуры в помещении. Принцип работы термоголовки основан на сжимании и расширении внутреннего цилиндрического гофрированного устройства наполненного специальной жидкостью. Термостатическая головка с жидкостным элементом имеет современный и привлекательный дизайн. Компактные рабочие детали выполнены из твердого и прочного пластика. Версия каталога: P9ECA</description>
@@ -13793,7 +13793,7 @@
         <param name="Тип ручки">Рычаг</param>
         <param name="Версия каталога">P9ECA</param>
       <portal_category_id>13100606</portal_category_id></offer>
-      <offer id="SD00005496" available="true">
+      <offer id="SD00005496" available="">
         <price>231</price>
         <currencyId>UAH</currencyId>
         <categoryId>c1_884</categoryId>
@@ -13806,7 +13806,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/8/7/8727/8727_6.jpg</picture>
         <name>Кран приборный шаровой Арко Thermo Alliance Standart 1/2"Н х 3/4"Н SF340W1520</name>
         <model>SF340W1520</model>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00005496</vendorCode>
         <description>Кран приборный шаровой Thermo Alliance 1/2"х3/4" серии Standart изготавливается из латуни с хромированным покрытием. Версия каталога: P9ECA</description>
@@ -32331,7 +32331,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/2/5/25187/25187_3.jpg</picture>
         <name>Стакан с держателем Qtap Liberty настенный QTLIBCRM1158 Chrome</name>
         <model>QTLIBCRM1158</model>
-        <quantity_in_stock>49</quantity_in_stock>
+        <quantity_in_stock>48</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00031284</vendorCode>
         <description>Настенный стакан с держателем Qtap Liberty держит зубные щетки и пасту под рукой и освобождает полку у раковины. Латунный держатель надежно крепится к стене на шурупы, а стеклянный стакан легко снимать и мыть. Глянцевый хром впишется в любой интерьер ванной, а производитель дает гарантию 36 месяцев. Версия каталога: P9ECA</description>
@@ -32509,7 +32509,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/2/5/25618/25618_3.jpg</picture>
         <name>Держатель для полотенца Qtap Liberty 3 крючка 365 мм QTLIBCRM11543 Chrome</name>
         <model>QTLIBCRM11543</model>
-        <quantity_in_stock>56</quantity_in_stock>
+        <quantity_in_stock>46</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00031715</vendorCode>
         <description>Держатель для полотенец Qtap Liberty с тремя крючками длиной 370 мм с глянцевым хромированным покрытием &amp;#8212; позволяет повесить сразу несколько полотенец или халатов и сэкономить место в ванной. Крепится к стене на шурупы, а латунный корпус не боится влаги и прослужит долго. Хром легко впишется в любой интерьер ванной, производитель дает гарантию 36 месяцев. Версия каталога: P9ECA</description>
@@ -41048,7 +41048,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/2/9/29619/29619_4.jpg</picture>
         <name>Подключение с держателем для шланга Qtap Spojeni округлое QTCRMBH030 Chrome</name>
         <model>QTCRMBH030</model>
-        <quantity_in_stock>86</quantity_in_stock>
+        <quantity_in_stock>83</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00035718</vendorCode>
         <description>Настенное шланговое подключение Qtap Spojeni (QTCRMBH030) с держателем для ручной лейки, розетка округлой формы. Корпус из латуни, покрытие хромированное глянцевое, резьба подключения 1/2". В комплекте шестигранник. Гарантия 36 месяцев. Версия каталога: P9ECA</description>
@@ -46304,7 +46304,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/3/2/32453/32453_4.jpg</picture>
         <name>Лейка для верхнего душа Lidz Niagara 230 300x300 мм прямоугольная LDNIA230NKS32453 Chrome</name>
         <model>LDNIA230NKS32453</model>
-        <quantity_in_stock>18</quantity_in_stock>
+        <quantity_in_stock>17</quantity_in_stock>
         <vendor>Lidz</vendor>
         <vendorCode>SD00038555</vendorCode>
         <description>Лейка для верхнего душа Lidz Niagara 230 (LDNIA230NKS32453) квадратной формы размером 300&amp;#215;300 мм, один режим струи. Корпус из нержавеющей стали, цвет хром. Диаметр подключения 1/2". Гарантия 12 месяцев. Версия каталога: P9ECA</description>
@@ -55978,7 +55978,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/3/5/35962/35962_4.jpg</picture>
         <name>Водонагреватель электрический Thermo Alliance 80 л SLIM вертикальный, мокрый ТЭН 1,5 кВт D80V15Q2</name>
         <model>D80V15Q2</model>
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>14</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00042065</vendorCode>
         <description>Электрический накопительный водонагреватель Thermo Alliance Slim 80 л, мокрый ТЭН 1,5 кВт D80V15Q2 &amp;#8212; решение для организации бытового горячего водоснабжения. Корпус, из стали, защищают от коррозии магниевый анод и слой эмали на внутренней поверхности бака. Эффективно хранит температуру нагретой воды теплоизоляция из пенополиуретана. ТЭН надеж и безопасен, его правильная эксплуатация &amp;#8212;залог долгой службы. Бойлер Slim подходит для установки в узкой вертикальной нише. Толщина внутреннего бака - 2 м Версия каталога: P9ECA</description>
@@ -57653,7 +57653,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/3/7/37455/37455_1.jpg</picture>
         <name>Колба для ёршика Lidz Oreo 0520 (матовое стекло) LDORE0520CRM37455 Satin</name>
         <model>LDORE0520CRM37455</model>
-        <quantity_in_stock>99</quantity_in_stock>
+        <quantity_in_stock>81</quantity_in_stock>
         <vendor>Lidz</vendor>
         <vendorCode>SD00043558</vendorCode>
         <description>Сменная колба для туалетного ершика Lidz Oreo 0520 из матового стекла подойдет на замену разбитой или потертой колбе в держателе серии Oreo. Матовое стекло скрывает содержимое и легко моется. Производитель дает гарантию 12 месяцев. Версия каталога: P9ECA</description>
@@ -59077,7 +59077,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/3/6/36648/36648_2.jpg</picture>
         <name>Сифон для кухонной мойки Lidz (WHI) 60 08 E004 00 с круглым переливом (выход 50 мм)</name>
         <model>LK12</model>
-        <quantity_in_stock>84</quantity_in_stock>
+        <quantity_in_stock>44</quantity_in_stock>
         <vendor>Lidz</vendor>
         <vendorCode>SD00042751</vendorCode>
         <description>Белый сифон Lidz LK12 для кухонной мойки с выпуском 70 мм и круглым переливом подойдёт для компактных моек со стандартным отверстием. Колбу легко снять для чистки, а ревизия и гофрированная труба 355&amp;#8211;800 мм делают обслуживание и монтаж простыми. Гарантия 5 лет. Версия каталога: P9ECA</description>
@@ -60578,7 +60578,7 @@
         <param name="Электропитание, В/Гц">220/50</param>
         <param name="Версия каталога">P9ECA</param>
       <portal_category_id>607</portal_category_id></offer>
-      <offer id="SD00046726" available="">
+      <offer id="SD00046726" available="true">
         <price>12770</price>
         <currencyId>UAH</currencyId>
         <categoryId>c1_748</categoryId>
@@ -60594,7 +60594,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/0/40619/40619_9.jpg</picture>
         <name>Водонагреватель электрический Thermo Alliance 50 л плоский вертикальный, сухой ТЭН 2 кВт (0,8+1,2) DT50V20G(PD)-D/2</name>
         <model>DT50V20GPDD2</model>
-        <quantity_in_stock>0</quantity_in_stock>
+        <quantity_in_stock>58</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00046726</vendorCode>
         <description>Водонагреватель Thermo Alliance 50 л, сухой ТЭН 2 кВт (0,8+1,2) DT50V20GPDD/2 обеспечит подачу горячей воды для хозяйственно-бытовых нужд. Плоская форма корпуса позволяет разместить устройство там, где пространство для монтажа ограничено. На внутреннюю поверхность бака нанесено высококачественное эмалевое покрытие. Бойлер оборудован удобной панелью управления с дисплеем, быстро нагревает и поддерживает необходимую температуру воды. Толщина внутреннего бака - 2 мм. Версия каталога: P9ECA</description>
@@ -60652,7 +60652,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/0/40622/40622_8.jpg</picture>
         <name>Водонагреватель электрический Thermo Alliance 80 л плоский вертикальный, сухой ТЭН 2 кВт (0,8+1,2) DT80V20G(PD)-D/2</name>
         <model>DT80V20GPDD2</model>
-        <quantity_in_stock>97</quantity_in_stock>
+        <quantity_in_stock>99</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00046729</vendorCode>
         <description>Водонагреватель Thermo Alliance 80 л, сухой ТЭН 2 кВт (0,8+1,2) DT80V20GPDD/2 поможет решить проблему ограниченности доступного свободного пространства. Бойлер с прямоугольным плоским корпусом легко разместить внутри кухонного шкафа, в вертикальной нише. Греют воду два нагревательных элемента, мощность одного 800, другого &amp;#8212;1200 Вт. Для антикоррозионной защиты внутренняя поверхность бака покрыта слоем эмали, установлены магниевые аноды. Толщина внутреннего бака - 2 мм. Версия каталога: P9ECA</description>
@@ -61054,7 +61054,7 @@
         <param name="Электропитание, В/Гц">220/50</param>
         <param name="Версия каталога">P9ECA</param>
       <portal_category_id>607</portal_category_id></offer>
-      <offer id="SD00046738" available="">
+      <offer id="SD00046738" available="true">
         <price>13105</price>
         <currencyId>UAH</currencyId>
         <categoryId>c1_744</categoryId>
@@ -61069,7 +61069,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/0/40631/40631_8.jpg</picture>
         <name>Водонагреватель электрический Thermo Alliance 100 л плоский вертикальный, мокрый ТЭН 2 кВт (0,8+1,2) DT100V20G(PD)/2</name>
         <model>DT100V20GPD2</model>
-        <quantity_in_stock>0</quantity_in_stock>
+        <quantity_in_stock>25</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00046738</vendorCode>
         <description>Водонагреватель Thermo Alliance 100 л, мокрый ТЭН 2 кВт (0,8+1,2) DT100V20G(PD)/2 в плоском корпусе &amp;#8212; идеальное решением в тех случаях, когда свободное пространство для монтажа ограничено. С учетом элементов крепления габаритный размер по глубине составляет всего 325 мм. Тип установки &amp;#8212; вертикальный, патрубки для подключения воды расположены внизу. Мощный нагревательный элемент быстро нагревает воду и поддерживает ее температуру. Толщина внутреннего бака - 2 мм. Версия каталога: P9ECA</description>
@@ -64357,7 +64357,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/1/41716/41716_4.jpg</picture>
         <name>Ниппель Thermo Alliance Standart 1"х3/4" НР SD4082520</name>
         <model>SD4082520</model>
-        <quantity_in_stock>57</quantity_in_stock>
+        <quantity_in_stock>37</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00047823</vendorCode>
         <description>Ниппель Thermo Alliance Standart 1"х3/4" НР SD4082520 &amp;#8212; это прямой соединительный фитинг, снабженный с обоих концов наружной резьбой. Сфера использования &amp;#8212; системы отопления, водоснабжения, кондиционирования и др. Такое разъемное соединения применяют при монтаже трубопроводов. Материал изготовления (деталь сделана из латуни) прочен, стоек к коррозии. Версия каталога: P9ECA</description>
@@ -69565,7 +69565,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/2/5/25437/25437_3.jpg</picture>
         <name>Плата управления для конденсационных котлов Sime Brava HE (6324920)</name>
         <model>6324920</model>
-        <quantity_in_stock>21</quantity_in_stock>
+        <quantity_in_stock>22</quantity_in_stock>
         <vendor>Sime</vendor>
         <vendorCode>SD00031534</vendorCode>
         <description>Плата управления является ключевым элементом системы управления котлом, отвечая за контроль и координацию всех его рабочих процессов, включая подачу газа, управление температурой, розжиг и защитные функции. Плата управления обеспечивает взаимодействие между пользователем и котлом, обрабатывая сигналы от датчиков и выполняя команды, заданные через интерфейс управления. Она также контролирует системы безопасности, предотвращая перегрев, замерзание или утечку газа, что способствует надежной и безопасной работе котла. Она также выполняет функцию диагностики неисправностей, что упрощает сервисное обслуживание и устранение проблем. Версия каталога: P9ECA</description>
@@ -70705,7 +70705,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/3/43056/43056_7.jpg</picture>
         <name>Биде напольное Qtap Presto 540×340×400 White QTPRE29W43056</name>
         <model>QTPRE29W43056</model>
-        <quantity_in_stock>78</quantity_in_stock>
+        <quantity_in_stock>85</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00049173</vendorCode>
         <description>Напольное биде Qtap Presto размером 540&amp;#215;340&amp;#215;400 мм устанавливается на пол без инсталляции и легко подключается. Отверстие под смеситель уже есть, донный клапан и смеситель приобретаются отдельно. Глянцевая белая керамика гигиенична, легко моется и подойдет к унитазу этой же серии, производитель дает гарантию 27 лет. Версия каталога: P9ECA</description>
@@ -91175,7 +91175,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/5/45944/45944_3.jpg</picture>
         <name>Лейка для верхнего душа Qtap Hlavova 330x220мм прямоугольная QTHLA107CRM45944 Chrome</name>
         <model>QTHLA107CRM45944</model>
-        <quantity_in_stock>48</quantity_in_stock>
+        <quantity_in_stock>45</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00052068</vendorCode>
         <description>Лейка для верхнего душа Qtap Hlavova (QTHLA107CRM45944) прямоугольной формы размером 330&amp;#215;220 мм, один режим струи. Корпус из ABS-пластика, цвет хром / черный. Гарантия 24 месяца. Версия каталога: P9ECA</description>
@@ -93192,7 +93192,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/5/45952/45952_3.jpg</picture>
         <name>Лейка для ручного душа Qtap Rucni D 130 мм округлая QTRUC125CRM45952 Chrome</name>
         <model>QTRUC125CRM45952</model>
-        <quantity_in_stock>28</quantity_in_stock>
+        <quantity_in_stock>25</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00052076</vendorCode>
         <description>Лейка для ручного душа Qtap Rucni (QTRUC125CRM45952) круглой формы размером 130&amp;#215;130 мм, 3 режима струи. Корпус из ABS-пластика, цвет хром. Гарантия 12 месяцев. Версия каталога: P9ECA</description>
@@ -93490,7 +93490,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/5/45898/45898_10.jpg</picture>
         <name>Душевая система универсальная Qtap Slavonice скрытого монтажа на два потребителя QTSLA113CRM45898 Chrome</name>
         <model>QTSLA113CRM45898</model>
-        <quantity_in_stock>27</quantity_in_stock>
+        <quantity_in_stock>25</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00052022</vendorCode>
         <description>Душевая система Qtap Slavonice (QTSLA113CRM45898) скрытого монтажа, на два потребителя. Однорычажный смеситель с картриджем 35 мм. В комплекте: верхний душ 205&amp;#215;205 мм, ручная лейка 260&amp;#215;130 мм, шланг 1500 мм с защитой от перекручивания. Материал &amp;#8212; латунь, цвет &amp;#8212; хром, поверхность глянцевая. Гарантия 5 лет. Версия каталога: P9ECA</description>
@@ -95861,7 +95861,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/5/45910/45910_9.jpg</picture>
         <name>Душевая система универсальная Qtap Slavonice на три потребителя (с изливом) QTSLA111GMB45910 Gunmetal Black PVD</name>
         <model>QTSLA111GMB45910</model>
-        <quantity_in_stock>18</quantity_in_stock>
+        <quantity_in_stock>19</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00052034</vendorCode>
         <description>Душевая система Qtap Slavonice (QTSLA111GMB45910) &amp;#8212; настенная, на три потребителя, с поворотным изливом. Однорычажный смеситель с картриджем 35 мм. В комплекте: верхний душ &amp;#216;255 мм, шланг 1500 мм с защитой от перекручивания. Высота стойки 1013-1663 мм. Материал &amp;#8212; латунь, цвет &amp;#8212; оружейная сталь (графит), поверхность глянцевая. Гарантия 5 лет. Версия каталога: P9ECA</description>
@@ -96021,7 +96021,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/5/45909/45909_9.jpg</picture>
         <name>Душевая система универсальная Qtap Slavonice на три потребителя (с изливом) QTSLA111CRM45909 Chrome</name>
         <model>QTSLA111CRM45909</model>
-        <quantity_in_stock>22</quantity_in_stock>
+        <quantity_in_stock>23</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00052033</vendorCode>
         <description>Душевая система Qtap Slavonice (QTSLA111CRM45909) &amp;#8212; настенная, на три потребителя, с поворотным изливом. Однорычажный смеситель с картриджем 35 мм. В комплекте: верхний душ &amp;#216;255 мм, шланг 1500 мм с защитой от перекручивания. Высота стойки 1013-1663 мм. Материал &amp;#8212; латунь, цвет &amp;#8212; хром, поверхность глянцевая. Гарантия 5 лет. Версия каталога: P9ECA</description>
@@ -99816,7 +99816,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/5/45653/45653_5.jpg</picture>
         <name>Смеситель для раковины Qtap Vlasta New высокий QTVLA269GMB45653 Gunmetal Black PVD</name>
         <model>QTVLA269GMB45653</model>
-        <quantity_in_stock>22</quantity_in_stock>
+        <quantity_in_stock>21</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00051777</vendorCode>
         <description>Высокий смеситель для раковины Qtap Vlasta New с матовым покрытием «оружейная сталь» обеспечивает удобную регулировку температуры и напора одним рычагом. Латунный корпус &amp;#8212; это прочность и долгий срок службы, а гибкая подводка уже входит в комплект. Высокий излив подходит для накладных раковин-чаш, графитовый оттенок подойдет для интерьера в темных тонах, а производитель дает гарантию 5 лет. Версия каталога: P9ECA</description>
@@ -111377,7 +111377,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/7/47483/47483_4.jpg</picture>
         <name>Раковина-чаша Qtap Cardinal 600х380х140 мм White QT04116257W</name>
         <model>QT04116257W</model>
-        <quantity_in_stock>30</quantity_in_stock>
+        <quantity_in_stock>29</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00053607</vendorCode>
         <description>Овальная накладная раковина Qtap Cardinal 600&amp;#215;380&amp;#215;140 мм из керамики, белая глянцевая. Устанавливается на столешницу или тумбу и становится акцентом интерьера. Смеситель устанавливается отдельно на столешницу или стену; гарантия 27 лет на раковину. Версия каталога: P9ECA</description>
@@ -114441,7 +114441,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/7/47887/47887_5.jpg</picture>
         <name>Котел твердотопливный стальной Thermo Alliance Ferrum V 5.0  FSF 12</name>
         <model>FSF12V50</model>
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>3</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00054011</vendorCode>
         <description>Твердотопливный котел Thermo Alliance Ferrum FSF 12 FSF12V50 работает с высоким коэффициентом полезного действия и может обеспечить теплом помещение площадью до 120 м&amp;#178;. Высокий показатель КПД достигается за счет многоходового теплообменника с большой площадью. Теплоизоляция стен &amp;#8211; минеральная вата толщиной 5 см. Версия каталога: P9ECA</description>
@@ -118107,7 +118107,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/8/48465/48465_5.jpg</picture>
         <name>Комплект Qtap Cardinal: Раковина накладная 600x380x140 мм, White, овальная + Донный клапан Pop-up PU02</name>
         <model>QT04116257W48465</model>
-        <quantity_in_stock>30</quantity_in_stock>
+        <quantity_in_stock>29</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00054589</vendorCode>
         <description>Набор 2 в 1: овальная накладная раковина Qtap Cardinal 600&amp;#215;380&amp;#215;140 мм из керамики и керамический донный клапан &amp;#8212; все для установки в одном комплекте. Устанавливается на столешницу или тумбу и становится акцентом интерьера. Цвет &amp;#8212; белый, поверхность глянцевая, смеситель устанавливается отдельно на столешницу или стену; гарантия 27 лет на раковину. Версия каталога: P9ECA</description>
@@ -122856,7 +122856,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/8/48749/48749_9.jpg</picture>
         <name>Унитаз напольный Qtap Jay Eco Ultra Quiet с сидением Soft-close 640x360x835 мм QTJAY27W48749 White</name>
         <model>QTJAY27W48749</model>
-        <quantity_in_stock>28</quantity_in_stock>
+        <quantity_in_stock>27</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00054873</vendorCode>
         <description>Напольный унитаз-компакт Qtap Jay Eco размером 640&amp;#215;360&amp;#215;835 мм с тихой системой смыва Ultra Quiet и безободковой чашей &amp;#8212; вихревой смыв Tornado 3 промывает всю поверхность. В комплекте тонкое сиденье Slim из дюропласта с микролифтом и быстросъемным креплением, бачок с двухрежимным смывом экономит воду. Глянцевая белая керамика подойдет для современной ванной, производитель дает гарантию 27 лет на унитаз. Версия каталога: P9ECA</description>
@@ -126179,7 +126179,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/8/48449/48449_9.jpg</picture>
         <name>Зеркало Lidz Kubis (KU2) 600х800 с LED-подсветкой Touch, с антизапотеванием, с диммером, рег. яркости LD78LF937608048449</name>
         <model>LD78LF937608048449</model>
-        <quantity_in_stock>57</quantity_in_stock>
+        <quantity_in_stock>56</quantity_in_stock>
         <vendor>Lidz</vendor>
         <vendorCode>SD00054573</vendorCode>
         <description>Зеркало для ванной Lidz Kubis (KU2) 600&amp;#215;800 мм, прямоугольное, со встроенной LED-подсветкой. Сенсорное управление, функция антизапотевания &amp;#8212; зеркало не запотевает после душа, подключение через вилку. Гарантия 36 месяцев. Версия каталога: P9ECA</description>
@@ -136121,7 +136121,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/9/49124/49124_7.jpg</picture>
         <name>Биде напольное Qtap Presto Quadro 525×340×400 мм, White QTPRE29W49124</name>
         <model>QTPRE29W49124</model>
-        <quantity_in_stock>48</quantity_in_stock>
+        <quantity_in_stock>41</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00055248</vendorCode>
         <description>Напольное биде Qtap Presto Quadro размером 525&amp;#215;340&amp;#215;400 мм устанавливается на пол без инсталляции и легко подключается. Отверстие под смеситель уже есть, донный клапан и смеситель приобретаются отдельно. Глянцевая белая керамика гигиенична, легко моется и подойдет к унитазу этой же серии, производитель дает гарантию 27 лет. Версия каталога: P9ECA</description>
@@ -139367,7 +139367,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/9/49042/49042_9.jpg</picture>
         <name>Водонагреватель электрический Aquatronic 10 л под мойку вертикальный, мокрый ТЭН 1,5 кВт Сompact WU1015 C2M</name>
         <model>Сompact WU1015 C2M</model>
-        <quantity_in_stock>35</quantity_in_stock>
+        <quantity_in_stock>34</quantity_in_stock>
         <vendor>Aquatronic</vendor>
         <vendorCode>SD00055166</vendorCode>
         <description>Водонагреватель Aquatronic 10 л, мокрый ТЭН 1,5 кВт Compact WU1015 C2M предназначен для нагрева воды для хозяйственно-бытовых нужд. От коррозии внутреннюю поверхность бака защищает эмалевое покрытие, нанесённое мокрым методом и запечённое при температуре 890 градусов Цельсия (толщиной 300 микрон), а также магниевый анод увеличенного размера с резистором, что позволяет работать более длительный период. Теплоизоляция из пенополиуретана толщиной 20 мм эффективно сохраняет температуру нагретой воды (класс энергоэффективности B). Нагревательный элемент выполнен из нержавеющей стали мощностью 1500 Вт. Монтаж водонагревателя вертикальный (под мойкой) с подключением патрубков вверх. В нижней части к Версия каталога: P9ECA</description>
@@ -140566,7 +140566,7 @@
         <param name="Цвет">Белый</param>
         <param name="Версия каталога">P9ECA</param>
       <portal_category_id>130184</portal_category_id></offer>
-      <offer id="SD00055382" available="true">
+      <offer id="SD00055382" available="">
         <price>9860</price>
         <currencyId>UAH</currencyId>
         <categoryId>c1_89</categoryId>
@@ -140582,7 +140582,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/9/49258/49258_9.jpg</picture>
         <name>Унитаз напольный Qtap Evia Ultra Quiet 630×350×795 мм с сиденьем Soft-close, White QTEVI27W49258</name>
         <model>QTEVI27W49258</model>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00055382</vendorCode>
         <description>Напольный унитаз-компакт Qtap Evia размером 630&amp;#215;350&amp;#215;795 мм с тихой системой смыва Ultra Quiet и безободковой чашей &amp;#8212; смыв почти не слышно ночью. В комплекте тонкое сиденье Slim из дюропласта с микролифтом и быстросъемным креплением, бачок с двухрежимным смывом экономит воду. Глянцевая белая керамика подойдет для современной ванной, производитель дает гарантию 27 лет на унитаз. Версия каталога: P9ECA</description>
@@ -166425,7 +166425,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/9/49104/49104_9.jpg</picture>
         <name>Колонка газовая дымоходная  Aquatronic A21 Black 10 л</name>
         <model>A21-10LB</model>
-        <quantity_in_stock>57</quantity_in_stock>
+        <quantity_in_stock>56</quantity_in_stock>
         <vendor>Aquatronic</vendor>
         <vendorCode>SD00055228</vendorCode>
         <description>Газовая дымоходная колонка Aquatronic A21-10LB (черная) &amp;#8212; это современный и технологичный прибор, который обеспечит Вас горячей водой с производительностью 10 л/мин. Корпус имеет компактные размеры и выполнен в современном дизайне с черным матовым покрытием. Высокое качество сборки, электронный дисплей, контроль дымоудаления и наличия пламени, защита от перегрева &amp;#8212; все это реализовано в конструкции изделия. Источником питания служат два элемента питания типа D (1,5 В &amp;#8212; 2 шт.). Также предусмотрена возможность подключения внешнего блока питания 3 В, работающего от сети 220 В (опционально). Для этого необходимо подключить его к разъему, расположенному на нижней панели корпуса газовой колонки. Т Версия каталога: P9ECA</description>
@@ -166529,7 +166529,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/9/49107/49107_9.jpg</picture>
         <name>Колонка газовая дымоходная  Aquatronic  A21-10LBeton 10 л стеклянная панель Бетон</name>
         <model>A21-10LBeton</model>
-        <quantity_in_stock>65</quantity_in_stock>
+        <quantity_in_stock>64</quantity_in_stock>
         <vendor>Aquatronic</vendor>
         <vendorCode>SD00055231</vendorCode>
         <description>Газовая дымоходная колонка Aquatronic A21-10LBeton (Бетон) &amp;#8212; это современный и технологичный прибор, который обеспечит Вас горячей водой с производительностью 10 л/мин. Корпус имеет компактные размеры и выполнен в современном дизайне с декоративной стеклянной передней панелью с рисунком под бетон. Высокое качество сборки, электронный дисплей, контроль дымоудаления и наличия пламени, защита от перегрева &amp;#8212; все это реализовано в конструкции изделия. Источником питания служат два элемента питания типа D (1,5 В &amp;#8212; 2 шт.). Также предусмотрена возможность подключения внешнего блока питания 3 В, работающего от сети 220 В (опционально). Для этого необходимо подключить его к разъему, расположенному на Версия каталога: P9ECA</description>
@@ -170519,7 +170519,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/5/1/51130/51130_9.jpg</picture>
         <name>Водонагреватель электрический Aquatronic ECO 50 л вертикальный, мокрый ТЭН 1,5 кВт, d 461 мм, ECO W0504615GP</name>
         <model>ECO W0504615GP</model>
-        <quantity_in_stock>58</quantity_in_stock>
+        <quantity_in_stock>56</quantity_in_stock>
         <vendor>Aquatronic</vendor>
         <vendorCode>SD00057254</vendorCode>
         <description>Водонагреватель электрический AquaTronic ECO 50 л предназначен для обеспечения стабильного горячего водоснабжения в бытовых условиях. Оснащен мокрым ТЭНом мощностью 1,5 кВт, имеет вертикальный способ монтажа и бак объемом 50 литров. Внутреннее покрытие бака защищает от коррозии, обеспечивая надежную и долговечную эксплуатацию. Версия каталога: P9ECA</description>
@@ -383034,7 +383034,7 @@ ISO 2548
         <personal_price>4.30</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>0</stock_quantity>
-        <main_stock_quantity>50</main_stock_quantity>
+        <main_stock_quantity>10</main_stock_quantity>
         <name>Шланг для смесителя Solomon (нерж.) М10х1/2″ 0,8м (HY6201 A+B)  ПАРА в блистере</name>
         <description>Шланг рез.Solomon (нерж.) М10х1/2″ 0,8м (HY6201 A+B)  ПАРА в блистере&lt;br&gt;Диаметр подключения - 1/2″                                                                                                 &lt;br&gt;Срок службы – 10 лет&lt;br&gt;&lt;br&gt;ТЕХНИЧЕСКИЕ ХАРАКТЕРИСТИКИ:&lt;br&gt;Диаметр подключения - М10х1/2″                                                                                               &lt;br&gt;Соединение – внутренняя /наружная резьба (  гайка/штуцер )                                                                                                             &lt;br&gt;Рабочее давление – 10 атм.                                                                                                                                           &lt;br&gt;Максимальное давление  - 40 атм.&lt;br&gt;Диапазон рабочей t° воды - от+1 до +95°С                                                                                           &lt;br&gt;Длина штуцера М10 - длинный 40/короткий 20 мм&lt;br&gt;Длина изделия – 0,8м&lt;br&gt;&lt;br&gt;Шланги гибкие для смесителей  Solomon производится   для европейских компаний в Китае на  основе  новейших технологий, лучших материалов, благодаря чему  является надежными и прочными в процессе их эксплуатации.&lt;br&gt;Для изготовления  шлангов Solomon используется никелированная гарячепрессованная  латунь марки CW 617N, нержавеющая сталь AISI301,  нетоксичная резина EPDM.&lt;br&gt;Гибкие шланги Solomon  с штуцером М10 служат для непосредственного присоединения  смесителей к системам водопровода. Это – стандартная подводка типа «гайка-штуцер», которая может использоваться для подсоединения к водоснабжению любых типов смесителей для раковины и ванны.&lt;br&gt;Применяются для подключения как и  холодного, так  и горячего водоснабжения. Красные и синие нити, вплетенные в оплетку, свидетельствуют о возможности использования гибкого шланга для горячей и холодной воды.&lt;br&gt;Шланг резиновый Solomon (нержавейка) для смесителей  изготовлен из качественных и экологичных материалов, что позволяет подключать ее в водопроводные системы с питьевой водой. Также он не теряет своих качественных характеристик при использовании в технических системах, в системах горячего водоснабжения.&lt;br&gt;Шланг применим в устройстве водопроводных систем в жилых домах, общественных зданиях, офисах, в производственных цехах. Материал изделия не склонен к накоплению примесей, содержащихся в воде. Пропускная способность остается неизменной в течении всего срока эксплуатации&lt;br&gt;&lt;br&gt;Шланг резиновый Solomon (нержавейка) представляет из себя гибкий шланг из резины в оплетке из нержавейки, которая обеспечивает  повышенную прочность, защиту от механических повреждений и позволяет шлангу без проблем выдерживать давление жидкости внутри системы или гидроудары. &lt;br&gt;Шланг - устойчив к агрессивным средам, к перепадам температур, гибкий и имеет повышенный срок службы. &lt;br&gt;Поскольку данный вид подводки воды обладает хорошей гибкостью он  незаменим для подсоединения к выходам или кранам системы сантехнического оборудования. Гибкий тип подключения не вызывает необходимости точного выравнивания выходов труб, кранов или смесителей. Подводка допускает смещение оборудования, не отсоединяя от водопровода.&lt;br&gt;Монтаж, замена или отключение такой подводки очень простая, а резиновая уплотнительная прокладка обеспечивает возможность быстрого подключения или отключения смесителя, не прибегая к сторонним расходным материалам, к примеру пакля или фум лента. &lt;br&gt;Продукция бренда Solomon отлично зарекомендовала себя на рынке Украины как изделия, отвечающие европейским стандартам качества.&lt;br&gt;Конструктивная особенность шланга для подводки воды Solomon  состоит в том, что поверхность покрыта нержавеющей сталью, которая не боится влажности и каких-либо воздействий. Резиновый шланг не боится температурных перепадов. Фитинги - прочные и надежные. &lt;br&gt;&lt;br&gt;Шланги резиновые для воды  Solomon с нержавеющей оплеткой  состоят из следующих составных частей:&lt;br&gt;1.-Резиновый шланг EPDM – произведен из нетоксичной резины, отличается надежностью и широким диапазоном допустимых температур. Красные и синие нити, вплетенные в оплетку, свидетельствуют о возможности использования гибкого шланга для горячей и холодной воды.&lt;br&gt;2.-Наконечники (фитинги) из латуни из  внутренней резьбой ( накидная гайка ) и  наконечник типа штуцер с  наружной резьбой.&lt;br&gt;3.-Металлическая оплетка ( нержавейка )  &lt;br&gt;&lt;br&gt;Ниппель и присоединительные элементы – накидная гайка и штуцер с резьбой, являются важнейшими элементами, от которых напрямую зависит надежность и долговечность подводки. Ниппели и присоединительные элементы антивибрационного шланга Solomon  изготавливаются из качественной латуни марки CW617N. Присоединительные элементы шланга никелируются.&lt;br&gt;К ниппелю, с помощью обжимной стальной гильзы, надежно присоединяется оплетенный резиновый шланг. Шланг производится из этиленпропиленового каучука EPDM, так называемой нетоксичной резины. Этот материал не выделяет вредные вещества при контакте с водой, благодаря чему разрешен к использованию в системах питьевого водоснабжения. EPDM устойчив к воздействию высоких температур, что позволяет применять гибкую шланги Solomon при монтаже приборов отопления и горячего водоснабжения (до +95°С).&lt;br&gt;Внешняя оплетка обеспечивает изделиям высокую прочность и устойчивость к внешним механическим воздействиям, а также резким перепадам давления рабочей среды. В качестве материала оплетки шланга  применяется проволока, изготовленная из нержавеющей стали марки AISI-301. Качественная оплетка из 7 нитей позволяет подводке выдерживать рабочее давление 10 атм. и более.&lt;br&gt;Накидные гайки комплектуются прокладкой для герметичного соединения подводки с другими элементами систем водоснабжения.&lt;br&gt;Особая технология сборки оплетенного шланга и соединительных фитингов гарантирует правильное и надежное соединение этих элементов. Для обжима оплетенного шланга  Solomon используется цельнотянутая гильза из нержавеющей стали марки AISI-301</description>
         <param name="Страна происхождения">Китай</param>
@@ -419003,7 +419003,7 @@ ISO 2548
         <personal_price>14.68</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>3</stock_quantity>
-        <main_stock_quantity>9</main_stock_quantity>
+        <main_stock_quantity>8</main_stock_quantity>
         <name>Смеситель для кухни Globus Lux ALPEN SBT1-203S-GP</name>
         <description>Смеситель для кухни Globus Lux ALPEN SBT1-203S-GP Графит боковой Нержавейка, на гайке&lt;br&gt;Вид монтажа: Врезной&lt;br&gt;Вид смесителя: Однорычажный&lt;br&gt;Тип излива: Поворотный&lt;br&gt;Подключение к  водопроводу&lt;br&gt;Материал: Нержавеющая сталь&lt;br&gt;Цвет изделия: Графит&lt;br&gt;Дополнительные характеристики:&lt;br&gt;- Монтаж на одно отверстие&lt;br&gt;- Металлический, боковой рычаг&lt;br&gt;- Система быстрого монтажа&lt;br&gt;Комплектация:&lt;br&gt;- Смеситель&lt;br&gt;- Шланг М10*1/2″-2шт&lt;br&gt;- Крепление для смесителя - гайка &lt;br&gt;Страна-производитель товара: Китай&lt;br&gt;Гарантия: 12 месяцев официальной гарантии от производителя.</description>
         <param name="Страна происхождения">Китай</param>
@@ -419037,7 +419037,7 @@ ISO 2548
         <personal_price>14.68</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>3</stock_quantity>
-        <main_stock_quantity>9</main_stock_quantity>
+        <main_stock_quantity>10</main_stock_quantity>
         <name>Смеситель для кухни Globus Lux ALPEN SBT1-203L-GP</name>
         <description>Смеситель для кухни Globus Lux ALPEN SBT1-203L-GP Графит боковой Нержавейка, на гайке&lt;br&gt;Вид монтажа: Врезной&lt;br&gt;Вид смесителя: Однорычажный&lt;br&gt;Тип излива: Поворотный&lt;br&gt;Подключение к  водопроводу&lt;br&gt;Материал: Нержавеющая сталь&lt;br&gt;Цвет изделия: Графит&lt;br&gt;Дополнительные характеристики:&lt;br&gt;- Монтаж на одно отверстие&lt;br&gt;- Металлический, боковой рычаг&lt;br&gt;- Система быстрого монтажа&lt;br&gt;Комплектация:&lt;br&gt;- Смеситель&lt;br&gt;- Шланг М10*1/2″-2шт&lt;br&gt;- Крепление для смесителя - гайка &lt;br&gt;Страна-производитель товара: Китай&lt;br&gt;Гарантия: 12 месяцев официальной гарантии от производителя.</description>
         <param name="Страна происхождения">Китай</param>
@@ -423301,7 +423301,7 @@ ISO 2548
         <personal_price>0.43</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>10</stock_quantity>
-        <main_stock_quantity>100</main_stock_quantity>
+        <main_stock_quantity>500</main_stock_quantity>
         <name>Контргайка-шайба 1/2″В никелированная NW331S OPTIMUM</name>
         <description>Контргайка-шайба 1/2″В никелированная NW331S OPTIMUM&lt;br&gt;&lt;br&gt;Назначение: Фиксирование на резьбе&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;-материал: Никельвана латунь (ЛС 59-1)&lt;br&gt;-Метод производства: Горячая объемная штамповка&lt;br&gt;-Качество: Стандарт&lt;br&gt;-Соединение: 1/2″ Внутренняя резьба&lt;br&gt;-размеры ВхВхД, мм: 36х36х8&lt;br&gt;-Вес, кг: 0,014&lt;br&gt;&lt;br&gt;Комплектация:&lt;br&gt;Контргайка-шайба 1/2″В никелированная NW331S OPTIMUM, шт: 1</description>
         <param name="Страна происхождения">Украина</param>
@@ -523564,7 +523564,7 @@ AIM - це відомий завод-виробник, що має високи�
         <personal_price>2.39</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>0</stock_quantity>
-        <main_stock_quantity>0</main_stock_quantity>
+        <main_stock_quantity>100</main_stock_quantity>
         <name>Врезка в бак 1/2″Н никелированным усиленным NO303R OPTIMUM</name>
         <description>Врезка в бак 1/2″Н никелированным усиленным NO303R OPTIMUM&lt;br&gt;&lt;br&gt;Назначение: Врезка в бак&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;-Материал: Никелированная латунь (ЛС 59-1)&lt;br&gt;-Метод производства: Горячая объемная штамповка&lt;br&gt;-Качество: Премиум&lt;br&gt;-Диаметр отверстия, мм: 25&lt;br&gt;-Соединение: 1/2″ Наружная резьба&lt;br&gt;-Размеры ВхШхД, мм: 35х35х50&lt;br&gt;-Вес, кг: 0,095&lt;br&gt;&lt;br&gt;Комплектация:&lt;br&gt;Врезка в бак 1/2″Н никелированная усиленная NO303R OPTIMUM, шт: 1&lt;br&gt;&lt;br&gt;Преимущества: Левосторонняя гайка-шайба для удобства монтажа</description>
         <param name="Страна происхождения">Украина</param>
@@ -523591,7 +523591,7 @@ AIM - це відомий завод-виробник, що має високи�
         <personal_price>2.80</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>0</stock_quantity>
-        <main_stock_quantity>0</main_stock_quantity>
+        <main_stock_quantity>50</main_stock_quantity>
         <name>Врезка в бак 3/4″Н никелированное усиленное NO304R OPTIMUM</name>
         <description>Врезка в бак 3/4″Н никелированное усиленное NO304R OPTIMUM&lt;br&gt;&lt;br&gt;Назначение: Врезка в бак&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;-Материал: Никелированная латунь (ЛС 59-1)&lt;br&gt;-Метод производства: Горячая объемная штамповка&lt;br&gt;-Качество: Премиум&lt;br&gt;-Диаметр отверстия, мм: 32&lt;br&gt;-Соединение: 3/4″ Наружная резьба&lt;br&gt;-Размеры ВхШхД, мм: 40х40х50&lt;br&gt;-Вес, кг: 0,112&lt;br&gt;&lt;br&gt;Комплектация:&lt;br&gt;Врезка в бак 3/4″Н никелированное усиленное NO304R OPTIMUM , шт: 1&lt;br&gt;&lt;br&gt;Преимущества: Левосторонняя гайка-шайба для удобства монтажа</description>
         <param name="Страна происхождения">Украина</param>
@@ -523618,7 +523618,7 @@ AIM - це відомий завод-виробник, що має високи�
         <personal_price>4.09</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>0</stock_quantity>
-        <main_stock_quantity>50</main_stock_quantity>
+        <main_stock_quantity>100</main_stock_quantity>
         <name>Врезка в бак 1″Н никелированная усиленная NO305R OPTIMUM</name>
         <description>Врезка в бак 1″Н никелированная усиленная NO305R OPTIMUM&lt;br&gt;&lt;br&gt;Назначение: Врезка в бак&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;-материал: Никелированная латунь (ЛС 59-1)&lt;br&gt;-Метод производства: Горячая объемная штамповка&lt;br&gt;-качество: Премиум&lt;br&gt;-Диаметр отверстия, мм: 40&lt;br&gt;-Соединение: 1″ Наружная резьба&lt;br&gt;-размеры ВхШхД, мм: 45х45х50&lt;br&gt;-Вес, кг: 0,165&lt;br&gt;&lt;br&gt;Комплектация:&lt;br&gt;Врезка в бак 1″Н никелированная усиленная NO305R OPTIMUM, шт: 1&lt;br&gt;&lt;br&gt;Преимущества: Левосторонняя гайка-шайба для удобства монтажа</description>
         <param name="Страна происхождения">Украина</param>
@@ -523671,7 +523671,7 @@ AIM - це відомий завод-виробник, що має високи�
         <personal_price>0.52</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>0</stock_quantity>
-        <main_stock_quantity>500</main_stock_quantity>
+        <main_stock_quantity>1000</main_stock_quantity>
         <name>Заглушка 1/2″Н никелированная под пломбу NC302P OPTIMUM</name>
         <description>Заглушка 1/2″Н никелированная под пломбу NC302P OPTIMUM&lt;br&gt;&lt;br&gt;Назначение: Глушение трубопровода с пломбированием&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;-Материал: Никельвана латунь (ЛС 59-1)&lt;br&gt;-Метод производства: Горячая объемная штамповка&lt;br&gt;-Качество: Cтандарт&lt;br&gt;-Соединение: 1/2″ Наружная резьба&lt;br&gt;-Размеры ВхШхД, см: 2х2х2&lt;br&gt;-Вес, кг: 0,021&lt;br&gt;&lt;br&gt;Комплектация:&lt;br&gt;Заглушка 1/2″Н никелированная под пломбу NC302P OPTIMUM, шт: 1</description>
         <param name="Страна происхождения">Украина</param>
@@ -523697,7 +523697,7 @@ AIM - це відомий завод-виробник, що має високи�
         <personal_price>0.72</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>0</stock_quantity>
-        <main_stock_quantity>100</main_stock_quantity>
+        <main_stock_quantity>500</main_stock_quantity>
         <name>Заглушка 3/4″В никелированная под пломбу NC401P OPTIMUM</name>
         <description>Заглушка 3/4″В никелированная под пломбу NC401P OPTIMUM&lt;br&gt;&lt;br&gt;Назначение: Глушение трубопровода с пломбированием&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;-материал: Никельвана латунь (ЛС 59-1)&lt;br&gt;-Метод производства: Горячая объемная штамповка&lt;br&gt;-Качество: Cтандарт&lt;br&gt;-Соединение: 3/4″ Внутренняя резьба&lt;br&gt;-размеры ВхШхД, см: 3х2х3&lt;br&gt;-Вес, кг: 0,029&lt;br&gt;&lt;br&gt;Комплектация:&lt;br&gt;Заглушка 3/4″В никелированная под пломбу NC401P OPTIMUM, шт: 1</description>
         <param name="Страна происхождения">Украина</param>
@@ -523723,7 +523723,7 @@ AIM - це відомий завод-виробник, що має високи�
         <personal_price>0.73</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>0</stock_quantity>
-        <main_stock_quantity>0</main_stock_quantity>
+        <main_stock_quantity>100</main_stock_quantity>
         <name>Заглушка 3/4″Н никелированная под пломбу NC402P OPTIMUM</name>
         <description>Заглушка 3/4″С никелированная под пломбу NC402P OPTIMUM&lt;br&gt;&lt;br&gt;Назначение: Глушение трубопровода с пломбированием&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;-Материал: Никельвана латунь (ЛС 59-1)&lt;br&gt;-Метод производства: Горячая объемная штамповка&lt;br&gt;-Качество: Cтандарт&lt;br&gt;-Соединение: 3/4″ Наружная резьба&lt;br&gt;-Размеры ВхШхД, см: 3х2х3&lt;br&gt;-Вес, кг: 0,031&lt;br&gt;&lt;br&gt;Комплектация:&lt;br&gt;Заглушка 3/4″С никелированная под пломбу NC402P OPTIMUM, шт: 1</description>
         <param name="Страна происхождения">Украина</param>
@@ -523749,7 +523749,7 @@ AIM - це відомий завод-виробник, що має високи�
         <personal_price>1.15</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>0</stock_quantity>
-        <main_stock_quantity>0</main_stock_quantity>
+        <main_stock_quantity>50</main_stock_quantity>
         <name>Заглушка 1″В никелированная под пломбу NC501P OPTIMUM</name>
         <description>Заглушка 1″В никелированная под пломбу NC501P OPTIMUM&lt;br&gt;&lt;br&gt;Назначение: Глушение трубопровода с пломбированием&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;-Материал: Никельвана латунь (ЛС 59-1)&lt;br&gt;-Метод производства: Горячая объемная штамповка&lt;br&gt;-Качество: Cтандарт&lt;br&gt;-Соединение: 1″ Внутренняя резьба&lt;br&gt;-Размеры ВхШхД, см: 4х2х4&lt;br&gt;-Вес, кг: 0,048&lt;br&gt;&lt;br&gt;Комплектация:&lt;br&gt;Заглушка 1″В никелированная под пломбу NC501P OPTIMUM, шт: 1</description>
         <param name="Страна происхождения">Украина</param>
@@ -523775,7 +523775,7 @@ AIM - це відомий завод-виробник, що має високи�
         <personal_price>1.25</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>0</stock_quantity>
-        <main_stock_quantity>50</main_stock_quantity>
+        <main_stock_quantity>100</main_stock_quantity>
         <name>Заглушка 1″Н никелированная под пломбу NC502P OPTIMUM</name>
         <description>Заглушка 1″Н никелированная под пломбу NC502P OPTIMUM&lt;br&gt;&lt;br&gt;Назначение: Глушение трубопровода с пломбированием&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;-материал: Никельвана латунь (ЛС 59-1)&lt;br&gt;-Метод производства: Горячая объемная штамповка&lt;br&gt;-Качество: Cтандарт&lt;br&gt;-Соединение: 1″ Наружная резьба&lt;br&gt;-размеры ВхШхД, см: 4х2х4&lt;br&gt;-Вес, кг: 0,053&lt;br&gt;&lt;br&gt;Комплектация:&lt;br&gt;Заглушка 1″Н никелированная под пломбу NC502P OPTIMUM, шт: 1</description>
         <param name="Страна происхождения">Украина</param>
@@ -523905,7 +523905,7 @@ AIM - це відомий завод-виробник, що має високи�
         <personal_price>1.93</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>0</stock_quantity>
-        <main_stock_quantity>10</main_stock_quantity>
+        <main_stock_quantity>100</main_stock_quantity>
         <name>Уголок 3/4″ВН никелированный NL443S OPTIMUM</name>
         <description>Уголок 3/4″ВН никелированный NL443S OPTIMUM&lt;br&gt;&lt;br&gt;Назначение: Угловое соединение трубопровода&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;-Материал: Никельвана латунь (ЛС 59-1)&lt;br&gt;-Метод производства: Горячая объемная штамповка&lt;br&gt;-Качество: Cтандарт&lt;br&gt;-Соединение: 3/4″ Внутренняя резьба х 3/4″ Наружная резьба&lt;br&gt;-Размеры ВхШхД, мм: 33х51х51&lt;br&gt;-Вес, кг: 0,08&lt;br&gt;&lt;br&gt;Комплектация:&lt;br&gt;Уголок 3/4″ВН никелированный NL443S OPTIMUM, шт: 1</description>
         <param name="Страна происхождения">Украина</param>
@@ -523931,7 +523931,7 @@ AIM - це відомий завод-виробник, що має високи�
         <personal_price>3.49</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>0</stock_quantity>
-        <main_stock_quantity>0</main_stock_quantity>
+        <main_stock_quantity>100</main_stock_quantity>
         <name>Уголок 1″ВВ никелированный NL551S OPTIMUM</name>
         <description>Уголок 1″ВВ никелированный NL551S OPTIMUM&lt;br&gt;&lt;br&gt;Назначение: Угловое соединение трубопровода&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;-Материал: Никелированная латунь (ЛС 59-1)&lt;br&gt;-Метод производства: Горячая объемная штамповка&lt;br&gt;-Качество: Cтандарт&lt;br&gt;-Соединение: 1″ Внутренняя резьба х 1″ Внутренняя резьба&lt;br&gt;-Размеры ВхДхШ, см: 5х5х4&lt;br&gt;-Вес, кг: 0,185&lt;br&gt;&lt;br&gt;Комплектация:&lt;br&gt;Уголок 1″ВВ никелированный NL551S OPTIMUM, шт: 1</description>
         <param name="Страна происхождения">Украина</param>
@@ -523956,7 +523956,7 @@ AIM - це відомий завод-виробник, що має високи�
         <personal_price>4.69</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>0</stock_quantity>
-        <main_stock_quantity>0</main_stock_quantity>
+        <main_stock_quantity>50</main_stock_quantity>
         <name>Уголок 1″ВН никелированный NL553S OPTIMUM</name>
         <description>Уголок 1″ВН никелированный NL553S OPTIMUM&lt;br&gt;&lt;br&gt;Назначение: Угловое соединение трубопровода&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;-Материал: никелированная латунь (ЛС 59-1)&lt;br&gt;-Метод производства: Горячая объемная штамповка&lt;br&gt;-Качество: Стандарт&lt;br&gt;-Соединение: 1″ Внутренняя резьба х 1″ Наружная резьба&lt;br&gt;-Размеры ВхДхШ, мм: 41х56х56&lt;br&gt;-Вес, кг: 0,198&lt;br&gt;&lt;br&gt;Комплектация:&lt;br&gt;Уголок 1″ВН никелированный NL553S OPTIMUM, шт: 1</description>
         <param name="Страна происхождения">Украина</param>
@@ -523982,7 +523982,7 @@ AIM - це відомий завод-виробник, що має високи�
         <personal_price>0.86</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>0</stock_quantity>
-        <main_stock_quantity>100</main_stock_quantity>
+        <main_stock_quantity>500</main_stock_quantity>
         <name>Муфта 1/2″ВВ никелированная NM331L OPTIMUM</name>
         <description>Муфта 1/2″ВВ никелированная NM331L OPTIMUM&lt;br&gt;&lt;br&gt;Назначение: Прямое соединение трубопровода&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;-Материал: Никельвана латунь (ЛС 59-1)&lt;br&gt;-Метод производства: Горячая объемная штамповка&lt;br&gt;-Качество: Стандарт&lt;br&gt;-Соединение: 1/2″ Внутренняя резьба х 1/2″ Внутренняя резьба&lt;br&gt;-Размеры ВхШхД, см: 2х3х2&lt;br&gt;-Вес, кг: 0,037&lt;br&gt;&lt;br&gt;Комплектация:&lt;br&gt;Муфта 1/2″ВВ никелированная NM331L OPTIMUM, шт: 1</description>
         <param name="Страна происхождения">Украина</param>
@@ -524008,7 +524008,7 @@ AIM - це відомий завод-виробник, що має високи�
         <personal_price>1.21</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>0</stock_quantity>
-        <main_stock_quantity>0</main_stock_quantity>
+        <main_stock_quantity>100</main_stock_quantity>
         <name>Муфта 3/4″ВВ никелированная NM441L OPTIMUM</name>
         <description>Муфта 3/4″ВВ никелированная восьмигранная NM441L OPTIMUM&lt;br&gt;&lt;br&gt;Назначение: Прямое соединение трубопровода&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;-Матеріал: Нікельвана латунь (ЛС 59-1)&lt;br&gt;-Метод виробництва: Гаряче об&amp;apos;ємне штампування&lt;br&gt;-Качество: Cтандарт&lt;br&gt;-Соединение: 3/4″ Внутренняя резьба х 3/4″ Внутренняя резьба&lt;br&gt;-Размеры ВхШхД, мм: 32х31х32&lt;br&gt;-Вес, кг: 0,052&lt;br&gt;&lt;br&gt;Комплектация:&lt;br&gt;Муфта 3/4″ВВ никелированная восьмигранная NM441L OPTIMUM, шт: 1</description>
         <param name="Страна происхождения">Украина</param>
@@ -524034,7 +524034,7 @@ AIM - це відомий завод-виробник, що має високи�
         <personal_price>2.40</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>0</stock_quantity>
-        <main_stock_quantity>0</main_stock_quantity>
+        <main_stock_quantity>50</main_stock_quantity>
         <name>Муфта 1″ВВ никелированная восьмигранная NM551O OPTIMUM</name>
         <description>Муфта 1″ВВ никелированная восьмигранная NM551O OPTIMUM&lt;br&gt;&lt;br&gt;Назначение: Прямое соединение трубопровода&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;-Материал: Никельвана латунь (ЛС40С)&lt;br&gt;-Метод производства: Горячая объемная штамповка&lt;br&gt;-Качество: Cтандарт&lt;br&gt;-Соединение: 1″ Внутренняя резьба х 1″ Внутренняя резьба&lt;br&gt;-Размеры ВхШхД, мм: 41х33х41&lt;br&gt;-Вес, кг: 0,106&lt;br&gt;&lt;br&gt;Комплектация:&lt;br&gt;Муфта 1″ВВ никелированная восьмигранная NM551O OPTIMUM, шт: 1</description>
         <param name="Страна происхождения">Украина</param>
@@ -524060,7 +524060,7 @@ AIM - це відомий завод-виробник, що має високи�
         <personal_price>1.19</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>0</stock_quantity>
-        <main_stock_quantity>0</main_stock_quantity>
+        <main_stock_quantity>50</main_stock_quantity>
         <name>Муфта редукционная 3/4″х1/2″ВВ никелированная NM431L OPTIMUM</name>
         <description>Муфта редукционная 3/4″х1/2″ВВ никелированная восьмигранная NM431L OPTIMUM&lt;br&gt;&lt;br&gt;Назначение: Прямое соединение трубопровода&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;-Материал: Никельвана латунь (ЛС 59-1)&lt;br&gt;-Метод производства: Горячая объемная штамповка&lt;br&gt;-Качество: Бюджет&lt;br&gt;-Соединение: 3/4″ Внутренняя резьба х 1/2″ Внутренняя резьба&lt;br&gt;-Размеры ВхШхД, мм: 33х33х33&lt;br&gt;-Вес, кг: 0,046&lt;br&gt;&lt;br&gt;Комплектация:&lt;br&gt;Муфта редукционная 3/4″х1/2″ВВ никелированная восьмигранная NM431L OPTIMUM, шт: 1</description>
         <param name="Страна происхождения">Украина</param>
@@ -524086,7 +524086,7 @@ AIM - це відомий завод-виробник, що має високи�
         <personal_price>1.70</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>0</stock_quantity>
-        <main_stock_quantity>0</main_stock_quantity>
+        <main_stock_quantity>50</main_stock_quantity>
         <name>Муфта редукционная 1″х1/2″ВВ никелированная NM531L OPTIMUM</name>
         <description>Муфта редукционная 1″х1/2″ВВ никелированная восьмигранная NM531O OPTIMUM&lt;br&gt;&lt;br&gt;Назначение: Прямое соединение трубопровода&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;-Материал: Никельвана латунь (ЛС 59-1)&lt;br&gt;-Метод производства: Горячая объемная штамповка&lt;br&gt;-Качество: Cтандарт&lt;br&gt;-Соединение: 1″ Внутренняя резьба х 1/2″ Внутренняя резьба&lt;br&gt;-Размеры ВхШхД, мм: 29х40х29&lt;br&gt;-Вес, кг: 0,07&lt;br&gt;&lt;br&gt;Комплектация:&lt;br&gt;Муфта редукционная 1″х1/2″ВВ никелированная восьмигранная NM531O OPTIMUM, шт: 1</description>
         <param name="Страна происхождения">Украина</param>
@@ -524112,7 +524112,7 @@ AIM - це відомий завод-виробник, що має високи�
         <personal_price>1.88</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>0</stock_quantity>
-        <main_stock_quantity>0</main_stock_quantity>
+        <main_stock_quantity>100</main_stock_quantity>
         <name>Муфта редукционная 1″х3/4″ВВ никелированная восьмигранная NM541O OPTIMUM</name>
         <description>Муфта редукционная 1″х3/4″ВВ никелированная восьмигранная NM541O OPTIMUM&lt;br&gt;&lt;br&gt;Назначение: Прямое соединение трубопровода&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;-материал: Никельвана латунь (ЛС 59-1)&lt;br&gt;-Метод производства: Горячая объемная штамповка&lt;br&gt;-Качество: Cтандарт&lt;br&gt;-Соединения: 1″Внутренняя резьба х 3/4″Внутренняя резьба&lt;br&gt;-размеры ВхШхД, мм: 41х30х41&lt;br&gt;-Вес, кг: 0,081&lt;br&gt;&lt;br&gt;Комплектация:&lt;br&gt;Муфта редукционная 1″х3/4″ВВ никелированная восьмигранная NM541O OPTIMUM, шт: 1</description>
         <param name="Страна происхождения">Украина</param>
@@ -524138,7 +524138,7 @@ AIM - це відомий завод-виробник, що має високи�
         <personal_price>0.47</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>0</stock_quantity>
-        <main_stock_quantity>50</main_stock_quantity>
+        <main_stock_quantity>100</main_stock_quantity>
         <name>Ниппель 3/8″НН никелированный под прокладку NN222G OPTIMUM</name>
         <description>Ниппель 3/8″НН никелированный под прокладку NN222G OPTIMUM&lt;br&gt;&lt;br&gt;Назначение: Прямое соединение трубопровода&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;-Материал: Никельвана латунь (ЛС 59-1)&lt;br&gt;-Метод производства: Горячая объемная штамповка&lt;br&gt;-Качество: Стандарт&lt;br&gt;-Соединение: 3/8″ Наружная резьба під прокладку х 3/8″ Наружная резьба&lt;br&gt;-Размеры ВхШхД, мм: 20х25х20&lt;br&gt;-Вес, кг: 0,019&lt;br&gt;&lt;br&gt;Комплектация:&lt;br&gt;Ниппель 3/8″НН никелированный под прокладку NN222G OPTIMUM, шт: 1</description>
         <param name="Страна происхождения">Украина</param>
@@ -524190,7 +524190,7 @@ AIM - це відомий завод-виробник, що має високи�
         <personal_price>0.90</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>0</stock_quantity>
-        <main_stock_quantity>0</main_stock_quantity>
+        <main_stock_quantity>100</main_stock_quantity>
         <name>Ниппель 3/4″НН никелированный под прокладку NN442G OPTIMUM</name>
         <description>Ниппель 3/4″НН никелированный под прокладку NN442G OPTIMUM&lt;br&gt;&lt;br&gt;Назначение: Прямое соединение трубопровода&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;-Материал: Никелированная латунь (ЛС 59-1)&lt;br&gt;-Метод производства: Горячая объемная штамповка&lt;br&gt;-Качество: Премиум&lt;br&gt;-Соединение: 3/4″Наружная Резьба под прокладку х 3/4″Наружная Резьба&lt;br&gt;-Размеры ВхШхД, мм: 31х27х31&lt;br&gt;-Вес, кг: 0,038&lt;br&gt;&lt;br&gt;Комплектация:&lt;br&gt;Ниппель 3/4″НН никелированный под прокладку NN442G OPTIMUM, шт: 1</description>
         <param name="Страна происхождения">Украина</param>
@@ -524216,7 +524216,7 @@ AIM - це відомий завод-виробник, що має високи�
         <personal_price>1.64</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>0</stock_quantity>
-        <main_stock_quantity>50</main_stock_quantity>
+        <main_stock_quantity>500</main_stock_quantity>
         <name>Ниппель 1″ЗЗ никелированный под прокладку NN552G OPTIMUM</name>
         <description>Ниппель 1″ЗЗ никелированный под прокладку NN552G OPTIMUM&lt;br&gt;&lt;br&gt;Назначение: Прямое соединение трубопровода&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;-Материал: Никелированная латунь (ЛС 59-1)&lt;br&gt;-Метод производства: Горячая объемная штамповка&lt;br&gt;-Качество: Стандарт&lt;br&gt;-Соединение: 1″НР х 1″НР&lt;br&gt;-Размеры ВхШхД, мм: 30х38х35&lt;br&gt;-Вес, кг: 0,068&lt;br&gt;&lt;br&gt;Комплектация:&lt;br&gt;Ниппель 1″ЗЗ никелированный под прокладку NN552G OPTIMUM, шт: 1</description>
         <param name="Страна происхождения">Украина</param>
@@ -524242,7 +524242,7 @@ AIM - це відомий завод-виробник, що має високи�
         <personal_price>2.35</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>0</stock_quantity>
-        <main_stock_quantity>50</main_stock_quantity>
+        <main_stock_quantity>100</main_stock_quantity>
         <name>Ниппель 1 1/4″ЗЗ никелированный NN662S OPTIMUM</name>
         <description>Ниппель 1 1/4″ЗЗ никелированный NN662S OPTIMUM&lt;br&gt;&lt;br&gt;Назначение: Прямое соединение трубопровода&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;-Материал: Никельвана латунь (ЛС 59-1)&lt;br&gt;-Метод производства: Горячая объемная штамповка&lt;br&gt;-Качество: Cтандарт&lt;br&gt;-Соединение: 1 1/4″ Наружная резьба х 1 1/4″ Наружная резьба&lt;br&gt;-Размеры ВхШхД, мм: 48х33х48&lt;br&gt;-Вес, кг: 0,1&lt;br&gt;&lt;br&gt;Комплектация:&lt;br&gt;Ниппель 1 1/4″ЗЗ никелированный NN662S OPTIMUM, шт: 1</description>
         <param name="Страна происхождения">Украина</param>
@@ -524294,7 +524294,7 @@ AIM - це відомий завод-виробник, що має високи�
         <personal_price>0.90</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>0</stock_quantity>
-        <main_stock_quantity>0</main_stock_quantity>
+        <main_stock_quantity>100</main_stock_quantity>
         <name>Ниппель редукционный 3/4″х1/2″НН никелированный под прокладку NN432G OPTIMUM</name>
         <description>Ниппель редукционный 3/4″х1/2″НН никелированный под прокладку NN432G OPTIMUM&lt;br&gt;&lt;br&gt;Назначение: Прямое соединение трубопровода&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;-Материал: Никелированная латунь (ЛС 59-1)&lt;br&gt;-Метод производства: Горячая объемная штамповка&lt;br&gt;-Качество: Стандарт&lt;br&gt;-Соединение: 3/4″ Наружная резьба х 1/2″ Наружная резьба под прокладку&lt;br&gt;-размеры ВхШхД, мм: 30х30х30&lt;br&gt;-Вес, кг: 0,038&lt;br&gt;&lt;br&gt;Комплектация:&lt;br&gt;Ниппель редукционный 3/4″х1/2″НН никелированный под прокладку NN432G OPTIMUM, шт: 1</description>
         <param name="Страна происхождения">Украина</param>
@@ -524320,7 +524320,7 @@ AIM - це відомий завод-виробник, що має високи�
         <personal_price>1.47</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>0</stock_quantity>
-        <main_stock_quantity>0</main_stock_quantity>
+        <main_stock_quantity>100</main_stock_quantity>
         <name>Ниппель редукционный 1″х1/2″НН никелированный под прокладку NN532G OPTIMUM</name>
         <description>Ниппель редукционный 1″х1/2″НН никелированный под прокладку NN532G OPTIMUM&lt;br&gt;&lt;br&gt;Назначение: Прямое соединение трубопровода&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;-Материал: Никельвана латунь (ЛС 59-1)&lt;br&gt;-Метод производства: Горячая объемная штамповка&lt;br&gt;-Качество: Cтандарт&lt;br&gt;-Соединение: 1″ Наружная резьба х 1/2″ Наружная резьба под прокладку&lt;br&gt;-Размеры ВхШхД, мм:38х30х38&lt;br&gt;-Вес, кг: 0,06&lt;br&gt;&lt;br&gt;Комплектация:&lt;br&gt;Ниппель редукционный 1″х1/2″НН никелированный под прокладку NN532G OPTIMUM, шт: 1</description>
         <param name="Страна происхождения">Украина</param>
@@ -524346,7 +524346,7 @@ AIM - це відомий завод-виробник, що має високи�
         <personal_price>1.47</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>0</stock_quantity>
-        <main_stock_quantity>0</main_stock_quantity>
+        <main_stock_quantity>100</main_stock_quantity>
         <name>Ниппель редукционный 1″х3/4″НН никелированный под прокладку NN542G OPTIMUM</name>
         <description>Ниппель редукционный 1″х3/4″НН никелированный под прокладку NN542G OPTIMUM&lt;br&gt;&lt;br&gt;Назначение: Прямое соединение трубопровода&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;-Материал: Никельвана латунь (ЛС 59-1)&lt;br&gt;-Метод производства: Горячая объемная штамповка&lt;br&gt;-Качество: Cтандарт&lt;br&gt;-Соединение: 1″ Наружная резьба х 3/4″ Наружная резьба под прокладку&lt;br&gt;-Размеры ВхШхД, мм:38х30х38&lt;br&gt;-Вес, кг: 0,06&lt;br&gt;&lt;br&gt;Комплектация:&lt;br&gt;Ниппель редукционный 1″х3/4″НН никелированный под прокладку NN542G OPTIMUM, шт: 1</description>
         <param name="Страна происхождения">Украина</param>
@@ -524431,7 +524431,7 @@ AIM - це відомий завод-виробник, що має високи�
         <personal_price>3.20</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>0</stock_quantity>
-        <main_stock_quantity>10</main_stock_quantity>
+        <main_stock_quantity>50</main_stock_quantity>
         <name>Ниппель редукционный 1 1/2″х1″НН никелированный NN752S OPTIMUM</name>
         <description>Ниппель редукционный 1 1/2″х1″НН никелированный NN752S OPTIMUM&lt;br&gt;&lt;br&gt;Назначение: Прямое соединение трубопровода&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;-Материал: Никельвана латунь (ЛС 59-1)&lt;br&gt;-Метод производства: Горячая объемная штамповка&lt;br&gt;-Качество: Cтандарт&lt;br&gt;-Соединение: 1 1/2″ Наружная резьба х 1″ Наружная резьба&lt;br&gt;-Размеры ВхДхШ, мм: 57х34х57&lt;br&gt;-Вес, кг: 0,13&lt;br&gt;&lt;br&gt;Комплектация:&lt;br&gt;Ниппель редукционный 1 1/2″х1″НН никелированный NN752S OPTIMUM, шт: 1</description>
         <param name="Страна происхождения">Украина</param>
@@ -524509,7 +524509,7 @@ AIM - це відомий завод-виробник, що має високи�
         <personal_price>0.86</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>0</stock_quantity>
-        <main_stock_quantity>0</main_stock_quantity>
+        <main_stock_quantity>100</main_stock_quantity>
         <name>Редукционный переходник 3/4″х1/2″ВН никелированный восьмигранный NK433O OPTIMUM</name>
         <description>Редукционный переходник 3/4″х1/2″ВН никелированный восьмигранный NK433O OPTIMUM&lt;br&gt;&lt;br&gt;Назначение: Прямое соединение трубопровода&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;-Материал: Никельвана латунь (ЛС 59-1)&lt;br&gt;-Метод производства: Горячая объемная штамповка&lt;br&gt;-Качество: Cтандарт&lt;br&gt;-Соединение: 3/4″ Внутренняя резьба х 1/2″ Наружная резьба&lt;br&gt;-Размеры ВхШхД, мм: 32х24х32&lt;br&gt;-Вес, кг: 0,036&lt;br&gt;&lt;br&gt;Комплектация:&lt;br&gt;Редукционный переходник 3/4″х1/2″ВН никелированный восьмигранный NK433O OPTIMUM, шт: 1</description>
         <param name="Страна происхождения">Украина</param>
@@ -524535,7 +524535,7 @@ AIM - це відомий завод-виробник, що має високи�
         <personal_price>1.43</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>0</stock_quantity>
-        <main_stock_quantity>0</main_stock_quantity>
+        <main_stock_quantity>100</main_stock_quantity>
         <name>Редукционный переходник 1″х1/2″ВН никелированный восьмигранный NK533O OPTIMUM</name>
         <description>Редукционный переходник 1″х1/2″ВН никелированный восьмигранный NK533O OPTIMUM&lt;br&gt;&lt;br&gt;Назначение: Прямое соединение трубопровода&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;-Материал: Никельвана латунь (ЛС 59-1)&lt;br&gt;-Метод производства: Горячая объемная штамповка&lt;br&gt;-Качество: Cтандарт&lt;br&gt;-Соединение: 1″ Внутренняя резьба х 1/2″ Наружная резьба&lt;br&gt;-Размеры ВхШхД, мм: 39х28х39&lt;br&gt;-Вес, кг: 0,06&lt;br&gt;&lt;br&gt;Комплектация:&lt;br&gt;Редукционный переходник 1″х1/2″ВН никелированный восьмигранный NK533O OPTIMUM, шт: 1</description>
         <param name="Страна происхождения">Украина</param>
@@ -524561,7 +524561,7 @@ AIM - це відомий завод-виробник, що має високи�
         <personal_price>1.43</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>0</stock_quantity>
-        <main_stock_quantity>0</main_stock_quantity>
+        <main_stock_quantity>100</main_stock_quantity>
         <name>Переходник редукционный 1″х3/4″ВН никелированный восьмигранный NK543O OPTIMUM</name>
         <description>Переходник редукционный 1″х3/4″ВН никелированный восьмигранный NK543O OPTIMUM&lt;br&gt;&lt;br&gt;Назначение: Прямое соединение трубопровода&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;-Материал: Никельвана латунь (ЛС 59-1)&lt;br&gt;-Метод производства: Горячая объемная штамповка&lt;br&gt;-Качество: Cтандарт&lt;br&gt;-Соединение: 1″ Внутренняя резьба х 3/4″ Наружная резьба&lt;br&gt;-Размеры ВхШхД, мм: 39х28х39&lt;br&gt;-Вес, кг: 0,06&lt;br&gt;&lt;br&gt;Комплектация:&lt;br&gt;Переходник редукционный 1″х3/4″ВН никелированный восьмигранный NK543O OPTIMUM, шт: 1</description>
         <param name="Страна происхождения">Украина</param>
@@ -524665,7 +524665,7 @@ AIM - це відомий завод-виробник, що має високи�
         <personal_price>1.70</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>0</stock_quantity>
-        <main_stock_quantity>0</main_stock_quantity>
+        <main_stock_quantity>100</main_stock_quantity>
         <name>Тройник 1/2″ВВН никелированный NT334S OPTIMUM</name>
         <description>Тройник 1/2″ВВН никелированный NT334S OPTIMUM&lt;br&gt;&lt;br&gt;Назначение: Т-образное соединение трубопровода&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;-Материал: Никельвана латунь (ЛС 59-1)&lt;br&gt;-Метод производства: Горячая объемная штамповка&lt;br&gt;-Качество: Cтандарт&lt;br&gt;-Соединение: 1/2″ Внутренняя резьба х 1/2″ Внутренняя резьба х 1/2″ Наружная резьба&lt;br&gt;-Размеры ВхШхД, см: 3х5х2&lt;br&gt;-Вес, кг: 0,07&lt;br&gt;&lt;br&gt;Комплектация:&lt;br&gt;Тройник 1/2″ВВН никелированный NT334S OPTIMUM , шт: 1</description>
         <param name="Страна происхождения">Украина</param>
@@ -524691,7 +524691,7 @@ AIM - це відомий завод-виробник, що має високи�
         <personal_price>1.70</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>0</stock_quantity>
-        <main_stock_quantity>100</main_stock_quantity>
+        <main_stock_quantity>500</main_stock_quantity>
         <name>Тройник 1/2″ВНН никелированный NT335S OPTIMUM</name>
         <description>Тройник 1/2″ВНН никелированный NT335S OPTIMUM&lt;br&gt;&lt;br&gt;Назначение: Т-образное соединение трубопровода&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;-Материал: Никельвана латунь (ЛС 59-1)&lt;br&gt;-Метод производства: Горячая объемная штамповка&lt;br&gt;-Качество: Cтандарт&lt;br&gt;-Соединение: 1/2″ Внутренняя резьба х 1/2″ Наружная резьба х 1/2″ Наружная резьба&lt;br&gt;-Размеры ВхШхД, мм: 50х38х26&lt;br&gt;-Вес, кг: 0,07&lt;br&gt;&lt;br&gt;Комплектация:&lt;br&gt;Тройник 1/2″ВНН никелированный NT335S OPTIMUM, шт: 1</description>
         <param name="Страна происхождения">Украина</param>
@@ -524717,7 +524717,7 @@ AIM - це відомий завод-виробник, що має високи�
         <personal_price>1.70</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>0</stock_quantity>
-        <main_stock_quantity>50</main_stock_quantity>
+        <main_stock_quantity>100</main_stock_quantity>
         <name>Тройник 1/2″ЗВЗ никелированный NT337S OPTIMUM</name>
         <description>Тройник 1/2″ЗВЗ никелированный NT337S OPTIMUM&lt;br&gt;&lt;br&gt;Назначение: Т-образное соединение трубопровода&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;-Материал: Никельвана латунь (ЛС 59-1)&lt;br&gt;-Метод производства: Горячая объемная штамповка&lt;br&gt;-Качество: Cтандарт&lt;br&gt;-Соединение: 1/2″ Наружная резьба х 1/2″ Внутренняя резьба х 1/2″ Наружная резьба&lt;br&gt;-Размеры ВхШхД, мм: 50х38х26&lt;br&gt;-Вес, кг: 0,07&lt;br&gt;&lt;br&gt;Комплектация:&lt;br&gt;Тройник 1/2″ЗВЗ никелированный NT337S OPTIMUM, шт: 1</description>
         <param name="Страна происхождения">Украина</param>
@@ -524769,7 +524769,7 @@ AIM - це відомий завод-виробник, що має високи�
         <personal_price>2.27</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>0</stock_quantity>
-        <main_stock_quantity>50</main_stock_quantity>
+        <main_stock_quantity>100</main_stock_quantity>
         <name>Тройник 3/4″ВВВ никелированный NT441S OPTIMUM</name>
         <description>Тройник 3/4″ВВВ никелированный NT441S OPTIMUM&lt;br&gt;&lt;br&gt;Назначение: Т-образное соединение трубопровода&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;-Материал: Никельвана латунь (ЛС 59-1)&lt;br&gt;-Метод производства: Горячая объемная штамповка&lt;br&gt;-Качество: Стандарт&lt;br&gt;-Соединение: 3/4″ Внутренняя резьба х 3/4″ Внутренняя резьба х 3/4″ Внутренняя резьба&lt;br&gt;-Размеры ВхШхД, см: 4х5х3&lt;br&gt;-Вес, кг: 0,097&lt;br&gt;&lt;br&gt;Комплектация:&lt;br&gt;Тройник 3/4″ВВВ никелированный NT441S OPTIMUM , шт: 1</description>
         <param name="Страна происхождения">Украина</param>
@@ -524795,7 +524795,7 @@ AIM - це відомий завод-виробник, що має високи�
         <personal_price>2.27</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>0</stock_quantity>
-        <main_stock_quantity>10</main_stock_quantity>
+        <main_stock_quantity>100</main_stock_quantity>
         <name>Тройник 3/4″ВВН никелированный NT444S OPTIMUM</name>
         <description>Тройник 3/4″ВВН никелированный NT444S OPTIMUM&lt;br&gt;&lt;br&gt;Назначение: Т-образное соединение трубопровода&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;-Материал: Никельвана латунь (ЛС 59-1)&lt;br&gt;-Метод производства: Горячая объемная штамповка&lt;br&gt;-Качество: Стандарт&lt;br&gt;-Соединение: 3/4″ Внутренняя резьба х 3/4″ Внутренняя резьба х 3/4″ Наружная резьба&lt;br&gt;-Размеры ВхШхД, см: 4х5х3&lt;br&gt;-Вес, кг: 0,097&lt;br&gt;&lt;br&gt;Комплектация:&lt;br&gt;Тройник 3/4″ВВН никелированный NT444S OPTIMUM, шт: 1</description>
         <param name="Страна происхождения">Украина</param>
@@ -524821,7 +524821,7 @@ AIM - це відомий завод-виробник, що має високи�
         <personal_price>2.27</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>0</stock_quantity>
-        <main_stock_quantity>10</main_stock_quantity>
+        <main_stock_quantity>50</main_stock_quantity>
         <name>Тройник 3/4″ВНН никелированный NT445S OPTIMUM</name>
         <description>Тройник 3/4″ВНН никелированный NT445S OPTIMUM&lt;br&gt;&lt;br&gt;Назначение: Т-образное соединение трубопровода&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;-Материал: Никельвана латунь (ЛС 59-1)&lt;br&gt;-Метод производства: Горячая объемная штамповка&lt;br&gt;-Качество: Стандарт&lt;br&gt;-Соединение: 3/4″ Внутренняя резьба х 3/4″ Наружная резьба х 3/4″ Наружная резьба&lt;br&gt;-размеры ВхШхД, см: 4х5х3&lt;br&gt;-Вес, кг: 0,097&lt;br&gt;&lt;br&gt;Комплектация:&lt;br&gt;Тройник 3/4″ВНН никелированный NT445S OPTIMUM, шт: 1</description>
         <param name="Страна происхождения">Украина</param>
@@ -524898,7 +524898,7 @@ AIM - це відомий завод-виробник, що має високи�
         <personal_price>0.63</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>0</stock_quantity>
-        <main_stock_quantity>100</main_stock_quantity>
+        <main_stock_quantity>500</main_stock_quantity>
         <name>Футорка 1/2″х1/4″НВ никелированная (манометр) NF313S OPTIMUM</name>
         <description>Футорка 1/2″х1/4″НВ никелированная (манометр) NF313S OPTIMUM&lt;br&gt;&lt;br&gt;Назначение: Прямое соединение трубопровода&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;-Материал: Никельвана латунь (ЛС 59-1)&lt;br&gt;-Метод производства: Горячая объемная штамповка&lt;br&gt;-Качество: Стандарт&lt;br&gt;-Соединение: 1/2″ Наружная резьба х 1/4″ Внутренняя резьба&lt;br&gt;-Размеры ВхШхД, см: 2х2х2&lt;br&gt;-Вес, кг: 0,024&lt;br&gt;&lt;br&gt;Комплектация:&lt;br&gt;Футорка 1/2″х1/4″НВ никелированная (манометр) NF313S OPTIMUM, шт: 1</description>
         <param name="Страна происхождения">Украина</param>
@@ -524950,7 +524950,7 @@ AIM - це відомий завод-виробник, що має високи�
         <personal_price>0.75</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>0</stock_quantity>
-        <main_stock_quantity>100</main_stock_quantity>
+        <main_stock_quantity>500</main_stock_quantity>
         <name>Футорка 3/4″х1/2″НВ никелированная NF433S OPTIMUM</name>
         <description>Футорка 3/4″х1/2″НВ никелированная NF433S OPTIMUM&lt;br&gt;&lt;br&gt;Назначение: Прямое соединение трубопровода&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;-Материал: Никельвана латунь (ЛС 59-1)&lt;br&gt;-Метод производства: Горячая объемная штамповка&lt;br&gt;-Качество: Cтандарт&lt;br&gt;-Соединение: 3/4″ Наружная резьба х 1/2″ Внутренняя резьба&lt;br&gt;-Размеры ВхШхД, см: 3х2х3&lt;br&gt;-Вес, кг: 0,034&lt;br&gt;&lt;br&gt;Комплектация:&lt;br&gt;Футорка 3/4″х1/2″НВ никелированная NF433S OPTIMUM, шт: 1</description>
         <param name="Страна происхождения">Украина</param>
@@ -524976,7 +524976,7 @@ AIM - це відомий завод-виробник, що має високи�
         <personal_price>1.53</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>0</stock_quantity>
-        <main_stock_quantity>50</main_stock_quantity>
+        <main_stock_quantity>100</main_stock_quantity>
         <name>Футорка 1″х1/2″НВ никелированная NF533S OPTIMUM</name>
         <description>Футорка 1″х1/2″НВ никелированная NF533S OPTIMUM&lt;br&gt;&lt;br&gt;Назначение: Прямое соединение трубопровода&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;-Материал: Никельвана латунь (ЛС 59-1)&lt;br&gt;-Метод производства: Горячая объемная штамповка&lt;br&gt;-Качество: Cтандарт&lt;br&gt;-Соединение: 1″ Наружная резьба х 1/2″ Внутренняя резьба&lt;br&gt;-Размеры ВхШхД, см: 5х2х5&lt;br&gt;-Вес, кг: 0,066&lt;br&gt;&lt;br&gt;Комплектация:&lt;br&gt;Футорка 1″х1/2″НВ никелированная NF533S OPTIMUM, шт: 1</description>
         <param name="Страна происхождения">Украина</param>
@@ -525002,7 +525002,7 @@ AIM - це відомий завод-виробник, що має високи�
         <personal_price>1.25</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>0</stock_quantity>
-        <main_stock_quantity>100</main_stock_quantity>
+        <main_stock_quantity>500</main_stock_quantity>
         <name>Футорка 1″х3/4″НВ никелированная NF543S OPTIMUM</name>
         <description>Футорка 1″х3/4″НВ никелированная NF543S OPTIMUM&lt;br&gt;&lt;br&gt;Назначение: Прямое соединение трубопровода&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;-Материал: Никельвана латунь (ЛС 59-1)&lt;br&gt;-Метод производства: Горячая объемная штамповка&lt;br&gt;-Качество: Cтандарт&lt;br&gt;-Соединение: 1″ Наружная резьба х 3/4″ Внутренняя резьба&lt;br&gt;-Размеры ВхШхД, см: 5х2х5&lt;br&gt;-Вес, кг: 0,054&lt;br&gt;&lt;br&gt;Комплектация:&lt;br&gt;Футорка 1″х3/4″НВ никелированная NF543S OPTIMUM, шт: 1</description>
         <param name="Страна происхождения">Украина</param>
@@ -525028,7 +525028,7 @@ AIM - це відомий завод-виробник, що має високи�
         <personal_price>2.06</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>0</stock_quantity>
-        <main_stock_quantity>50</main_stock_quantity>
+        <main_stock_quantity>100</main_stock_quantity>
         <name>Футорка 1 1/4″х1″НВ никелированная NF653S OPTIMUM</name>
         <description>Футорка 1 1/4″х1″НВ никелированная NF653S OPTIMUM&lt;br&gt;&lt;br&gt;Назначение: Прямое соединение трубопровода&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;-Материал: Никельвана латунь (ЛС 59-1)&lt;br&gt;-Метод производства: Горячая объемная штамповка&lt;br&gt;-Качество: Cтандарт&lt;br&gt;-Соединение: 1 1/4″ Внешняя резьба х 1″ Внутренняя резьба&lt;br&gt;-Размеры ВхШхД, см: 6х3х6&lt;br&gt;-Вес, кг: 0,089&lt;br&gt;&lt;br&gt;Комплектация:&lt;br&gt;Футорка 1 1/4″х1″НВ никелированная NF653S OPTIMUM, шт: 1</description>
         <param name="Страна происхождения">Украина</param>
@@ -525054,7 +525054,7 @@ AIM - це відомий завод-виробник, що має високи�
         <personal_price>3.69</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>0</stock_quantity>
-        <main_stock_quantity>50</main_stock_quantity>
+        <main_stock_quantity>100</main_stock_quantity>
         <name>Футорка 1 1/2″х1″НВ никелированная NF753S OPTIMUM</name>
         <description>Футорка 1 1/2″х1″НВ никелированная NF753S OPTIMUM&lt;br&gt;&lt;br&gt;Назначение: Прямое соединение трубопровода&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;-Материал: Никельвана латунь (ЛС 59-1)&lt;br&gt;-Метод производства: Горячая объемная штамповка&lt;br&gt;-Качество: Cтандарт&lt;br&gt;-Соединение: 1 1/2″ Наружная резьба х 1″ Внутренняя резьба&lt;br&gt;-Размеры ВхШхД, см: 7х3х7&lt;br&gt;-Вес, кг: 0,14&lt;br&gt;&lt;br&gt;Комплектация:&lt;br&gt;Футорка 1 1/2″х1″НВ никелированная NF753S OPTIMUM, шт: 1</description>
         <param name="Страна происхождения">Украина</param>
@@ -525080,7 +525080,7 @@ AIM - це відомий завод-виробник, що має високи�
         <personal_price>0.78</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>0</stock_quantity>
-        <main_stock_quantity>0</main_stock_quantity>
+        <main_stock_quantity>100</main_stock_quantity>
         <name>Штуцер 1/2″В 6мм никелированный NU3C1S OPTIMUM</name>
         <description>Штуцер 1/2″В 6мм никелированный NU3C1S OPTIMUM&lt;br&gt;&lt;br&gt;Назначение: Прямое соединение трубопровода со шлангом&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;-Материал: Никелированная латунь (ЛС 59-1)&lt;br&gt;-Метод производства: Горячая объемная штамповка&lt;br&gt;-Качество: Стандарт&lt;br&gt;-Соединение: 1/2″ВР х 6мм&lt;br&gt;-Размеры ВхШхД, см: 2х4х2&lt;br&gt;-Вес, кг: 0,021&lt;br&gt;&lt;br&gt;Комплектация:&lt;br&gt;Штуцер 1/2″В 6мм никелированный NU3C1S OPTIMUM, шт: 1</description>
         <param name="Страна происхождения">Украина</param>
@@ -525106,7 +525106,7 @@ AIM - це відомий завод-виробник, що має високи�
         <personal_price>0.78</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>0</stock_quantity>
-        <main_stock_quantity>0</main_stock_quantity>
+        <main_stock_quantity>100</main_stock_quantity>
         <name>Штуцер 1/2″В 8мм никелированный NU3D1S OPTIMUM</name>
         <description>Штуцер 1/2″В 8мм никелированный NU3D1S OPTIMUM&lt;br&gt;&lt;br&gt;Назначение: Прямое соединение трубопровода со шлангом&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;-Материал: Никельвана латунь (ЛС 59-1)&lt;br&gt;-Метод производства: Горячая объемная штамповка&lt;br&gt;-Качество: Cтандарт&lt;br&gt;-Соединение: 1/2″ Внутренняя резьба х 8мм&lt;br&gt;-Размеры ВхШхД, см: 2х4х2&lt;br&gt;-Вес, кг: 0,023&lt;br&gt;&lt;br&gt;Комплектация:&lt;br&gt;Штуцер 1/2″В 8мм никелированный NU3D1S OPTIMUM, шт: 1</description>
         <param name="Страна происхождения">Украина</param>
@@ -525132,7 +525132,7 @@ AIM - це відомий завод-виробник, що має високи�
         <personal_price>0.80</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>0</stock_quantity>
-        <main_stock_quantity>0</main_stock_quantity>
+        <main_stock_quantity>500</main_stock_quantity>
         <name>Штуцер 1/2″В 10мм никелированный NU3E1S OPTIMUM</name>
         <description>Штуцер 1/2″В 10мм никелированный NU3E1S OPTIMUM&lt;br&gt;&lt;br&gt;Назначение: Прямое соединение трубопровода со шлангом&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;-Материал: Никельвана латунь (ЛС 59-1)&lt;br&gt;-Метод производства: Горячая объемная штамповка&lt;br&gt;-Качество: Cтандарт&lt;br&gt;-Соединение: 1/2″ Внутренняя резьба х 10мм&lt;br&gt;-Размеры ВхШхД, см: 2х4х2&lt;br&gt;-Вес, кг: 0,025&lt;br&gt;&lt;br&gt;Комплектация:&lt;br&gt;Штуцер 1/2″В 10мм никелированный NU3E1S OPTIMUM , шт: 1</description>
         <param name="Страна происхождения">Украина</param>
@@ -525262,7 +525262,7 @@ AIM - це відомий завод-виробник, що має високи�
         <personal_price>1.02</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>0</stock_quantity>
-        <main_stock_quantity>50</main_stock_quantity>
+        <main_stock_quantity>100</main_stock_quantity>
         <name>Штуцер 1/2″В 20мм никелированный NU3J1S OPTIMUM</name>
         <description>Штуцер 1/2″В 20мм никелированный NU3J1S OPTIMUM&lt;br&gt;&lt;br&gt;Назначение: Прямое соединение трубопровода со шлангом&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;-Материал: Никельвана латунь (ЛС 59-1)&lt;br&gt;-Метод производства: Горячая объемная штамповка&lt;br&gt;-Качество: Cтандарт&lt;br&gt;-Соединение: 1/2″ Внутренняя резьба х 20мм&lt;br&gt;-Размеры ВхШхД, см: 2х4х2&lt;br&gt;-Вес, кг: 0,034&lt;br&gt;&lt;br&gt;Комплектация:&lt;br&gt;Штуцер 1/2″В 20мм никелированный NU3J1S OPTIMUM, шт: 1</description>
         <param name="Страна происхождения">Украина</param>
@@ -525314,7 +525314,7 @@ AIM - це відомий завод-виробник, що має високи�
         <personal_price>0.83</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>0</stock_quantity>
-        <main_stock_quantity>0</main_stock_quantity>
+        <main_stock_quantity>100</main_stock_quantity>
         <name>Штуцер 1/2″Н 8мм никелированный NU3D2S OPTIMUM</name>
         <description>Штуцер 1/2″Н 8мм никелированный NU3D2S OPTIMUM&lt;br&gt;&lt;br&gt;Назначение: Прямое соединение трубопровода со шлангом&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;-Материал: Никельвана латунь (ЛС 59-1)&lt;br&gt;-Метод производства: Горячая объемная штамповка&lt;br&gt;-Качество: Cтандарт&lt;br&gt;-Соединение: 1/2″ Наружная резьба х 8мм&lt;br&gt;-Размеры ВхШхД, см: 2х4х2&lt;br&gt;-Вес, кг: 0,026&lt;br&gt;&lt;br&gt;Комплектация:&lt;br&gt;Штуцер 1/2″Н 8мм никелированный NU3D2S OPTIMUM, шт: 1</description>
         <param name="Страна происхождения">Украина</param>
@@ -525340,7 +525340,7 @@ AIM - це відомий завод-виробник, що має високи�
         <personal_price>0.85</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>0</stock_quantity>
-        <main_stock_quantity>0</main_stock_quantity>
+        <main_stock_quantity>50</main_stock_quantity>
         <name>Штуцер 1/2″Н 10мм никелированный NU3E2S OPTIMUM</name>
         <description>Штуцер 1/2″Н 10мм никелированный NU3E2S OPTIMUM&lt;br&gt;&lt;br&gt;Назначение: Прямое соединение трубопровода со шлангом&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;-Материал: Никельвана латунь (ЛС 59-1)&lt;br&gt;-Метод производства: Горячая объемная штамповка&lt;br&gt;-Качество: Cтандарт&lt;br&gt;-Соединение: 1/2″ Наружная резьба х 10мм&lt;br&gt;-Размеры ВхШхД, см: 2х4х2&lt;br&gt;-Вес, кг: 0,028&lt;br&gt;&lt;br&gt;Комплектация:&lt;br&gt;Штуцер 1/2″Н 10мм никелированный NU3E2S OPTIMUM, шт: 1</description>
         <param name="Страна происхождения">Украина</param>
@@ -529120,7 +529120,7 @@ AIM - це відомий завод-виробник, що має високи�
         <personal_price>1.78</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>0</stock_quantity>
-        <main_stock_quantity>10</main_stock_quantity>
+        <main_stock_quantity>50</main_stock_quantity>
         <name>Заглушка 1 1/4″В никелированная под пломбу NC601P OPTIMUM</name>
         <description>Заглушка 1 1/4″В никелированная под пломбу NC601P OPTIMUM&lt;br&gt;&lt;br&gt;Назначение: Глушение трубопровода с пломбированием&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;-Материал: Никельвана латунь (ЛС 59-1)&lt;br&gt;-Метод производства: Горячая объемная штамповка&lt;br&gt;-Качество: Cтандарт&lt;br&gt;-Соединение: 1 1/4″ Внутренняя резьба&lt;br&gt;-Размеры ВхШхД, см: 5х2х5&lt;br&gt;-Вес, кг: 0,078&lt;br&gt;&lt;br&gt;Комплектация:&lt;br&gt;Заглушка 1 1/4″В никелированная под пломбу NC601P OPTIMUM , шт: 1</description>
         <param name="Страна происхождения">Украина</param>
@@ -529146,7 +529146,7 @@ AIM - це відомий завод-виробник, що має високи�
         <personal_price>4.69</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>0</stock_quantity>
-        <main_stock_quantity>10</main_stock_quantity>
+        <main_stock_quantity>50</main_stock_quantity>
         <name>Угольник 1″НН никелированный NL552S OPTIMUM</name>
         <description>Угольник 1″НН никелированный NL552S OPTIMUM&lt;br&gt;&lt;br&gt;Назначение: Угловое соединение трубопровода&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;-Материал: никелированная латунь (ЛС 59-1)&lt;br&gt;-Метод производства: Горячая объемная штамповка&lt;br&gt;-Качество: Стандарт&lt;br&gt;-Соединение: 1″ Наружная Резьба х 1″ Наружная Резьба&lt;br&gt;-Размеры ВхДхШ, мм: 41х55х55&lt;br&gt;-Вес, кг: 0,195&lt;br&gt;&lt;br&gt;Комплектация:&lt;br&gt;Угольник 1″НН никелированный NL552S OPTIMUM, шт: 1</description>
         <param name="Страна происхождения">Украина</param>
@@ -529224,7 +529224,7 @@ AIM - це відомий завод-виробник, що має високи�
         <personal_price>2.67</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>0</stock_quantity>
-        <main_stock_quantity>7</main_stock_quantity>
+        <main_stock_quantity>50</main_stock_quantity>
         <name>Муфта редукционная 1 1/4″х1″ВВ никелированная восьмигранная NM651O OPTIMUM</name>
         <description>Муфта редукционная 1 1/4″х1″ВВ никелированная восьмигранная NM651O OPTIMUM&lt;br&gt;&lt;br&gt;Назначение: Прямое соединение трубопровода&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;-Материал: Латунь (ЛС 59-1)&lt;br&gt;-Метод производства: Горячая объемная штамповка&lt;br&gt;-Качество: Cтандарт&lt;br&gt;-Соединение: 1 1/4″ Внутренняя резьба х 1″ Внутренняя резьба&lt;br&gt;-Размеры ВхШхД, мм:49х33х49&lt;br&gt;-Вес, кг: 0,125&lt;br&gt;&lt;br&gt;Комплектация:&lt;br&gt;Муфта редукционная 1 1/4″х1″ВВ никелированная восьмигранная NM651O OPTIMUM, шт: 1</description>
         <param name="Страна происхождения">Украина</param>
@@ -529250,7 +529250,7 @@ AIM - це відомий завод-виробник, що має високи�
         <personal_price>3.78</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>0</stock_quantity>
-        <main_stock_quantity>0</main_stock_quantity>
+        <main_stock_quantity>10</main_stock_quantity>
         <name>Муфта редукционная 1 1/2″х1″ВВ никелированная восьмигранная NM751O OPTIMUM</name>
         <description>Муфта редукционная 1 1/2″х1″ВВ никелированная восьмигранная NM751O OPTIMUM&lt;br&gt;&lt;br&gt;Назначение: Прямое соединение трубопровода&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;-Материал: Никельвана латунь (ЛС 59-1)&lt;br&gt;-Метод производства: Горячая объемная штамповка&lt;br&gt;-Качество: Cтандарт&lt;br&gt;-Соединение: 1 1/2″ Внутренняя резьба х 1″ Внутренняя резьба&lt;br&gt;-Размеры ВхШхД, мм: 58х33х58&lt;br&gt;-Вес, кг: 0,165&lt;br&gt;&lt;br&gt;Комплектация:&lt;br&gt;Муфта редукционная 1 1/2″х1″ВВ никелированная восьмигранная NM751O OPTIMUM, шт: 1</description>
         <param name="Страна происхождения">Украина</param>
@@ -529276,7 +529276,7 @@ AIM - це відомий завод-виробник, що має високи�
         <personal_price>5.03</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>0</stock_quantity>
-        <main_stock_quantity>10</main_stock_quantity>
+        <main_stock_quantity>50</main_stock_quantity>
         <name>Ниппель 2″НН никелированный NN882S OPTIMUM</name>
         <description>Ниппель 2″НН никелированный NN882S OPTIMUM&lt;br&gt;&lt;br&gt;Назначение: Прямое соединение трубопровода&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;-Материал: Никельвана латунь (ЛС 59-1)&lt;br&gt;-Метод производства: Горячая объемная штамповка&lt;br&gt;-Качество: Cтандарт&lt;br&gt;-Соединение: 2″ Наружная резьба х 2″ Наружная резьба&lt;br&gt;-Размеры ВхШхД, мм: 57х37х57&lt;br&gt;-Вес, кг: 0,205&lt;br&gt;&lt;br&gt;Комплектация:&lt;br&gt;Ниппель 2″НН никелированный NN882S OPTIMUM, шт: 1</description>
         <param name="Страна происхождения">Украина</param>
@@ -529354,7 +529354,7 @@ AIM - це відомий завод-виробник, що має високи�
         <personal_price>3.27</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>0</stock_quantity>
-        <main_stock_quantity>4</main_stock_quantity>
+        <main_stock_quantity>10</main_stock_quantity>
         <name>Редукционный переходник 1 1/2″х1 1/4″ВН никелированный восьмигранный NK763O OPTIMUM</name>
         <description>Редукционный переходник 1 1/2″х1 1/4″ВН никелированный восьмигранный NK763O OPTIMUM&lt;br&gt;&lt;br&gt;Назначение: Прямое соединение трубопровода&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;-Материал: Никельвана латунь (ЛС 59-1)&lt;br&gt;-Метод производства: Горячая объемная штамповка&lt;br&gt;-Качество: Cтандарт&lt;br&gt;-Соединение: 1 1/2″ Внутренняя резьба х 1 1/4″ Наружная резьба&lt;br&gt;-Размеры ВхШхД, мм: 57х34х57&lt;br&gt;-Вес, кг: 0,142&lt;br&gt;&lt;br&gt;Комплектация:&lt;br&gt;Редукционный переходник 1 1/2″х1 1/4″ВН никелированный восьмигранный NK763O OPTIMUM, шт: 1</description>
         <param name="Страна происхождения">Украина</param>
@@ -529567,7 +529567,7 @@ AIM - це відомий завод-виробник, що має високи�
         <personal_price>2.63</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>0</stock_quantity>
-        <main_stock_quantity>10</main_stock_quantity>
+        <main_stock_quantity>50</main_stock_quantity>
         <name>Футорка 1 1/4″х3/4″НВ никелированная NF643S OPTIMUM</name>
         <description>Футорка 1 1/4″х3/4″НВ никелированная NF643S OPTIMUM&lt;br&gt;&lt;br&gt;Назначение: Прямое соединение трубопровода&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;-Материал: Никельвана латунь (ЛС 59-1)&lt;br&gt;-Метод производства: Горячая объемная штамповка&lt;br&gt;-Качество: Cтандарт&lt;br&gt;-Соединение: 1 1/4″ Внешняя резьба х 3/4″ Внутренняя резьба&lt;br&gt;-Размеры ВхШхД, см: 6х3х6&lt;br&gt;-Вес, кг: 0,113&lt;br&gt;&lt;br&gt;Комплектация:&lt;br&gt;Футорка 1 1/4″х3/4″НВ никелированная NF643S OPTIMUM, шт: 1</description>
         <param name="Страна происхождения">Украина</param>
@@ -529619,7 +529619,7 @@ AIM - це відомий завод-виробник, що має високи�
         <personal_price>4.18</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>0</stock_quantity>
-        <main_stock_quantity>2</main_stock_quantity>
+        <main_stock_quantity>10</main_stock_quantity>
         <name>Футорка 2″х1 1/2″НН никелированная NF873S OPTIMUM</name>
         <description>Футорка 2″х1 1/2″НН никелированная NF873S OPTIMUM&lt;br&gt;&lt;br&gt;Назначение: Прямое соединение трубопровода&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;-Материал: Никельвана латунь (ЛС 59-1)&lt;br&gt;-Метод производства: Горячая объемная штамповка&lt;br&gt;-Качество: Стандарт&lt;br&gt;-Соединение: 2″ Наружная резьба х 1 1/2″ Внутренняя резьба&lt;br&gt;-Размеры ВхШхД, см: 6х3х6&lt;br&gt;-Вес, кг: 0,175&lt;br&gt;&lt;br&gt;Комплектация:&lt;br&gt;Футорка 2″х1 1/2″НН никелированная NF873S OPTIMUM, шт: 1</description>
         <param name="Страна происхождения">Украина</param>
@@ -531845,7 +531845,7 @@ AIM - це відомий завод-виробник, що має високи�
         <personal_price>2.11</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>0</stock_quantity>
-        <main_stock_quantity>10</main_stock_quantity>
+        <main_stock_quantity>50</main_stock_quantity>
         <name>Переходник редукционный 1 1/4″ х 3/4″ ВН никелированный восьмигранный NK643O OPTIMUM</name>
         <description>Переходник редукционный 1 1/4″ х 3/4″ ВН никелированный восьмигранный NK643O OPTIMUM&lt;br&gt;&lt;br&gt;Назначение: Прямое соединение трубопровода&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;-Материал: Никельвана латунь (ЛС 59-1)&lt;br&gt;-Метод производства: Горячая объемная штамповка&lt;br&gt;-Качество: Cтандарт&lt;br&gt;-Соединение: 1 1/4″ Внутренняя резьба х 3/4″ Наружная резьба&lt;br&gt;-Размеры ВхШхД, см: 5х3х5&lt;br&gt;-Вес, кг: 0,092&lt;br&gt;&lt;br&gt;Комплектация:&lt;br&gt;Переходник редукционный 1 1/4″ х 3/4″ ВН никелированный восьмигранный NK643O OPTIMUM, шт: 1</description>
         <param name="Страна происхождения">Украина</param>
@@ -542329,7 +542329,6 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="pH теплоносія">6,5 ÷ 8,5</param>
         <param name="Максимальний робочий тиск (бар)">46</param>
         <param name="Матеріал виробу">Алюміній та сталь</param>
-        <param name="Тиск (бар)">16,00</param>
         <param name="Тепловіддача (∆Т=70°С), Вт">173</param>
         <param name="Максимальна температура робочої рідини (°C)">110</param>
         <param name="Особливості">Тиск на розрив: &gt;55 бар</param>
