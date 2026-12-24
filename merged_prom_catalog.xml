@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<yml_catalog date="2026-12-23 20:58">
+<yml_catalog date="2026-12-24 02:01">
   <shop>
     <name>PlumberShop Suppliers Catalog</name>
     <company>Сантехник</company>
@@ -552281,8 +552281,8 @@ AIM - це відомий завод-виробник, що має високи�
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>KR6626</vendorCode>
         <param name="Од. в упак.">8</param>
-        <param name="Об'єм ящ.">0</param>
-        <param name="Вага ящ.">0</param>
+        <param name="Об'єм ящ.">0.082</param>
+        <param name="Вага ящ.">16.4</param>
         <param name="Висота до виливу (мм)">252</param>
         <param name="Висота змішувача (см)">36-40</param>
         <param name="Довжина виливу (см)">21-25</param>
@@ -582210,47 +582210,6 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Стиль">Класичний</param>
         <param name="Колір">Хром</param>
       </offer>
-      <offer id="f7938b8e-b3b7-4dc8-91b7-1e0f6b44a1c9" available="true">
-        <url>https://ol.partners/products/radiatori-opalennya/komplektuyuchi-do-radiatoriv/ventilniy-kran/ventil-radiatorniy-kutoviy-12x12-koer-kr905-kr2846</url>
-        <price>307.00</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>c5_271f5959-3c31-47d1-81a4-4ed3ce39cde4</categoryId>
-        <picture>https://ol.partners/Products/Photo/89A72B45-E6FF-4FB2-B79D-8CA7A7836638</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/f7938b8e-b3b7-4dc8-91b7-1e0f6b44a1c9/image_03_KR2846.jpg</picture>
-        <vendor>KOER</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
-        <name>Вентиль радіаторний кутовий 1/2x1/2 (Koer KR.905) (KR2846)</name>
-        <description>&lt;![CDATA[]]&gt;</description>
-        <vendorCode>KR2846</vendorCode>
-        <param name="Од. в упак.">64</param>
-        <param name="Об'єм ящ.">0.014</param>
-        <param name="Вага ящ.">12</param>
-        <param name="Країна бренду">Чехія</param>
-        <param name="Торгова марка">KOER</param>
-        <param name="Тип">Кутовий</param>
-        <param name="Модель">KR.905</param>
-        <param name="Призначення">Для опалення</param>
-        <param name="Тип виробу">Радіаторна арматура</param>
-        <param name="Вид виробу">Вентель регулюючий радіатора</param>
-        <param name="Гарантійний період (міс)">12</param>
-        <param name="Особливості">Допустимий згинальний момент на корпус вентиля: до 100 Н.м; Витрата через закритий вентиль при різниці тиску 1 кПа: 0 ? 5 см3/хв</param>
-        <param name="Макс. температура навколишнього середовища (°C)">55</param>
-        <param name="Максимальна температура робочої рідини (°C)">110</param>
-        <param name="Матеріал виробу">Латунь CW617N нікельована</param>
-        <param name="Мінімальна температура робочої рідини (°C)">0</param>
-        <param name="Тип приєднання">Різьбове</param>
-        <param name="Максимальний робочий тиск (бар)">10</param>
-        <param name="Максимальний тиск (бар)">15,00</param>
-        <param name="Робочий тиск (бар)">до 10</param>
-        <param name="A (мм)">49,00</param>
-        <param name="C (мм)">46,00</param>
-        <param name="B (мм)">21,50</param>
-        <param name="G (дюйм)">1/2</param>
-        <param name="Діаметр підключення (дюйм)">1/2</param>
-        <param name="Колір">Сталевий</param>
-        <param name="Покриття">Нікель</param>
-      </offer>
       <offer id="a9604fa7-c2af-4952-b40e-95795bf8e27a" available="false">
         <url>https://ol.partners/products/radiatori-opalennya/stalevi-radiatori/staleviy-radiator-koer-22x300x1400b-1786-vt-2117-kg-nizhnye-pidklyuchennya-z-termoklapanom-rad107</url>
         <price>7683.00</price>
@@ -582296,6 +582255,47 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Висота (мм)">300</param>
         <param name="Об'єм (л)">5,04</param>
         <param name="Колір">Білий (RAL 9016)</param>
+      </offer>
+      <offer id="f7938b8e-b3b7-4dc8-91b7-1e0f6b44a1c9" available="true">
+        <url>https://ol.partners/products/radiatori-opalennya/komplektuyuchi-do-radiatoriv/ventilniy-kran/ventil-radiatorniy-kutoviy-12x12-koer-kr905-kr2846</url>
+        <price>307.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>c5_271f5959-3c31-47d1-81a4-4ed3ce39cde4</categoryId>
+        <picture>https://ol.partners/Products/Photo/89A72B45-E6FF-4FB2-B79D-8CA7A7836638</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/f7938b8e-b3b7-4dc8-91b7-1e0f6b44a1c9/image_03_KR2846.jpg</picture>
+        <vendor>KOER</vendor>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
+        <name>Вентиль радіаторний кутовий 1/2x1/2 (Koer KR.905) (KR2846)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>KR2846</vendorCode>
+        <param name="Од. в упак.">64</param>
+        <param name="Об'єм ящ.">0.014</param>
+        <param name="Вага ящ.">12</param>
+        <param name="Країна бренду">Чехія</param>
+        <param name="Торгова марка">KOER</param>
+        <param name="Тип">Кутовий</param>
+        <param name="Модель">KR.905</param>
+        <param name="Призначення">Для опалення</param>
+        <param name="Тип виробу">Радіаторна арматура</param>
+        <param name="Вид виробу">Вентель регулюючий радіатора</param>
+        <param name="Гарантійний період (міс)">12</param>
+        <param name="Особливості">Допустимий згинальний момент на корпус вентиля: до 100 Н.м; Витрата через закритий вентиль при різниці тиску 1 кПа: 0 ? 5 см3/хв</param>
+        <param name="Макс. температура навколишнього середовища (°C)">55</param>
+        <param name="Максимальна температура робочої рідини (°C)">110</param>
+        <param name="Матеріал виробу">Латунь CW617N нікельована</param>
+        <param name="Мінімальна температура робочої рідини (°C)">0</param>
+        <param name="Тип приєднання">Різьбове</param>
+        <param name="Максимальний робочий тиск (бар)">10</param>
+        <param name="Максимальний тиск (бар)">15,00</param>
+        <param name="Робочий тиск (бар)">до 10</param>
+        <param name="A (мм)">49,00</param>
+        <param name="C (мм)">46,00</param>
+        <param name="B (мм)">21,50</param>
+        <param name="G (дюйм)">1/2</param>
+        <param name="Діаметр підключення (дюйм)">1/2</param>
+        <param name="Колір">Сталевий</param>
+        <param name="Покриття">Нікель</param>
       </offer>
       <offer id="880b2a42-b6ab-4c0b-bf19-a7ce57be6bda" available="true">
         <url>https://ol.partners/products/zapirnoregulyuyucha-armatura/krani/krani-kulovi/kran-kuloviy-koer-1-gshm-kr218-kr0028</url>
@@ -609858,8 +609858,8 @@ AIM - це відомий завод-виробник, що має високи�
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>KR6625</vendorCode>
         <param name="Од. в упак.">8</param>
-        <param name="Об'єм ящ.">0</param>
-        <param name="Вага ящ.">0</param>
+        <param name="Об'єм ящ.">0.082</param>
+        <param name="Вага ящ.">16.4</param>
         <param name="Висота до виливу (мм)">252</param>
         <param name="Висота змішувача (см)">36-40</param>
         <param name="Висота змішувача (мм)">371</param>
