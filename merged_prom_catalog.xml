@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<yml_catalog date="2026-12-25 18:04">
+<yml_catalog date="2026-12-25 23:37">
   <shop>
     <name>PlumberShop Suppliers Catalog</name>
     <company>Сантехник</company>
@@ -595119,6 +595119,43 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Довжина шланга підключення">120 см</param>
         <param name="Пропускна здатність (л/хв)">33,00</param>
       </offer>
+      <offer id="b37a4c89-ca81-4b69-9214-8e1193e9bdce" available="true">
+        <url>https://ol.partners/products/zapirnoregulyuyucha-armatura/krani/krani-kulovi/kran-kuloviy-gshv-koer-extreme-ke21540-1-12-fm-ruchka-vazhil-chervona-kr5754</url>
+        <price>1374.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>c5_85089059-b2ea-414c-a0f0-0cb7187f4e74</categoryId>
+        <picture>https://ol.partners/Products/Photo/161B9360-BC51-4018-B6A3-9D6816E28F6F</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/b37a4c89-ca81-4b69-9214-8e1193e9bdce/image_05.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/b37a4c89-ca81-4b69-9214-8e1193e9bdce/image_01.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/b37a4c89-ca81-4b69-9214-8e1193e9bdce/image_02.jpg</picture>
+        <vendor>KOER</vendor>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
+        <name>Кран кульовий ГШВ KOER EXTREME KE.215-40 - 1 1/2" FM ручка "важіль" червона (KR5754)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>KR5754</vendorCode>
+        <param name="Од. в упак.">8</param>
+        <param name="Об'єм ящ.">0.014</param>
+        <param name="Вага ящ.">9.3</param>
+        <param name="Матеріал виробу">Латунь</param>
+        <param name="Матеріал кульового затвора">Латунь</param>
+        <param name="Робоче середовище">Вода</param>
+        <param name="Тип з'єднання">Внутрішня-зовнішня</param>
+        <param name="Тип приєднання">Різьбове</param>
+        <param name="Максимальний робочий тиск (бар)">25</param>
+        <param name="Призначення">Перекриття потоку в системах водопостачання та опалення</param>
+        <param name="Модель">KE.215-40</param>
+        <param name="Серія">EXTREME</param>
+        <param name="Країна бренду">Чехія</param>
+        <param name="Торгова марка">KOER</param>
+        <param name="Тип">Прямий</param>
+        <param name="Тип виробу">Крани кульові</param>
+        <param name="Вид виробу">Кран кульовий для води</param>
+        <param name="Тип ручки">Важіль</param>
+        <param name="Колір">Сталевий</param>
+        <param name="Колір ручки / метелика">Червоний</param>
+        <param name="Діаметр підключення (дюйм)">1 1/2</param>
+      </offer>
       <offer id="c63e114f-5256-4f24-be53-1cde0143a9cc" available="true">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-vanni/zmishuvach-dlya-vanni-z-povorotnim-vilivom/zmishuvach-dlya-vanni-mixxus-premium-matis-006-euro-mi8262</url>
         <price>2996.00</price>
@@ -595170,43 +595207,6 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Загальна довжина (мм)">374</param>
         <param name="Довжина виливу (мм)">323</param>
         <param name="Довжина виливу (см)">31-35</param>
-      </offer>
-      <offer id="b37a4c89-ca81-4b69-9214-8e1193e9bdce" available="true">
-        <url>https://ol.partners/products/zapirnoregulyuyucha-armatura/krani/krani-kulovi/kran-kuloviy-gshv-koer-extreme-ke21540-1-12-fm-ruchka-vazhil-chervona-kr5754</url>
-        <price>1374.00</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>c5_85089059-b2ea-414c-a0f0-0cb7187f4e74</categoryId>
-        <picture>https://ol.partners/Products/Photo/161B9360-BC51-4018-B6A3-9D6816E28F6F</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/b37a4c89-ca81-4b69-9214-8e1193e9bdce/image_05.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/b37a4c89-ca81-4b69-9214-8e1193e9bdce/image_01.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/b37a4c89-ca81-4b69-9214-8e1193e9bdce/image_02.jpg</picture>
-        <vendor>KOER</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
-        <name>Кран кульовий ГШВ KOER EXTREME KE.215-40 - 1 1/2" FM ручка "важіль" червона (KR5754)</name>
-        <description>&lt;![CDATA[]]&gt;</description>
-        <vendorCode>KR5754</vendorCode>
-        <param name="Од. в упак.">8</param>
-        <param name="Об'єм ящ.">0.014</param>
-        <param name="Вага ящ.">9.3</param>
-        <param name="Матеріал виробу">Латунь</param>
-        <param name="Матеріал кульового затвора">Латунь</param>
-        <param name="Робоче середовище">Вода</param>
-        <param name="Тип з'єднання">Внутрішня-зовнішня</param>
-        <param name="Тип приєднання">Різьбове</param>
-        <param name="Максимальний робочий тиск (бар)">25</param>
-        <param name="Призначення">Перекриття потоку в системах водопостачання та опалення</param>
-        <param name="Модель">KE.215-40</param>
-        <param name="Серія">EXTREME</param>
-        <param name="Країна бренду">Чехія</param>
-        <param name="Торгова марка">KOER</param>
-        <param name="Тип">Прямий</param>
-        <param name="Тип виробу">Крани кульові</param>
-        <param name="Вид виробу">Кран кульовий для води</param>
-        <param name="Тип ручки">Важіль</param>
-        <param name="Колір">Сталевий</param>
-        <param name="Колір ручки / метелика">Червоний</param>
-        <param name="Діаметр підключення (дюйм)">1 1/2</param>
       </offer>
       <offer id="f929f53a-4def-4d51-9d1b-248a94db30c0" available="true">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-gigiyenichnogo-dushu/zmishuvach-dlya-gigiyenichnogo-dushu-vbudovaniy-koer-kb2303901-kolir-khrom-kr6672</url>
