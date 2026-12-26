@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<yml_catalog date="2026-12-26 10:43">
+<yml_catalog date="2026-12-26 17:05">
   <shop>
     <name>PlumberShop Suppliers Catalog</name>
     <company>Сантехник</company>
@@ -58111,7 +58111,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/3/6/36771/36771_5.jpg</picture>
         <name>Держатель для бумажных полотенец Qtap Pohodli 300 мм QTDR600BP Black (Pobut)</name>
         <model>QTDR600BP</model>
-        <quantity_in_stock>12</quantity_in_stock>
+        <quantity_in_stock>11</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00042874</vendorCode>
         <description>Держатель для бумажных полотенец Qtap Drzak na Rucniky DR600BP незаменим для применения в общественных местах и в быту для поддержания гигиены. Он изготовлен из пластика черного цвета. Загрузка листовых салфеток осуществляется непосредственно в корпус, который открывается при помощи ключа. Благодаря компактным габаритным размерам держатель можно разместить в любом удобном месте. Изделие крепится на стену шурупами, которые входят в комплект. Версия каталога: P9ECA</description>
@@ -409318,7 +409318,7 @@ ISO 2548
         <picture>https://b2b-sklad.com/storage/img/products/20479/2.jpeg</picture>
         <picture>https://b2b-sklad.com/storage/img/products/20479/3.jpeg</picture>
       <portal_category_id>13100633</portal_category_id></offer>
-      <offer id="20516" available="true">
+      <offer id="20516" available="">
         <currencyId>UAH</currencyId>
         <article>9694900304195133</article>
         <barcode>2880000205166</barcode>
@@ -409328,7 +409328,7 @@ ISO 2548
         <vendor>HOTEC</vendor>
         <personal_price>6.65</personal_price>
         <personal_currency>USD</personal_currency>
-        <stock_quantity>1</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <main_stock_quantity>50</main_stock_quantity>
         <name>Диспенсер для туалетной бумаги HOTEC 16.621a Stainless Steel</name>
         <description>Диспенсер (держатель) туалетной бумаги&lt;br&gt;&lt;br&gt;Технические характеристики&lt;br&gt;Артикул - 16.621&lt;br&gt;Размер: 132х85х65 мм&lt;br&gt;Толщина материала: 1.5 мм&lt;br&gt;Материал: пищевая нержавеющая сталь AISI 304&lt;br&gt;Покрытие: хром</description>
@@ -429809,7 +429809,7 @@ ISO 2548
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/2/5/25451/25451_2.jpg</picture>
         <name>Водяной блок Aquatronic (5604T14810A100)</name>
         <model>5604T14810A100</model>
-        <quantity_in_stock>5</quantity_in_stock>
+        <quantity_in_stock>4</quantity_in_stock>
         <vendor>Aquatronic</vendor>
         <vendorCode>SD00031548</vendorCode>
         <description>Водяной блок объединяет в себе две фунцкии - подача воды в теплообменник и воздействие на микропереключатель через резиновую мембрану. Таким образом формируется сигнал на плату управления о необходимости розжига горелки. Версия каталога: P9ECA</description>
@@ -627492,7 +627492,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Гарантія на деталі змішувача (міс)">12</param>
         <param name="Додаткові характеристики">З чорним силіконовим зливом</param>
       </offer>
-      <offer id="8dd6edaf-4749-4a4c-814f-e20b9ab194ce" available="false">
+      <offer id="8dd6edaf-4749-4a4c-814f-e20b9ab194ce" available="true">
         <url>https://ol.partners/products/radiatori-opalennya/stalevi-radiatori/radiator-trubchastiy-dizaynerskiy-koer-orbisuc318010bl-universalne-pidklyuchennya-kolir-chorniy-kr6574</url>
         <price>18816.00</price>
         <currencyId>UAH</currencyId>
@@ -627505,8 +627505,8 @@ AIM - це відомий завод-виробник, що має високи�
         <picture>https://cdn.olinfrastructure.com/productfile/8dd6edaf-4749-4a4c-814f-e20b9ab194ce/image_05.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/8dd6edaf-4749-4a4c-814f-e20b9ab194ce/image_03.jpg</picture>
         <vendor>KOER</vendor>
-        <stock_quantity>0</stock_quantity>
-        <availabilityStatus>Немає в наявності</availabilityStatus>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Малий залишок</availabilityStatus>
         <name>Радіатор трубчастий дизайнерський KOER ORBIS-UC3-180-10-BL універсальне підключення (Колір чорний) (KR6574)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>KR6574</vendorCode>
