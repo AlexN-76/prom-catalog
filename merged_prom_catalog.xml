@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<yml_catalog date="2026-12-25 23:37">
+<yml_catalog date="2026-12-26 03:43">
   <shop>
     <name>PlumberShop Suppliers Catalog</name>
     <company>Сантехник</company>
@@ -286862,7 +286862,7 @@
         <param name="Целевое назначение" unit="">Унитаз, биде</param>
         <param name="Подвод воды" unit="">нижний</param>
       </offer>
-      <offer id="rs4u53" selling_type="r" available="false">
+      <offer id="rs4u53" selling_type="r" available="true">
         <name>Сливной механизм однокнопочный + Поплавок с нижним подводом 1/2"  1/20</name>
         <name_ua>Зливний механізм однокнопковий + Поплавець з нижнім підведенням 1/2"  1/15</name_ua>
         <article>АБ 69.57.14.3</article>
@@ -286876,9 +286876,9 @@
         <typePrefix />
         <categoryId>c3_130</categoryId>
         <price>372.92</price>
-        <amount>0</amount>
-        <quantity_in_stock>0</quantity_in_stock>
-        <available>false</available>
+        <amount>1</amount>
+        <quantity_in_stock>1</quantity_in_stock>
+        <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/53/zzz69.57.14.jpg</picture>
         <vendor>Харківська арматура</vendor>
         <vendorCode>ТР-00000966</vendorCode>
@@ -287267,8 +287267,8 @@
         <typePrefix />
         <categoryId>c3_130</categoryId>
         <price>368.6</price>
-        <amount>38</amount>
-        <quantity_in_stock>38</quantity_in_stock>
+        <amount>36</amount>
+        <quantity_in_stock>36</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/215/zz68.54.jpg</picture>
         <vendor>Харківська арматура</vendor>
@@ -287428,8 +287428,8 @@
         <typePrefix />
         <categoryId>c3_130</categoryId>
         <price>275.68</price>
-        <amount>53</amount>
-        <quantity_in_stock>53</quantity_in_stock>
+        <amount>50</amount>
+        <quantity_in_stock>50</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/220/klapan-vypuska-asd-770000.jpg</picture>
         <vendor>Харківська арматура</vendor>
@@ -288073,8 +288073,8 @@
         <typePrefix />
         <categoryId>c3_544</categoryId>
         <price>518.53</price>
-        <amount>3</amount>
-        <quantity_in_stock>3</quantity_in_stock>
+        <amount>2</amount>
+        <quantity_in_stock>2</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/548/zzzzzzDSC04307.jpg</picture>
         <vendor>MILLZ</vendor>
@@ -288509,8 +288509,8 @@
         <typePrefix />
         <categoryId>c3_183</categoryId>
         <price>10017</price>
-        <amount>21</amount>
-        <quantity_in_stock>21</quantity_in_stock>
+        <amount>20</amount>
+        <quantity_in_stock>20</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/687/WC-LIFT-400_3.jpg</picture>
         <vendor>toНасоси</vendor>
@@ -289634,8 +289634,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_183</categoryId>
         <price>10671</price>
-        <amount>21</amount>
-        <quantity_in_stock>21</quantity_in_stock>
+        <amount>41</amount>
+        <quantity_in_stock>41</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/895/zzzzWC6001.jpg</picture>
         <vendor>toНасоси</vendor>
@@ -290227,50 +290227,6 @@ ISO 2548
         <param name="Покрытие" unit="">эмаль </param>
         <param name="Картридж смесителя" unit="">35 мм</param>
         <param name="Цвет смесителя" unit="">черный</param>
-      </offer>
-      <offer id="rs4u975" selling_type="r" available="false">
-        <name>Смеситель для умывальника MILLZ MRS-16-35-047 хром 1/10</name>
-        <name_ua>Змішувач для умивальника MILLZ MRS-16-35-047 хром 1/10</name_ua>
-        <article>MRS-16-35-047</article>
-        <barcode>2000000001005</barcode>
-        <uktzed>8481 80 11 00</uktzed>
-        <picture>https://rs4u.com.ua/gallery/product/original/975/000-MRS-16-35-047.jpg</picture>
-        <picture>https://rs4u.com.ua/gallery/product/original/975/zMRS-16-35-047.jpg</picture>
-        <picture>https://rs4u.com.ua/gallery/product/original/975/zzMRS-16-35-047.jpg</picture>
-        <picture>https://rs4u.com.ua/gallery/product/original/975/zzz_passport_guarantee.jpg</picture>
-        <picture>https://rs4u.com.ua/gallery/product/original/975/zzzzMRS-16-35-047.jpg</picture>
-        <keywords>мілз, міллз, змішувачі міллз, millz, змішувач для умивальника, змішувач на умивальник</keywords>
-        <currencyId>UAH</currencyId>
-        <portal_category_id>130103</portal_category_id>
-        <typePrefix />
-        <categoryId>c3_544</categoryId>
-        <price>819.61</price>
-        <amount>0</amount>
-        <quantity_in_stock>0</quantity_in_stock>
-        <available>false</available>
-        <picture>https://rs4u.com.ua/gallery/product/original/975/zzzzzzDSC04307.jpg</picture>
-        <vendor>MILLZ</vendor>
-        <vendorCode>00000022899</vendorCode>
-        <description>Смеситель из силумина для вашего умывальника. Устойчивое покрытие хром. Диаметр картриджа: 35 мм. Страна-производитель: Китай. Крепление гайка в комплекте. Гарантия на корпус смесителя 1 год. Смеситель продается в крепкой картонной коробке. Комплект поставки: смеситель, крепеж, инструкция, гарантийный талон. Во избежание царапин корпус смесителя упакован в зеленый тканевой мешочек. Проверенная модель, выверенный дизайн делают этот смеситель лидером покупателей.</description>
-        <description_ua>Змішувач із силуміну для вашого умивальника. Стійке покриття хром. Діаметр картриджа: 35 мм.  Країна виробник: Китай. Кріплення гайка в комплекті. Гарантія на корпус змішувача один рік. Змішувач продається в міцній картонній коробці. Комплект поставки: змішувач, кріплення, інструкція, гарантійний талон. Задля уникнення подряпин корпус змішувача упаковано в зелений тканинний мішечок. Перевірена модель, вивірений дизайн роблять цей змішувач фаворитом покупців.</description_ua>
-        <param name="Вместе с этим покупают 1" unit="" />
-        <param name="Торговая марка" unit="">MILLZ</param>
-        <param name="Страна" unit="">Китай</param>
-        <param name="Большая упаковка" unit="" />
-        <param name="Назначение" unit="">Вода</param>
-        <param name="Класc товара" unit="">Стандарт</param>
-        <param name="Материал изделия" unit="">Силумин</param>
-        <param name="Тип упаковки" unit="">Картон</param>
-        <param name="Гарантия" unit="">1 год</param>
-        <param name="Комплект поставки" unit="">крепежи, паспорт, гарантия</param>
-        <param name="Регистрация бренда" unit="">Украина</param>
-        <param name="Область применения смесителя" unit="">Умывальник</param>
-        <param name="Тип смесителя" unit="">Картриджный</param>
-        <param name="Тип механизма смешивания" unit="">Картридж</param>
-        <param name="Тип гусака" unit="">Литой</param>
-        <param name="Тип крепления смесителя" unit="">Гайка</param>
-        <param name="Покрытие" unit="">Хром</param>
-        <param name="Картридж смесителя" unit="">35 мм</param>
       </offer>
       <offer id="rs4u976" selling_type="r" available="true">
         <name>Душевая система MILLZ со смесителем MRS-40-SET-001 хром 1/4</name>
@@ -292503,7 +292459,7 @@ ISO 2548
         <param name="Тип подключения" unit="">ВВ</param>
         <param name="Диаметр крана" unit="">1"</param>
       </offer>
-      <offer id="rs4u3100" selling_type="r" available="false">
+      <offer id="rs4u3100" selling_type="r" available="true">
         <name>Кран шаровой 1/2" ВВ желтая бабочка с проточкой ASСO PN40  1/39</name>
         <name_ua>Кран кульовий 1/2" ВВ жовтий метелик,з проточкою ASСO PN40  1/39</name_ua>
         <article>NP-YB1</article>
@@ -292515,9 +292471,9 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_43</categoryId>
         <price>183.15</price>
-        <amount>0</amount>
-        <quantity_in_stock>0</quantity_in_stock>
-        <available>false</available>
+        <amount>3</amount>
+        <quantity_in_stock>3</quantity_in_stock>
+        <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/3100/DSC_0909_png_11.jpg</picture>
         <vendor>ASCO armatura</vendor>
         <vendorCode>00000018179</vendorCode>
@@ -293065,8 +293021,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_43</categoryId>
         <price>440.1</price>
-        <amount>34</amount>
-        <quantity_in_stock>34</quantity_in_stock>
+        <amount>29</amount>
+        <quantity_in_stock>29</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/3117/ZV_ascopn40.jpg</picture>
         <vendor>ASCO armatura</vendor>
@@ -294976,8 +294932,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_52</categoryId>
         <price>177.3</price>
-        <amount>506</amount>
-        <quantity_in_stock>506</quantity_in_stock>
+        <amount>498</amount>
+        <quantity_in_stock>498</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/3931/WHITE-PPR-AL-PPR.jpg</picture>
         <vendor>ASCO</vendor>
@@ -295013,8 +294969,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_52</categoryId>
         <price>79.65</price>
-        <amount>760</amount>
-        <quantity_in_stock>760</quantity_in_stock>
+        <amount>762</amount>
+        <quantity_in_stock>762</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/3947/WHITE-PPR-AL-PPR.jpg</picture>
         <vendor>ASCO</vendor>
@@ -295483,8 +295439,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_197</categoryId>
         <price>68.4</price>
-        <amount>25</amount>
-        <quantity_in_stock>25</quantity_in_stock>
+        <amount>22</amount>
+        <quantity_in_stock>22</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/4553/FORA_kartridzh-iz-polipropilenov.png</picture>
         <vendor>FORA</vendor>
@@ -297161,8 +297117,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_152</categoryId>
         <price>131.77</price>
-        <amount>3</amount>
-        <quantity_in_stock>3</quantity_in_stock>
+        <amount>2</amount>
+        <quantity_in_stock>2</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/8562/zz_gusak1.jpg</picture>
         <vendor>MILLZ</vendor>
@@ -297649,8 +297605,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_150</categoryId>
         <price>572.05</price>
-        <amount>14</amount>
-        <quantity_in_stock>14</quantity_in_stock>
+        <amount>24</amount>
+        <quantity_in_stock>24</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/9353/zzzzzz_shlang_konez.jpg</picture>
         <vendor>MILLZ</vendor>
@@ -297952,8 +297908,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_88</categoryId>
         <price>2248</price>
-        <amount>36</amount>
-        <quantity_in_stock>36</quantity_in_stock>
+        <amount>35</amount>
+        <quantity_in_stock>35</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/9677/0000-SStank.jpg</picture>
         <vendor>NO Brand</vendor>
@@ -299963,8 +299919,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_85</categoryId>
         <price>2073</price>
-        <amount>59</amount>
-        <quantity_in_stock>59</quantity_in_stock>
+        <amount>57</amount>
+        <quantity_in_stock>57</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/12129/zzzz_gayki.jpg</picture>
         <vendor>toНасоси</vendor>
@@ -300214,45 +300170,6 @@ ISO 2548
         <param name="Диаметр напорного патрубка, дюйм" unit="">1"</param>
         <param name="Максимально допустимое давление, бар" unit="">10</param>
         <param name="Тип питания" unit="">Сеть</param>
-      </offer>
-      <offer id="rs4u13003" selling_type="r" available="false">
-        <name>Смеситель для умывальника MILLZ MRS-52-40-011 хром 1/10</name>
-        <name_ua>Змішувач для умивальника MILLZ MRS-52-40-011 хром 1/10</name_ua>
-        <article>MRS-52-40-011</article>
-        <barcode>2000000016566</barcode>
-        <uktzed>8481 80 11 00</uktzed>
-        <picture>https://rs4u.com.ua/gallery/product/original/13003/0_MRS-52-40-011.jpg</picture>
-        <picture>https://rs4u.com.ua/gallery/product/original/13003/z_MRS-52-40-011.jpg</picture>
-        <picture>https://rs4u.com.ua/gallery/product/original/13003/zz_MRS-52-40-011.jpg</picture>
-        <picture>https://rs4u.com.ua/gallery/product/original/13003/zzz_passport_guarantee.jpg</picture>
-        <picture>https://rs4u.com.ua/gallery/product/original/13003/zzzzzz_shlang_cael.jpg</picture>
-        <picture>https://rs4u.com.ua/gallery/product/original/13003/zzzzzz_shlang_konez.jpg</picture>
-        <keywords>мілз, міллз, змішувачі міллз, millz, змішувач для умивальника, змішувач на умивальник</keywords>
-        <currencyId>UAH</currencyId>
-        <portal_category_id>130103</portal_category_id>
-        <typePrefix />
-        <categoryId>c3_544</categoryId>
-        <price>814.2</price>
-        <amount>0</amount>
-        <quantity_in_stock>0</quantity_in_stock>
-        <available>false</available>
-        <picture>https://rs4u.com.ua/gallery/product/original/13003/zzzzzz_umyv_box.jpg</picture>
-        <vendor>MILLZ</vendor>
-        <vendorCode>00000013952</vendorCode>
-        <description>Картриджный смеситель для умывальника, из силумина. Устойчивое покрытие хром. Страна-производитель: Китай. Крепление (шланги и гайка) в комплекте. Гарантия на корпус смесителя 1 год. Смеситель продается в крепкой картонной коробке. Комплект поставки: смеситель, крепеж, инструкция, гарантийный талон. Во избежание царапин корпус смесителя упакован в зеленый тканевой мешочек. Проверенная модель, выверенный дизайн делают этот смеситель лидером покупателей.</description>
-        <description_ua>Картриджний змішувач для умивальника із силуміну. Стійке покриття хром. Країна-виробник: Китай. Кріплення (шланги і гайка) в комплекті. Гарантія на корпус змішувача 1 рік. Змішувач продається в міцній картонній коробці. Комплект поставки: змішувач, кріплення, інструкція, гарантійний талон. Задля уникнення подряпин корпус змішувача упаковано в зелений тканинний мішечок. Перевірена модель, вивірений дизайн роблять цей змішувач фаворитом покупців.</description_ua>
-        <param name="Вместе с этим покупают 1" unit="" />
-        <param name="Вместе с этим покупают 2" unit="" />
-        <param name="Торговая марка" unit="">MILLZ</param>
-        <param name="Страна" unit="">Китай</param>
-        <param name="Большая упаковка" unit="" />
-        <param name="Класc товара" unit="">Стандарт</param>
-        <param name="Тип упаковки" unit="">Картон</param>
-        <param name="Гарантия" unit="">1 год</param>
-        <param name="Регистрация бренда" unit="">Украина</param>
-        <param name="Тип механизма смешивания" unit="">Картридж</param>
-        <param name="Покрытие" unit="">Хром</param>
-        <param name="Картридж смесителя" unit="">40 мм</param>
       </offer>
       <offer id="rs4u13570" selling_type="r" available="true">
         <name>Кранбукса латунная 180° MILLZ MRS-P-018 горячая вода 1/500</name>
@@ -302385,7 +302302,7 @@ ISO 2548
         <param name="Температура воды" unit="">Холодная вода</param>
         <param name="Диаметр трубы ПЭ" unit="">50</param>
       </offer>
-      <offer id="rs4u15325" selling_type="r" available="true">
+      <offer id="rs4u15325" selling_type="r" available="false">
         <name>Муфта наружная резьба МНР Ø50 х 1" 1/60</name>
         <name_ua>Муфта зовнішнє різьблення  МНР Ø50 х 1" 1/60</name_ua>
         <article>МНР 50 х 1"</article>
@@ -302399,9 +302316,9 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_449</categoryId>
         <price>102.34</price>
-        <amount>5</amount>
-        <quantity_in_stock>5</quantity_in_stock>
-        <available>true</available>
+        <amount>0</amount>
+        <quantity_in_stock>0</quantity_in_stock>
+        <available>false</available>
         <picture>https://rs4u.com.ua/gallery/product/original/15325/DSC_0191.jpg</picture>
         <vendor>SANTEHPLAST</vendor>
         <vendorCode>00000005897</vendorCode>
@@ -306634,8 +306551,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_451</categoryId>
         <price>84.67</price>
-        <amount>96</amount>
-        <quantity_in_stock>96</quantity_in_stock>
+        <amount>88</amount>
+        <quantity_in_stock>88</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/15480/troynik_komp_5.jpeg</picture>
         <vendor>SANTEHPLAST</vendor>
@@ -306758,8 +306675,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_450</categoryId>
         <price>196.84</price>
-        <amount>10</amount>
-        <quantity_in_stock>10</quantity_in_stock>
+        <amount>5</amount>
+        <quantity_in_stock>5</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/15489/zatyskne_kolino_22.jpeg</picture>
         <vendor>SANTEHPLAST</vendor>
@@ -307653,8 +307570,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_201</categoryId>
         <price>823.14</price>
-        <amount>75</amount>
-        <quantity_in_stock>75</quantity_in_stock>
+        <amount>74</amount>
+        <quantity_in_stock>74</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/17283/00gidrotek1.jpg</picture>
         <vendor>NO Brand</vendor>
@@ -307858,39 +307775,6 @@ ISO 2548
         <param name="Материал изделия" unit="">EPDM</param>
         <param name="Цвет" unit="">Черный</param>
         <param name="Регистрация бренда" unit="">Италия</param>
-      </offer>
-      <offer id="rs4u17648" selling_type="r" available="false">
-        <name>Держатель душа настенный MILLZ конусный MRS-P-023 хром 1/100</name>
-        <name_ua>Тримач душу настінний MILLZ конусний MRS-P-023 хром 1/100</name_ua>
-        <article>MRS-P-023</article>
-        <barcode>2000000018164</barcode>
-        <uktzed>3925 90 10 00</uktzed>
-        <picture>https://rs4u.com.ua/gallery/product/original/17648/00_trymach1.jpg</picture>
-        <picture>https://rs4u.com.ua/gallery/product/original/17648/x_trymach1.jpg</picture>
-        <keywords>мілз, міллз, комплектуючі міллз, комплектуючі millz, тримач душової лійки, тримач лійки настінний, тримач-кронштейн, тримач поворотний, кронштейн для лійки, тримач ручної лійки, тримач ручного душу, кронштейн для душа шарнірний</keywords>
-        <currencyId>UAH</currencyId>
-        <portal_category_id>13240219</portal_category_id>
-        <typePrefix />
-        <categoryId>c3_407</categoryId>
-        <price>163.3</price>
-        <amount>0</amount>
-        <quantity_in_stock>0</quantity_in_stock>
-        <available>false</available>
-        <picture>https://rs4u.com.ua/gallery/product/original/17648/z_trymach1.jpg</picture>
-        <vendor>MILLZ</vendor>
-        <vendorCode>00000014677</vendorCode>
-        <description>Держатель для душа конусный MILLZ сделан из металла и покрыт хромом, для придания дополнительного блеска и приятного внешнего вида. Ржаветь не будет. Крепится на саморезы и дюбеля, идущие в комплекте. Простое и практичное решение для душа. Страна производства: Китай. Монтаж: настенный.</description>
-        <description_ua>Тримач для душу конусний MILLZ зроблений з металу і покритий хромом, для додання додаткового блиску і приємного зовнішнього вигляду. Іржавіти не буде. Кріпиться на саморізи і дюбеля, які йдуть у комплекті. Просте і практичне рішення для душа. Країна виробництва: Китай. Монтаж: настінний.</description_ua>
-        <param name="Торговая марка" unit="">MILLZ</param>
-        <param name="Страна" unit="">Китай</param>
-        <param name="Большая упаковка" unit="" />
-        <param name="Класc товара" unit="">Стандарт</param>
-        <param name="Тип упаковки" unit="">Картон</param>
-        <param name="Гарантия" unit="">14 дней</param>
-        <param name="Регистрация бренда" unit="">Украина</param>
-        <param name="Вид комплектующего" unit="">Держатель для душа</param>
-        <param name="Тип механизма смешивания" unit="">Картридж</param>
-        <param name="Покрытие" unit="">Хром</param>
       </offer>
       <offer id="rs4u17659" selling_type="r" available="true">
         <name>Клапан обратного хода 3/4" латунный шток ASCO К2 16/160</name>
@@ -308328,8 +308212,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_129</categoryId>
         <price>243.45</price>
-        <amount>21</amount>
-        <quantity_in_stock>21</quantity_in_stock>
+        <amount>19</amount>
+        <quantity_in_stock>19</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/17742/ZN2105.jpg</picture>
         <vendor>K.K.-POL</vendor>
@@ -308378,7 +308262,7 @@ ISO 2548
         <param name="Тип упаковки" unit="">Полиэтилен</param>
         <param name="Подвод воды" unit="">боковой</param>
       </offer>
-      <offer id="rs4u17744" selling_type="r" available="true">
+      <offer id="rs4u17744" selling_type="r" available="false">
         <name>Поплавок с нижним подводом 1/2" K.K.-Pol 1/70</name>
         <name_ua>Поплавець з нижнім підведенням 1/2" K.K.-Pol 1/70</name_ua>
         <article>ZND/111</article>
@@ -308391,9 +308275,9 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_129</categoryId>
         <price>346.5</price>
-        <amount>2</amount>
-        <quantity_in_stock>2</quantity_in_stock>
-        <available>true</available>
+        <amount>0</amount>
+        <quantity_in_stock>0</quantity_in_stock>
+        <available>false</available>
         <picture>https://rs4u.com.ua/gallery/product/original/17744/ZND111.jpg</picture>
         <vendor>K.K.-POL</vendor>
         <vendorCode>00000018530</vendorCode>
@@ -308930,8 +308814,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_196</categoryId>
         <price>2618.79</price>
-        <amount>4</amount>
-        <quantity_in_stock>4</quantity_in_stock>
+        <amount>3</amount>
+        <quantity_in_stock>3</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/17823/kolba_atlas_8.jpeg</picture>
         <vendor>ATLAS</vendor>
@@ -309034,8 +308918,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_196</categoryId>
         <price>2648.89</price>
-        <amount>5</amount>
-        <quantity_in_stock>5</quantity_in_stock>
+        <amount>6</amount>
+        <quantity_in_stock>6</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/17825/kolba_atlas_10.jpeg</picture>
         <vendor>ATLAS</vendor>
@@ -316146,8 +316030,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_201</categoryId>
         <price>1190.93</price>
-        <amount>7</amount>
-        <quantity_in_stock>7</quantity_in_stock>
+        <amount>6</amount>
+        <quantity_in_stock>6</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/31945/hot_magnet_box.jpg</picture>
         <vendor>B METERS</vendor>
@@ -320303,8 +320187,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_72</categoryId>
         <price>58.5</price>
-        <amount>5</amount>
-        <quantity_in_stock>5</quantity_in_stock>
+        <amount>2</amount>
+        <quantity_in_stock>2</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/33881/000zagl_2.jpg</picture>
         <vendor>ASCO</vendor>
@@ -330405,8 +330289,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_89</categoryId>
         <price>6059</price>
-        <amount>10</amount>
-        <quantity_in_stock>10</quantity_in_stock>
+        <amount>9</amount>
+        <quantity_in_stock>9</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/36443/zzz_portal_cabel.jpg</picture>
         <vendor>FROG</vendor>
@@ -332528,8 +332412,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_96</categoryId>
         <price>5897.25</price>
-        <amount>55</amount>
-        <quantity_in_stock>55</quantity_in_stock>
+        <amount>54</amount>
+        <quantity_in_stock>54</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/36536/5.jpg</picture>
         <vendor>toНасоси</vendor>
@@ -332755,8 +332639,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_96</categoryId>
         <price>5814</price>
-        <amount>4</amount>
-        <quantity_in_stock>4</quantity_in_stock>
+        <amount>3</amount>
+        <quantity_in_stock>3</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/36538/000JET100.jpg</picture>
         <vendor>toНасоси</vendor>
@@ -335798,8 +335682,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_196</categoryId>
         <price>426.15</price>
-        <amount>26</amount>
-        <quantity_in_stock>26</quantity_in_stock>
+        <amount>25</amount>
+        <quantity_in_stock>25</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/37155/zzzzBOX.jpg</picture>
         <vendor>Tiger Filtration</vendor>
@@ -342641,8 +342525,8 @@ AIM - це відомий завод-виробник, що має високи�
         <typePrefix />
         <categoryId>c3_181</categoryId>
         <price>601</price>
-        <amount>73</amount>
-        <quantity_in_stock>73</quantity_in_stock>
+        <amount>72</amount>
+        <quantity_in_stock>72</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/37333/zzzzzzz_antyvibra_kut_0707.2023-004_zelena_birka.jpg</picture>
         <vendor>toНасоси</vendor>
@@ -342728,8 +342612,8 @@ AIM - це відомий завод-виробник, що має високи�
         <typePrefix />
         <categoryId>c3_181</categoryId>
         <price>399</price>
-        <amount>99</amount>
-        <quantity_in_stock>99</quantity_in_stock>
+        <amount>98</amount>
+        <quantity_in_stock>98</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/37335/zzz_antyvibra_priamyi_0707.2023-009_0707.2023-010_zelena_birka.jpg</picture>
         <vendor>toНасоси</vendor>
@@ -342913,8 +342797,8 @@ AIM - це відомий завод-виробник, що має високи�
         <typePrefix />
         <categoryId>c3_88</categoryId>
         <price>5329</price>
-        <amount>53</amount>
-        <quantity_in_stock>53</quantity_in_stock>
+        <amount>51</amount>
+        <quantity_in_stock>51</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/37373/zzbakblue-100L.jpg</picture>
         <vendor>toНасоси</vendor>
@@ -346611,8 +346495,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_124</categoryId>
         <price>238.12</price>
-        <amount>47</amount>
-        <quantity_in_stock>47</quantity_in_stock>
+        <amount>45</amount>
+        <quantity_in_stock>45</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/37667/zSM11000043.jpg</picture>
         <vendor>MILLZ</vendor>
@@ -346848,8 +346732,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_124</categoryId>
         <price>623.52</price>
-        <amount>5</amount>
-        <quantity_in_stock>5</quantity_in_stock>
+        <amount>4</amount>
+        <quantity_in_stock>4</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/37674/zSU27010243.jpg</picture>
         <vendor>MILLZ</vendor>
@@ -347059,8 +346943,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_123</categoryId>
         <price>246.84</price>
-        <amount>10</amount>
-        <quantity_in_stock>10</quantity_in_stock>
+        <amount>9</amount>
+        <quantity_in_stock>9</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/37680/zSR14000033.jpg</picture>
         <vendor>MILLZ</vendor>
@@ -347639,8 +347523,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_115</categoryId>
         <price>221.24</price>
-        <amount>32</amount>
-        <quantity_in_stock>32</quantity_in_stock>
+        <amount>35</amount>
+        <quantity_in_stock>35</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/37697/zNK5001CM00.jpg</picture>
         <vendor>MILLZ</vendor>
@@ -347695,7 +347579,7 @@ ISO 2548
         <param name="Тип упаковки" unit="">Полиэтилен</param>
         <param name="Регистрация бренда" unit="">Украина</param>
       </offer>
-      <offer id="rs4u37700" selling_type="r" available="true">
+      <offer id="rs4u37700" selling_type="r" available="false">
         <name>Гофротруба унитазная армированная 110/550мм для чугунной канализации MILLZ 1/30</name>
         <name_ua>Гофротруба унітазна армована 110/550мм для чавунної каналізації MILLZ 1/30</name_ua>
         <article>FA001032/55</article>
@@ -347712,9 +347596,9 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_115</categoryId>
         <price>245.12</price>
-        <amount>9</amount>
-        <quantity_in_stock>9</quantity_in_stock>
-        <available>true</available>
+        <amount>0</amount>
+        <quantity_in_stock>0</quantity_in_stock>
+        <available>false</available>
         <picture>https://rs4u.com.ua/gallery/product/original/37700/zFA001032_55.jpg</picture>
         <vendor>MILLZ</vendor>
         <vendorCode>ТР-00026794</vendorCode>
@@ -348021,8 +347905,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_129</categoryId>
         <price>211.4</price>
-        <amount>33</amount>
-        <quantity_in_stock>33</quantity_in_stock>
+        <amount>27</amount>
+        <quantity_in_stock>27</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/37708/zBE0R0207.jpg</picture>
         <vendor>MILLZ</vendor>
@@ -348244,8 +348128,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_130</categoryId>
         <price>619.3</price>
-        <amount>9</amount>
-        <quantity_in_stock>9</quantity_in_stock>
+        <amount>7</amount>
+        <quantity_in_stock>7</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/37711/zBK1R0710.jpg</picture>
         <vendor>MILLZ</vendor>
@@ -348908,8 +348792,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_124</categoryId>
         <price>632.5</price>
-        <amount>5</amount>
-        <quantity_in_stock>5</quantity_in_stock>
+        <amount>3</amount>
+        <quantity_in_stock>3</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/37718/zSM27020343.jpg</picture>
         <vendor>MILLZ</vendor>
@@ -348940,8 +348824,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_124</categoryId>
         <price>620.98</price>
-        <amount>14</amount>
-        <quantity_in_stock>14</quantity_in_stock>
+        <amount>12</amount>
+        <quantity_in_stock>12</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/37719/zSM27020243.jpg</picture>
         <vendor>MILLZ</vendor>
@@ -349443,8 +349327,8 @@ Kolo: Idol тощо.</description_ua>
         <typePrefix />
         <categoryId>c3_128</categoryId>
         <price>472</price>
-        <amount>38</amount>
-        <quantity_in_stock>38</quantity_in_stock>
+        <amount>33</amount>
+        <quantity_in_stock>33</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/37736/zzzzzzzHermes.jpg</picture>
         <vendor>MILLZ</vendor>
@@ -350151,8 +350035,8 @@ AIM - це відомий завод-виробник, що має високи�
         <typePrefix />
         <categoryId>c3_62</categoryId>
         <price>280.8</price>
-        <amount>27</amount>
-        <quantity_in_stock>27</quantity_in_stock>
+        <amount>19</amount>
+        <quantity_in_stock>19</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/37799/000amer_vnutr.jpg</picture>
         <vendor>ASCO</vendor>
@@ -355160,8 +355044,8 @@ AIM - це відомий завод-виробник, що має високи�
         <typePrefix />
         <categoryId>c3_153</categoryId>
         <price>582.03</price>
-        <amount>46</amount>
-        <quantity_in_stock>46</quantity_in_stock>
+        <amount>45</amount>
+        <quantity_in_stock>45</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/37985/yMRS-P-038_5.jpg</picture>
         <vendor>MILLZ</vendor>
@@ -355404,8 +355288,8 @@ AIM - це відомий завод-виробник, що має високи�
         <typePrefix />
         <categoryId>c3_152</categoryId>
         <price>393</price>
-        <amount>52</amount>
-        <quantity_in_stock>52</quantity_in_stock>
+        <amount>53</amount>
+        <quantity_in_stock>53</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/37992/yydraww.jpg</picture>
         <vendor>MILLZ</vendor>
@@ -355579,8 +355463,8 @@ AIM - це відомий завод-виробник, що має високи�
         <typePrefix />
         <categoryId>c3_155</categoryId>
         <price>181.34</price>
-        <amount>7</amount>
-        <quantity_in_stock>7</quantity_in_stock>
+        <amount>4</amount>
+        <quantity_in_stock>4</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/37997/yMRS-P-049_3.jpg</picture>
         <vendor>MILLZ</vendor>
@@ -357899,8 +357783,8 @@ AIM - це відомий завод-виробник, що має високи�
         <typePrefix />
         <categoryId>c3_43</categoryId>
         <price>230</price>
-        <amount>99</amount>
-        <quantity_in_stock>99</quantity_in_stock>
+        <amount>2</amount>
+        <quantity_in_stock>2</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/38122/DSC08880.jpg</picture>
         <vendor>ASCO armatura</vendor>
@@ -357941,8 +357825,8 @@ AIM - це відомий завод-виробник, що має високи�
         <typePrefix />
         <categoryId>c3_44</categoryId>
         <price>190</price>
-        <amount>37</amount>
-        <quantity_in_stock>37</quantity_in_stock>
+        <amount>32</amount>
+        <quantity_in_stock>32</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/38123/yyyy10.001.jpg</picture>
         <vendor>ASCO armatura</vendor>
@@ -358024,8 +357908,8 @@ AIM - це відомий завод-виробник, що має високи�
         <typePrefix />
         <categoryId>c3_44</categoryId>
         <price>190</price>
-        <amount>73</amount>
-        <quantity_in_stock>73</quantity_in_stock>
+        <amount>71</amount>
+        <quantity_in_stock>71</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/38125/yyy-10.007.jpg</picture>
         <vendor>ASCO armatura</vendor>
@@ -362258,8 +362142,8 @@ AIM - це відомий завод-виробник, що має високи�
         <typePrefix />
         <categoryId>c3_146</categoryId>
         <price>1701</price>
-        <amount>22</amount>
-        <quantity_in_stock>22</quantity_in_stock>
+        <amount>20</amount>
+        <quantity_in_stock>20</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/38375/liyka_4.jpg</picture>
         <vendor>MILLZ</vendor>
@@ -363188,8 +363072,8 @@ AIM - це відомий завод-виробник, що має високи�
         <typePrefix />
         <categoryId>c3_527</categoryId>
         <price>875</price>
-        <amount>6</amount>
-        <quantity_in_stock>6</quantity_in_stock>
+        <amount>7</amount>
+        <quantity_in_stock>7</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/38397/yyy-box.jpg</picture>
         <vendor>MILLZ</vendor>
@@ -363640,8 +363524,8 @@ AIM - це відомий завод-виробник, що має високи�
         <typePrefix />
         <categoryId>c3_146</categoryId>
         <price>1617</price>
-        <amount>48</amount>
-        <quantity_in_stock>48</quantity_in_stock>
+        <amount>46</amount>
+        <quantity_in_stock>46</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/38408/liyka_4.jpg</picture>
         <vendor>MILLZ</vendor>
@@ -363934,8 +363818,8 @@ AIM - це відомий завод-виробник, що має високи�
         <typePrefix />
         <categoryId>c3_147</categoryId>
         <price>1321</price>
-        <amount>12</amount>
-        <quantity_in_stock>12</quantity_in_stock>
+        <amount>22</amount>
+        <quantity_in_stock>22</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/38416/liyka_3.jpg</picture>
         <vendor>MILLZ</vendor>
@@ -363980,8 +363864,8 @@ AIM - це відомий завод-виробник, що має високи�
         <typePrefix />
         <categoryId>c3_146</categoryId>
         <price>1248</price>
-        <amount>17</amount>
-        <quantity_in_stock>17</quantity_in_stock>
+        <amount>37</amount>
+        <quantity_in_stock>37</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/38417/liyka_3.jpg</picture>
         <vendor>MILLZ</vendor>
@@ -364234,6 +364118,7 @@ AIM - це відомий завод-виробник, що має високи�
         <article>MZ-KTC1-168</article>
         <barcode>4823122432933</barcode>
         <uktzed>8481 80 11 00</uktzed>
+        <picture>https://rs4u.com.ua/gallery/product/original/38423/000-MZ-KTC1-168.jpg</picture>
         <picture>https://rs4u.com.ua/gallery/product/original/38423/DSC09954.jpg</picture>
         <picture>https://rs4u.com.ua/gallery/product/original/38423/yy-shl.jpg</picture>
         <keywords>MZ-KTC1-168, мілз, міллз, змішувачі міллз, millz, змішувач для умивальника, змішувач на умивальник</keywords>
@@ -367520,8 +367405,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_129</categoryId>
         <price>426.48</price>
-        <amount>67</amount>
-        <quantity_in_stock>67</quantity_in_stock>
+        <amount>66</amount>
+        <quantity_in_stock>66</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/38603/BE0R0407_607_807_1007.jpg</picture>
         <vendor>MILLZ</vendor>
@@ -368128,8 +368013,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_239</categoryId>
         <price>210.02</price>
-        <amount>87</amount>
-        <quantity_in_stock>87</quantity_in_stock>
+        <amount>88</amount>
+        <quantity_in_stock>88</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/38623/FT3140110-227.jpg</picture>
         <vendor>MILLZ</vendor>
@@ -368847,8 +368732,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_43</categoryId>
         <price>489</price>
-        <amount>99</amount>
-        <quantity_in_stock>99</quantity_in_stock>
+        <amount>28</amount>
+        <quantity_in_stock>28</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/38664/3-AS-MAX-012.jpg</picture>
         <vendor>ASCO armatura</vendor>
@@ -369397,8 +369282,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_183</categoryId>
         <price>4569</price>
-        <amount>24</amount>
-        <quantity_in_stock>24</quantity_in_stock>
+        <amount>23</amount>
+        <quantity_in_stock>23</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/38671/WQD.jpg</picture>
         <vendor>toНасоси</vendor>
@@ -370183,8 +370068,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_64</categoryId>
         <price>83.7</price>
-        <amount>28</amount>
-        <quantity_in_stock>28</quantity_in_stock>
+        <amount>18</amount>
+        <quantity_in_stock>18</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/38743/000kut-nak-gayka31001.jpg</picture>
         <vendor>ASCO</vendor>
@@ -459328,8 +459213,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_126</categoryId>
         <price>149.89</price>
-        <amount>42</amount>
-        <quantity_in_stock>42</quantity_in_stock>
+        <amount>40</amount>
+        <quantity_in_stock>40</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/17346/LN06.jpg</picture>
         <vendor>SANTEHPLAST</vendor>
@@ -459401,8 +459286,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_126</categoryId>
         <price>147.47</price>
-        <amount>37</amount>
-        <quantity_in_stock>37</quantity_in_stock>
+        <amount>34</amount>
+        <quantity_in_stock>34</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/17349/zLN02-01.jpg</picture>
         <vendor>SANTEHPLAST</vendor>
@@ -459471,8 +459356,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_126</categoryId>
         <price>168</price>
-        <amount>70</amount>
-        <quantity_in_stock>70</quantity_in_stock>
+        <amount>68</amount>
+        <quantity_in_stock>68</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/17352/zLN04-01.jpg</picture>
         <vendor>SANTEHPLAST</vendor>
@@ -459646,8 +459531,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_124</categoryId>
         <price>394.9</price>
-        <amount>32</amount>
-        <quantity_in_stock>32</quantity_in_stock>
+        <amount>31</amount>
+        <quantity_in_stock>31</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/17442/siffon3.jpeg</picture>
         <vendor>SANTEHPLAST</vendor>
@@ -459755,8 +459640,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_115</categoryId>
         <price>148.6</price>
-        <amount>34</amount>
-        <quantity_in_stock>34</quantity_in_stock>
+        <amount>41</amount>
+        <quantity_in_stock>41</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/18958/00AGU.jpg</picture>
         <vendor>SANTEHPLAST</vendor>
@@ -459789,8 +459674,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_115</categoryId>
         <price>108.55</price>
-        <amount>32</amount>
-        <quantity_in_stock>32</quantity_in_stock>
+        <amount>33</amount>
+        <quantity_in_stock>33</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/18959/AGU3.jpeg</picture>
         <vendor>SANTEHPLAST</vendor>
@@ -461558,8 +461443,8 @@ AIM - це відомий завод-виробник, що має високи�
         <typePrefix />
         <categoryId>c3_124</categoryId>
         <price>182.58</price>
-        <amount>34</amount>
-        <quantity_in_stock>34</quantity_in_stock>
+        <amount>35</amount>
+        <quantity_in_stock>35</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/37341/yy-syfon-tyulpan.jpg</picture>
         <vendor>SANTEHPLAST</vendor>
@@ -461588,8 +461473,8 @@ AIM - це відомий завод-виробник, що має високи�
         <typePrefix />
         <categoryId>c3_115</categoryId>
         <price>132.68</price>
-        <amount>95</amount>
-        <quantity_in_stock>95</quantity_in_stock>
+        <amount>65</amount>
+        <quantity_in_stock>65</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/37449/Goffra-sira.jpg</picture>
         <vendor>SANTEHPLAST</vendor>
@@ -462079,8 +461964,8 @@ AIM - це відомий завод-виробник, що має високи�
         <typePrefix />
         <categoryId>c3_43</categoryId>
         <price>753</price>
-        <amount>12</amount>
-        <quantity_in_stock>12</quantity_in_stock>
+        <amount>3</amount>
+        <quantity_in_stock>3</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/39025/yyhandle.jpg</picture>
         <vendor>ASCO armatura</vendor>
@@ -462120,8 +462005,8 @@ AIM - це відомий завод-виробник, що має високи�
         <typePrefix />
         <categoryId>c3_43</categoryId>
         <price>1123</price>
-        <amount>20</amount>
-        <quantity_in_stock>20</quantity_in_stock>
+        <amount>10</amount>
+        <quantity_in_stock>10</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/39026/yyhandle.jpg</picture>
         <vendor>ASCO armatura</vendor>
@@ -462160,8 +462045,8 @@ AIM - це відомий завод-виробник, що має високи�
         <typePrefix />
         <categoryId>c3_43</categoryId>
         <price>1797</price>
-        <amount>94</amount>
-        <quantity_in_stock>94</quantity_in_stock>
+        <amount>46</amount>
+        <quantity_in_stock>46</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/39027/yyhandle.jpg</picture>
         <vendor>ASCO armatura</vendor>
@@ -462516,8 +462401,8 @@ AIM - це відомий завод-виробник, що має високи�
         <typePrefix />
         <categoryId>c3_126</categoryId>
         <price>460.32</price>
-        <amount>24</amount>
-        <quantity_in_stock>24</quantity_in_stock>
+        <amount>25</amount>
+        <quantity_in_stock>25</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/39264/yyy_syfon_box.jpg</picture>
         <vendor>SANTEHPLAST</vendor>
@@ -462956,8 +462841,8 @@ AIM - це відомий завод-виробник, що має високи�
         <typePrefix />
         <categoryId>c3_126</categoryId>
         <price>317.76</price>
-        <amount>12</amount>
-        <quantity_in_stock>12</quantity_in_stock>
+        <amount>13</amount>
+        <quantity_in_stock>13</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/39270/yyy_syfon_box.jpg</picture>
         <vendor>SANTEHPLAST</vendor>
@@ -463419,8 +463304,8 @@ AIM - це відомий завод-виробник, що має високи�
         <typePrefix />
         <categoryId>c3_122</categoryId>
         <price>353.59</price>
-        <amount>12</amount>
-        <quantity_in_stock>12</quantity_in_stock>
+        <amount>10</amount>
+        <quantity_in_stock>10</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/39298/e0201.jpg</picture>
         <vendor>SANTEHPLAST</vendor>
