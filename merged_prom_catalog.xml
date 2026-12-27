@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<yml_catalog date="2026-12-27 07:56">
+<yml_catalog date="2026-12-27 15:00">
   <shop>
     <name>PlumberShop Suppliers Catalog</name>
     <company>Сантехник</company>
@@ -61683,7 +61683,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/3/9/39217/39217_7.jpg</picture>
         <name>Трап Qtap Dry Tile304-900 линейный с комбинированным затвором под плитку 900 мм</name>
         <model>QTDRYTILE304900</model>
-        <quantity_in_stock>77</quantity_in_stock>
+        <quantity_in_stock>76</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00045321</vendorCode>
         <description>Линейный трап под плитку Qtap Dry Tile304-900 длиной 900 мм позволяет сделать душ на уровне пола в просторной ванной комнате без поддона. Комбинированный затвор защищает от запахов из канализации, решетка 900&amp;#215;73 мм &amp;#8212; из нержавеющей стали, пропускная способность 50 л/мин. Решетку можно заполнить плиткой, чтобы трап почти слился с полом. Гарантия 60 месяцев. Версия каталога: P9ECA</description>
@@ -67753,7 +67753,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/3/9/39203/39203_4.jpg</picture>
         <name>Сиденье для душа Qtap Comfort CRM5035</name>
         <model>COMFCRM5035</model>
-        <quantity_in_stock>37</quantity_in_stock>
+        <quantity_in_stock>36</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00045307</vendorCode>
         <description>Откидное сиденье для душа Qtap Comfort CRM5035 изготовлено из качественной нержавеющей стали и прочного и безопасного ABS пластика. Данное изделие способно обеспечить дополнительный комфорт в гигиенических процедурах. Благодаря креплениям, входящим в комплектацию, монтаж сиденья не доставит лишних хлопот. Небольшие габариты и простой механизм погружения и поднятия &amp;#8211; несомненные преимущества данного изделия. Версия каталога: P9ECA</description>
@@ -75992,7 +75992,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/3/43394/43394_7.jpg</picture>
         <name>Набор для гигиенического душа со смесителем Lidz Aria 110 округлый LDARI110BLA43394 Black</name>
         <model>LDARI110BLA43394</model>
-        <quantity_in_stock>24</quantity_in_stock>
+        <quantity_in_stock>23</quantity_in_stock>
         <vendor>Lidz</vendor>
         <vendorCode>SD00049517</vendorCode>
         <description>Набор для гигиенического душа Lidz Aria 110 (LDARI110BLA43394) настенного монтажа. Однорычажный смеситель с картриджем 35 мм. Лейка круглой формы диаметром 25 мм, шланг 1500 мм с защитой от перекручивания. Материал &amp;#8212; нержавеющая сталь 304, цвет &amp;#8212; черный, поверхность матовая. Гарантия 20 лет. Версия каталога: P9ECA</description>
@@ -103366,7 +103366,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/6/46406/46406_6.jpg</picture>
         <name>Зеркало Lidz Nicole 600х850 настенное прямоугольное с закругленными углами LD78NI6085</name>
         <model>LD78NI6085</model>
-        <quantity_in_stock>80</quantity_in_stock>
+        <quantity_in_stock>79</quantity_in_stock>
         <vendor>Lidz</vendor>
         <vendorCode>SD00052530</vendorCode>
         <description>Зеркало для ванной Lidz Nicole (07.14) 600&amp;#215;850 мм, прямоугольное. Лаконичное зеркальное полотно без подсветки, крепится на шурупы. Гарантия 36 месяцев. Версия каталога: P9ECA</description>
@@ -174719,14 +174719,14 @@
         <param name="Тип изделия">Вентилятор</param>
         <param name="Версия каталога">P9ECA</param>
       <portal_category_id>13241102</portal_category_id></offer>
-      <offer id="SD00057615" available="true">
+      <offer id="SD00057615" available="">
         <price>1097</price>
         <currencyId>UAH</currencyId>
         <categoryId>c1_808</categoryId>
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/5/1/51491.jpg</picture>
         <name>Запчасть: Газо-водяной блок Aquatronic (5604T14810A11300)</name>
         <model>5604T14810A11300</model>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <vendor>Aquatronic</vendor>
         <vendorCode>SD00057615</vendorCode>
         <description>Сочетает в себе газовый и водяной блоки, обеспечивающие подачу воды в теплообменник, формирование сигнала на старт разжигания и подачу газа на горелку. Версия каталога: P9ECA</description>
@@ -177651,7 +177651,7 @@
         <name_ua>Кухонна мийка з нержавіючої сталі Valeso САТИН 6642 (0,8/180 мм)</name_ua>
         <name>Кухонная мойка из нержавеющей стали Valeso САТИН 6642 (0,8/180 мм)</name>
         <vendorCode>SP000044082</vendorCode>
-        <quantity_in_stock>47</quantity_in_stock>
+        <quantity_in_stock>48</quantity_in_stock>
         <country_of_origin>Китай</country_of_origin>
         <description>&lt;p&gt;Кухонная мойка VALESO 6642 – это оптимальное решение для кухни небольших и средних размеров. Лаконичный дизайн прямоугольной формы хорошо подходит разным интерьерам кухни, а вместительная чаша обеспечит удобное повседневное использование.&lt;br&gt;Мойка изготовлена ​​из экологически чистого материала – нержавеющей стали SUS 201. Материал обеспечивает стойкость к перепаду температур, отсутствие сколов при использовании. Вы можете выбрать матовую или поверхность с микродекором.&lt;br&gt;Поверхность металлической кухонной мойки VALESO не задерживает пятна, за ней легко ухаживать, на ней не остается следов от воздействия моющих средств.&lt;br&gt;Преимущества мойки VALESO 6642:&lt;br&gt;- доступная стоимость;&lt;br&gt;- низкий вес;&lt;br&gt;- легкость монтажа;&lt;br&gt;- не требует специального ухода.&lt;br&gt;Мойка имеет чашу глубиной 180 мм, способную вместить габаритную посуду.&lt;br&gt;Тип установки – врезная. Для монтажа мойки требуется ширина столешницы не менее 500 мм.&lt;br&gt;Комплектация мойки: сифон, крепеж.&lt;br&gt;Также у нас можно приобрести смеситель для этой мойки.&lt;/p&gt;</description>
         <description_ua>&lt;p&gt;Кухонна мийка VALESO 6642 це оптимальне рішення для кухні невеликих та середніх розмірів. Лаконічний дизайн прямокутної форми добре пасує різним інтер’єрам кухні, а містка чаша забезпечить зручне повсякденне використання. &lt;br&gt;Мийка виготовлена з екологічно чистого матеріалу – нержавіючої сталі SUS 201. Матеріал забезпечує стійкість до перепаду температур, відсутність сколів при використанні. Ви можете обрати матову чи поверхню з мікродекором.&lt;br&gt;Поверхня металевої кухонної мийки VALESO не затримує плями, її легко доглядати, на ній не залишається слідів від впливу мийних засобів.&lt;br&gt;Переваги мийки VALESO 6642:&lt;br&gt;-  доступна вартість;&lt;br&gt;- низька вага;&lt;br&gt;- легкість монтажу;&lt;br&gt;- не потребує спеціального догляду.&lt;br&gt;Мийка має чашу глибиною 180 мм, що здатна вмістити габаритний посуд. &lt;br&gt;Тип встановлення – врізна. Для монтажу мийки потрібна ширина стільниці не менше 500 мм.&lt;br&gt;Комплектація мийки: сифон, кріплення. &lt;br&gt;Також у нас можна придбати змішувач для цієї мийки.&lt;/p&gt;</description_ua>
@@ -182189,6 +182189,37 @@
         <param name_ua="Країна виробника">Китай</param>
         <param name_ua="Колір">нержавіюча сталь</param>
       <portal_category_id>130122</portal_category_id></offer>
+      <offer id="Pr16065" available="true">
+        <url>https://b2b.valeso.ua/catalog/16065</url>
+        <price>522.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>c2_Pr615</categoryId>
+        <picture>https://b2b.valeso.ua/uploads/cache/CatalogItems/CatalogItems16065/03cfd45640-1_resize_1200x1200.JPEG</picture>
+        <pickup>true</pickup>
+        <delivery>true</delivery>
+        <keywords />
+        <name_ua>Дозатор Platinum PVD чорний</name_ua>
+        <name>Дозатор Platinum PVD черный</name>
+        <vendorCode>SP000032524</vendorCode>
+        <quantity_in_stock>1</quantity_in_stock>
+        <country_of_origin>Китай</country_of_origin>
+        <param name="Ширина, мм">55</param>
+        <vendor>PLATINUM</vendor>
+        <param name="Матеріал">нержавіюча сталь з PVD покриттям + пластик</param>
+        <param name="Шт. в упаковці">1 шт.</param>
+        <param name="Колір виливу">чорний</param>
+        <param name="Об `єм, л">300</param>
+        <param name="Країна виробника">Китай</param>
+        <param name="Висота, мм">200</param>
+        <param name_ua="Ширина, мм">55</param>
+        <param name_ua="Бренд">PLATINUM</param>
+        <param name_ua="Матеріал">нержавіюча сталь з PVD покриттям + пластик</param>
+        <param name_ua="Шт. в упаковці">1 шт.</param>
+        <param name_ua="Колір виливу">чорний</param>
+        <param name_ua="Об `єм, л">300</param>
+        <param name_ua="Країна виробника">Китай</param>
+        <param name_ua="Висота, мм">200</param>
+      <portal_category_id>13240224</portal_category_id></offer>
       <offer id="Pr16068" available="true">
         <url>https://b2b.valeso.ua/catalog/16068</url>
         <price>526.00</price>
@@ -182357,7 +182388,7 @@
         <name_ua>Дозатор для рідкого мила VALESO (арт. 102)</name_ua>
         <name>Дозатор для жидкого мыла VALESO (арт. 102)</name>
         <vendorCode>SP000045324</vendorCode>
-        <quantity_in_stock>181</quantity_in_stock>
+        <quantity_in_stock>183</quantity_in_stock>
         <country_of_origin>Китай</country_of_origin>
         <param name="Матеріал">ABS</param>
         <param name="Шт. в упаковці">1 шт.</param>
@@ -182460,7 +182491,7 @@
         <name_ua>Дозатор для рідкого мила матовий чорний TM Valeso (арт. 103)</name_ua>
         <name>Дозатор для рідкого мила матовий чорний TM Valeso (арт. 103)</name>
         <vendorCode>SP000049905</vendorCode>
-        <quantity_in_stock>229</quantity_in_stock>
+        <quantity_in_stock>231</quantity_in_stock>
       <portal_category_id>13240224</portal_category_id></offer>
       <offer id="Pr53943" available="true">
         <url>https://b2b.valeso.ua/catalog/53943</url>
@@ -182628,7 +182659,7 @@
         <name_ua>102 арт. дозатор для рідкого мила TM Valeso (САФАРІ)</name_ua>
         <name>102 арт. дозатор для рідкого мила TM Valeso (САФАРІ)</name>
         <vendorCode>SP000051840</vendorCode>
-        <quantity_in_stock>4</quantity_in_stock>
+        <quantity_in_stock>5</quantity_in_stock>
       <portal_category_id>13240224</portal_category_id></offer>
       <offer id="Pr53957" available="true">
         <url>https://b2b.valeso.ua/catalog/53957</url>
@@ -183588,7 +183619,7 @@
         <name_ua>Коландер для кухонної мийки TM Valeso (чорний пластик)</name_ua>
         <name>Колландер для кухонной мойки TM Valeso (черный пластик)</name>
         <vendorCode>SP000049907</vendorCode>
-        <quantity_in_stock>6008</quantity_in_stock>
+        <quantity_in_stock>6010</quantity_in_stock>
         <country_of_origin>Китай</country_of_origin>
         <description>&lt;p&gt;Коландер TM Valeso арт. 2010 — практичный аксессуар для кухонной мойки, который помогает сделать ежедневные кухонные процессы удобнее. Подходит для мытья и сушки овощей, фруктов, зелени, посуды и других продуктов.&lt;/p&gt;
 &lt;p&gt;Конструкция состоит из прочных металлических стержней и черных пластиковых элементов. Коландер устанавливается на мойку, обеспечивая удобное размещение продуктов над чашей и свободный сток воды. Компактная конструкция не занимает лишнего места и легко очищается после использования.&lt;/p&gt;
@@ -183626,7 +183657,7 @@
         <name_ua>Коландер для кухонної мийки TM Valeso (сірий пластик) арт. 2011</name_ua>
         <name>Коландер для кухонної мийки TM Valeso (сірий пластик) арт. 2011</name>
         <vendorCode>SP000049908</vendorCode>
-        <quantity_in_stock>1622</quantity_in_stock>
+        <quantity_in_stock>1623</quantity_in_stock>
         <country_of_origin>Китай</country_of_origin>
         <vendor>VALESO</vendor>
         <param name="Матеріал">нержавіюча сталь SUS 304</param>
@@ -184192,7 +184223,7 @@
         <name_ua>Поличка для ванної кімнати VALESO NSM 025</name_ua>
         <name>Полочка для ванной комнаты VALESO NSM 025</name>
         <vendorCode>SP000049823</vendorCode>
-        <quantity_in_stock>88</quantity_in_stock>
+        <quantity_in_stock>89</quantity_in_stock>
         <country_of_origin>Китай</country_of_origin>
         <description>&lt;p&gt;Полка для ванной комнаты &lt;span style="background-color: #ffffff;color: #000000;font-family: Arial;font-size: 10pt;font-style: normal;font-weight: bold;line-height: 1.15;text-align: left;"&gt;VALESO NSM 025&lt;/span&gt; — это практичное и стильное решение для организации пространства в ванной комнате. Благодаря лаконичному дизайну и универсальной форме она гармонично вписывается как в современные, так и в классические интерьеры, обеспечивая удобное хранение необходимых аксессуаров и средств ухода.&lt;/p&gt;
 &lt;p&gt;Полка позволяет компактно разместить шампуни, гели для душа, косметические средства, мыло и другие необходимые принадлежности, помогая поддерживать порядок и комфорт в ванной комнате.&lt;/p&gt;
@@ -184305,7 +184336,7 @@
         <name_ua>NES-A218 поличка для ванної кімнати VALESO (кріплення двосторонній скотч)</name_ua>
         <name>NES-A218 поличка для ванної кімнати VALESO (кріплення двосторонній скотч)</name>
         <vendorCode>SP000053972</vendorCode>
-        <quantity_in_stock>20</quantity_in_stock>
+        <quantity_in_stock>21</quantity_in_stock>
       <portal_category_id>13018005</portal_category_id></offer>
       <offer id="Pr56221" available="true">
         <url>https://b2b.valeso.ua/catalog/56221</url>
@@ -184347,7 +184378,7 @@
         <name_ua>NES-A27 поличка двуярусна у ванну кімнату VALESO (хром, кріплення двосторонній скотч)</name_ua>
         <name>NES-A27 поличка двуярусна у ванну кімнату VALESO (хром, кріплення двосторонній скотч)</name>
         <vendorCode>SP000053975</vendorCode>
-        <quantity_in_stock>33</quantity_in_stock>
+        <quantity_in_stock>34</quantity_in_stock>
       <portal_category_id>13018005</portal_category_id></offer>
       <offer id="Pr45973" available="true">
         <url>https://b2b.valeso.ua/catalog/45973</url>
@@ -187337,6 +187368,92 @@
         <param name_ua="Матеріал">нержавіюча сталь</param>
         <param name_ua="Вид змішувача">двоважільний</param>
         <param name_ua="Підключення">до фільтру та водопроводу</param>
+        <param name_ua="Гарантія">1 рік</param>
+        <param name_ua="Країна виробника">Китай</param>
+      <portal_category_id>130103</portal_category_id></offer>
+      <offer id="Pr51860" available="true">
+        <url>https://b2b.valeso.ua/catalog/51860</url>
+        <price>2053.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>c2_Pr626</categoryId>
+        <picture>https://b2b.valeso.ua/uploads/cache/CatalogItems/CatalogItems51860/667b8549b9-1_resize_1200x1200.JPEG</picture>
+        <picture>https://b2b.valeso.ua/uploads/cache/CatalogItems/CatalogItems51860/55a20a698e-2_resize_1200x1200.JPEG</picture>
+        <picture>https://b2b.valeso.ua/uploads/cache/CatalogItems/CatalogItems51860/811a138e60-3_resize_1200x1200.JPEG</picture>
+        <pickup>true</pickup>
+        <delivery>true</delivery>
+        <keywords />
+        <name_ua>Кухонний змішувач VALESO KF62 PVD чорний</name_ua>
+        <name>Кухонный смеситель VALESO KF62 PVD чёрный</name>
+        <vendorCode>SP000049844</vendorCode>
+        <quantity_in_stock>2</quantity_in_stock>
+        <country_of_origin>Китай</country_of_origin>
+        <description>&lt;p&gt;&lt;span style="background-color: #ffffff;color: #000000;font-family: Arial;font-size: 10pt;font-style: normal;font-weight: bold;line-height: 1.15;text-align: left;"&gt;Кухонный смеситель VALESO KF62 PVD черный&lt;/span&gt; — стильное и практичное решение для современной кухни. Гибкий излив обеспечивает удобство в использовании, а черное PVD-покрытие придает смесителю элегантный вид.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p style="display:inline;"&gt;Модель: VALESO KF62&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p style="display:inline;"&gt;Цвет: черный&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p style="display:inline;"&gt;Покрытие: PVD черное&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p style="display:inline;"&gt;Высота смесителя: 410 мм&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p style="display:inline;"&gt;Высота в разогнутом состоянии: 570 мм&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p style="display:inline;"&gt;Высота от основания: 320 мм&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p style="display:inline;"&gt;Тип излива: гибкий&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;br&gt;&lt;/p&gt;</description>
+        <description_ua>&lt;p&gt;&lt;span style="background-color: #ffffff;color: #000000;font-family: Arial;font-size: 10pt;font-style: normal;font-weight: bold;line-height: 1.15;text-align: left;"&gt;Кухонний змішувач VALESO KF62 PVD чорний&lt;/span&gt; — стильне та практичне рішення для сучасної кухні. Гнучкий вилив забезпечує зручність у використанні, а чорне PVD-покриття надає змішувачу елегантного вигляду.&lt;/p&gt;
+&lt;p&gt;&lt;span style="background-color: #ffffff;color: #000000;font-family: Arial;font-size: 10pt;font-style: normal;font-weight: bold;line-height: 1.15;text-align: left;"&gt;Основні характеристики:&lt;/span&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p style="display:inline;"&gt;Модель: VALESO KF62&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p style="display:inline;"&gt;Колір: чорний&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p style="display:inline;"&gt;Покриття: PVD чорне&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p style="display:inline;"&gt;Висота змішувача: 410 мм&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p style="display:inline;"&gt;Висота у розігнутому стані: 570 мм&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p style="display:inline;"&gt;Висота від основи: 320 мм&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p style="display:inline;"&gt;Тип виливу: гнучкий&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;br&gt;&lt;/p&gt;</description_ua>
+        <vendor>VALESO</vendor>
+        <param name="Тип змішувача">змішувач кухонний</param>
+        <param name="Тип виливу">гнучкий</param>
+        <param name="Матеріал">нержавіюча сталь</param>
+        <param name="Висота від основи до носику, мм">320</param>
+        <param name="Вид змішувача">одноважільний</param>
+        <param name="Підключення">до водопроводу</param>
+        <param name="Гарантія">1 рік</param>
+        <param name="Країна виробника">Китай</param>
+        <param name_ua="Бренд">VALESO</param>
+        <param name_ua="Тип змішувача">змішувач кухонний</param>
+        <param name_ua="Тип виливу">гнучкий</param>
+        <param name_ua="Матеріал">нержавіюча сталь</param>
+        <param name_ua="Висота від основи до носику, мм">320</param>
+        <param name_ua="Вид змішувача">одноважільний</param>
+        <param name_ua="Підключення">до водопроводу</param>
         <param name_ua="Гарантія">1 рік</param>
         <param name_ua="Країна виробника">Китай</param>
       <portal_category_id>130103</portal_category_id></offer>
@@ -196286,7 +196403,7 @@
         <name_ua>Кухонна мийка 48*43 PVD чорна VALESO Handmade (3,0/1,0)</name_ua>
         <name>Кухонная мойка 48*43 PVD черная VALESO Handmade (3,0/1,0)</name>
         <vendorCode>SP000031238</vendorCode>
-        <quantity_in_stock>131</quantity_in_stock>
+        <quantity_in_stock>132</quantity_in_stock>
         <country_of_origin>Китай</country_of_origin>
         <description>&lt;p&gt;&lt;span style="background-color: #ffffff;color: #000000;font-family: Arial;font-size: 10pt;font-style: normal;font-weight: bold;line-height: 1.15;text-align: left;"&gt;Премиальная кухонная мойка VALESO Handmade — стиль и надежность&lt;/span&gt;&lt;/p&gt;
 &lt;p&gt;Мойка VALESO серии Handmade — это идеальное решение для современной кухни, где ценятся строгие линии и высокое качество материалов. Благодаря черному PVD-покрытию, поверхность не только выглядит роскошно, но и обладает дополнительной защитой от царапин и температурных воздействий.&lt;/p&gt;
@@ -199408,7 +199525,7 @@
         <name_ua>Кухонна мийка 60*45 нержавійка DÉCOR VALESO Handmade (3.0/1.0)</name_ua>
         <name>Кухонная мойка 60*45 нержавейка DÉCOR VALESO Handmade (3.0/1.0)</name>
         <vendorCode>SP000035639</vendorCode>
-        <quantity_in_stock>167</quantity_in_stock>
+        <quantity_in_stock>168</quantity_in_stock>
         <country_of_origin>Китай</country_of_origin>
         <description>&lt;p&gt;Стильная и практичная кухонная мойка 60*45 DÉCOR VALESO Handmade в классическом цвете нержавеющей стали станет надежным и функциональным элементом вашей кухни. Изделие изготовлено из высококачественной нержавеющей стали с особой текстурированной поверхностью DÉCOR, которая эффективно маскирует мелкие царапины и следы от воды. Усиленная толщина материала 3.0/1.0 мм гарантирует исключительную надежность, прочность и устойчивость к деформациям для максимального комфорта в ежедневном использовании.&lt;/p&gt;</description>
         <description_ua>&lt;p&gt;Стильна та практична кухонна мийка 60*45 DÉCOR VALESO Handmade у класичному кольорі нержавіючої сталі стане надійним і функціональним елементом вашої кухні. Виріб виготовлено з високоякісної нержавіючої сталі з особливою текстурованою поверхнею DÉCOR, яка ефективно приховує дрібні подряпини та сліди від води. Посилена товщина матеріалу 3.0/1.0 мм гарантує виняткову надійність, міцність і стійкість до деформацій для максимального комфорту під час щоденного використання.&lt;/p&gt;</description_ua>
@@ -202601,7 +202718,7 @@
         <name_ua>Кухонна мийка PVD чорна 44*44 VALESO Handmade монтаж під стільницю (3.0/0.8)</name_ua>
         <name>Кухонная мойка PVD черная 44*44 VALESO Handmade монтаж под столешницу (3.0/0.8)</name>
         <vendorCode>SP000045061</vendorCode>
-        <quantity_in_stock>37</quantity_in_stock>
+        <quantity_in_stock>38</quantity_in_stock>
         <country_of_origin>Китай</country_of_origin>
         <description>&lt;p&gt;&lt;span style="font-weight: bold;"&gt;Кухонная мойка PVD черная 44*44 VALESO Handmade монтаж под столешницу (3.0/0.8)&lt;/span&gt;&lt;/p&gt;
 &lt;p&gt;Мойка изготовлена из высококачественной нержавеющей стали SUS 201 с PVD покрытием, что обеспечивает ее долговечность, устойчивость к коррозии и элегантный внешний вид. &lt;br&gt;Общий размер мойки составляет 440х440х215 мм, что позволяет удобно расположить ее под столешницей. &lt;br&gt;Размер чаши 390x390x215 мм предоставляет достаточно пространства для мытья посуды.&lt;br&gt;Толщина стали 3.0 - 0.8.&lt;br&gt;Мойка не имеет дополнительных отверстий, что позволяет вам самостоятельно выбрать оптимальное расположение смесителя и других аксессуаров, делая ее универсальным решением для любой кухни.&lt;br&gt;Врезная конструкция под столешницу придает кухне современный и аккуратный вид, сохраняя больше рабочего пространства на столешнице и облегчая уборку.&lt;br&gt;&lt;span style="font-weight: bold;"&gt;Вместе с мойкой вы получаете:&lt;/span&gt;&lt;br&gt;Сифон&lt;br&gt;Крепление&lt;br&gt;Заказывайте эту мойку уже сегодня и превратите вашу кухню в настоящее место комфорта и удобства!&lt;br&gt;&lt;/p&gt;
@@ -202748,7 +202865,7 @@
         <name_ua>Кухонна мийка PVD чорна 58*43 VALESO Handmade монтаж під стільницю (3.0/0.8)</name_ua>
         <name>Кухонная мойка PVD черная 58*43 VALESO Handmade монтаж под столешницу (3.0/0.8)</name>
         <vendorCode>SP000045063</vendorCode>
-        <quantity_in_stock>58</quantity_in_stock>
+        <quantity_in_stock>59</quantity_in_stock>
         <country_of_origin>Китай</country_of_origin>
         <description>&lt;p&gt;&lt;span style="font-weight: bold;"&gt;Кухонная мойка PVD черная 58*43 VALESO Handmade монтаж под столешницу (3.0/0.8)&lt;/span&gt;&lt;/p&gt;
 &lt;p&gt;Мойка изготовлена из высококачественной нержавеющей стали SUS 201 с PVD покрытием, что обеспечивает ее долговечность, устойчивость к коррозии и элегантный внешний вид. &lt;br&gt;Общий размер мойки составляет 580х430х220 мм, что позволяет удобно расположить ее под столешницей. &lt;br&gt;Размер чаши 530*380*220 мм предоставляет достаточно пространства для мытья посуды.&lt;br&gt;Толщина стали 3.0 - 0.8.&lt;br&gt;Мойка не имеет дополнительных отверстий, что позволяет вам самостоятельно выбрать оптимальное расположение смесителя и других аксессуаров, делая ее универсальным решением для любой кухни.&lt;br&gt;Врезная конструкция под столешницу придает кухне современный и аккуратный вид, сохраняя больше рабочего пространства на столешнице и облегчая уборку.&lt;br&gt;&lt;span style="font-weight: bold;"&gt;Вместе с мойкой вы получаете:&lt;/span&gt;&lt;br&gt;Сифон&lt;br&gt;Крепление&lt;br&gt;Заказывайте эту мойку уже сегодня и превратите вашу кухню в настоящее место комфорта и удобства!&lt;br&gt;&lt;/p&gt;
@@ -213482,7 +213599,7 @@
         <name_ua>Гранітна мийка для кухні VALESO INTENSO 6550 матова Сафарі</name_ua>
         <name>Гранитная мойка для кухни VALESO INTENSO 6550 матовая Сафари</name>
         <vendorCode>SP000046822</vendorCode>
-        <quantity_in_stock>3</quantity_in_stock>
+        <quantity_in_stock>4</quantity_in_stock>
         <country_of_origin>Україна</country_of_origin>
         <description>&lt;p&gt;&lt;span style="background-color: #ffffff;color: #000000;font-family: Times New Roman;font-size: 12pt;font-style: normal;font-weight: normal;line-height: 1.15;"&gt;  &lt;/span&gt;&lt;/p&gt;
 &lt;p&gt;&lt;span style="background-color: #ffffff;color: #000000;font-family: Arial;font-size: 12pt;font-style: normal;font-weight: normal;line-height: 1.15;"&gt;Гранитная мойка для кухни &lt;/span&gt;&lt;span style="background-color: #ffffff;color: #000000;font-family: Calibri;font-size: 12pt;font-style: normal;font-weight: normal;line-height: 1.15;"&gt;6550 INTENSO&lt;/span&gt;&lt;span style="background-color: #ffffff;color: #000000;font-family: Calibri;font-size: 12pt;font-style: normal;font-weight: normal;line-height: 1.15;"&gt; украинского бренда VALESO - это стильная, врезная, квадратная мойка, которая отлично своим видом дополнит дизайн вашей кухни. &lt;/span&gt;&lt;/p&gt;
@@ -282658,7 +282775,7 @@
         <name_ua>56 В NESP (3008 А) змішувач VALESO САФАРІ</name_ua>
         <name>56 В NESP (3008 А) змішувач VALESO САФАРІ</name>
         <vendorCode>SP000047938</vendorCode>
-        <quantity_in_stock>15</quantity_in_stock>
+        <quantity_in_stock>16</quantity_in_stock>
       <portal_category_id>130103</portal_category_id></offer>
       <offer id="Pr49920" available="true">
         <url>https://b2b.valeso.ua/catalog/49920</url>
@@ -453404,6 +453521,131 @@ ISO 2548
         <param name_ua="Товщина сталі, мм">3,0 - 1,0</param>
         <param name_ua="Особливості мийки">отвір під змішувач та дозатор + підставка для ножів + дозатор</param>
       <portal_category_id>1302</portal_category_id></offer>
+      <offer id="Pr57690" available="true">
+        <url>https://b2b.valeso.ua/catalog/57690</url>
+        <price>5462.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>c2_Pr631</categoryId>
+        <picture>https://b2b.valeso.ua/uploads/cache/CatalogItems/CatalogItems57690/2a5cfb0e9b-1_resize_1200x1200.JPEG</picture>
+        <picture>https://b2b.valeso.ua/uploads/cache/CatalogItems/CatalogItems57690/89b8e9ac11-3_resize_1200x1200.JPEG</picture>
+        <picture>https://b2b.valeso.ua/uploads/cache/CatalogItems/CatalogItems57690/ea2bf1bffa-2_resize_1200x1200.JPEG</picture>
+        <picture>https://b2b.valeso.ua/uploads/cache/CatalogItems/CatalogItems57690/302ae485f9-4_resize_1200x1200.JPEG</picture>
+        <picture>https://b2b.valeso.ua/uploads/cache/CatalogItems/CatalogItems57690/c07b2ac22d-5_resize_1200x1200.JPEG</picture>
+        <pickup>true</pickup>
+        <delivery>true</delivery>
+        <keywords>мийка нержавійка, мийка на кухню, купити мийку на кухню</keywords>
+        <name_ua>Кухонна мийка 50х50 PVD GOLD BRUSHED Valeso Handmade (сифон круглий, 3,0/1,0)</name_ua>
+        <name>Кухонная мойка 50х50 PVD GOLD BRUSHED Valeso Handmade (сифон круглый, 3,0/1,0)</name>
+        <vendorCode>SP000055416</vendorCode>
+        <quantity_in_stock>7</quantity_in_stock>
+        <country_of_origin>Китай</country_of_origin>
+        <description>&lt;p&gt;&lt;span style="font-weight: bold;"&gt;Кухонная мойка 50х50 PVD GOLD BRUSHED Valeso Handmade (сифон круглый, 3,0/1,0)&lt;/span&gt; в роскошном цвете шлифованного золота — идеальное сочетание современного дизайна, функциональности и практичности. Изготовлена из нержавеющей стали с декоративным PVD-покрытием, которое обеспечивает привлекательный внешний вид и повышенную устойчивость к коррозии и повседневному износу.&lt;/p&gt;
+&lt;p&gt;Шлифованная поверхность с благородным золотистым оттенком придаёт мойке особую элегантность, делает мелкие царапины менее заметными и гармонично дополняет интерьер современной кухни.&lt;/p&gt;
+&lt;p&gt;&lt;span style="background-color: #ffffff;color: #000000;font-family: Arial;font-size: 10pt;font-style: normal;font-weight: bold;line-height: 1.15;text-align: left;"&gt;Характеристики:&lt;/span&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p style="display:inline;"&gt;Производитель: VALESO&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p style="display:inline;"&gt;Серия: DECOR Handmade&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p style="display:inline;"&gt;Размер мойки: 500×500х225 мм&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p style="display:inline;"&gt;&lt;span&gt;Размер чаши: 452х402х225 мм&lt;/span&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p style="display:inline;"&gt;Материал: нержавеющая сталь&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p style="display:inline;"&gt;Толщина металла: 3,0/1,0 мм&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p style="display:inline;"&gt;Покрытие: PVD&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p style="display:inline;"&gt;Цвет: GOLD BRUSHED&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;br&gt;&lt;/p&gt;</description>
+        <description_ua>&lt;p&gt;&lt;span style="font-weight: bold;"&gt;Кухонна мийка 50х50 PVD GOLD BRUSHED Valeso Handmade (сифон круглий, 3,0/1,0)&lt;/span&gt; у розкішному кольорі шліфованого золота — ідеальне поєднання сучасного дизайну, функціональності та практичності. Виготовлена з нержавіючої сталі з декоративним PVD-покриттям, яке забезпечує привабливий зовнішній вигляд та підвищену стійкість до корозії й повсякденного зношування.&lt;/p&gt;
+&lt;p&gt;Шліфована поверхня з благородним золотистим відтінком надає мийці особливої елегантності, робить дрібні подряпини менш помітними та гармонійно доповнює інтер'єр сучасної кухні.&lt;/p&gt;
+&lt;p&gt;&lt;span style="background-color: #ffffff;color: #000000;font-family: Arial;font-size: 10pt;font-style: normal;font-weight: bold;line-height: 1.15;text-align: left;"&gt;Характеристики:&lt;/span&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p style="display:inline;"&gt;Виробник: VALESO&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p style="display:inline;"&gt;Серія: DECOR Handmade&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p style="display:inline;"&gt;Розмір мийки: 500×500х225 мм&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p style="display:inline;"&gt;&lt;span&gt;Розмір чаші: 452х402х225 мм&lt;/span&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p style="display:inline;"&gt;Матеріал: нержавіюча сталь&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p style="display:inline;"&gt;Товщина металу: 3,0/1,0 мм&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p style="display:inline;"&gt;Покриття: PVD&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p style="display:inline;"&gt;Колір: GOLD BRUSHED&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;br&gt;&lt;/p&gt;</description_ua>
+        <param name="Колір мийки">Золото</param>
+        <param name="Фактура поверхні">brush</param>
+        <vendor>VALESO</vendor>
+        <param name="Матеріал">нержавіюча сталь SUS 201</param>
+        <param name="Ширина мийки, мм">500</param>
+        <param name="Глибина мийки, мм">500</param>
+        <param name="Тип встановлення">універсальна (на стільницю, під стільницю, в рівень зі стільницею)</param>
+        <param name="Товщина сталі, мм">3,0 - 1,0</param>
+        <param name="Наявність чаші/ робочої поверхні (сушки)">одна основна чаша без сушки</param>
+        <param name="Форма мийки">квадратна</param>
+        <param name="Ширина шафи для монтажу, мм">від 500</param>
+        <param name="Тип мийки">врізна</param>
+        <param name="Комплектація до мийки">сифон,дозатор,кріплення</param>
+        <param name="Глибина основної чаші, мм">225</param>
+        <param name="Сифон">підходить євросифон (широка горловина, 110 мм)</param>
+        <param name="Особливості мийки">отвір під змішувач та дозатор</param>
+        <param name="Гарантія">1 рік</param>
+        <param name="Розташування чаші">центральна</param>
+        <param name="Розмір додаткової чаші, мм">відсутня</param>
+        <param name="Перелив">верхній</param>
+        <param name="Глибина додаткової чаші, мм">відсутня</param>
+        <param name="Розмір мийки (ШхГхВ), мм">500х500х225</param>
+        <param name="Країна виробника">Китай</param>
+        <param name_ua="Колір мийки">Золото</param>
+        <param name_ua="Фактура поверхні">brush</param>
+        <param name_ua="Бренд">VALESO</param>
+        <param name_ua="Матеріал">нержавіюча сталь SUS 201</param>
+        <param name_ua="Ширина мийки, мм">500</param>
+        <param name_ua="Глибина мийки, мм">500</param>
+        <param name_ua="Тип встановлення">універсальна (на стільницю, під стільницю, в рівень зі стільницею)</param>
+        <param name_ua="Товщина сталі, мм">3,0 - 1,0</param>
+        <param name_ua="Наявність чаші/ робочої поверхні (сушки)">одна основна чаша без сушки</param>
+        <param name_ua="Форма мийки">квадратна</param>
+        <param name_ua="Ширина шафи для монтажу, мм">від 500</param>
+        <param name_ua="Тип мийки">врізна</param>
+        <param name_ua="Комплектація до мийки">сифон,дозатор,кріплення</param>
+        <param name_ua="Глибина основної чаші, мм">225</param>
+        <param name_ua="Сифон">підходить євросифон (широка горловина, 110 мм)</param>
+        <param name_ua="Особливості мийки">отвір під змішувач та дозатор</param>
+        <param name_ua="Гарантія">1 рік</param>
+        <param name_ua="Розташування чаші">центральна</param>
+        <param name_ua="Розмір додаткової чаші, мм">відсутня</param>
+        <param name_ua="Перелив">верхній</param>
+        <param name_ua="Глибина додаткової чаші, мм">відсутня</param>
+        <param name_ua="Розмір мийки (ШхГхВ), мм">500х500х225</param>
+        <param name_ua="Країна виробника">Китай</param>
+      <portal_category_id>1302</portal_category_id></offer>
       <offer id="Pr57691" available="true">
         <url>https://b2b.valeso.ua/catalog/57691</url>
         <price>5462.00</price>
@@ -453418,7 +453660,7 @@ ISO 2548
         <name_ua>Кухонна мийка 50х50 PVD GOLD ANTIQUE Valeso Handmade (сифон круглий, 3,0/1,0)</name_ua>
         <name>Кухонная мойка 50х50 PVD GOLD ANTIQUE Valeso Handmade (сифон круглый, 3,0/1,0)</name>
         <vendorCode>SP000055417</vendorCode>
-        <quantity_in_stock>19</quantity_in_stock>
+        <quantity_in_stock>20</quantity_in_stock>
         <country_of_origin>Китай</country_of_origin>
         <description>&lt;p&gt;Кухонная мойка VALESO DECOR Handmade в изысканном цвете античного золота — стильное и практичное решение для современной кухни. Изготовлена из нержавеющей стали с декоративным PVD-покрытием, которое обеспечивает привлекательный внешний вид и повышенную устойчивость к износу и коррозии.&lt;/p&gt;
 &lt;p&gt;Лаконичная квадратная форма, вместительная чаша и благородный золотистый оттенок прекрасно дополнят как классический, так и современный интерьер кухни.&lt;/p&gt;
@@ -453539,7 +453781,7 @@ ISO 2548
         <name_ua>Мийка кухонна PVD GOLD BRUSHED VALESO 60х50 Handmade 3.0/1.0</name_ua>
         <name>Мойка кухонная PVD GOLD BRUSHED VALESO 60х50 Handmade 3.0/1.0</name>
         <vendorCode>SP000055418</vendorCode>
-        <quantity_in_stock>19</quantity_in_stock>
+        <quantity_in_stock>21</quantity_in_stock>
         <country_of_origin>Китай</country_of_origin>
         <description>&lt;p&gt;&lt;span style="background-color: #ffffff;color: #000000;font-family: Arial;font-size: 12pt;font-style: normal;font-weight: bold;line-height: 1.15;"&gt;Кухонная мойка VALESO DECOR Handmade PVD GOLD BRUSHED 600×500 мм (3.0/1.0)&lt;/span&gt;&lt;/p&gt;
 &lt;p&gt;Кухонная мойка VALESO DECOR Handmade PVD GOLD BRUSHED — это стильное сочетание современного дизайна, практичности и функциональности. Изготовлена из нержавеющей стали с декоративным PVD-покрытием в цвете шлифованного золота, которое придаёт мойке элегантный и изысканный внешний вид.&lt;/p&gt;
@@ -458787,7 +459029,7 @@ ISO 2548
         <name_ua>Сушарка для рушників електрична VALESO 500*650 мм, графіт PVD, з дисплеєм і таймером (MD-002)</name_ua>
         <name>Полотенцесушитель электрический VALESO 500*650 мм, графит PVD, с дисплеем и таймером (MD-002)</name>
         <vendorCode>SP000055247</vendorCode>
-        <quantity_in_stock>32</quantity_in_stock>
+        <quantity_in_stock>34</quantity_in_stock>
         <description>&lt;p&gt;Электрический полотенцесушитель VALESO MD-002 размером 500*650 мм в цвете графит — практичное и стильное решение для современной ванной комнаты. Модель изготовлена из нержавеющей стали с вакуумным PVD-покрытием, которое придаёт изделию элегантный внешний вид и гармонично дополняет интерьер.&lt;/p&gt;
 &lt;p&gt;Система нагрева на основе сплавной проволоки и углеродного волокна обеспечивает нагрев полотенцесушителя. Сенсорное управление с дисплеем позволяет выбирать один из четырёх температурных режимов: 45°C, 50°C, 55°C или 60°C. Встроенный таймер автоматического отключения обеспечивает дополнительное удобство при ежедневном использовании.&lt;/p&gt;
 &lt;p&gt;Для безопасной эксплуатации предусмотрена вилка с защитой от утечки тока. Класс защиты от воды IPX4 обеспечивает устойчивость к водяным брызгам. Настенное крепление позволяет удобно разместить полотенцесушитель в ванной комнате.&lt;/p&gt;
