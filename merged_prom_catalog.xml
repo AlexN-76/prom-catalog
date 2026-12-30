@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<yml_catalog date="2026-12-30 11:25">
+<yml_catalog date="2026-12-30 18:50">
   <shop>
     <name>PlumberShop Suppliers Catalog</name>
     <company>Сантехник</company>
@@ -1132,7 +1132,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/1/6/16093.jpg</picture>
         <name>Угол коаксиальный 45° 60х100</name>
         <model>COAXCONVELBOW45(СЕ.00.30 Н)</model>
-        <quantity_in_stock>40</quantity_in_stock>
+        <quantity_in_stock>35</quantity_in_stock>
         <vendor>Коаксиальные дымоходы</vendor>
         <vendorCode>SD00022190</vendorCode>
         <description>Коаксиальный угол 45 град., 60/100 (Standart) позволяет изменять направление трубопровода под углом 45&amp;#176;, обеспечивая гибкость и эффективность системы. Версия каталога: P9ECA</description>
@@ -1155,7 +1155,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/1/6/16094/16094_2.jpg</picture>
         <name>Угол коаксиальный 90° 60х100 (Condensing)</name>
         <model>COAXCONDELBOW90(СЕ 00.34 С)</model>
-        <quantity_in_stock>70</quantity_in_stock>
+        <quantity_in_stock>60</quantity_in_stock>
         <vendor>Коаксиальные дымоходы</vendor>
         <vendorCode>SD00022191</vendorCode>
         <description>Коаксиальный угол 90 град., 60/100 (Condensing) предназначен для конденсационных систем, обеспечивая эффективное изменение направления трубопровода под углом 90&amp;#176; и высокую производительность системы. Версия каталога: P9ECA</description>
@@ -1179,7 +1179,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/1/6/16095.jpg</picture>
         <name>Коаксиальный удлинитель 60х100 1,0 м (Condensing)</name>
         <model>COAXCONDEXT1000(СЕ.00.22С)</model>
-        <quantity_in_stock>99</quantity_in_stock>
+        <quantity_in_stock>79</quantity_in_stock>
         <vendor>Коаксиальные дымоходы</vendor>
         <vendorCode>SD00022192</vendorCode>
         <description>Коаксиальный удлинитель Fe+PPR 1.0 м, 60/100 (Condensing) используется для удлинения коаксиальных трубопроводов в конденсационных системах, обеспечивая надежное соединение и долговечность. Версия каталога: P9ECA</description>
@@ -1204,7 +1204,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/1/6/16096.jpg</picture>
         <name>Коаксиальный удлинитель 60х100 0,5 м (Condensing)</name>
         <model>COAXCONDEXT500(СЕ.00.21С)</model>
-        <quantity_in_stock>99</quantity_in_stock>
+        <quantity_in_stock>75</quantity_in_stock>
         <vendor>Коаксиальные дымоходы</vendor>
         <vendorCode>SD00022193</vendorCode>
         <description>Коаксиальный удлинитель Fe+PPR 0.5 м, 60/100 (Condensing) обеспечивает надежное удлинение коаксиальных трубопроводов в конденсационных системах, поддерживая высокую эффективность и герметичность системы. Версия каталога: P9ECA</description>
@@ -8615,7 +8615,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/1/0/10816/10816_4.jpg</picture>
         <name>Футорка Thermo Alliance Forte 3/8"х1/4" НВ SF37496</name>
         <model>SF37496</model>
-        <quantity_in_stock>51</quantity_in_stock>
+        <quantity_in_stock>31</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00002752</vendorCode>
         <description>Футорка Thermo Alliance Forte 3/8"х1/4" НВ изготавливается из латуни с никелированным покрытием. Версия каталога: P9ECA</description>
@@ -11238,7 +11238,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/1/1/11686/11686_3.jpg</picture>
         <name>Антиконденсационный клапан Icma 1" 60°C №133</name>
         <model>90133AF0560</model>
-        <quantity_in_stock>10</quantity_in_stock>
+        <quantity_in_stock>9</quantity_in_stock>
         <vendor>Icma</vendor>
         <vendorCode>SD00003460</vendorCode>
         <description>Антиконденсационный клапан ICMA Арт. 133 1" 60&amp;#176;С необходим для защиты твердотопливного котла от образования конденсата на стенках котла и дымохода вследствие низкой температуры воды обратной линии. Применение антиконденсационного клапана увеличивает эффективность и срок службы системы. Антиконденсационный клапан ICMA непрерывно в автоматическом режиме регулирует температуру теплоносителя обратной линии поступающей в котел из бойлера или из контура отопления. Версия каталога: P9ECA</description>
@@ -13412,7 +13412,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/1/0/10344.jpg</picture>
         <name>Комплект для коаксиального дымохода Airfel Premix Condensing 1000 мм</name>
         <model>AIRFELCONDFLUEKIT</model>
-        <quantity_in_stock>86</quantity_in_stock>
+        <quantity_in_stock>66</quantity_in_stock>
         <vendor>Airfel</vendor>
         <vendorCode>SD00005376</vendorCode>
         <description>Комплект для коаксиального дымохода Airfel Condensing 1000 мм предназначен для отвода продуктов сгорания газа. Может применяться для конденсационных турбированных газовых котлов. Версия каталога: P9ECA</description>
@@ -23433,7 +23433,7 @@
         <param name="Тип изделия">Удлинитель</param>
         <param name="Версия каталога">P9ECA</param>
       <portal_category_id>13100645</portal_category_id></offer>
-      <offer id="SD00010128" available="">
+      <offer id="SD00010128" available="true">
         <price>75</price>
         <currencyId>UAH</currencyId>
         <categoryId>c1_941</categoryId>
@@ -23447,7 +23447,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/2/4284/4284_7.jpg</picture>
         <name>Удлинитель Thermo Alliance Standart 20х1/2" хром SD1301520</name>
         <model>SD1301520</model>
-        <quantity_in_stock>0</quantity_in_stock>
+        <quantity_in_stock>2</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00010128</vendorCode>
         <description>Фитинг &amp;#8212; удлинитель для труб Thermo Alliance Standart 20 мм х 1/2" SD1301520 изготавливается из латуни и имеет хромированное покрытие. Резьба присоединения - 1/2", длина фитинга - 20 мм. Версия каталога: P9ECA</description>
@@ -31181,7 +31181,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/1/8/18451/18451_9.jpg</picture>
         <name>Колонка газовая дымоходная Thermo Alliance JSD20-10QB 10 л EURO</name>
         <model>JSD2010QBEURO</model>
-        <quantity_in_stock>99</quantity_in_stock>
+        <quantity_in_stock>98</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00024548</vendorCode>
         <description>Газовая колонка Thermo Alliance дымоходная JSD20-10QB EURO 10 л &amp;#8212; это проточный водонагреватель, предназначенный для нагрева воды для хозяйственно-бытового использования. Среди преимуществ модели: высокое качество сборки, электронный дисплей, контроль дымоудаления и наличия пламени, защита от перегрева, автоматическая работа. Подробная инструкция содержит все необходимые сведения. Все работы по установке и введению в эксплуатацию должен выполнять только уполномоченный на это специалист. Версия каталога: P9ECA</description>
@@ -31655,7 +31655,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/2/2/22066/22066_6.jpg</picture>
         <name>Вентилятор котла M Plus M Арт. X2 до 40 кВт</name>
         <model>MPLUSMX2</model>
-        <quantity_in_stock>29</quantity_in_stock>
+        <quantity_in_stock>21</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00028163</vendorCode>
         <description>Вентилятор котла до 40 кВт, 67 Вт, 255 м куб. "M Plus M" Арт. X2 &amp;#8212; мощный и надежный вентилятор для котлов, обеспечивающий эффективную циркуляцию воздуха и стабильную работу системы отопления. Версия каталога: P9ECA</description>
@@ -31681,7 +31681,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/2/4/24943.jpg</picture>
         <name>Датчик температуры KG Elektronik для SP-05</name>
         <model>KGSP05</model>
-        <quantity_in_stock>10</quantity_in_stock>
+        <quantity_in_stock>6</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00031040</vendorCode>
         <description>Датчик температуры KG Elektronik для SP-05 Версия каталога: P9ECA</description>
@@ -33046,7 +33046,7 @@
         <description>Картридж Lidz (CRM) 55 00 035 00 35 мм относится к категории комплектующих для смесителей. Выполнен из высококачественной керамики, что обеспечивает долговечность и надежность в процессе эксплуатации. Состоит из двух пластин, которые приводят работу смесителя в действие трением друг о друга. С их помощью регулируется напор и температура подаваемой воды. Версия каталога: P9ECA</description>
         <param name="Артикул">LDREP3525841</param>
         <param name="Бренд">Lidz</param>
-        <param name="Вес брутто, кг">6,5</param>
+        <param name="Вес брутто, кг">0,064</param>
         <param name="Вес нетто, кг">0,0588</param>
         <param name="Габаритные размеры изделия (ШхГхВ), мм">70х30х30</param>
         <param name="Габариты упаковки (ШхГхВ), мм">130х96х35</param>
@@ -42034,7 +42034,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/2/9/29945/29945_9.jpg</picture>
         <name>Водонагреватель электрический Thermo Alliance 10 л под мойку вертикальный, мокрый ТЭН 1,5 кВт SF10S15N</name>
         <model>SF10S15N</model>
-        <quantity_in_stock>96</quantity_in_stock>
+        <quantity_in_stock>66</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00036044</vendorCode>
         <description>Водонагреватель Thermo Alliance 10 л под мойкой, мокрый ТЭН 1,5 кВт SF10S15N быстро нагреет небольшое количество воды. Такое накопительное устройство устанавливают в шкафчике под раковиной на кухне. Патрубки подключения размером 1/2" расположены в верхней части корпуса. Панель управления оснащена индикатором работы нагревательного элемента, дисплеем, показывающим температуру нагрева. Бак сделан из стали, эмалированное покрытием служит антикоррозионной защитой. Толщина внутреннего бака - 2 мм. Версия каталога: P9ECA</description>
@@ -42091,7 +42091,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/2/9/29946/29946_7.jpg</picture>
         <name>Водонагреватель электрический Thermo Alliance 15 л над мойкой вертикальный, мокрый ТЭН 1,5 кВт SF15X15N</name>
         <model>SF15X15N</model>
-        <quantity_in_stock>32</quantity_in_stock>
+        <quantity_in_stock>22</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00036045</vendorCode>
         <description>Водонагреватель Thermo Alliance 15 л над мойкой, мокрый ТЭН 1,5 кВт SF15X15N легко разметить на любой кухне и обеспечить подачу горячей воды для мытья посуды, а также для иных хозяйственно-бытовых нужд. Бак бойлера квадратной формы, с закругленными углами, его глубина вместе с элементами крепежа составляет 330 мм. На передней поверхности расположена панель управления с поворотной ручкой регулировки нагрева и дисплеем. Толщина внутреннего бака - 2 мм. Версия каталога: P9ECA</description>
@@ -42134,7 +42134,7 @@
         <param name="Электропитание, В/Гц">220/50</param>
         <param name="Версия каталога">P9ECA</param>
       <portal_category_id>607</portal_category_id></offer>
-      <offer id="SD00036046" available="">
+      <offer id="SD00036046" available="true">
         <price>5713</price>
         <currencyId>UAH</currencyId>
         <categoryId>c1_744</categoryId>
@@ -42148,7 +42148,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/2/9/29947/29947_7.jpg</picture>
         <name>Водонагреватель электрический Thermo Alliance 15 л под мойку вертикальный, мокрый ТЭН 1,5 кВт SF15S15N</name>
         <model>SF15S15N</model>
-        <quantity_in_stock>0</quantity_in_stock>
+        <quantity_in_stock>30</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00036046</vendorCode>
         <description>Водонагреватель Thermo Alliance 15 л под мойкой, мокрый ТЭН 1,5 кВт SF15S15N можно, например, установить внутри шкафика под раковиной на кухне. Пятнадцатилитровый накопительным бойлер &amp;#8212; хорошее дополнение централизованного горячего водоснабжения. На панели управления расположен индикатор работы ТЭНа и дисплей, отображающий температуру подогрева воды. В руководстве по эксплуатации приведены инструкции по монтажу и подключению бойлера. Толщина внутреннего бака - 2 мм. Версия каталога: P9ECA</description>
@@ -42742,7 +42742,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/3/2/32511/32511_5.jpg</picture>
         <name>Сушилка для рук Lidz Tarnow 0192 настенная 1800 Вт LDTAR0192WHI32511 White</name>
         <model>LDTAR0192WHI32511</model>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>3</quantity_in_stock>
         <vendor>Lidz</vendor>
         <vendorCode>SD00038613</vendorCode>
         <description>Сушилка для рук Lidz (WHI) 130.01.92 прекрасно выполняет свои функции как в быту, так и в общественных туалетах. Больше не нужно использовать бумажные полотенца и боятся, что они закончатся. Сушилка включается и выключается автоматически с помощью инфракрасного сенсора, что позволяет экономить электроэнергию и, соответственно, ваши средства. Версия каталога: P9ECA</description>
@@ -46908,7 +46908,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/3/3/33915/33915_3.jpg</picture>
         <name>Держатель для туалетной бумаги Qtap Liberty QTLIBBLM1151 Black</name>
         <model>QTLIBBLM1151</model>
-        <quantity_in_stock>30</quantity_in_stock>
+        <quantity_in_stock>31</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00040018</vendorCode>
         <description>Держатель для туалетной бумаги с крышкой Qtap Liberty BLM 1151 изготовлен из прочной латуни и имеет матовую черную поверхность. Он подходит для интерьера с дизайном в любом стиле и сочетается со всеми аксессуарами санузла того же цвета. Крышка скрывает с виду рулон туалетной бумаги, и защищает его от брызг и пыли. Скрытое крепление позволяет сохранить отделку санузла. Версия каталога: P9ECA</description>
@@ -55062,7 +55062,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/3/6/36420/36420_7.jpg</picture>
         <name>Биде напольное Qtap Swan 560х360х410 White QT15443378W</name>
         <model>QT15443378W</model>
-        <quantity_in_stock>18</quantity_in_stock>
+        <quantity_in_stock>12</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00042523</vendorCode>
         <description>Напольное биде Qtap Swan размером 560&amp;#215;360&amp;#215;410 мм устанавливается на пол без инсталляции и легко подключается. Отверстие под смеситель уже есть, донный клапан и смеситель приобретаются отдельно. Глянцевая белая керамика гигиенична, легко моется и подойдет к унитазу этой же серии, производитель дает гарантию 27 лет. Версия каталога: P9ECA</description>
@@ -55343,7 +55343,7 @@
         <param name="Цвет">Хром</param>
         <param name="Версия каталога">P9ECA</param>
       <portal_category_id>130122</portal_category_id></offer>
-      <offer id="SD00042025" available="">
+      <offer id="SD00042025" available="true">
         <price>7931</price>
         <currencyId>UAH</currencyId>
         <categoryId>c1_748</categoryId>
@@ -55355,7 +55355,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/3/5/35922/35922_5.jpg</picture>
         <name>Водонагреватель электрический Thermo Alliance 30 л вертикальный, сухой ТЭН 1,6 кВт D30V16J1(D)K</name>
         <model>D30V16J1DK</model>
-        <quantity_in_stock>0</quantity_in_stock>
+        <quantity_in_stock>24</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00042025</vendorCode>
         <description>Водонагреватель Thermo Alliance 30 л, сухой ТЭН 2х0,8 кВт D30V16J1(D)K предназначен для обустройства бытового горячего водоснабжения. Нагрев воды обеспечивают два надежных сухих нагревательных элемента мощностью по 800 Вт. Внутри поверхность бака защищают от коррозии магниевый анод, эмалевое покрытие. Регулировать работу бойлера удобно, на панели управления расположена поворотная ручка и дисплей индикации температуры нагрева. Толщина внутреннего бака - 2 мм. Версия каталога: P9ECA</description>
@@ -55398,7 +55398,7 @@
         <param name="Электропитание, В/Гц">220/50</param>
         <param name="Версия каталога">P9ECA</param>
       <portal_category_id>607</portal_category_id></offer>
-      <offer id="SD00042039" available="">
+      <offer id="SD00042039" available="true">
         <price>8334</price>
         <currencyId>UAH</currencyId>
         <categoryId>c1_748</categoryId>
@@ -55410,7 +55410,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/3/5/35936/35936_5.jpg</picture>
         <name>Водонагреватель электрический Thermo Alliance 50 л вертикальный, сухой ТЭН 2,0 кВт D50V20J2(D)K</name>
         <model>D50V20J2DK</model>
-        <quantity_in_stock>0</quantity_in_stock>
+        <quantity_in_stock>18</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00042039</vendorCode>
         <description>Водонагреватель Thermo Alliance 50 л D50V20J2(D)K снабжен удобной панелью управления с дисплеем. Традиционная круглая форма бака позволяет уменьшить теплопотери. Назначение изделия &amp;#8212; обеспечить подачу горячей воды для хозяйственно-бытовых нужд. Покрытие из высококачественной эмали и магниевый анод служат защитой от коррозии. Теплоизоляция выполнена из пенополиуретана. В инструкции подробно описаны правила монтажа, обслуживания и эксплуатации устройства. Толщина внутреннего бака - 2 мм. Версия каталога: P9ECA</description>
@@ -55673,7 +55673,7 @@
         <param name="Электропитание, В/Гц">220/50</param>
         <param name="Версия каталога">P9ECA</param>
       <portal_category_id>607</portal_category_id></offer>
-      <offer id="SD00042052" available="">
+      <offer id="SD00042052" available="true">
         <price>5713</price>
         <currencyId>UAH</currencyId>
         <categoryId>c1_744</categoryId>
@@ -55686,7 +55686,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/3/5/35949/35949_6.jpg</picture>
         <name>Водонагреватель электрический Thermo Alliance 30 л универсальный, мокрый ТЭН 1,5 кВт D30VH15Q1</name>
         <model>D30VH15Q1</model>
-        <quantity_in_stock>0</quantity_in_stock>
+        <quantity_in_stock>24</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00042052</vendorCode>
         <description>Водонагреватель Thermo Alliance 30 л, мокрый ТЭН 1,5 кВт D30VH15Q1 с универсальным подключением можно расположить на стене как в вертикальном, так и в горизонтальном положении. Традиционная круглая форма корпуса обеспечивает оптимальное сохранение температуры подогретой воды за счет уменьшения теплопотерь. Магниевый анод и эмалевое покрытие внутренней поверхности стального бака &amp;#8212; защита от процессов коррозии. Толщина внутреннего бака - 2 мм. Версия каталога: P9ECA</description>
@@ -60682,7 +60682,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/0/40622/40622_9.jpg</picture>
         <name>Водонагреватель электрический Thermo Alliance 80 л плоский вертикальный, сухой ТЭН 2 кВт (0,8+1,2) DT80V20G(PD)-D/2</name>
         <model>DT80V20GPDD2</model>
-        <quantity_in_stock>99</quantity_in_stock>
+        <quantity_in_stock>88</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00046729</vendorCode>
         <description>Водонагреватель Thermo Alliance 80 л, сухой ТЭН 2 кВт (0,8+1,2) DT80V20GPDD/2 поможет решить проблему ограниченности доступного свободного пространства. Бойлер с прямоугольным плоским корпусом легко разместить внутри кухонного шкафа, в вертикальной нише. Греют воду два нагревательных элемента, мощность одного 800, другого &amp;#8212;1200 Вт. Для антикоррозионной защиты внутренняя поверхность бака покрыта слоем эмали, установлены магниевые аноды. Толщина внутреннего бака - 2 мм. Версия каталога: P9ECA</description>
@@ -67041,7 +67041,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/1/41033/41033_20.jpg</picture>
         <name>Насос циркуляционный Thermo Alliance LPSA 25/40/180</name>
         <model>LPSA2540180</model>
-        <quantity_in_stock>93</quantity_in_stock>
+        <quantity_in_stock>85</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00047140</vendorCode>
         <description>Циркуляционные энергосберегающие насосы LPS-А предназначены для обеспечения циркуляции жидкости и поддержания постоянного давления в системах отопления, охлаждения и кондиционирования, системах отопления «теплый пол», горячего водоснабжения в частных домах, квартирах, сельском хозяйстве, складских и производственных помещениях. Основные преимущества энергосберегающих циркуляционных насосов это удобное электронное управление, большой диапазон рабочих режимов, возможность работы в автоматическом р Версия каталога: P9ECA</description>
@@ -67320,7 +67320,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/1/41036/41036_20.jpg</picture>
         <name>Насос циркуляционный Thermo Alliance LPSA 32/80/180</name>
         <model>LPSA3280180</model>
-        <quantity_in_stock>55</quantity_in_stock>
+        <quantity_in_stock>35</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00047143</vendorCode>
         <description>Циркуляционные энергосберегающие насосы LPS-А предназначены для обеспечения циркуляции жидкости и поддержания постоянного давления в системах отопления, охлаждения и кондиционирования, системах отопления «теплый пол», горячего водоснабжения в частных домах, квартирах, сельском хозяйстве, складских и производственных помещениях. Преимущество энергосберегающих циркуляционных насосов это удобное электронное управление, большой диапазон рабочих режимов, возможность работы в автоматическом режиме. Версия каталога: P9ECA</description>
@@ -67414,7 +67414,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/1/41029/41029_20.jpg</picture>
         <name>Насос для повышения давления Thermo Alliance LPS25-13Z</name>
         <model>LPS2513Z</model>
-        <quantity_in_stock>20</quantity_in_stock>
+        <quantity_in_stock>16</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00047136</vendorCode>
         <description>Насос Thermo Alliance LPS25-13Z предназначен для повышения давления как в замкнутых, так и в незамкнутых системах, системах отопления, кондиционирования и водоснабжения. Версия каталога: P9ECA</description>
@@ -67554,7 +67554,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/1/41022/41022_20.jpg</picture>
         <name>Насос циркуляционный Thermo Alliance LPS 32/60/180</name>
         <model>LPS3260180</model>
-        <quantity_in_stock>45</quantity_in_stock>
+        <quantity_in_stock>39</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00047129</vendorCode>
         <description>Циркуляционный насос от Thermo Alliance это основная часть системы отопления с принудительной циркуляцией теплоносителя. В этом случае не требуется установка котла в нижней точке системы отопления. В отличие от систем с естественной циркуляцией пропадает и необходимость в трубопроводах большого диаметра. Циркуляционные насосы Thermo Alliance могут использоваться в различных системах отопления и системах кондиционирования. Версия каталога: P9ECA</description>
@@ -67819,7 +67819,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/2/42904/42904_2.jpg</picture>
         <name>Бачок для унитаза Qtap Presto QT24221217AW2 White</name>
         <model>QT24221217AW2</model>
-        <quantity_in_stock>16</quantity_in_stock>
+        <quantity_in_stock>17</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00049017</vendorCode>
         <description>Бачок Qtap Presto для напольного унитаза с двойным смывом 3/6 л &amp;#8212; экономичный расход воды при каждом использовании. Лаконичный корпус 350&amp;#215;150&amp;#215;380 мм подойдет для современной ванной, производитель дает гарантию 27 лет. Версия каталога: P9ECA</description>
@@ -68060,7 +68060,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/1/41037/41037_20.jpg</picture>
         <name>Насос циркуляционный энергосберегающий Thermo Alliance LPS-A 32/100/180</name>
         <model>LPSA32100180</model>
-        <quantity_in_stock>97</quantity_in_stock>
+        <quantity_in_stock>77</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00047144</vendorCode>
         <description>Насос циркуляционный энергосберегающий Thermo Alliance LPS-A 32/100/180 с режимом AUTO может выполнять автоматическую регулировку и подстраиваться под фактическую потребность системы циркуляции. Прибор соответствует европейским стандартам качества и безопасности, может применяться в системах создания микроклимата, для бытового водоснабжения. Насосы этой серии отличаются низким уровнем шума во время работы и малым потреблением электроэнергии. В комплектацию входят гайки и кабель. Версия каталога: P9ECA</description>
@@ -68303,7 +68303,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/3/43204/43204_4.jpg</picture>
         <name>Недельный программируемый термостат Thermo Alliance ТА-2402RF радиоуправляемый</name>
         <model>TA2402RF</model>
-        <quantity_in_stock>40</quantity_in_stock>
+        <quantity_in_stock>32</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00049325</vendorCode>
         <description>Недельный программируемый термостат Thermo Alliance ТА-2402RF имеет два блока: блок управления отопительным прибором (включение/отключение) и блок комнатного термостата, он используется в качестве графического интерфейса пользователя для определения и контроля температуры в помещении. Оба блока поддерживают связь радиочастотами (RF). Версия каталога: P9ECA</description>
@@ -68595,7 +68595,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/1/41622/41622_9.jpg</picture>
         <name>Котел электрический Thermo Alliance 10 кВт</name>
         <model>TA149DCN10</model>
-        <quantity_in_stock>11</quantity_in_stock>
+        <quantity_in_stock>8</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00047729</vendorCode>
         <description>Настенный электрический котел Thermo Alliance 10 кВт предназначен для нагрева теплоносителя в закрытых системах отопления при максимальном избыточном давлении до 3,0 бар. Основной частью котла является теплообменник из нержавеющей стали и алюминиевого сплава, с интегрированными нагревательными элементами. Котел оборудован циркуляционным насосом, расширительным баком, блоком управления и системой обеспечения безопасной эксплуатации. Корпус котла оснащен надежной термоизоляцией. Есть возможность подключения косвенного водонагревателя при помощи комплекта Thermo Alliance AquaKit (заказывается отдельно). Версия каталога: P9ECA</description>
@@ -68643,7 +68643,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/1/41623/41623_9.jpg</picture>
         <name>Котел электрический Thermo Alliance 12 кВт</name>
         <model>TA149DCN12</model>
-        <quantity_in_stock>42</quantity_in_stock>
+        <quantity_in_stock>32</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00047730</vendorCode>
         <description>Настенный электрический котел Thermo Alliance 12 кВт предназначен для нагрева теплоносителя в закрытых системах отопления при максимальном избыточном давлении до 3,0 бар. Основной частью котла является теплообменник из нержавеющей стали и алюминиевого сплава, с интегрированными нагревательными элементами. Котел оборудован циркуляционным насосом, расширительным баком, блоком управления и системой обеспечения безопасной эксплуатации. Корпус котла оснащен надежной термоизоляцией. Есть возможность подключения косвенного водонагревателя при помощи комплекта Thermo Alliance AquaKit (заказывается отдельно). Версия каталога: P9ECA</description>
@@ -76926,7 +76926,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/3/43446/43446_3.jpg</picture>
         <name>Беспроводной датчик температуры и влажности с сиреной WiFi WF-THP</name>
         <model />
-        <quantity_in_stock>81</quantity_in_stock>
+        <quantity_in_stock>77</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00049569</vendorCode>
         <description>Беспроводной датчик температуры и влажности Thermo Alliance с сиреной Wi-Fi WF-THP предназначен для точного мониторинга микроклимата в помещении и своевременного оповещения о критических изменениях. Устройство передает данные в реальном времени через Wi-Fi и поддерживает интеграцию с умными системами управления домом. Компактный и современный дизайн позволяет легко разместить датчик в любом интерьере, а встроенная сирена обеспечивает дополнительный уровень безопасности. Поддерживает управление через мобильное приложение (доступно для Android и iOS). Совместимые приложения: Tuya Smart и Smart Life. Версия каталога: P9ECA</description>
@@ -77709,7 +77709,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/4/44475/44475_4.jpg</picture>
         <name>Чаша унитаза Qtap Kalao QT08221213AW1</name>
         <model>QT08221213AW2</model>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>2</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00050599</vendorCode>
         <description>Qtap Kalao чаша унитаза напольного Rimless гор. выпуск, нижний подвод, без сиденья 660х360х820m WHITE &amp;#8212; современная и стильная чаша унитаза с технологией Rimless для эффективного смывания. Нижний подвод и горизонтальный выпуск делают установку удобной и универсальной. Версия каталога: P9ECA</description>
@@ -79713,7 +79713,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/4/44319/44319_9.jpg</picture>
         <name>Котел электрический Thermo Alliance 18 кВт</name>
         <model>TA149DCN18</model>
-        <quantity_in_stock>33</quantity_in_stock>
+        <quantity_in_stock>26</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00050443</vendorCode>
         <description>Настенный электрический котел Thermo Alliance 18 кВт предназначен для нагрева теплоносителя в закрытых системах отопления при максимальном избыточном давлении до 3,0 бар. Основной частью котла является теплообменник из нержавеющей стали и алюминиевого сплава, с интегрированными нагревательными элементами. Котел оборудован циркуляционным насосом, расширительным баком, блоком управления и системой обеспечения безопасной эксплуатации. Корпус котла оснащен надежной термоизоляцией. Есть возможность подключения косвенного водонагревателя при помощи комплекта Thermo Alliance AquaKit (заказывается отдельно). Версия каталога: P9ECA</description>
@@ -79804,7 +79804,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/4/44321/44321_4.jpg</picture>
         <name>Аквакомплект Thermo Alliance AquaKit 3/4"в*3/4н для электрического котла</name>
         <model>TA149W2020</model>
-        <quantity_in_stock>88</quantity_in_stock>
+        <quantity_in_stock>87</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00050445</vendorCode>
         <description>Комплект 3-х ходового клапана Thermo Alliance предназначен для подключения бойлера косвенного нагрева к котлу. В состав комплекта входят: трехходовой клапан, элементы трубопровода для подключения к котлу, сервопривод, датчик бойлера, электрический кабель с разъемами для подключение сервопривода к плате котла. Версия каталога: P9ECA</description>
@@ -83520,7 +83520,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/5/45178/45178_6.jpg</picture>
         <name>Вентилятор котла M Plus M Арт. X145 100 кВт, 156 Вт, 500 м. куб.</name>
         <model>MPLUSMX145</model>
-        <quantity_in_stock>6</quantity_in_stock>
+        <quantity_in_stock>4</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00051302</vendorCode>
         <description>Вентилятор нагнетающий с гравитационной заслонкой "M Plus M" предназначен для поддува воздуха в топку твердотопливного котла центрального отопления. Также может использоваться для вентиляции помещений и оборудования. Версия каталога: P9ECA</description>
@@ -90121,7 +90121,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/5/45763/45763_6.jpg</picture>
         <name>Водонагреватель электрический комбинированный Thermo Alliance вертикальный 100 л. т.о. 0,24 кв.м левый, мокрый ТЭН 2,0 кВт (CWH 10044 4S L)</name>
         <model>CWH 10044 4S L</model>
-        <quantity_in_stock>10</quantity_in_stock>
+        <quantity_in_stock>5</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00051887</vendorCode>
         <description>Комбинированный водонагреватель Thermo Alliance 100 л, мокрый ТЭН 2,0 кВт (CWH 10044 4S L) изготавливает болгарская компания ELDOM invest. Бойлер навесной, выходы подключения спирального теплообменника расположены слева, внутри также установлен и электрический медный нагревательный элемент (2000 Вт). Внутрыние покритие бака осуществленно по технологие SHIELD &amp;#8211; инновацыонная формула износостойкого эмалированного покрития с високим содержаннием циркония . Защита бака от корозии с помощью магниевого анода М6 26мм/ 320 мм. Изделие предназначено для использования там, где есть альтернативные источники тепла &amp;#8212; солнечные коллекторы, котлы на твердом топливе и газовые и др. Производитель предоставляет длительную гарантию. Версия каталога: P9ECA</description>
@@ -90182,7 +90182,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/5/45764/45764_6.jpg</picture>
         <name>Водонагреватель электрический комбинированный Thermo Alliance вертикальный 100 л. т.о. 0,24 кв.м правый, мокрый ТЭН 2,0 кВт (CWH 10044 4S R)</name>
         <model>CWH 10044 4S R</model>
-        <quantity_in_stock>8</quantity_in_stock>
+        <quantity_in_stock>4</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00051888</vendorCode>
         <description>Комбинированный водонагреватель Thermo Alliance 100 л, мокрый ТЭН 2,0 кВт (CWH 10044 4S R) изготавливает болгарская компания ELDOM invest. Бойлер навесной, выходы подключения спирального теплообменника расположены справа, внутри также установлен и электрический медный нагревательный элемент (2000 Вт). Внутрыние покритие бака осуществленно по технологие SHIELD &amp;#8211; инновацыонная формула износостойкого эмалированного покрития с високим содержаннием циркония . Защита бака от корозии с помощью магниевого анода М6 26мм/ 320 мм. Изделие предназначено для использования там, где есть альтернативные источники тепла &amp;#8212; солнечные коллекторы, котлы на твердом топливе и газовые и др. Производитель предоставляет длительную гарантию. Версия каталога: P9ECA</description>
@@ -92595,7 +92595,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/6/46140/46140_9.jpg</picture>
         <name>Водонагреватель комбинированный Thermo Alliance Vulcan напольный 140 л. т.о. 1,2 кв.м верхнее подключение, (CWH 14046 14S F)</name>
         <model>CWH 14046 14S F</model>
-        <quantity_in_stock>3</quantity_in_stock>
+        <quantity_in_stock>2</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00052264</vendorCode>
         <description>Thermo Alliance Vulcan CWH 14046 14S F &amp;#8211; это водонагреватель напольного монтажа косвенного нагрева в стильном прямоугольном дизайне Square Jacket Design и шириной всего 45,5 см, благодаря чему легко помещается даже в узких нишах. Все подключения расположены в верхней крышке водонагревателя, что позволяет компактно разместить водонагреватель под отопительным котлом с минимальным количеством гидравлических соединений. Источником тепла в теплообменнике Thermo Alliance Vulcan является спиральный змеевик, питающийся от любого центрального отопления котла или камина. По желанию водонагреватель также может работать от электронагревателя (опция ТЭН 1 1/4"). Конструкция водонагревателя также подразумевает циркуляционный контур ГВС, позволяющий подключать внешний циркуляционный насос. Комфортную работу водонагревателя обеспечивает спиральный змеевик с увеличенной площадью поверхности 1,2 м&amp;#178;. Версия каталога: P9ECA</description>
@@ -92707,7 +92707,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/6/46091/46091_3.jpg</picture>
         <name>Смеситель для раковины Lidz Aria 0011F (k35) LDARI0011FNKS46091 Nickel</name>
         <model>LDARI0011FNKS46091</model>
-        <quantity_in_stock>41</quantity_in_stock>
+        <quantity_in_stock>42</quantity_in_stock>
         <vendor>Lidz</vendor>
         <vendorCode>SD00052215</vendorCode>
         <description>Lidz Aria &amp;#8212; смеситель для раковины с брашированным никелевым покрытием, который позволяет регулировать температуру и напор одним рычагом. Корпус из нержавеющей стали 304 устойчив к коррозии, а гибкая подводка уже входит в комплект. Компактная модель подходит для большинства стандартных раковин, никелевый оттенок уместен и в современной, и в классической ванной, а производитель дает гарантию 20 лет. Версия каталога: P9ECA</description>
@@ -98127,7 +98127,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/7/47148/47148_5.jpg</picture>
         <name>Комплексное решение Thermo Alliance для котельной: электрический котел 10 кВт + комплект бойлера + комбинированный напольный водонагреватель 100 л</name>
         <model>TA149DCN1047148</model>
-        <quantity_in_stock>10</quantity_in_stock>
+        <quantity_in_stock>8</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00053272</vendorCode>
         <description>Комплексное решение Thermo Alliance для котельной TA149DCN1047148 включает электрокотел мощностью 10 кВт, что обеспечивает более высокую эффективность в системах отопления. Аквакомплект и комбинированный водонагреватель емкостью 100 литров позволяют быстро и надежно нагревать воду. Программатор с Wi-Fi управлением обеспечивает простое дистанционное управление. Идеален для домов и квартир, где требуется гибкость в управлении отоплением и горячей водой. Версия каталога: P9ECA</description>
@@ -111227,7 +111227,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/7/47343/47343_9.jpg</picture>
         <name>Унитаз подвесной Qtap Jay безободковый с сиденьем Soft-close QT07335175W</name>
         <model>QT07335175W</model>
-        <quantity_in_stock>70</quantity_in_stock>
+        <quantity_in_stock>54</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00053467</vendorCode>
         <description>Подвесной унитаз Qtap Jay размером 520&amp;#215;360&amp;#215;320 мм с тихой системой смыва Ultra Quiet и безободковой чашей &amp;#8212; смыв почти не слышно ночью. В комплекте тонкое сиденье Slim из дюропласта с микролифтом и быстросъемным креплением, а подвесной монтаж облегчает уборку пола. Глянцевая белая керамика подойдет для современной ванной, производитель дает гарантию 27 лет на унитаз. Версия каталога: P9ECA</description>
@@ -111278,7 +111278,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/7/47344/47344_9.jpg</picture>
         <name>Унитаз подвесной Qtap Crow Ultra Quiet безободковый с сиденьем Soft-close QT05335170W</name>
         <model>QT05335172W</model>
-        <quantity_in_stock>30</quantity_in_stock>
+        <quantity_in_stock>14</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00053468</vendorCode>
         <description>Подвесной унитаз Qtap Crow размером 520&amp;#215;360&amp;#215;290 мм с тихой системой смыва Ultra Quiet и безободковой чашей &amp;#8212; смыв почти не слышно ночью. В комплекте тонкое сиденье Slim из дюропласта с микролифтом и быстросъемным креплением, а подвесной монтаж облегчает уборку пола. Глянцевая белая керамика подойдет для современной ванной, производитель дает гарантию 27 лет на унитаз. Версия каталога: P9ECA</description>
@@ -112541,7 +112541,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/8/48180/48180_8.jpg</picture>
         <name>Готовое решение Qtap для ванной комнаты: подвесной унитаз Jay Ultra Quiet 520x360x320 + комплект инсталляции Nest 4 в 1 (линейная клавиша White)</name>
         <model>QT07335175W48180</model>
-        <quantity_in_stock>62</quantity_in_stock>
+        <quantity_in_stock>54</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00054304</vendorCode>
         <description>Комплект для ванной комнаты Qtap QT07335175W48180, включающий инсталляцию, унитаз (код 47343) и клавишу смыва, &amp;#8212; это идеальное решение для создания стильного, удобного и функционального интерьера. Инсталляция обеспечивает надежное крепление и скрывает коммуникации, создавая ощущение пространства и эстетичности. Унитаз выполнен из высококачественного материала с современным дизайном, обеспечивая комфорт и долговечность. Клавиша смыва отличается элегантным внешним видом и легкостью использования, добавляя завершенность всему комплекту. Этот набор идеально подойдет для тех, кто ценит гармонию стиля, простоту установки и надежность в повседневном использовании. Версия каталога: P9ECA</description>
@@ -112586,7 +112586,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/8/48181/48181_8.jpg</picture>
         <name>Готовое решение Qtap для ванной комнаты: подвесной унитаз Crow Ultra Quiet 520×360×290 + комплект инсталляции Nest 4 в 1 (линейная клавиша White)</name>
         <model>QT05335172W48181</model>
-        <quantity_in_stock>30</quantity_in_stock>
+        <quantity_in_stock>14</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00054305</vendorCode>
         <description>Готовый комплект Qtap: белый подвесной унитаз Crow 360&amp;#215;520&amp;#215;290 мм с сиденьем и инсталляция Nest 4 в 1 с линейной белой клавишей смыва. Тихая система смыва Ultra Quiet не мешает домашним, а скрытый бачок экономит место в санузле. Гарантия: 27 лет на унитаз и 10 лет на инсталляцию. Версия каталога: P9ECA</description>
@@ -112676,7 +112676,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/8/48186/48186_8.jpg</picture>
         <name>Готовое решение Qtap для ванной комнаты: подвесной унитаз Jay Ultra Quiet 520x360x320 + комплект инсталляции Nest 4 в 1 (квадратная клавиша Chrome)</name>
         <model>QT07335175W48186</model>
-        <quantity_in_stock>70</quantity_in_stock>
+        <quantity_in_stock>54</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00054310</vendorCode>
         <description>Комплект для ванной комнаты Qtap QT07335175W48186, включающий инсталляцию, унитаз (код 47343) и клавишу смыва, &amp;#8212; это идеальное решение для создания стильного, удобного и функционального интерьера. Инсталляция обеспечивает надежное крепление и скрывает коммуникации, создавая ощущение пространства и эстетичности. Унитаз выполнен из высококачественного материала с современным дизайном, обеспечивая комфорт и долговечность. Клавиша смыва отличается элегантным внешним видом и легкостью использования, добавляя завершенность всему комплекту. Этот набор идеально подойдет для тех, кто ценит гармонию стиля, простоту установки и надежность в повседневном использовании. Версия каталога: P9ECA</description>
@@ -112721,7 +112721,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/8/48187/48187_8.jpg</picture>
         <name>Готовое решение Qtap для ванной комнаты: подвесной унитаз Crow Ultra Quiet 520×360×290 + комплект инсталляции Nest 4 в 1 (квадратная клавиша Chrome)</name>
         <model>QT05335172W48187</model>
-        <quantity_in_stock>30</quantity_in_stock>
+        <quantity_in_stock>14</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00054311</vendorCode>
         <description>Готовый комплект Qtap: белый подвесной унитаз Crow 360&amp;#215;520&amp;#215;290 мм с сиденьем и инсталляция Nest 4 в 1 с квадратной хромированной клавишей смыва. Тихая система смыва Ultra Quiet не мешает домашним, а скрытый бачок экономит место в санузле. Гарантия: 27 лет на унитаз и 10 лет на инсталляцию. Версия каталога: P9ECA</description>
@@ -112856,7 +112856,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/8/48190/48190_8.jpg</picture>
         <name>Готовое решение Qtap для ванной комнаты: подвесной унитаз Crow Ultra Quiet 520×360×290 + комплект инсталляции Nest 4 в 1 (круглая клавиша Satin)</name>
         <model>QT05335172W48190</model>
-        <quantity_in_stock>26</quantity_in_stock>
+        <quantity_in_stock>14</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00054314</vendorCode>
         <description>Готовый комплект Qtap: белый подвесной унитаз Crow 360&amp;#215;520&amp;#215;290 мм с сиденьем и инсталляция Nest 4 в 1 с круглой сатиновой клавишей смыва. Тихая система смыва Ultra Quiet не мешает домашним, а скрытый бачок экономит место в санузле. Гарантия: 27 лет на унитаз и 10 лет на инсталляцию. Версия каталога: P9ECA</description>
@@ -112991,7 +112991,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/8/48193/48193_8.jpg</picture>
         <name>Готовое решение Qtap для ванной комнаты: подвесной унитаз Crow Ultra Quiet 520×360×290 + комплект инсталляции Nest 4 в 1 (круглая клавиша Matt Black)</name>
         <model>QT05335172W48193</model>
-        <quantity_in_stock>30</quantity_in_stock>
+        <quantity_in_stock>14</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00054317</vendorCode>
         <description>Готовый комплект Qtap: белый подвесной унитаз Crow 360&amp;#215;520&amp;#215;290 мм с сиденьем и инсталляция Nest 4 в 1 с круглой черной клавишей смыва. Тихая система смыва Ultra Quiet не мешает домашним, а скрытый бачок экономит место в санузле. Гарантия: 27 лет на унитаз и 10 лет на инсталляцию. Версия каталога: P9ECA</description>
@@ -113081,7 +113081,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/8/48195/48195_8.jpg</picture>
         <name>Готовое решение Qtap для ванной комнаты: подвесной унитаз Jay Ultra Quiet 520x360x320 + комплект инсталляции Nest 4 в 1 (линейная клавиша Matt Black)</name>
         <model>QT07335175W48195</model>
-        <quantity_in_stock>56</quantity_in_stock>
+        <quantity_in_stock>54</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00054319</vendorCode>
         <description>Комплект для ванной комнаты Qtap QT07335175W48195, включающий инсталляцию, унитаз (код 47343) и клавишу смыва, &amp;#8212; это идеальное решение для создания стильного, удобного и функционального интерьера. Инсталляция обеспечивает надежное крепление и скрывает коммуникации, создавая ощущение пространства и эстетичности. Унитаз выполнен из высококачественного материала с современным дизайном, обеспечивая комфорт и долговечность. Клавиша смыва отличается элегантным внешним видом и легкостью использования, добавляя завершенность всему комплекту. Этот набор идеально подойдет для тех, кто ценит гармонию стиля, простоту установки и надежность в повседневном использовании. Версия каталога: P9ECA</description>
@@ -113126,7 +113126,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/8/48196/48196_8.jpg</picture>
         <name>Готовое решение Qtap для ванной комнаты: подвесной унитаз Crow Ultra Quiet 520×360×290 + комплект инсталляции Nest 4 в 1 (линейная клавиша Matt Black)</name>
         <model>QT05335172W48196</model>
-        <quantity_in_stock>30</quantity_in_stock>
+        <quantity_in_stock>14</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00054320</vendorCode>
         <description>Готовый комплект Qtap: белый подвесной унитаз Crow 360&amp;#215;520&amp;#215;290 мм с сиденьем и инсталляция Nest 4 в 1 с линейной черной клавишей смыва. Тихая система смыва Ultra Quiet не мешает домашним, а скрытый бачок экономит место в санузле. Гарантия: 27 лет на унитаз и 10 лет на инсталляцию. Версия каталога: P9ECA</description>
@@ -113261,7 +113261,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/8/48199/48199_8.jpg</picture>
         <name>Готовое решение Qtap для ванной комнаты: подвесной унитаз Crow Ultra Quiet 520×360×290 + комплект инсталляции Nest 4 в 1 (линейная клавиша Chrome)</name>
         <model>QT05335172W48199</model>
-        <quantity_in_stock>19</quantity_in_stock>
+        <quantity_in_stock>14</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00054323</vendorCode>
         <description>Готовый комплект Qtap: белый подвесной унитаз Crow 360&amp;#215;520&amp;#215;290 мм с сиденьем и инсталляция Nest 4 в 1 с линейной хромированной клавишей смыва. Тихая система смыва Ultra Quiet не мешает домашним, а скрытый бачок экономит место в санузле. Гарантия: 27 лет на унитаз и 10 лет на инсталляцию. Версия каталога: P9ECA</description>
@@ -113396,7 +113396,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/8/48202/48202_8.jpg</picture>
         <name>Готовое решение Qtap для ванной комнаты: подвесной унитаз Crow Ultra Quiet 520×360×290 + комплект инсталляции Nest 4 в 1 (круглая клавиша Chrome)</name>
         <model>QT05335172W48202</model>
-        <quantity_in_stock>29</quantity_in_stock>
+        <quantity_in_stock>14</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00054326</vendorCode>
         <description>Готовый комплект Qtap: белый подвесной унитаз Crow 360&amp;#215;520&amp;#215;290 мм с сиденьем и инсталляция Nest 4 в 1 с круглой хромированной клавишей смыва. Тихая система смыва Ultra Quiet не мешает домашним, а скрытый бачок экономит место в санузле. Гарантия: 27 лет на унитаз и 10 лет на инсталляцию. Версия каталога: P9ECA</description>
@@ -113531,7 +113531,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/8/48205/48205_8.jpg</picture>
         <name>Готовое решение Qtap для ванной комнаты: подвесной унитаз Crow Ultra Quiet 520×360×290 + комплект инсталляции Nest 4 в 1 (квадратная клавиша Satin)</name>
         <model>QT05335172W48205</model>
-        <quantity_in_stock>30</quantity_in_stock>
+        <quantity_in_stock>14</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00054329</vendorCode>
         <description>Готовый комплект Qtap: белый подвесной унитаз Crow 360&amp;#215;520&amp;#215;290 мм с сиденьем и инсталляция Nest 4 в 1 с квадратной сатиновой клавишей смыва. Тихая система смыва Ultra Quiet не мешает домашним, а скрытый бачок экономит место в санузле. Гарантия: 27 лет на унитаз и 10 лет на инсталляцию. Версия каталога: P9ECA</description>
@@ -118874,7 +118874,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/7/47965/47965_9.jpg</picture>
         <name>Кухонная мойка Brinex 5745 0,8 мм Micro Decor (BRIN5745MDEC0)</name>
         <model>BRIN5745MDEC08</model>
-        <quantity_in_stock>87</quantity_in_stock>
+        <quantity_in_stock>86</quantity_in_stock>
         <vendor>Brinex</vendor>
         <vendorCode>SD00054089</vendorCode>
         <description>Врезная овальная мойка для кухни Brinex 5745 из нержавеющей стали толщиной 0,8 мм, поверхность Micro Decor. Врезается в вырез столешницы, перелив защищает от переполнения, крыло можно расположить слева или справа для сушки посуды. В комплекте сифон и слив-перелив; гарантия 36 месяцев. Версия каталога: P9ECA</description>
@@ -119549,7 +119549,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/8/48301/48301_6.jpg</picture>
         <name>Контроллер для котла Thermo Alliance TA21 Н PID, управление вентилятором и насосом СО</name>
         <model>ТА-21H PID</model>
-        <quantity_in_stock>15</quantity_in_stock>
+        <quantity_in_stock>13</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00054425</vendorCode>
         <description>Контроллер котла TA21 Н PID Thermo Alliance обеспечивает точное управление вентилятором и циркуляционным насосом системы отопления благодаря алгоритму PID-регулирования. Такая система позволяет поддерживать стабильную температуру теплоносителя, оптимизируя процесс горения и уменьшая расход топлива. Контроллер оснащен информативным дисплеем и удобным настраиваемым интерфейсом, что делает его эффективным решением для автоматизации работы твердотопливного котла. Версия каталога: P9ECA</description>
@@ -119639,7 +119639,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/8/48302/48302_5.jpg</picture>
         <name>Контроллер для котла Thermo Alliance TA22, управление вентилятором, насосом СО и насосом ГВС</name>
         <model>ТА-22</model>
-        <quantity_in_stock>10</quantity_in_stock>
+        <quantity_in_stock>5</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00054426</vendorCode>
         <description>Контроллер для котла TA22 Thermo Alliance предназначен для комплексного управления вентилятором, циркуляционным насосом отопительной системы и насосом горячего водоснабжения. Обеспечивает эффективную работу котла, поддерживая стабильную температуру теплоносителя и горячей воды. Оснащенный удобным дисплеем и ясным интерфейсом, TA22 позволяет оптимизировать потребление топлива и электроэнергии, повышая комфорт и безопасность эксплуатации. Версия каталога: P9ECA</description>
@@ -120066,7 +120066,7 @@
         <param name="Электропитание, В">230/50 +/- 10%</param>
         <param name="Версия каталога">P9ECA</param>
       <portal_category_id>13240122</portal_category_id></offer>
-      <offer id="SD00054043" available="">
+      <offer id="SD00054043" available="true">
         <price>14181</price>
         <currencyId>UAH</currencyId>
         <categoryId>c1_748</categoryId>
@@ -120075,7 +120075,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/7/47919/47919_2.jpg</picture>
         <name>Водонагреватель электрический Thermo Alliance 80 л, Black, плоский, вертикальный, сухой ТЭН 2 кВт (0,8+1,2) DT80V20GPDD2B</name>
         <model>DT80V20GPDD2B</model>
-        <quantity_in_stock>0</quantity_in_stock>
+        <quantity_in_stock>12</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00054043</vendorCode>
         <description>Электрический водонагреватель Thermo Alliance объемом 80 л - современное решение для комфортного обеспечения горячей водой. Модель в стильном черном цвете имеет плоскую прямоугольную форму, благодаря чему занимает минимум места при вертикальной установке. Оснащён сухим ТЭНом мощностью 2 кВт (0,8+1,2), который обеспечивает быстрый нагрев воды за 2 часа 20 минут. Бак с эмалированным покрытием и двойным магниевым анодом гарантирует надежную защиту от коррозии. Механическое управление позволяет легко настроить температуру до 75 &amp;#176;C. Гарантия на бак - 7 лет. Версия каталога: P9ECA</description>
@@ -120118,7 +120118,7 @@
         <param name="Электропитание, В/Гц">220/50</param>
         <param name="Версия каталога">P9ECA</param>
       <portal_category_id>607</portal_category_id></offer>
-      <offer id="SD00054042" available="">
+      <offer id="SD00054042" available="true">
         <price>13173</price>
         <currencyId>UAH</currencyId>
         <categoryId>c1_748</categoryId>
@@ -120127,7 +120127,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/7/47918/47918_2.jpg</picture>
         <name>Водонагреватель электрический Thermo Alliance 50 л, Black, плоский, вертикальный, сухой ТЭН 2 кВт (0,8+1,2) DT50V20GPDD2B</name>
         <model>DT50V20GPDD2B</model>
-        <quantity_in_stock>0</quantity_in_stock>
+        <quantity_in_stock>16</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00054042</vendorCode>
         <description>Электрический водонагреватель Thermo Alliance объемом 50 л - это современное решение для комфортного обеспечения горячей водой. Модель в стильном черном цвете имеет плоскую прямоугольную форму, благодаря чему занимает минимум места при вертикальной установке. Оснащён сухим ТЭНом мощностью 2 кВт (0,8+1,2), который обеспечивает быстрый нагрев воды за 1 час 48 минут. Бак с эмалированным покрытием и двойным магниевым анодом гарантирует надёжную защиту от коррозии. Механическое управление позволяет легко настроить температуру до 75 &amp;#176;C. Гарантия на бак - 7 лет. Версия каталога: P9ECA</description>
@@ -120498,7 +120498,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/8/48235/48235_7.jpg</picture>
         <name>Электрический водонагреватель Thermo Alliance Spectra 120 л вертикальный, сухой керамический ТЭН 2,0 кВт, d 435 мм</name>
         <model>SV1204420C</model>
-        <quantity_in_stock>13</quantity_in_stock>
+        <quantity_in_stock>11</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00054359</vendorCode>
         <description>Водонагреватель Thermo Alliance Spectra объемом 120 л предназначен для стабильного обеспечения горячей водой жилых и коммерческих объектов. Сухой керамический ТЭН мощностью 2,0 кВт способствует надежной работе устройства. Диаметр бака &amp;#8212; 435 мм. Версия каталога: P9ECA</description>
@@ -126213,7 +126213,7 @@
         <param name="Электропитание, В">От сети переменного тока 110/230 В</param>
         <param name="Версия каталога">P9ECA</param>
       <portal_category_id>130102</portal_category_id></offer>
-      <offer id="SD00054573" available="">
+      <offer id="SD00054573" available="true">
         <price>3689</price>
         <currencyId>UAH</currencyId>
         <categoryId>c1_318</categoryId>
@@ -126229,7 +126229,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/8/48449/48449_9.jpg</picture>
         <name>Зеркало Lidz Kubis (KU2) 600х800 с LED-подсветкой Touch, с антизапотеванием, с диммером, рег. яркости LD78LF937608048449</name>
         <model>LD78LF937608048449</model>
-        <quantity_in_stock>0</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <vendor>Lidz</vendor>
         <vendorCode>SD00054573</vendorCode>
         <description>Зеркало для ванной Lidz Kubis (KU2) 600&amp;#215;800 мм, прямоугольное, со встроенной LED-подсветкой. Сенсорное управление, функция антизапотевания &amp;#8212; зеркало не запотевает после душа, подключение через вилку. Гарантия 36 месяцев. Версия каталога: P9ECA</description>
@@ -128937,7 +128937,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/8/48455/48455_9.jpg</picture>
         <name>Зеркало Qtap Cardinal (CA2) 1000х800 с LED-подсветкой Touch, с антизапотеванием, с диммером, рег. темп. цвета (3000-6500K) QT0478C1008048455</name>
         <model>QT0478C1008048455</model>
-        <quantity_in_stock>37</quantity_in_stock>
+        <quantity_in_stock>36</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00054579</vendorCode>
         <description>Зеркало для ванной Qtap Cardinal (CA2) 1000&amp;#215;800 мм, прямоугольное, со встроенной LED-подсветкой. Сенсорное управление, функция антизапотевания &amp;#8212; зеркало не запотевает после душа, регулировка цвета подсветки: теплый, нейтральный и холодный, подключение через вилку. Гарантия 36 месяцев. Версия каталога: P9ECA</description>
@@ -129048,7 +129048,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/8/48457/48457_6.jpg</picture>
         <name>Зеркало Qtap Cardinal (CA2) 800х600 с LED-подсветкой Touch, с антизапотеванием, с диммером, рег. темп. цвета (3000-6500K) QT0478C806048457</name>
         <model>QT0478C806048457</model>
-        <quantity_in_stock>61</quantity_in_stock>
+        <quantity_in_stock>60</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00054581</vendorCode>
         <description>Зеркало для ванной Qtap Cardinal (CA2) 800&amp;#215;600 мм, прямоугольное, со встроенной LED-подсветкой. Сенсорное управление, функция антизапотевания &amp;#8212; зеркало не запотевает после душа, регулировка цвета подсветки: теплый, нейтральный и холодный, подключение через вилку. Гарантия 36 месяцев. Версия каталога: P9ECA</description>
@@ -129656,7 +129656,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/7/47071/47071_9.jpg</picture>
         <name>Котел газовый Airfel Optimum Premix 23 кВт</name>
         <model>A2CPX023EARU</model>
-        <quantity_in_stock>59</quantity_in_stock>
+        <quantity_in_stock>39</quantity_in_stock>
         <vendor>Airfel</vendor>
         <vendorCode>SD00053195</vendorCode>
         <description>Конденсационный котел Optimum Premix 23 кВт надежного и безопасного бренда Airfel, соответствует самым высоким требованиям регламентов ErP и является экологически чистым продуктом, который бережно относится к окружающей среде благодаря классу Nox 6. Обеспечивает высокий КПД и экономию за счет полной модуляции пламени и насоса с управляемой частотой. Версия каталога: P9ECA</description>
@@ -131912,7 +131912,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/8/48800/48800_1.jpg</picture>
         <name>Радиатор стальной Thermo Alliance IMAS 11 тип 500х800 боковое подключение 845 Вт</name>
         <model>TAI11500800K</model>
-        <quantity_in_stock>5</quantity_in_stock>
+        <quantity_in_stock>3</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00054924</vendorCode>
         <description>Панельный стальной радиатор Thermo Alliance IMAS Радиатор стальной 11 тип 500х800 боковое подключение 845 Вт  (арт. TAI11500800K), изготовленный в Италии на заводе NUOVA IMAS Srl, создан для тех, кто ценит тепло и комфорт без лишних ожиданий: благодаря уникальной конструкции с широкими каналами 40 мм и увеличенными конвекционными рёбрами он нагревает помещение на 10% быстрее, чем обычные радиаторы, а уже через несколько минут его поверхность становится на 10&amp;#176;C теплее. Такой эффект обеспечивает стабильную температуру, быструю циркуляцию воздуха и эффективное использование энергии, поэтому в вашем доме всегда будет уютный микроклимат даже в самые сильные морозы. Версия каталога: P9ECA</description>
@@ -132462,7 +132462,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/8/48782/48782_8.jpg</picture>
         <name>Радиатор стальной Thermo Alliance IMAS 22 тип 600х1200 боковое подключение 2782 Вт</name>
         <model>TAI226001200K</model>
-        <quantity_in_stock>56</quantity_in_stock>
+        <quantity_in_stock>50</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00054906</vendorCode>
         <description>Панельный стальной радиатор Thermo Alliance IMAS 600х1200 боковое подключение 2782 Вт  (арт. TAI226001200K), изготовленный в Италии на заводе NUOVA IMAS Srl, создан для тех, кто ценит тепло и комфорт без лишних ожиданий: благодаря уникальной конструкции с широкими каналами 40 мм и увеличенными конвекционными рёбрами он нагревает помещение на 10% быстрее, чем обычные радиаторы, а уже через несколько минут его поверхность становится на 10&amp;#176;C теплее. Такой эффект обеспечивает стабильную температуру, быструю циркуляцию воздуха и эффективное использование энергии, поэтому в вашем доме всегда будет уютный микроклимат даже в самые сильные морозы. Версия каталога: P9ECA</description>
@@ -133634,7 +133634,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/8/48769/48769_8.jpg</picture>
         <name>Радиатор стальной Thermo Alliance IMAS 22 тип 500х1200 боковое подключение 2297 Вт</name>
         <model>TAI225001200K</model>
-        <quantity_in_stock>28</quantity_in_stock>
+        <quantity_in_stock>22</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00054893</vendorCode>
         <description>Панельный стальной радиатор Thermo Alliance IMAS 500х1200 боковое подключение 2297 Вт  (арт. TAI225001200K), изготовленный в Италии на заводе NUOVA IMAS Srl, создан для тех, кто ценит тепло и комфорт без лишних ожиданий: благодаря уникальной конструкции с широкими каналами 40 мм и увеличенными конвекционными рёбрами он нагревает помещение на 10% быстрее, чем обычные радиаторы, а уже через несколько минут его поверхность становится на 10&amp;#176;C теплее. Такой эффект обеспечивает стабильную температуру, быструю циркуляцию воздуха и эффективное использование энергии, поэтому в вашем доме всегда будет уютный микроклимат даже в самые сильные морозы. Версия каталога: P9ECA</description>
@@ -134020,7 +134020,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/8/48780/48780_8.jpg</picture>
         <name>Радиатор стальной Thermo Alliance IMAS 22 тип 600х1000 боковое подключение 2318 Вт</name>
         <model>TAI226001000K</model>
-        <quantity_in_stock>61</quantity_in_stock>
+        <quantity_in_stock>51</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00054904</vendorCode>
         <description>Панельный стальной радиатор Thermo Alliance IMAS 600х1000 боковое подключение 2318 Вт  (арт. TAI226001000K), изготовленный в Италии на заводе NUOVA IMAS Srl, создан для тех, кто ценит тепло и комфорт без лишних ожиданий: благодаря уникальной конструкции с широкими каналами 40 мм и увеличенными конвекционными рёбрами он нагревает помещение на 10% быстрее, чем обычные радиаторы, а уже через несколько минут его поверхность становится на 10&amp;#176;C теплее. Такой эффект обеспечивает стабильную температуру, быструю циркуляцию воздуха и эффективное использование энергии, поэтому в вашем доме всегда будет уютный микроклимат даже в самые сильные морозы. Версия каталога: P9ECA</description>
@@ -134910,7 +134910,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/8/48784/48784_8.jpg</picture>
         <name>Радиатор стальной Thermo Alliance IMAS 22 тип 600х1600 боковое подключение 3710 Вт</name>
         <model>TAI226001600K</model>
-        <quantity_in_stock>28</quantity_in_stock>
+        <quantity_in_stock>22</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00054908</vendorCode>
         <description>Панельный стальной радиатор Thermo Alliance IMAS 600х1600 боковое подключение 3710 Вт  (арт. TAI226001600K), изготовленный в Италии на заводе NUOVA IMAS Srl, создан для тех, кто ценит тепло и комфорт без лишних ожиданий: благодаря уникальной конструкции с широкими каналами 40 мм и увеличенными конвекционными рёбрами он нагревает помещение на 10% быстрее, чем обычные радиаторы, а уже через несколько минут его поверхность становится на 10&amp;#176;C теплее. Такой эффект обеспечивает стабильную температуру, быструю циркуляцию воздуха и эффективное использование энергии, поэтому в вашем доме всегда будет уютный микроклимат даже в самые сильные морозы. Версия каталога: P9ECA</description>
@@ -135060,7 +135060,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/8/48783/48783_8.jpg</picture>
         <name>Радиатор стальной Thermo Alliance IMAS 22 тип 600х1400 боковое подключение 3246 Вт</name>
         <model>TAI226001400K</model>
-        <quantity_in_stock>18</quantity_in_stock>
+        <quantity_in_stock>14</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00054907</vendorCode>
         <description>Панельный стальной радиатор Thermo Alliance IMAS 600х1400 боковое подключение 3246 Вт  (арт. TAI226001400K), изготовленный в Италии на заводе NUOVA IMAS Srl, создан для тех, кто ценит тепло и комфорт без лишних ожиданий: благодаря уникальной конструкции с широкими каналами 40 мм и увеличенными конвекционными рёбрами он нагревает помещение на 10% быстрее, чем обычные радиаторы, а уже через несколько минут его поверхность становится на 10&amp;#176;C теплее. Такой эффект обеспечивает стабильную температуру, быструю циркуляцию воздуха и эффективное использование энергии, поэтому в вашем доме всегда будет уютный микроклимат даже в самые сильные морозы. Версия каталога: P9ECA</description>
@@ -137165,7 +137165,7 @@
         <param name="Электропитание, В/Гц">220/50</param>
         <param name="Версия каталога">P9ECA</param>
       <portal_category_id>607</portal_category_id></offer>
-      <offer id="SD00055141" available="">
+      <offer id="SD00055141" available="true">
         <price>13173</price>
         <currencyId>UAH</currencyId>
         <categoryId>c1_748</categoryId>
@@ -137181,7 +137181,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/9/49017/49017_9.jpg</picture>
         <name>Водонагреватель электрический Thermo Alliance 50 л, Grey, плоский вертикальный, сухой ТЭН 2 кВт (0,8+1,2) DT50V20GPDD2G</name>
         <model>DT50V20GPDD2G</model>
-        <quantity_in_stock>0</quantity_in_stock>
+        <quantity_in_stock>12</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00055141</vendorCode>
         <description>Электрический водонагреватель Thermo Alliance объёмом 50 л в сером цвете выполнен в плоском корпусе для вертикального монтажа и оснащён сухим ТЭНом суммарной мощностью 2,0 кВт (0,8 + 1,2), что снижает образование накипи и повышает надёжность эксплуатации. Внутренняя антикоррозионная защита бака, эффективная теплоизоляция и компактные размеры обеспечивают стабильный нагрев воды, экономичное энергопотребление и удобство установки в ограниченном пространстве. Версия каталога: P9ECA</description>
@@ -137224,7 +137224,7 @@
         <param name="Электропитание, В/Гц">220/50</param>
         <param name="Версия каталога">P9ECA</param>
       <portal_category_id>607</portal_category_id></offer>
-      <offer id="SD00055142" available="">
+      <offer id="SD00055142" available="true">
         <price>14181</price>
         <currencyId>UAH</currencyId>
         <categoryId>c1_748</categoryId>
@@ -137240,7 +137240,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/9/49018/49018_9.jpg</picture>
         <name>Водонагреватель электрический Thermo Alliance 80 л, Grey,  плоский вертикальный, сухой ТЭН 2 кВт (0,8+1,2) DT80V20GPDD2G</name>
         <model>DT80V20GPDD2G</model>
-        <quantity_in_stock>0</quantity_in_stock>
+        <quantity_in_stock>12</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00055142</vendorCode>
         <description>Электрический водонагреватель Thermo Alliance объёмом 80 л в сером цвете выполнен в плоском корпусе для вертикального монтажа и оснащён сухим ТЭНом суммарной мощностью 2,0 кВт (0,8 + 1,2), что снижает образование накипи и повышает надёжность эксплуатации. Внутренняя антикоррозионная защита бака, эффективная теплоизоляция и компактные размеры обеспечивают стабильный нагрев воды, экономичное энергопотребление и удобство установки в ограниченном пространстве. Версия каталога: P9ECA</description>
@@ -140303,7 +140303,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/8/48953/48953_7.jpg</picture>
         <name>Зеркало Qtap Taurus (TA2) 800×600 мм с LED-подсветкой Touch, с антизапотеванием, с диммером, рег. темп. цвета (3000-6500K) QTTAU8006004895</name>
         <model>QTTAU80060048953</model>
-        <quantity_in_stock>38</quantity_in_stock>
+        <quantity_in_stock>37</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00055077</vendorCode>
         <description>Зеркало для ванной Qtap Taurus (TA2) 800&amp;#215;600 мм, прямоугольное, с LED-подсветкой стены за полотном. Сенсорное управление, функция антизапотевания &amp;#8212; зеркало не запотевает после душа, регулировка цвета подсветки: теплый, нейтральный и холодный, подключение через вилку. Гарантия 36 месяцев. Версия каталога: P9ECA</description>
@@ -140795,7 +140795,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/9/49261/49261_9.jpg</picture>
         <name>Унитаз напольный Qtap Leo Ultra Quiet 620×355×790 мм с сиденьем Soft-close, White QTLEO27W49261</name>
         <model>QTLEO27W49261</model>
-        <quantity_in_stock>91</quantity_in_stock>
+        <quantity_in_stock>90</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00055385</vendorCode>
         <description>Напольный унитаз-компакт Qtap Leo размером 620&amp;#215;355&amp;#215;790 мм с тихой системой смыва Ultra Quiet и безободковой чашей &amp;#8212; смыв почти не слышно ночью. В комплекте тонкое сиденье Slim из дюропласта с микролифтом и быстросъемным креплением, бачок с двухрежимным смывом экономит воду. Глянцевая белая керамика подойдет для современной ванной, производитель дает гарантию 27 лет на унитаз. Версия каталога: P9ECA</description>
@@ -142307,7 +142307,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/9/49048/49048_9.jpg</picture>
         <name>Колонка газовая дымоходная Thermo Alliance JSD20-10NQB SILVER 10 л EURO+</name>
         <model>JSD2010NQBEUROPLUSSILVER</model>
-        <quantity_in_stock>61</quantity_in_stock>
+        <quantity_in_stock>51</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00055172</vendorCode>
         <description>Газовая колонка Thermo Alliance дымоходная JSD20-10N-QB EURO+ 10 л Silver (серая) &amp;#8212; отличное решение для удовлетворения хозяйственно-бытовых потребностей в горячей воде. Удаление продуктов сгорания газа осуществляется с помощью естественной тяги. Электропитание, необходимое для запуска процесса розжига при открытии крана ГВС, обеспечивают две батарейки постоянного тока типа D. Корпус изделия выполнен в сером глянцевом цвете, на лицевой стороне внизу расположены ручки регулировки параметров работы прибора. Теплообменник изготовлен по технологии Oxygen Free (99,9% меди), весом 2,4 кг, с увеличенным сечением труб. Версия каталога: P9ECA</description>
@@ -142357,7 +142357,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/9/49051/49051_9.jpg</picture>
         <name>Колонка газовая дымоходная Thermo Alliance JSD20-10YD PIEZO 10 л</name>
         <model>JSD20-10YD PIEZO</model>
-        <quantity_in_stock>73</quantity_in_stock>
+        <quantity_in_stock>53</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00055175</vendorCode>
         <description>Газовая колонка Thermo Alliance дымоходная JSD20-10YD PIEZO 10 л &amp;#8212; это проточный водонагреватель, предназначенный для нагрева воды для хозяйственно-бытового использования. Среди преимуществ модели: пьезорозжиг, полная электрическая независимость (экономия на электроэнергии и покупке батареек), высокое качество сборки, контроль дымоудаления и наличия пламени, защита от перегрева, теплообменник изготовлен по технологии Oxygen Free (99,9% меди). Корпус изделия белого цвета, на лицевой панели внизу расположены ручки регулировки параметров работы прибора. Версия каталога: P9ECA</description>
@@ -147751,7 +147751,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/9/49293/49293_7.jpg</picture>
         <name>Зеркало Lidz Orion (OR2) 700х800 с LED-подсветкой Touch, с антизапотеванием, с диммером, рег. яркости LDOR70080049293</name>
         <model>LDOR70080049293</model>
-        <quantity_in_stock>18</quantity_in_stock>
+        <quantity_in_stock>17</quantity_in_stock>
         <vendor>Lidz</vendor>
         <vendorCode>SD00055417</vendorCode>
         <description>Зеркало для ванной Lidz Orion (OR2) 700&amp;#215;800 мм, прямоугольное, со встроенной LED-подсветкой. Сенсорное управление, функция антизапотевания &amp;#8212; зеркало не запотевает после душа, подключение через вилку. Гарантия 36 месяцев. Версия каталога: P9ECA</description>
@@ -156145,7 +156145,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/5/0/50601/50601_11.jpg</picture>
         <name>Электрический водонагреватель Thermo Alliance Spectra 80 л вертикальный, мокрий ТЕН 2,0 кВт, d 435 мм</name>
         <model>SV0804420W</model>
-        <quantity_in_stock>29</quantity_in_stock>
+        <quantity_in_stock>17</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00056725</vendorCode>
         <description>Водонагреватель Thermo Alliance Spectra объемом 80 л предназначен для организации горячего водоснабжения в квартире, доме или на коммерческом объекте. Вертикальная конструкция и мокрый ТЭН мощностью 2,0 кВт обеспечивают эффективный нагрев воды. Диаметр бака &amp;#8212; 435 мм. Версия каталога: P9ECA</description>
@@ -156264,7 +156264,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/5/0/50602/50602_11.jpg</picture>
         <name>Электрический водонагреватель Thermo Alliance Spectra 100 л вертикальный, мокрий ТЕН 2,0 кВт, d 435 мм</name>
         <model>SV1004420W</model>
-        <quantity_in_stock>16</quantity_in_stock>
+        <quantity_in_stock>14</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00056726</vendorCode>
         <description>Водонагреватель Thermo Alliance Spectra объемом 100 л предназначен для обеспечения горячей водой семьи из нескольких человек. Вертикальная установка и мокрый ТЭН мощностью 2,0 кВт способствуют эффективной работе устройства. Диаметр бака составляет 435 мм. Версия каталога: P9ECA</description>
@@ -156382,7 +156382,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/5/0/50605/50605_11.jpg</picture>
         <name>Электрический водонагреватель Thermo Alliance Spectra 200 л вертикальный, мокрий ТЕН 3,0 кВт, d 586 мм</name>
         <model>SV2005930W</model>
-        <quantity_in_stock>6</quantity_in_stock>
+        <quantity_in_stock>4</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00056729</vendorCode>
         <description>Водонагреватель Thermo Alliance Spectra объемом 200 л предназначен для объектов с высокой потребностью в горячей воде. Модель оснащена мокрым ТЭНом мощностью 3,0 кВт и выполнена в вертикальном исполнении. Диаметр бака составляет 586 мм. Версия каталога: P9ECA</description>
@@ -156500,7 +156500,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/5/0/50608/50608_11.jpg</picture>
         <name>Электрический водонагреватель Thermo Alliance Spectra slim 80 л вертикальный, мокрый ТЭН 2,0 кВт, d 360 мм</name>
         <model>SV0803620WS</model>
-        <quantity_in_stock>11</quantity_in_stock>
+        <quantity_in_stock>7</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00056732</vendorCode>
         <description>Водонагреватель Thermo Alliance Spectra Slim объемом 80 л выполнен в компактном корпусе диаметром 360 мм. Модель оснащена мокрым ТЭНом мощностью 2,0 кВт и предназначена для стабильного обеспечения горячей водой. Версия каталога: P9ECA</description>
@@ -156609,7 +156609,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/5/1/51095.jpg</picture>
         <name>Запчасть: анод  21,3x320 мм M6 (00-00000205) Thermo Alliance</name>
         <model>00-00000205</model>
-        <quantity_in_stock>6</quantity_in_stock>
+        <quantity_in_stock>5</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00057219</vendorCode>
         <description>Анод защищает от коррозии внутреннюю поверхность водонагревателя. Версия каталога: P9ECA</description>
@@ -156703,7 +156703,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/5/0/50611/50611_11.jpg</picture>
         <name>Электрический водонагреватель Thermo Alliance Spectra slim 80 л вертикальный, сухие ТЭНы 2,0 кВт, d 360 мм</name>
         <model>SV0803620DS</model>
-        <quantity_in_stock>24</quantity_in_stock>
+        <quantity_in_stock>20</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00056735</vendorCode>
         <description>Водонагреватель Thermo Alliance Spectra Slim объемом 80 л оснащен сухими ТЭНами мощностью 2,0 кВт. Благодаря уменьшенному диаметру корпуса 360 мм модель удобно размещается в нишах и небольших помещениях. Версия каталога: P9ECA</description>
@@ -156948,7 +156948,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/5/0/50598/50598_8.jpg</picture>
         <name>Электрический водонагреватель Thermo Alliance Spectra 150 л вертикальный, сухой керамический ТЭН 2,0 кВт, d 435 мм</name>
         <model>SV1504420C</model>
-        <quantity_in_stock>8</quantity_in_stock>
+        <quantity_in_stock>6</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00056722</vendorCode>
         <description>Водонагреватель Thermo Alliance Spectra объемом 150 л оснащен сухим керамическим ТЭНом мощностью 2,0 кВт и подходит для объектов с повышенной потребностью в горячей воде. Диаметр корпуса составляет 435 мм. Версия каталога: P9ECA</description>
@@ -157007,7 +157007,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/5/0/50614/50614_11.jpg</picture>
         <name>Электрический водонагреватель Thermo Alliance Spectra 100 л вертикальный, сухие ТЭНы 2,0 кВт, d 435 мм</name>
         <model>SV1004420D</model>
-        <quantity_in_stock>12</quantity_in_stock>
+        <quantity_in_stock>10</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00056738</vendorCode>
         <description>Водонагреватель Thermo Alliance Spectra объемом 100 л оборудован сухими ТЭНами мощностью 2,0 кВт для эффективного нагрева воды. Модель предназначена для вертикальной установки и имеет диаметр бака 435 мм. Версия каталога: P9ECA</description>
@@ -157066,7 +157066,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/5/0/50613/50613_11.jpg</picture>
         <name>Электрический водонагреватель Thermo Alliance Spectra 80 л вертикальный, сухие ТЭНы 2,0 кВт, d 435 мм</name>
         <model>SV0804420D</model>
-        <quantity_in_stock>15</quantity_in_stock>
+        <quantity_in_stock>9</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00056737</vendorCode>
         <description>Водонагреватель Thermo Alliance Spectra объемом 80 л предназначен для бытового горячего водоснабжения и оснащен сухими ТЭНами мощностью 2,0 кВт. Диаметр корпуса составляет 435 мм, а вертикальное исполнение упрощает монтаж. Версия каталога: P9ECA</description>
@@ -157184,7 +157184,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/5/0/50615/50615_11.jpg</picture>
         <name>Электрический водонагреватель Thermo Alliance Spectra 120 л вертикальный, сухие ТЭНы 2,0 кВт, d 435 мм</name>
         <model>SV1204420D</model>
-        <quantity_in_stock>12</quantity_in_stock>
+        <quantity_in_stock>10</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00056739</vendorCode>
         <description>Водонагреватель Thermo Alliance Spectra объемом 120 л обеспечивает достаточный запас горячей воды для семьи или коммерческого объекта. Сухие ТЭНы мощностью 2,0 кВт способствуют надежной работе устройства. Диаметр корпуса &amp;#8212; 435 мм. Версия каталога: P9ECA</description>
@@ -161881,7 +161881,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/5/1/51598/51598_6.jpg</picture>
         <name>Готовое решение Qtap для ванной комнаты: подвесной унитаз Jay Ultra Quiet 520x360x320 + комплект инсталляции Standard (круглая кнопка White)</name>
         <model>QT07335175W51598</model>
-        <quantity_in_stock>70</quantity_in_stock>
+        <quantity_in_stock>54</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00057722</vendorCode>
         <description>Комплект для ванной комнаты Qtap QT07335175W51598, включающий инсталляцию, унитаз (код 47343) и клавишу смыва, &amp;#8212; это идеальное решение для создания стильного, удобного и функционального интерьера. Инсталляция обеспечивает надежное крепление и скрывает коммуникации, создавая ощущение простора и эстетичности. Унитаз выполнен из высококачественного материала с современным дизайном, обеспечивая комфорт и долговечность. Клавиша смыва отличается элегантным внешним видом и легкостью использования, добавляя завершенности всему комплекту. Этот набор идеально подойдет для тех, кто ценит гармонию стиля, простоту установки и надежность в повседневном использовании. Версия каталога: P9ECA</description>
@@ -162050,7 +162050,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/5/1/51597/51597_6.jpg</picture>
         <name>Готовое решение Qtap для ванной комнаты: подвесной унитаз Jay Ultra Quiet 520x360x320 + комплект инсталляции Standard (круглая кнопка Chrome)</name>
         <model>QT07335175W51597</model>
-        <quantity_in_stock>70</quantity_in_stock>
+        <quantity_in_stock>54</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00057721</vendorCode>
         <description>Комплект для ванной комнаты Qtap QT07335175W51597, включающий инсталляцию, унитаз (код 47343) и клавишу смыва, &amp;#8212; это идеальное решение для создания стильного, удобного и функционального интерьера. Инсталляция обеспечивает надежное крепление и скрывает коммуникации, создавая ощущение простора и эстетичности. Унитаз выполнен из высококачественного материала с современным дизайном, обеспечивая комфорт и долговечность. Клавиша смыва отличается элегантным внешним видом и легкостью использования, добавляя завершенности всему комплекту. Этот набор идеально подойдет для тех, кто ценит гармонию стиля, простоту установки и надежность в повседневном использовании. Версия каталога: P9ECA</description>
@@ -162093,7 +162093,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/5/1/51602/51602_6.jpg</picture>
         <name>Готовое решение Qtap для ванной комнаты: подвесной унитаз Jay Ultra Quiet 520x360x320 + комплект инсталляции Standard (линейная кнопка Black)</name>
         <model>QT07335175W51602</model>
-        <quantity_in_stock>70</quantity_in_stock>
+        <quantity_in_stock>54</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00057726</vendorCode>
         <description>Комплект для ванной комнаты Qtap QT07335175W51602, включающий инсталляцию, унитаз (код 47343) и клавишу смыва, &amp;#8212; это идеальное решение для создания стильного, удобного и функционального интерьера. Инсталляция обеспечивает надежное крепление и скрывает коммуникации, создавая ощущение простора и эстетичности. Унитаз выполнен из высококачественного материала с современным дизайном, обеспечивая комфорт и долговечность. Клавиша смыва отличается элегантным внешним видом и легкостью использования, добавляя завершенности всему комплекту. Этот набор идеально подойдет для тех, кто ценит гармонию стиля, простоту установки и надежность в повседневном использовании. Версия каталога: P9ECA</description>
@@ -163288,7 +163288,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/5/1/51619/51619_6.jpg</picture>
         <name>Готовое решение Qtap для ванной комнаты: подвесной унитаз Crow Ultra Quiet 520x360x290 + комплект инсталляции Standard (линейная кнопка White)</name>
         <model>QT05335172W51619</model>
-        <quantity_in_stock>30</quantity_in_stock>
+        <quantity_in_stock>14</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00057743</vendorCode>
         <description>Комплект для ванной комнаты Qtap QT05335172W51619, включающий инсталляцию, унитаз (код 47344) и клавишу смыва, &amp;#8212; это идеальное решение для создания стильного, удобного и функционального интерьера. Инсталляция обеспечивает надежное крепление и скрывает коммуникации, создавая ощущение простора и эстетичности. Унитаз выполнен из высококачественного материала с современным дизайном, обеспечивая комфорт и долговечность. Клавиша смыва отличается элегантным внешним видом и легкостью использования, добавляя завершенности всему комплекту. Этот набор идеально подойдет для тех, кто ценит гармонию стиля, простоту установки и надежность в повседневном использовании. Версия каталога: P9ECA</description>
@@ -163630,7 +163630,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/5/1/51615/51615_6.jpg</picture>
         <name>Готовое решение Qtap для ванной комнаты: подвесной унитаз Crow Ultra Quiet 520x360x290 + комплект инсталляции Standard (круглая кнопка Chrome)</name>
         <model>QT05335172W51615</model>
-        <quantity_in_stock>30</quantity_in_stock>
+        <quantity_in_stock>14</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00057739</vendorCode>
         <description>Комплект для ванной комнаты Qtap QT05335172W51615, включающий инсталляцию, унитаз (код 47344) и клавишу смыва, &amp;#8212; это идеальное решение для создания стильного, удобного и функционального интерьера. Инсталляция обеспечивает надежное крепление и скрывает коммуникации, создавая ощущение простора и эстетичности. Унитаз выполнен из высококачественного материала с современным дизайном, обеспечивая комфорт и долговечность. Клавиша смыва отличается элегантным внешним видом и легкостью использования, добавляя завершенности всему комплекту. Этот набор идеально подойдет для тех, кто ценит гармонию стиля, простоту установки и надежность в повседневном использовании. Версия каталога: P9ECA</description>
@@ -164230,7 +164230,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/5/1/51617/51617_6.jpg</picture>
         <name>Готовое решение Qtap для ванной комнаты: подвесной унитаз Crow Ultra Quiet 520x360x290 + комплект инсталляции Standard (круглая кнопка Black)</name>
         <model>QT05335172W51617</model>
-        <quantity_in_stock>30</quantity_in_stock>
+        <quantity_in_stock>14</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00057741</vendorCode>
         <description>Комплект для ванной комнаты Qtap QT05335172W51617, включающий инсталляцию, унитаз (код 47344) и клавишу смыва, &amp;#8212; это идеальное решение для создания стильного, удобного и функционального интерьера. Инсталляция обеспечивает надежное крепление и скрывает коммуникации, создавая ощущение простора и эстетичности. Унитаз выполнен из высококачественного материала с современным дизайном, обеспечивая комфорт и долговечность. Клавиша смыва отличается элегантным внешним видом и легкостью использования, добавляя завершенности всему комплекту. Этот набор идеально подойдет для тех, кто ценит гармонию стиля, простоту установки и надежность в повседневном использовании. Версия каталога: P9ECA</description>
@@ -164273,7 +164273,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/5/1/51620/51620_6.jpg</picture>
         <name>Готовое решение Qtap для ванной комнаты: подвесной унитаз Crow Ultra Quiet 520x360x290 + комплект инсталляции Standard (линейная кнопка Black)</name>
         <model>QT05335172W51620</model>
-        <quantity_in_stock>30</quantity_in_stock>
+        <quantity_in_stock>14</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00057744</vendorCode>
         <description>Комплект для ванной комнаты Qtap QT05335172W51620, включающий инсталляцию, унитаз (код 47344) и клавишу смыва, &amp;#8212; это идеальное решение для создания стильного, удобного и функционального интерьера. Инсталляция обеспечивает надежное крепление и скрывает коммуникации, создавая ощущение простора и эстетичности. Унитаз выполнен из высококачественного материала с современным дизайном, обеспечивая комфорт и долговечность. Клавиша смыва отличается элегантным внешним видом и легкостью использования, добавляя завершенности всему комплекту. Этот набор идеально подойдет для тех, кто ценит гармонию стиля, простоту установки и надежность в повседневном использовании. Версия каталога: P9ECA</description>
@@ -165127,7 +165127,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/5/1/51599/51599_6.jpg</picture>
         <name>Готовое решение Qtap для ванной комнаты: подвесной унитаз Jay Ultra Quiet 520x360x320 + комплект инсталляции Standard (круглая кнопка Black)</name>
         <model>QT07335175W51599</model>
-        <quantity_in_stock>70</quantity_in_stock>
+        <quantity_in_stock>54</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00057723</vendorCode>
         <description>Комплект для ванной комнаты Qtap QT07335175W51599, включающий инсталляцию, унитаз (код 47343) и клавишу смыва, &amp;#8212; это идеальное решение для создания стильного, удобного и функционального интерьера. Инсталляция обеспечивает надежное крепление и скрывает коммуникации, создавая ощущение простора и эстетичности. Унитаз выполнен из высококачественного материала с современным дизайном, обеспечивая комфорт и долговечность. Клавиша смыва отличается элегантным внешним видом и легкостью использования, добавляя завершенности всему комплекту. Этот набор идеально подойдет для тех, кто ценит гармонию стиля, простоту установки и надежность в повседневном использовании. Версия каталога: P9ECA</description>
@@ -165468,7 +165468,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/5/1/51618/51618_6.jpg</picture>
         <name>Готовое решение Qtap для ванной комнаты: подвесной унитаз Crow Ultra Quiet 520x360x290 + комплект инсталляции Standard (линейная кнопка Chrome)</name>
         <model>QT05335172W51618</model>
-        <quantity_in_stock>30</quantity_in_stock>
+        <quantity_in_stock>14</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00057742</vendorCode>
         <description>Комплект для ванной комнаты Qtap QT05335172W51618, включающий инсталляцию, унитаз (код 47344) и клавишу смыва, &amp;#8212; это идеальное решение для создания стильного, удобного и функционального интерьера. Инсталляция обеспечивает надежное крепление и скрывает коммуникации, создавая ощущение простора и эстетичности. Унитаз выполнен из высококачественного материала с современным дизайном, обеспечивая комфорт и долговечность. Клавиша смыва отличается элегантным внешним видом и легкостью использования, добавляя завершенности всему комплекту. Этот набор идеально подойдет для тех, кто ценит гармонию стиля, простоту установки и надежность в повседневном использовании. Версия каталога: P9ECA</description>
@@ -165981,7 +165981,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/5/1/51601/51601_6.jpg</picture>
         <name>Готовое решение Qtap для ванной комнаты: подвесной унитаз Jay Ultra Quiet 520x360x320 + комплект инсталляции Standard (линейная кнопка White)</name>
         <model>QT07335175W51601</model>
-        <quantity_in_stock>70</quantity_in_stock>
+        <quantity_in_stock>54</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00057725</vendorCode>
         <description>Комплект для ванной комнаты Qtap QT07335175W51601, включающий инсталляцию, унитаз (код 47343) и клавишу смыва, &amp;#8212; это идеальное решение для создания стильного, удобного и функционального интерьера. Инсталляция обеспечивает надежное крепление и скрывает коммуникации, создавая ощущение простора и эстетичности. Унитаз выполнен из высококачественного материала с современным дизайном, обеспечивая комфорт и долговечность. Клавиша смыва отличается элегантным внешним видом и легкостью использования, добавляя завершенности всему комплекту. Этот набор идеально подойдет для тех, кто ценит гармонию стиля, простоту установки и надежность в повседневном использовании. Версия каталога: P9ECA</description>
@@ -166109,7 +166109,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/5/1/51616/51616_6.jpg</picture>
         <name>Готовое решение Qtap для ванной комнаты: подвесной унитаз Crow Ultra Quiet 520x360x290 + комплект инсталляции Standard (круглая кнопка White)</name>
         <model>QT05335172W51616</model>
-        <quantity_in_stock>30</quantity_in_stock>
+        <quantity_in_stock>14</quantity_in_stock>
         <vendor>Qtap</vendor>
         <vendorCode>SD00057740</vendorCode>
         <description>Комплект для ванной комнаты Qtap QT05335172W51616, включающий инсталляцию, унитаз (код 47344) и клавишу смыва, &amp;#8212; это идеальное решение для создания стильного, удобного и функционального интерьера. Инсталляция обеспечивает надежное крепление и скрывает коммуникации, создавая ощущение простора и эстетичности. Унитаз выполнен из высококачественного материала с современным дизайном, обеспечивая комфорт и долговечность. Клавиша смыва отличается элегантным внешним видом и легкостью использования, добавляя завершенности всему комплекту. Этот набор идеально подойдет для тех, кто ценит гармонию стиля, простоту установки и надежность в повседневном использовании. Версия каталога: P9ECA</description>
@@ -175427,7 +175427,7 @@
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/7/47953/47953_6.jpg</picture>
         <name>ТЭН с термостатом Galmet GE, 3 кВт, 230 В - 6/4" (1 1/2") (200 л) (41030011)</name>
         <model>41030011</model>
-        <quantity_in_stock>3</quantity_in_stock>
+        <quantity_in_stock>2</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00054077</vendorCode>
         <description>ТЭНы с модулем управления и безопасности серии GE, производства компании Galmet (Польша), предназначены для непосредственного монтажа в комбинированные водонагреватели серии Vulkan и емкости, а также могут применяться в тепловом оборудовании других торговых марок при соответствии монтажных размеров и расчетной тепловой нагрузки. ТЭН имеет мощность 3000 Вт (230 В). Предусмотрено подключение с помощью кабеля электропитания с вилкой, имеющей степень защиты IP69 и заземление (в комплекте). Присоединение резьбовое &amp;#8212; 6/4" (1 1/2"), для установки в соответствующее штатное резьбовое отверстие. Версия каталога: P9ECA</description>
@@ -373611,7 +373611,7 @@ ISO 2548
         <personal_price>3.60</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>0</stock_quantity>
-        <main_stock_quantity>0</main_stock_quantity>
+        <main_stock_quantity>1</main_stock_quantity>
         <name>Стакан одинарный Globus Lux RM 1101</name>
         <description>Стакан для ванной PERFECT SANITARY APPLIANCES RM 1101 (BM 1101)&lt;br&gt;Крепление - Шурупы&lt;br&gt;Тип установки - Настенный (подвесной)&lt;br&gt;Материал изделия: &lt;br&gt;- Стакан: стекло&lt;br&gt;- Фурнитура: латунь&lt;br&gt;Цвет изделия - Матовое стекло / Хром&lt;br&gt;Комплектация:&lt;br&gt;- Монтажные элементы&lt;br&gt;- Стакан&lt;br&gt;Габариты (ШхВ): 7 х 9.5 см&lt;br&gt;Вес - 0.295 кг&lt;br&gt;Гарантия - 12 месяцев официальной гарантии от производителя</description>
         <param name="Страна происхождения">Китай</param>
@@ -381178,7 +381178,7 @@ ISO 2548
         <personal_price>16.21</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>1</stock_quantity>
-        <main_stock_quantity>0</main_stock_quantity>
+        <main_stock_quantity>1</main_stock_quantity>
         <name>Ёршик для унитаза настенный Perfect Sanitary Appliances  SP 8129</name>
         <description>Ёршик для унитаза настенный PERFECT SANITARY APPLIANCES  SP 8129&lt;br&gt;Тип - Ёршики&lt;br&gt;Тип установки - Настенный (подвесной)&lt;br&gt;Материал изделия:&lt;br&gt;- Колба: стекло&lt;br&gt;- Фурнитура и ручка: латунь&lt;br&gt;Цвет изделия - Матовое стекло / Хром&lt;br&gt;Габариты (ШхВ): 11.5 х 35 см&lt;br&gt;Вес - 0.74 кг&lt;br&gt;Гарантия - 12 месяцев официальной гарантии от производителя</description>
         <param name="Страна происхождения" />
@@ -381364,7 +381364,7 @@ ISO 2548
         <personal_price>9.52</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>0</stock_quantity>
-        <main_stock_quantity>3</main_stock_quantity>
+        <main_stock_quantity>4</main_stock_quantity>
         <name>Стакан одинарный Perfect Sanitary Appliances SP 8121</name>
         <description>Стакан для ванной PERFECT SANITARY APPLIANCES SP 8121&lt;br&gt;Крепление - Шурупы&lt;br&gt;Тип установки - Настенный (подвесной)&lt;br&gt;Материал изделия: &lt;br&gt;- Стакан: стекло&lt;br&gt;- Фурнитура: латунь&lt;br&gt;Цвет изделия - Матовое стекло / Хром&lt;br&gt;Комплектация:&lt;br&gt;- Монтажные элементы&lt;br&gt;- Стакан&lt;br&gt;Габариты (ШхВ): 7 х 9.5 см&lt;br&gt;Вес - 0.41 кг&lt;br&gt;Гарантия - 12 месяцев официальной гарантии от производителя</description>
         <param name="Страна происхождения" />
@@ -396339,7 +396339,7 @@ ISO 2548
         <personal_price>30.58</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>1</stock_quantity>
-        <main_stock_quantity>3</main_stock_quantity>
+        <main_stock_quantity>2</main_stock_quantity>
         <name>Смеситель для кухни TOPAZ BARTS TB 07403-H36</name>
         <description>Смеситель для кухни TOPAZ BARTS-TB 07403-H36&lt;br&gt;&lt;br&gt;Серия смесителей TOPAZ удивляет своей изысканностью форм, надежностью в эксплуатации, утонченным дизайном.&lt;br&gt;В комплектацию входит:&lt;br&gt;Смеситель из латуни&lt;br&gt;Шланги для подключения воды&lt;br&gt;Высокий поворотный гусак&lt;br&gt;Качественная продукция TOPAZ  прослужит Вам долгие годы&lt;br&gt;Габариты упаковки(В/Ш/Г): 60/440/240мм&lt;br&gt;Вес брутто:1,36 кг&lt;br&gt;Вес нетто: 0,98 кг</description>
         <param name="Страна происхождения" />
@@ -402628,7 +402628,7 @@ ISO 2548
         <personal_price>31.52</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>2</stock_quantity>
-        <main_stock_quantity>8</main_stock_quantity>
+        <main_stock_quantity>10</main_stock_quantity>
         <name>Смеситель для ванны Globus Lux WIEN SBT2-208</name>
         <description>Смеситель для ванны Globus Lux WIEN  SBT2-208 SUS304&lt;br&gt;Вид монтажа: настенный &lt;br&gt;Вид смесителя: Однорычажный&lt;br&gt;Габариты (ВхГ): 14 х 41.5 см&lt;br&gt;Тип излива: поворотный&lt;br&gt;Длина излива: 35 см&lt;br&gt;Материал: Нержавеющая сталь&lt;br&gt;Цвет изделия: Нержавеющая сталь&lt;br&gt;Комплектация:&lt;br&gt;- держатель для душа,   &lt;br&gt;- круглая ручная лейка ø10 см, &lt;br&gt;- шланг душевой.&lt;br&gt;- эксцентрики для смесителей настенного монтажа&lt;br&gt;- декоративные чаши&lt;br&gt;Вес:  1.75 кг&lt;br&gt;Страна-производитель товара: Китай&lt;br&gt;Гарантия: 12 месяцев официальной гарантии от производителя.</description>
         <param name="Страна происхождения">Китай</param>
@@ -405451,7 +405451,7 @@ ISO 2548
         <personal_price>19.90</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>4</stock_quantity>
-        <main_stock_quantity>0</main_stock_quantity>
+        <main_stock_quantity>1</main_stock_quantity>
         <name>Душевая стойка Globus Lux BT-1107C, в блістері</name>
         <description>Душевая стойка BT-1107C-Globus Lux&lt;br&gt;Производитель: Китай&lt;br&gt;Коллекция: BT-1107C&lt;br&gt;Назначение: для ванной, душевой&lt;br&gt;Высота: 780 мм&lt;br&gt;Способ монтажа: на стену&lt;br&gt;Материал: латунь, пластик&lt;br&gt;Цвет: хром&lt;br&gt;Вес: 0.85 кг&lt;br&gt;Крепеж к стене: в комплекте&lt;br&gt;Отличный современный дизайн. Изготовлена из качественного хромированного металла. Долгий срок службы гарантирован.</description>
         <param name="Страна происхождения">Китай</param>
@@ -424123,7 +424123,7 @@ ISO 2548
         <personal_price>9.56</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>3</stock_quantity>
-        <main_stock_quantity>2</main_stock_quantity>
+        <main_stock_quantity>10</main_stock_quantity>
         <name>Душевая стойка Globus Lux BT-111D</name>
         <description>Душевая стойка Globus Lux BT-111D&lt;br&gt;Производитель: Китай&lt;br&gt;Назначение: для ванной, душевой&lt;br&gt;Способ монтажа: на стену&lt;br&gt;Материал: латунь, пластик&lt;br&gt;Цвет: хром&lt;br&gt;Крепеж к стене: в комплекте&lt;br&gt;Возможность Регулирования по высоте&lt;br&gt;Отличный современный дизайн. &lt;br&gt;Изготовлена из качественного хромированного металла. &lt;br&gt;Долгий срок службы гарантирован.</description>
         <param name="Страна происхождения">Китай</param>
@@ -438591,7 +438591,7 @@ ISO 2548
         <param name="Тип изделия">Аэратор</param>
         <param name="Версия каталога">P9ECA</param>
       <portal_category_id>13240217</portal_category_id></offer>
-      <offer id="SD00055133" available="">
+      <offer id="SD00055133" available="true">
         <price>6318</price>
         <currencyId>UAH</currencyId>
         <categoryId>c1_744</categoryId>
@@ -438607,7 +438607,7 @@ ISO 2548
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/9/49009/49009_9.jpg</picture>
         <name>Водонагреватель электрический Thermo Alliance 50 л Grey универсальный, мокрый ТЭН 1,5 кВт D50VH15Q2G</name>
         <model>D50VH15Q2G</model>
-        <quantity_in_stock>0</quantity_in_stock>
+        <quantity_in_stock>18</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00055133</vendorCode>
         <description>Электрический водонагреватель объёмом 50 л в сером цвете &amp;#8212; универсальная модель с возможностью вертикального или горизонтального монтажа, оснащённая «мокрым» ТЭНом мощностью 1,5 кВт для быстрого и равномерного нагрева воды. Прочный бак с внутренней антикоррозионной защитой, качественная теплоизоляция и продуманная конструкция обеспечивают экономичное энергопотребление, надёжную работу и удобство ежедневной эксплуатации. Версия каталога: P9ECA</description>
@@ -438768,7 +438768,7 @@ ISO 2548
         <param name="Электропитание, В/Гц">220/50</param>
         <param name="Версия каталога">P9ECA</param>
       <portal_category_id>607</portal_category_id></offer>
-      <offer id="SD00055136" available="">
+      <offer id="SD00055136" available="true">
         <price>8670</price>
         <currencyId>UAH</currencyId>
         <categoryId>c1_748</categoryId>
@@ -438784,7 +438784,7 @@ ISO 2548
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/9/49012/49012_9.jpg</picture>
         <name>Водонагреватель электрический Thermo Alliance 50 л Grey,  вертикальный, сухой ТЭН 2,0 кВт D50V20J2(D)KG</name>
         <model>D50V20J2(D)KG</model>
-        <quantity_in_stock>0</quantity_in_stock>
+        <quantity_in_stock>18</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00055136</vendorCode>
         <description>Электрический водонагреватель Thermo Alliance объёмом 50 л в сером цвете предназначен для вертикального монтажа и оснащён сухим ТЭНом мощностью 2,0 кВт, что снижает образование накипи и повышает надёжность эксплуатации. Прочный бак с внутренней антикоррозионной защитой, эффективная теплоизоляция и продуманная конструкция обеспечивают стабильный нагрев воды, экономичное энергопотребление и длительный срок службы. Версия каталога: P9ECA</description>
@@ -438827,7 +438827,7 @@ ISO 2548
         <param name="Электропитание, В/Гц">220/50</param>
         <param name="Версия каталога">P9ECA</param>
       <portal_category_id>607</portal_category_id></offer>
-      <offer id="SD00055134" available="">
+      <offer id="SD00055134" available="true">
         <price>7191</price>
         <currencyId>UAH</currencyId>
         <categoryId>c1_744</categoryId>
@@ -438843,7 +438843,7 @@ ISO 2548
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/9/49010/49010_9.jpg</picture>
         <name>Водонагреватель электрический Thermo Alliance 80 л Grey универсальный, мокрый ТЭН 1,5 кВт D80VH15Q3G</name>
         <model>D80VH15Q3G</model>
-        <quantity_in_stock>0</quantity_in_stock>
+        <quantity_in_stock>15</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00055134</vendorCode>
         <description>Электрический водонагреватель объёмом 80 л в сером цвете &amp;#8212; универсальная модель с возможностью вертикального или горизонтального монтажа, оснащённая «мокрым» ТЭНом мощностью 1,5 кВт для стабильного и равномерного нагрева воды. Прочный бак с внутренней антикоррозионной защитой, качественная теплоизоляция и продуманная конструкция обеспечивают экономичное энергопотребление, надёжную работу и комфорт в ежедневной эксплуатации. Версия каталога: P9ECA</description>
@@ -438945,7 +438945,7 @@ ISO 2548
         <param name="Электропитание, В/Гц">220/50</param>
         <param name="Версия каталога">P9ECA</param>
       <portal_category_id>607</portal_category_id></offer>
-      <offer id="SD00055138" available="">
+      <offer id="SD00055138" available="true">
         <price>11090</price>
         <currencyId>UAH</currencyId>
         <categoryId>c1_748</categoryId>
@@ -438961,7 +438961,7 @@ ISO 2548
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/9/49014/49014_9.jpg</picture>
         <name>Водонагреватель электрический Thermo Alliance 100 л Grey,  вертикальный, сухой ТЭН 2,0 кВт D100V20J3(D)KG</name>
         <model>D100V20J3(D)KG</model>
-        <quantity_in_stock>0</quantity_in_stock>
+        <quantity_in_stock>12</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00055138</vendorCode>
         <description>Электрический водонагреватель Thermo Alliance объёмом 100 л в сером цвете предназначен для вертикального монтажа и оснащён сухим ТЭНом мощностью 2,0 кВт, что снижает образование накипи и повышает надёжность эксплуатации. Внутренняя антикоррозионная защита бака, эффективная теплоизоляция и продуманная конструкция обеспечивают стабильный нагрев воды, экономичное энергопотребление и длительный срок службы оборудования. Версия каталога: P9ECA</description>
@@ -439004,7 +439004,7 @@ ISO 2548
         <param name="Электропитание, В/Гц">220/50</param>
         <param name="Версия каталога">P9ECA</param>
       <portal_category_id>607</portal_category_id></offer>
-      <offer id="SD00054750" available="">
+      <offer id="SD00054750" available="true">
         <price>7191</price>
         <currencyId>UAH</currencyId>
         <categoryId>c1_744</categoryId>
@@ -439020,7 +439020,7 @@ ISO 2548
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/8/48626/48626_9.jpg</picture>
         <name>Водонагреватель электрический Thermo Alliance 80 л Black универсальный, мокрый ТЭН 1,5 кВт D80VH15Q3В</name>
         <model>D80VH15Q3B</model>
-        <quantity_in_stock>0</quantity_in_stock>
+        <quantity_in_stock>15</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00054750</vendorCode>
         <description>Электрический водонагреватель объёмом 80 л в чёрном цвете &amp;#8212; универсальная модель с возможностью вертикального или горизонтального монтажа, оснащённая «мокрым» ТЭНом мощностью 1,5 кВт для стабильного и равномерного нагрева воды. Прочный бак с внутренней антикоррозионной защитой, качественная теплоизоляция и продуманная конструкция обеспечивают экономичное энергопотребление, надёжную работу и удобство ежедневной эксплуатации. Версия каталога: P9ECA</description>
@@ -439063,7 +439063,7 @@ ISO 2548
         <param name="Электропитание, В/Гц">220/50</param>
         <param name="Версия каталога">P9ECA</param>
       <portal_category_id>607</portal_category_id></offer>
-      <offer id="SD00054755" available="">
+      <offer id="SD00054755" available="true">
         <price>9746</price>
         <currencyId>UAH</currencyId>
         <categoryId>c1_748</categoryId>
@@ -439079,7 +439079,7 @@ ISO 2548
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/8/48631/48631_9.jpg</picture>
         <name>Водонагреватель электрический Thermo Alliance 80 л Black,  вертикальный, сухой ТЭН 2,0 кВт D80V20J3(D)KВ</name>
         <model>D80V20J3(D)KВ</model>
-        <quantity_in_stock>0</quantity_in_stock>
+        <quantity_in_stock>15</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00054755</vendorCode>
         <description>Электрический водонагреватель Thermo Alliance объёмом 80 л в чёрном цвете предназначен для вертикального монтажа и оснащён сухим ТЭНом мощностью 2,0 кВт, который снижает образование накипи и повышает надёжность эксплуатации. Внутренняя антикоррозионная защита бака, эффективная теплоизоляция и продуманная конструкция обеспечивают стабильный нагрев воды, экономичное энергопотребление и длительный срок службы оборудования. Версия каталога: P9ECA</description>
@@ -439181,7 +439181,7 @@ ISO 2548
         <param name="Электропитание, В/Гц">220/50</param>
         <param name="Версия каталога">P9ECA</param>
       <portal_category_id>607</portal_category_id></offer>
-      <offer id="SD00054754" available="">
+      <offer id="SD00054754" available="true">
         <price>8670</price>
         <currencyId>UAH</currencyId>
         <categoryId>c1_748</categoryId>
@@ -439197,7 +439197,7 @@ ISO 2548
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/8/48630/48630_9.jpg</picture>
         <name>Водонагреватель электрический Thermo Alliance 50 л Black,  вертикальный, сухой ТЭН 2,0 кВт D50V20J2(D)KВ</name>
         <model>D50V20J2(D)KВ</model>
-        <quantity_in_stock>0</quantity_in_stock>
+        <quantity_in_stock>18</quantity_in_stock>
         <vendor>Thermo Alliance</vendor>
         <vendorCode>SD00054754</vendorCode>
         <description>Электрический водонагреватель Thermo Alliance объёмом 50 л в чёрном цвете предназначен для вертикального монтажа и оснащён сухим ТЭНом мощностью 2,0 кВт, который снижает образование накипи и повышает надёжность эксплуатации. Бак с внутренней антикоррозионной защитой, эффективная изоляция и продуманная конструкция обеспечивают стабильный нагрев воды, экономичное энергопотребление и длительный срок службы. Версия каталога: P9ECA</description>
@@ -448128,7 +448128,7 @@ ISO 2548
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/8/48896/48896_4.jpg</picture>
         <name>Подовжувач коаксіального димоходу 60/100 мм, Fe+PPR, L=500 мм, Black  для конденсаційного котла</name>
         <model>AYKBAUZ50AB</model>
-        <quantity_in_stock>7</quantity_in_stock>
+        <quantity_in_stock>3</quantity_in_stock>
         <vendor>Коаксиальные дымоходы</vendor>
         <vendorCode>SD00055020</vendorCode>
         <description>Коаксиальный удлинитель дымохода 60/100 мм длиной 500 мм для конденсационного газового котла &amp;#8212; черная секция для наращивания коаксиальной трубы до нужной длины. Наружная труба из стали, а внутренняя из полипропилена устойчива к кислотному конденсату, который образуется при работе конденсационного котла. Версия каталога: P9ECA</description>
@@ -448146,7 +448146,7 @@ ISO 2548
         <param name="Тип изделия">Коаксиальный удлинитель</param>
         <param name="Версия каталога">P9ECA</param>
       <portal_category_id>13240302</portal_category_id></offer>
-      <offer id="SD00055019" available="true">
+      <offer id="SD00055019" available="">
         <price>1757</price>
         <currencyId>UAH</currencyId>
         <categoryId>c1_814</categoryId>
@@ -448156,7 +448156,7 @@ ISO 2548
         <picture>https://isw.b2b-sandi.com.ua/imagecache/large/4/8/48895/48895_4.jpg</picture>
         <name>Подовжувач коаксіального димоходу 60/100 мм, Fe+PPR, L=1000 мм, Black  для конденсаційного котла</name>
         <model>AYKBAUZ100AB</model>
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <vendor>Коаксиальные дымоходы</vendor>
         <vendorCode>SD00055019</vendorCode>
         <description>Удлинитель коаксиального дымохода 60/100 мм на 1000 мм &amp;#8212; метровая секция черного цвета для конденсационных газовых котлов, когда котел стоит далеко от стены. Сочетание стали снаружи и полипропилена внутри обеспечивает прочность трубы и стойкость к конденсату. Версия каталога: P9ECA</description>
@@ -480025,7 +480025,7 @@ AIM - це відомий завод-виробник, що має високи�
         <personal_price>16.79</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>0</stock_quantity>
-        <main_stock_quantity>0</main_stock_quantity>
+        <main_stock_quantity>1</main_stock_quantity>
         <name>Смеситель для кухни DOMINO MALIBU DMM-203L</name>
         <description>Смеситель для кухни DOMINO MALIBU DMM-203L&lt;br&gt;Комплектация:&lt;br&gt;Смеситель &lt;br&gt;Шланг М10х 1/2″-2шт&lt;br&gt;Крепление для смесителя - гайка&lt;br&gt;&lt;br&gt;ТМ «Domino» - это производство качественных смесителей для ванной и кухни.&lt;br&gt;Отличительной чертой изделий ТМ «Domino» является качество материалов и мастерство дизайнеров, которые передают через свои изделия атмосферу надежности и одновременно изысканности.&lt;br&gt;Компания всегда идет в ногу со временем, в результате смесители Domino соответствуют современным технологиям и качества материалов.&lt;br&gt;Достаточно купить продукцию ТМ «Domino» для собственного дома и можно забыть о проблеме неудобных смесителей или душевых систем на многие годы.&lt;br&gt;Продукция ТМ «Domino» является образцом баланса сравнительно невысокой цены и высокого качества.&lt;br&gt;&lt;br&gt;Преимущества смесителей DOMINO:&lt;br&gt;1. Удобство в эксплуатации.&lt;br&gt;2. Сверхлегкое управление.&lt;br&gt;3. Элегантность форм и надежность.&lt;br&gt;4. Керамический узел смешивания.&lt;br&gt;5. Современный картридж.&lt;br&gt;6. Подходит для проточных нагревателей.&lt;br&gt;7. Аэратор с пластиковой сеткой.&lt;br&gt;8. Высокая функциональность.</description>
         <param name="Страна происхождения">Китай</param>
@@ -481697,7 +481697,7 @@ AIM - це відомий завод-виробник, що має високи�
         <personal_price>71.20</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>0</stock_quantity>
-        <main_stock_quantity>3</main_stock_quantity>
+        <main_stock_quantity>4</main_stock_quantity>
         <name>Смеситель для кухни под осмос TOPAZ ZARA TZ 8812-H24</name>
         <description>Смеситель для кухни под осмос TOPAZ ZARA-8812-H24&lt;br&gt;&lt;br&gt;Серия смесителей TOPAZ удивляет своей изысканностью форм, надежностью в эксплуатации, утонченным дизайном.&lt;br&gt;В комплектацию входит:&lt;br&gt;Смеситель из латуни с двумя рычагами&lt;br&gt;Высокий гофрогусак&lt;br&gt;Шланги для подключения воды - 3 шт.&lt;br&gt;Цвет - хром&lt;br&gt;Качественная продукция TOPAZ  прослужит Вам долгие годы</description>
         <param name="Страна происхождения" />
@@ -496058,7 +496058,7 @@ AIM - це відомий завод-виробник, що має високи�
         <personal_price>18.28</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>0</stock_quantity>
-        <main_stock_quantity>3</main_stock_quantity>
+        <main_stock_quantity>4</main_stock_quantity>
         <name>Смеситель для кухни Globus Lux QUEENSLAND GLQU-0203S-BIG-1-ONIX</name>
         <description>Смеситель QUEENSLAND GLQU 0203S-BIG ONIX Globus Lux с боковой ручкой на гайке, черный&lt;br&gt;&lt;br&gt;Преимущества смесителей Globus Lux:&lt;br&gt;1 Долговечность и безотказность в эксплуатации&lt;br&gt;2 Элегантность форм, прочность и надежность&lt;br&gt;3 Высокая функциональность&lt;br&gt;4 Использование качественных экологически чистых материалов&lt;br&gt;5 Инновационные технологии производства&lt;br&gt;6 Корпус изготовлен из латуни с содержанием меди не менее 70%&lt;br&gt;7. Картридж «Sedal»&lt;br&gt;&lt;br&gt;Комплектация:&lt;br&gt;Смеситель латунный&lt;br&gt;Шланг М10*1/2″-2шт&lt;br&gt;Крепление для смесителя - гайка&lt;br&gt;&lt;br&gt;&lt;br&gt;.</description>
         <param name="Страна происхождения">Китай</param>
@@ -519063,7 +519063,7 @@ AIM - це відомий завод-виробник, що має високи�
         <personal_price>22.66</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>0</stock_quantity>
-        <main_stock_quantity>9</main_stock_quantity>
+        <main_stock_quantity>10</main_stock_quantity>
         <name>Смеситель для биде Globus Lux BONN GLB-0106</name>
         <description>Смеситель для биде Globus Lux BONN GLB-0106&lt;br&gt;&lt;br&gt;Преимущества смесителей Globus Lux:&lt;br&gt;1. Долговечность и безотказность в эксплуатации&lt;br&gt;2. Элегантность форм, прочность и надежность&lt;br&gt;3. Высокая функциональность&lt;br&gt;4. Использование качественных экологически чистых материалов&lt;br&gt;5. Инновационные технологии производства&lt;br&gt;6. Корпус изготовлен из латуни с содержанием меди не менее 70%&lt;br&gt;&lt;br&gt;Комплектация:&lt;br&gt;-Смеситель латунный&lt;br&gt;-Шланг М10*1/2″-2шт&lt;br&gt;-Крепление для смесителя ″шпильки″</description>
         <param name="Страна происхождения">Китай</param>
@@ -527074,7 +527074,7 @@ AIM - це відомий завод-виробник, що має високи�
         <personal_price>65.10</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>0</stock_quantity>
-        <main_stock_quantity>1</main_stock_quantity>
+        <main_stock_quantity>4</main_stock_quantity>
         <name>Смеситель гигиенический TOPAZ ODISS TO 18206-H52-Smart</name>
         <description>Змішувач гігієнічний TOPAZ ODISS TO 18206-H52-Smart моноблок вбудований, стоп-лійка латунь&lt;br&gt;Серия смесителей TOPAZ удивляет своей изысканностью форм, надежностью в эксплуатации, утонченным дизайном.&lt;br&gt;В комплектацию входит:&lt;br&gt;Смеситель из латуни с крепежом для лейки&lt;br&gt;Душевой шланг&lt;br&gt;Стоп-лейка&lt;br&gt;Качественная продукция TOPAZ  прослужит Вам долгие годы &lt;br&gt;&lt;br&gt;Габариты упаковки ВхГхШ:&lt;br&gt;Вес нетто:&lt;br&gt;Вес брутто:</description>
         <param name="Страна происхождения" />
@@ -527810,7 +527810,7 @@ AIM - це відомий завод-виробник, що має високи�
         <personal_price>191.96</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>0</stock_quantity>
-        <main_stock_quantity>0</main_stock_quantity>
+        <main_stock_quantity>1</main_stock_quantity>
         <name>Смеситель для ванны TOPAZ BARTS TB 07113R-H36</name>
         <description>Смеситель для ванны TOPAZ BARTS TB 07113-H36 напольный монтаж&lt;br&gt;Комплектация:&lt;br&gt;Смеситель латунный&lt;br&gt;Шланг для душа&lt;br&gt;Лейка для душа</description>
         <param name="Страна происхождения" />
@@ -528403,7 +528403,7 @@ AIM - це відомий завод-виробник, що має високи�
         <personal_price>15.07</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>0</stock_quantity>
-        <main_stock_quantity>0</main_stock_quantity>
+        <main_stock_quantity>1</main_stock_quantity>
         <name>Диспенсер бумажных полотенец HOTEC 14.203/ABS White</name>
         <description>Диспенсер (держатель) бумажных полотенец&lt;br&gt;&lt;br&gt;Технические характеристики&lt;br&gt;Артикул - 14.203&lt;br&gt;Размер: 275х108х375 мм&lt;br&gt;Толщина материала: 0,3 мм&lt;br&gt;Размер полотенец: 240х80 мм&lt;br&gt;Вес: 1.064 кг&lt;br&gt;Материал: ABS&lt;br&gt;Покрытие: белое</description>
         <param name="Страна происхождения">Китай</param>
@@ -530728,7 +530728,7 @@ AIM - це відомий завод-виробник, що має високи�
         <personal_price>12.74</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>0</stock_quantity>
-        <main_stock_quantity>0</main_stock_quantity>
+        <main_stock_quantity>3</main_stock_quantity>
         <name>Полка угловая TOPAZ 3115-1S</name>
         <description>Полка (сетка) прямая TOPAZ 4101&lt;br&gt;Крепление - Шурупы&lt;br&gt;Тип установки - Настенный (подвесной)&lt;br&gt;Материал изделия - Латунь&lt;br&gt;Цвет изделия - Хром&lt;br&gt;Комплектация:&lt;br&gt;- Монтажные элементы&lt;br&gt;- Полочка &lt;br&gt;Габариты упаковки ВхГхШ: 8.5 х 15 х 32 см&lt;br&gt;Вес нетто: 550 г&lt;br&gt;Вес брутто: 645 г&lt;br&gt;Габариты (ШхВхГ): 300 х 130 х 75 мм&lt;br&gt;Гарантия - 12 месяцев официальной гарантии от производителя</description>
         <param name="Страна происхождения" />
@@ -595549,6 +595549,45 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Країна виробник">Китай</param>
         <param name="Тип виробу">Змішувачі для кухні</param>
       </offer>
+      <offer id="bff24a0f-019a-4104-aa47-ef671a89f045" available="true">
+        <url>https://ol.partners/products/radiatori-opalennya/komplektuyuchi-do-radiatoriv/termogolovka-ta-kran-termostatichniy/kran-termostatichniy-pryamiy-12-koer-kr923gi-kr2684</url>
+        <price>286.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>c5_271f5959-3c31-47d1-81a4-4ed3ce39cde4</categoryId>
+        <picture>https://ol.partners/Products/Photo/7121E77C-21BF-4A7C-823C-2967E6120085</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/bff24a0f-019a-4104-aa47-ef671a89f045/image_03_KR2684.jpg</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/bff24a0f-019a-4104-aa47-ef671a89f045/image_01.jpg</picture>
+        <vendor>KOER</vendor>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
+        <name>Кран термостатичний прямий 1/2" Koer KR.923-GI (KR2684)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>KR2684</vendorCode>
+        <param name="Од. в упак.">60</param>
+        <param name="Об'єм ящ.">0.017</param>
+        <param name="Вага ящ.">14.6</param>
+        <param name="Країна бренду">Чехія</param>
+        <param name="Тип">Прямий</param>
+        <param name="Тип виробу">Радіаторна арматура</param>
+        <param name="Вид виробу">Кран термостатичний</param>
+        <param name="Призначення">Для опалення</param>
+        <param name="Торгова марка">KOER</param>
+        <param name="Модель">KR.923-GI</param>
+        <param name="Максимальний робочий тиск (бар)">10</param>
+        <param name="Робочий тиск (бар)">до 16</param>
+        <param name="Матеріал виробу">Латунь CW617N нікельована</param>
+        <param name="Тип приєднання">Різьбове</param>
+        <param name="Гарантійний період (міс)">12</param>
+        <param name="Макс. температура навколишнього середовища (°C)">55</param>
+        <param name="Особливості">Допустима температура середовища навколишній клапан - +5 ? +55 ?; Різьблення для приєднання термоголовки - М30 ? 1,5 мм</param>
+        <param name="B (мм)">42,00</param>
+        <param name="C (мм)">68,50</param>
+        <param name="Діаметр підключення (дюйм)">1/2</param>
+        <param name="D (мм)">35,00</param>
+        <param name="A (дюйм)">1/2</param>
+        <param name="Покриття">Нікель</param>
+        <param name="Колір">Сталевий</param>
+      </offer>
       <offer id="d884a072-37c3-4df5-b862-043d6235f51f" available="true">
         <url>https://ol.partners/products/radiatori-opalennya/stalevi-radiatori/radiator-trubchastiy-dizaynerskiy-koer-orbisuc218012an-universalne-pidklyuchennya-kolir-antratsit-kr6549</url>
         <price>16666.00</price>
@@ -595594,45 +595633,6 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Кількість секцій">12</param>
         <param name="Підключення">Універсальне</param>
         <param name="Колір">Антрацит</param>
-      </offer>
-      <offer id="bff24a0f-019a-4104-aa47-ef671a89f045" available="true">
-        <url>https://ol.partners/products/radiatori-opalennya/komplektuyuchi-do-radiatoriv/termogolovka-ta-kran-termostatichniy/kran-termostatichniy-pryamiy-12-koer-kr923gi-kr2684</url>
-        <price>286.00</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>c5_271f5959-3c31-47d1-81a4-4ed3ce39cde4</categoryId>
-        <picture>https://ol.partners/Products/Photo/7121E77C-21BF-4A7C-823C-2967E6120085</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/bff24a0f-019a-4104-aa47-ef671a89f045/image_03_KR2684.jpg</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/bff24a0f-019a-4104-aa47-ef671a89f045/image_01.jpg</picture>
-        <vendor>KOER</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
-        <name>Кран термостатичний прямий 1/2" Koer KR.923-GI (KR2684)</name>
-        <description>&lt;![CDATA[]]&gt;</description>
-        <vendorCode>KR2684</vendorCode>
-        <param name="Од. в упак.">60</param>
-        <param name="Об'єм ящ.">0.017</param>
-        <param name="Вага ящ.">14.6</param>
-        <param name="Країна бренду">Чехія</param>
-        <param name="Тип">Прямий</param>
-        <param name="Тип виробу">Радіаторна арматура</param>
-        <param name="Вид виробу">Кран термостатичний</param>
-        <param name="Призначення">Для опалення</param>
-        <param name="Торгова марка">KOER</param>
-        <param name="Модель">KR.923-GI</param>
-        <param name="Максимальний робочий тиск (бар)">10</param>
-        <param name="Робочий тиск (бар)">до 16</param>
-        <param name="Матеріал виробу">Латунь CW617N нікельована</param>
-        <param name="Тип приєднання">Різьбове</param>
-        <param name="Гарантійний період (міс)">12</param>
-        <param name="Макс. температура навколишнього середовища (°C)">55</param>
-        <param name="Особливості">Допустима температура середовища навколишній клапан - +5 ? +55 ?; Різьблення для приєднання термоголовки - М30 ? 1,5 мм</param>
-        <param name="B (мм)">42,00</param>
-        <param name="C (мм)">68,50</param>
-        <param name="Діаметр підключення (дюйм)">1/2</param>
-        <param name="D (мм)">35,00</param>
-        <param name="A (дюйм)">1/2</param>
-        <param name="Покриття">Нікель</param>
-        <param name="Колір">Сталевий</param>
       </offer>
       <offer id="10708a59-6706-4f30-93a8-e38bae6e0808" available="true">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-kukhni/dvokhventilni-zmishuvachi-dlya-kukhni/zmishuvach-dlya-kukhni-ep-smes-271-ep0082</url>
@@ -599005,7 +599005,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Модель">KR.243-20</param>
         <param name="Діаметр підключення (дюйм)">3/4</param>
       </offer>
-      <offer id="dd867a96-a904-4c72-a4f3-9fe8909c5e61" available="true">
+      <offer id="dd867a96-a904-4c72-a4f3-9fe8909c5e61" available="false">
         <url>https://ol.partners/products/zmishuvachi-ta-krani/zmishuvachi-dlya-kukhni/zmishuvach-na-kukhnyu-z-gnuchkim-silikonovim-vilivom/zmishuvach-dlya-kukhni-mixxus-premium-spring-017-black-z-vilivom-pruzhina-kolir-chorniy-mi6951</url>
         <price>1421.00</price>
         <currencyId>UAH</currencyId>
@@ -599019,8 +599019,8 @@ AIM - це відомий завод-виробник, що має високи�
         <picture>https://cdn.olinfrastructure.com/productfile/dd867a96-a904-4c72-a4f3-9fe8909c5e61/image_03.jpg</picture>
         <picture>https://cdn.olinfrastructure.com/productfile/dd867a96-a904-4c72-a4f3-9fe8909c5e61/image_01.jpg</picture>
         <vendor>MIXXUS PREMIUM</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Малий залишок</availabilityStatus>
+        <stock_quantity>0</stock_quantity>
+        <availabilityStatus>Немає в наявності</availabilityStatus>
         <name>Змішувач для кухні MIXXUS PREMIUM SPRING 017 BLACK з виливом пружина (Колір чорний) (MI6951)</name>
         <description>&lt;![CDATA[]]&gt;</description>
         <vendorCode>MI6951</vendorCode>
@@ -619998,6 +619998,47 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип ручки">Важіль</param>
         <param name="Колір ручки / метелика">Червоний</param>
       </offer>
+      <offer id="285a5d04-482d-42de-83fd-0144281f5892" available="true">
+        <url>https://ol.partners/products/radiatori-opalennya/stalevi-radiatori/radiator-staleviy-koer-22-x-300-x-1000b-1347-vt-1601-kg-nizhnye-pidklyuchennya-z-termoklapanom-z-universalnim-kriplennyam-kr6201</url>
+        <price>6210.00</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>c5_271f5959-3c31-47d1-81a4-4ed3ce39cde4</categoryId>
+        <picture>https://ol.partners/Products/Photo/7691CDF0-565F-4BAB-9D28-B90B3A2760B3</picture>
+        <picture>https://cdn.olinfrastructure.com/productfile/285a5d04-482d-42de-83fd-0144281f5892/image_02.jpg</picture>
+        <vendor>KOER</vendor>
+        <stock_quantity>100</stock_quantity>
+        <availabilityStatus>Достатньо</availabilityStatus>
+        <name>Радіатор сталевий KOER 22 x 300 x 1000B (1347 Вт, 16,01 кг, нижнє підключення, з термоклапаном, з універсальним кріпленням) (KR6201)</name>
+        <description>&lt;![CDATA[]]&gt;</description>
+        <vendorCode>KR6201</vendorCode>
+        <param name="Од. в упак.">1</param>
+        <param name="Об'єм ящ.">0</param>
+        <param name="Вага ящ.">0</param>
+        <param name="Максимальний робочий тиск (атм)">10</param>
+        <param name="Тиск (бар)">10,00</param>
+        <param name="pH теплоносія">8-9,5</param>
+        <param name="Підключення">Нижнє</param>
+        <param name="Вміст зважених речовин (мг/л)">&lt;5</param>
+        <param name="Вміст кисню (мкг/л)">&lt;20</param>
+        <param name="Теплоносій">Вода та незамерзаючі рідини</param>
+        <param name="Тепловіддача (Вт)">1347</param>
+        <param name="Жорсткість води (мг-екв/л)">&lt;7</param>
+        <param name="Матеріал виробу">Сталь</param>
+        <param name="Тип різби">Внутрішня</param>
+        <param name="Вага (кг)">16,01</param>
+        <param name="Довжина (мм)">1000</param>
+        <param name="Висота (мм)">300</param>
+        <param name="Об'єм (л)">3,60</param>
+        <param name="Тип виробу">Сталеві радіатори</param>
+        <param name="Тип (Клас)">22</param>
+        <param name="Країна бренду">Чехія</param>
+        <param name="Торгова марка">KOER</param>
+        <param name="Модель">22 x 300 x 1000B</param>
+        <param name="Упаковка">Термоусаджувальна плівка і фірмова упаковка</param>
+        <param name="Гарантійний період (міс)">120</param>
+        <param name="Комплектація">Термоклапан, кронштейна для кріплення, відвідник повітря (кран Маєвського), заглушки, шурупи з дюбелями</param>
+        <param name="Колір">Білий (RAL 9016)</param>
+      </offer>
       <offer id="31d961a7-8b3f-46da-a544-49410a630de2" available="true">
         <url>https://ol.partners/products/radiatori-opalennya/stalevi-radiatori/radiator-trubchastiy-dizaynerskiy-koer-orbisuc218010bl-universalne-pidklyuchennya-kolir-chorniy-kr6553</url>
         <price>14132.00</price>
@@ -620043,47 +620084,6 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Гарантійний період (міс)">120</param>
         <param name="Комплектація">Кріплення, термоклапан</param>
         <param name="Колір">Чорний</param>
-      </offer>
-      <offer id="285a5d04-482d-42de-83fd-0144281f5892" available="true">
-        <url>https://ol.partners/products/radiatori-opalennya/stalevi-radiatori/radiator-staleviy-koer-22-x-300-x-1000b-1347-vt-1601-kg-nizhnye-pidklyuchennya-z-termoklapanom-z-universalnim-kriplennyam-kr6201</url>
-        <price>6210.00</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>c5_271f5959-3c31-47d1-81a4-4ed3ce39cde4</categoryId>
-        <picture>https://ol.partners/Products/Photo/7691CDF0-565F-4BAB-9D28-B90B3A2760B3</picture>
-        <picture>https://cdn.olinfrastructure.com/productfile/285a5d04-482d-42de-83fd-0144281f5892/image_02.jpg</picture>
-        <vendor>KOER</vendor>
-        <stock_quantity>100</stock_quantity>
-        <availabilityStatus>Достатньо</availabilityStatus>
-        <name>Радіатор сталевий KOER 22 x 300 x 1000B (1347 Вт, 16,01 кг, нижнє підключення, з термоклапаном, з універсальним кріпленням) (KR6201)</name>
-        <description>&lt;![CDATA[]]&gt;</description>
-        <vendorCode>KR6201</vendorCode>
-        <param name="Од. в упак.">1</param>
-        <param name="Об'єм ящ.">0</param>
-        <param name="Вага ящ.">0</param>
-        <param name="Максимальний робочий тиск (атм)">10</param>
-        <param name="Тиск (бар)">10,00</param>
-        <param name="pH теплоносія">8-9,5</param>
-        <param name="Підключення">Нижнє</param>
-        <param name="Вміст зважених речовин (мг/л)">&lt;5</param>
-        <param name="Вміст кисню (мкг/л)">&lt;20</param>
-        <param name="Теплоносій">Вода та незамерзаючі рідини</param>
-        <param name="Тепловіддача (Вт)">1347</param>
-        <param name="Жорсткість води (мг-екв/л)">&lt;7</param>
-        <param name="Матеріал виробу">Сталь</param>
-        <param name="Тип різби">Внутрішня</param>
-        <param name="Вага (кг)">16,01</param>
-        <param name="Довжина (мм)">1000</param>
-        <param name="Висота (мм)">300</param>
-        <param name="Об'єм (л)">3,60</param>
-        <param name="Тип виробу">Сталеві радіатори</param>
-        <param name="Тип (Клас)">22</param>
-        <param name="Країна бренду">Чехія</param>
-        <param name="Торгова марка">KOER</param>
-        <param name="Модель">22 x 300 x 1000B</param>
-        <param name="Упаковка">Термоусаджувальна плівка і фірмова упаковка</param>
-        <param name="Гарантійний період (міс)">120</param>
-        <param name="Комплектація">Термоклапан, кронштейна для кріплення, відвідник повітря (кран Маєвського), заглушки, шурупи з дюбелями</param>
-        <param name="Колір">Білий (RAL 9016)</param>
       </offer>
       <offer id="16b31235-7389-46c1-a108-89541391fd91" available="true">
         <url>https://ol.partners/products/zapchastini-dlya-zmishuvacha/shlangi-dlya-dushu/shlang-dlya-dushu-koer-kb080215005-black-obpletka-nerzhaviyucha-stal-150-sm-kolir-chorniy-kr4841</url>
