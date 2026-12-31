@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<yml_catalog date="2026-12-31 00:44">
+<yml_catalog date="2026-12-31 08:45">
   <shop>
     <name>PlumberShop Suppliers Catalog</name>
     <company>Сантехник</company>
@@ -285662,7 +285662,7 @@
         <param name="Форма бака" unit="">горизонтальная</param>
         <param name="Размер резьбы, дюйм" unit="">3/4"</param>
         <param name="Тип покрытия" unit="">Краска</param>
-        <param name="Температура жидкости, до" unit="" />
+        <param name="Температура жидкости, до" unit="">+90°</param>
       </offer>
       <offer id="rs4u133" selling_type="r" available="true">
         <name>Бак расширительный отопление плоский 10л 3/4" макс 3 бар EPDM мембрана toНасоси</name>
@@ -285678,8 +285678,8 @@
         <typePrefix />
         <categoryId>c3_87</categoryId>
         <price>1603</price>
-        <amount>33</amount>
-        <quantity_in_stock>33</quantity_in_stock>
+        <amount>32</amount>
+        <quantity_in_stock>32</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/133/zzz_book-card.jpg</picture>
         <vendor>toНасоси</vendor>
@@ -285721,7 +285721,7 @@
         <param name="Форма бака" unit="">горизонтальная</param>
         <param name="Размер резьбы, дюйм" unit="">3/4"</param>
         <param name="Тип покрытия" unit="">Краска</param>
-        <param name="Температура жидкости, до" unit="" />
+        <param name="Температура жидкости, до" unit="">+90°</param>
       </offer>
       <offer id="rs4u134" selling_type="r" available="true">
         <name>Бак расширительный отопление плоский  8л  3/4" макс 3 бар EPDM мембрана toНасоси</name>
@@ -285780,7 +285780,7 @@
         <param name="Форма бака" unit="">горизонтальная</param>
         <param name="Размер резьбы, дюйм" unit="">3/4"</param>
         <param name="Тип покрытия" unit="">Краска</param>
-        <param name="Температура жидкости, до" unit="" />
+        <param name="Температура жидкости, до" unit="">+90°</param>
       </offer>
       <offer id="rs4u135" selling_type="r" available="false">
         <name>Бак расширительный отопление плоский  6л  3/4" макс 3 бар EPDM мембрана toНасоси</name>
@@ -285839,7 +285839,7 @@
         <param name="Форма бака" unit="">горизонтальная</param>
         <param name="Размер резьбы, дюйм" unit="">3/4"</param>
         <param name="Тип покрытия" unit="">Краска</param>
-        <param name="Температура жидкости, до" unit="" />
+        <param name="Температура жидкости, до" unit="">+90°</param>
       </offer>
       <offer id="rs4u214" selling_type="r" available="true">
         <name>Сливной механизм двукнопочный + Поплавок с боковым подводом 1/2" 1/18</name>
@@ -285905,8 +285905,8 @@
         <typePrefix />
         <categoryId>c3_130</categoryId>
         <price>368.6</price>
-        <amount>20</amount>
-        <quantity_in_stock>20</quantity_in_stock>
+        <amount>17</amount>
+        <quantity_in_stock>17</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/215/zz68.54.jpg</picture>
         <vendor>Харківська арматура</vendor>
@@ -285941,8 +285941,8 @@
         <typePrefix />
         <categoryId>c3_130</categoryId>
         <price>309.94</price>
-        <amount>34</amount>
-        <quantity_in_stock>34</quantity_in_stock>
+        <amount>32</amount>
+        <quantity_in_stock>32</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/216/6654.jpeg</picture>
         <vendor>Харківська арматура</vendor>
@@ -286358,8 +286358,8 @@
         <typePrefix />
         <categoryId>c3_199</categoryId>
         <price>420</price>
-        <amount>4</amount>
-        <quantity_in_stock>4</quantity_in_stock>
+        <amount>3</amount>
+        <quantity_in_stock>3</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/485/USTM_PP_10M_10BB.jpg</picture>
         <vendor>USTM</vendor>
@@ -286441,8 +286441,8 @@
         <typePrefix />
         <categoryId>c3_199</categoryId>
         <price>486.03</price>
-        <amount>28</amount>
-        <quantity_in_stock>28</quantity_in_stock>
+        <amount>27</amount>
+        <quantity_in_stock>27</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/487/zDSC_0268.jpg</picture>
         <vendor>USTM</vendor>
@@ -287829,8 +287829,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_544</categoryId>
         <price>1006</price>
-        <amount>88</amount>
-        <quantity_in_stock>88</quantity_in_stock>
+        <amount>87</amount>
+        <quantity_in_stock>87</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/886/zzzzgayka_nerzh.jpg</picture>
         <vendor>MILLZ</vendor>
@@ -288228,8 +288228,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_141</categoryId>
         <price>1012.46</price>
-        <amount>24</amount>
-        <quantity_in_stock>24</quantity_in_stock>
+        <amount>23</amount>
+        <quantity_in_stock>23</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/893/zzzzzz_shlang_cael.jpg</picture>
         <vendor>MILLZ</vendor>
@@ -288531,7 +288531,7 @@ ISO 2548
         <param name="Комплект поставки" unit="">Кабель, гайки</param>
         <param name="Регистрация бренда" unit="">Украина</param>
         <param name="Вид циркуляционного насоса" unit="">Стандартный</param>
-        <param name="Мощность циркуляционного насоса, Вт" unit="" />
+        <param name="Мощность циркуляционного насоса, Вт" unit="">22</param>
         <param name="Длина корпуса циркул.насоса, мм" unit="">180</param>
         <param name="Напор циркул. насоса, м" unit="">4</param>
         <param name="Напряжение, В" unit="">220</param>
@@ -288623,7 +288623,7 @@ ISO 2548
         <param name="Гарантия" unit="">2 года</param>
         <param name="Комплект поставки" unit="">Кабель, гайки</param>
         <param name="Регистрация бренда" unit="">Украина</param>
-        <param name="Мощность циркуляционного насоса, Вт" unit="" />
+        <param name="Мощность циркуляционного насоса, Вт" unit="">22</param>
         <param name="Длина корпуса циркул.насоса, мм" unit="">130</param>
         <param name="Продуктивность циркул. насоса, л/мин" unit="">40</param>
         <param name="Напор циркул. насоса, м" unit="">4</param>
@@ -288753,7 +288753,7 @@ ISO 2548
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Тип кранбуксы" unit="">Керамика</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">хром</param>
       </offer>
       <offer id="rs4u972" selling_type="r" available="true">
         <name>Смеситель для кухонной мойки MILLZ боковая ручка MRS-15-35-044 черный матовый 1/10</name>
@@ -288884,8 +288884,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_456</categoryId>
         <price>4813.38</price>
-        <amount>5</amount>
-        <quantity_in_stock>5</quantity_in_stock>
+        <amount>6</amount>
+        <quantity_in_stock>6</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/976/zzzZzpannel-001.jpg</picture>
         <vendor>MILLZ</vendor>
@@ -288922,7 +288922,7 @@ ISO 2548
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">Хром</param>
         <param name="Картридж смесителя" unit="">40 мм</param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">хром</param>
       </offer>
       <offer id="rs4u977" selling_type="r" available="true">
         <name>Смеситель для умывальника MILLZ MRS-15-35-041 черный матовый 1/10</name>
@@ -289333,7 +289333,7 @@ ISO 2548
         <param name="Тип гусака" unit="">Литой</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">хром</param>
       </offer>
       <offer id="rs4u1037" selling_type="r" available="false">
         <name>Гусак для смесителя MILLZ плоский 35 см MRS-P-022 хром 1/100</name>
@@ -291015,8 +291015,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_43</categoryId>
         <price>409.05</price>
-        <amount>6</amount>
-        <quantity_in_stock>6</quantity_in_stock>
+        <amount>10</amount>
+        <quantity_in_stock>10</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/3099/DSC_0909_jpeg.jpg</picture>
         <vendor>ASCO armatura</vendor>
@@ -291053,8 +291053,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_43</categoryId>
         <price>183.15</price>
-        <amount>3</amount>
-        <quantity_in_stock>3</quantity_in_stock>
+        <amount>1</amount>
+        <quantity_in_stock>1</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/3100/DSC_0909_png_11.jpg</picture>
         <vendor>ASCO armatura</vendor>
@@ -291603,8 +291603,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_43</categoryId>
         <price>440.1</price>
-        <amount>27</amount>
-        <quantity_in_stock>27</quantity_in_stock>
+        <amount>23</amount>
+        <quantity_in_stock>23</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/3117/ZV_ascopn40.jpg</picture>
         <vendor>ASCO armatura</vendor>
@@ -293514,8 +293514,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_52</categoryId>
         <price>177.3</price>
-        <amount>498</amount>
-        <quantity_in_stock>498</quantity_in_stock>
+        <amount>500</amount>
+        <quantity_in_stock>500</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/3931/WHITE-PPR-AL-PPR.jpg</picture>
         <vendor>ASCO</vendor>
@@ -293900,8 +293900,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_197</categoryId>
         <price>266.66</price>
-        <amount>12</amount>
-        <quantity_in_stock>12</quantity_in_stock>
+        <amount>14</amount>
+        <quantity_in_stock>14</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/4547/zzFORA_filters3.jpg</picture>
         <vendor>FORA</vendor>
@@ -293930,8 +293930,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_197</categoryId>
         <price>285.61</price>
-        <amount>27</amount>
-        <quantity_in_stock>27</quantity_in_stock>
+        <amount>24</amount>
+        <quantity_in_stock>24</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/4548/DSC09871.jpg</picture>
         <vendor>FORA</vendor>
@@ -293960,8 +293960,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_197</categoryId>
         <price>285.56</price>
-        <amount>20</amount>
-        <quantity_in_stock>20</quantity_in_stock>
+        <amount>19</amount>
+        <quantity_in_stock>19</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/4549/DSC09869.jpg</picture>
         <vendor>FORA</vendor>
@@ -293989,8 +293989,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_197</categoryId>
         <price>68.4</price>
-        <amount>12</amount>
-        <quantity_in_stock>12</quantity_in_stock>
+        <amount>1</amount>
+        <quantity_in_stock>1</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/4552/FORA_kartridzh-iz-polipropilenov.png</picture>
         <vendor>FORA</vendor>
@@ -294009,7 +294009,7 @@ ISO 2548
         <param name="Температура воды" unit="">Холодная вода</param>
         <param name="Тип магистрального картриджа" unit="">Нитка</param>
       </offer>
-      <offer id="rs4u4553" selling_type="r" available="false">
+      <offer id="rs4u4553" selling_type="r" available="true">
         <name>Картридж НИТКА полипропилен 10 мкм  1/50</name>
         <name_ua>Картридж НИТКА поліпропілен  10 мкм  1/50</name_ua>
         <article>PT10 -10</article>
@@ -294021,9 +294021,9 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_197</categoryId>
         <price>68.4</price>
-        <amount>0</amount>
-        <quantity_in_stock>0</quantity_in_stock>
-        <available>false</available>
+        <amount>2</amount>
+        <quantity_in_stock>2</quantity_in_stock>
+        <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/4553/FORA_kartridzh-iz-polipropilenov.png</picture>
         <vendor>FORA</vendor>
         <vendorCode>ТР-00003854</vendorCode>
@@ -294053,8 +294053,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_197</categoryId>
         <price>68.4</price>
-        <amount>83</amount>
-        <quantity_in_stock>83</quantity_in_stock>
+        <amount>74</amount>
+        <quantity_in_stock>74</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/4554/FORA_kartridzh-iz-polipropilenov.png</picture>
         <vendor>FORA</vendor>
@@ -294123,8 +294123,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_196</categoryId>
         <price>494.1</price>
-        <amount>17</amount>
-        <quantity_in_stock>17</quantity_in_stock>
+        <amount>14</amount>
+        <quantity_in_stock>14</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/4556/z_kolba-4.jpg</picture>
         <vendor>TITAN</vendor>
@@ -294270,8 +294270,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_197</categoryId>
         <price>46.88</price>
-        <amount>84</amount>
-        <quantity_in_stock>84</quantity_in_stock>
+        <amount>65</amount>
+        <quantity_in_stock>65</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/4943/zDSC_0277.jpg</picture>
         <vendor>FORA</vendor>
@@ -294305,8 +294305,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_197</categoryId>
         <price>46.88</price>
-        <amount>99</amount>
-        <quantity_in_stock>99</quantity_in_stock>
+        <amount>95</amount>
+        <quantity_in_stock>95</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/4944/zDSC_0277.jpg</picture>
         <vendor>FORA</vendor>
@@ -296092,8 +296092,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_86</categoryId>
         <price>1523.5</price>
-        <amount>6</amount>
-        <quantity_in_stock>6</quantity_in_stock>
+        <amount>4</amount>
+        <quantity_in_stock>4</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/9118/F0A0267.jpg</picture>
         <vendor>SEFA</vendor>
@@ -296415,8 +296415,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_544</categoryId>
         <price>981.2</price>
-        <amount>21</amount>
-        <quantity_in_stock>21</quantity_in_stock>
+        <amount>20</amount>
+        <quantity_in_stock>20</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/9531/zzzzzz_umyv_box.jpg</picture>
         <vendor>MILLZ</vendor>
@@ -296457,8 +296457,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_544</categoryId>
         <price>926</price>
-        <amount>4</amount>
-        <quantity_in_stock>4</quantity_in_stock>
+        <amount>3</amount>
+        <quantity_in_stock>3</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/9533/zzzzzz_umyv_box.jpg</picture>
         <vendor>MILLZ</vendor>
@@ -296490,8 +296490,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_88</categoryId>
         <price>2248</price>
-        <amount>34</amount>
-        <quantity_in_stock>34</quantity_in_stock>
+        <amount>33</amount>
+        <quantity_in_stock>33</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/9677/0000-SStank.jpg</picture>
         <vendor>NO Brand</vendor>
@@ -296969,7 +296969,7 @@ ISO 2548
         <param name="Страна" unit="">Китай</param>
         <param name="Назначение" unit="">Отопление</param>
         <param name="Класc товара" unit="">Стандарт</param>
-        <param name="Вес, кг" unit="" />
+        <param name="Вес, кг" unit="">2.6</param>
         <param name="Материал изделия" unit="">Чугун</param>
         <param name="Цвет" unit="">Бордовый</param>
         <param name="Тип упаковки" unit="">Картон</param>
@@ -297430,7 +297430,7 @@ ISO 2548
         <param name="Цвет" unit="">Черный</param>
         <param name="Целевое назначение" unit="">Наружный водопровод</param>
         <param name="Тип упаковки" unit="">Полиэтилен</param>
-        <param name="Размер/диаметр,мм" unit="" />
+        <param name="Размер/диаметр,мм" unit="">40</param>
         <param name="Тип фитинга" unit="">Хомут</param>
         <param name="Тип подключения" unit="">В</param>
         <param name="Размер резьбы, дюйм" unit="">1"</param>
@@ -297820,7 +297820,7 @@ ISO 2548
         <param name="Цвет" unit="">Черный</param>
         <param name="Целевое назначение" unit="">Наружный водопровод</param>
         <param name="Тип упаковки" unit="">Полиэтилен</param>
-        <param name="Размер/диаметр,мм" unit="" />
+        <param name="Размер/диаметр,мм" unit="">40</param>
         <param name="Тип фитинга" unit="">Хомут</param>
         <param name="Тип подключения" unit="">В</param>
         <param name="Размер резьбы, дюйм" unit="">1/2"</param>
@@ -297859,7 +297859,7 @@ ISO 2548
         <param name="Цвет" unit="">Черный</param>
         <param name="Целевое назначение" unit="">Наружный водопровод</param>
         <param name="Тип упаковки" unit="">Полиэтилен</param>
-        <param name="Размер/диаметр,мм" unit="" />
+        <param name="Размер/диаметр,мм" unit="">40</param>
         <param name="Тип фитинга" unit="">Хомут</param>
         <param name="Тип подключения" unit="">В</param>
         <param name="Размер резьбы, дюйм" unit="">3/4"</param>
@@ -298591,8 +298591,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_85</categoryId>
         <price>2000</price>
-        <amount>81</amount>
-        <quantity_in_stock>81</quantity_in_stock>
+        <amount>80</amount>
+        <quantity_in_stock>80</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/12149/zzzz_gayki.jpg</picture>
         <vendor>toНасоси</vendor>
@@ -298803,8 +298803,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_85</categoryId>
         <price>3706</price>
-        <amount>73</amount>
-        <quantity_in_stock>73</quantity_in_stock>
+        <amount>70</amount>
+        <quantity_in_stock>70</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/13797/zzzz_gayki.jpg</picture>
         <vendor>toНасоси</vendor>
@@ -299169,8 +299169,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_198</categoryId>
         <price>472.5</price>
-        <amount>4</amount>
-        <quantity_in_stock>4</quantity_in_stock>
+        <amount>5</amount>
+        <quantity_in_stock>5</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/14611/zztitan_kotel.jpg</picture>
         <vendor>TITAN</vendor>
@@ -305407,8 +305407,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_88</categoryId>
         <price>1044.45</price>
-        <amount>53</amount>
-        <quantity_in_stock>53</quantity_in_stock>
+        <amount>52</amount>
+        <quantity_in_stock>52</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/15509/000HT-24L.08.D9.jpg</picture>
         <vendor>NO Brand</vendor>
@@ -307113,8 +307113,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_198</categoryId>
         <price>527.25</price>
-        <amount>8</amount>
-        <quantity_in_stock>8</quantity_in_stock>
+        <amount>7</amount>
+        <quantity_in_stock>7</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/17817/zz103782.jpg</picture>
         <vendor>ATLAS</vendor>
@@ -307151,8 +307151,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_198</categoryId>
         <price>394.23</price>
-        <amount>18</amount>
-        <quantity_in_stock>18</quantity_in_stock>
+        <amount>16</amount>
+        <quantity_in_stock>16</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/17819/DOSAL1.jpeg</picture>
         <vendor>ATLAS</vendor>
@@ -307356,8 +307356,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_196</categoryId>
         <price>2618.79</price>
-        <amount>3</amount>
-        <quantity_in_stock>3</quantity_in_stock>
+        <amount>2</amount>
+        <quantity_in_stock>2</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/17823/kolba_atlas_8.jpeg</picture>
         <vendor>ATLAS</vendor>
@@ -307947,8 +307947,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_86</categoryId>
         <price>1523.5</price>
-        <amount>25</amount>
-        <quantity_in_stock>25</quantity_in_stock>
+        <amount>23</amount>
+        <quantity_in_stock>23</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/18770/F0A0257.jpg</picture>
         <vendor>SEFA</vendor>
@@ -308716,8 +308716,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_198</categoryId>
         <price>946.24</price>
-        <amount>9</amount>
-        <quantity_in_stock>9</quantity_in_stock>
+        <amount>11</amount>
+        <quantity_in_stock>11</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/20025/zzzzz103748.jpg</picture>
         <vendor>ATLAS</vendor>
@@ -314498,8 +314498,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_196</categoryId>
         <price>1516.05</price>
-        <amount>2</amount>
-        <quantity_in_stock>2</quantity_in_stock>
+        <amount>1</amount>
+        <quantity_in_stock>1</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/24742/000000_10BB.jpg</picture>
         <vendor>NO Brand</vendor>
@@ -314590,7 +314590,7 @@ ISO 2548
         <param name="Температура воды" unit="">Горячая вода</param>
         <param name="Межповерочный интервал" unit="">48 месяцев</param>
       </offer>
-      <offer id="rs4u31946" selling_type="r" available="true">
+      <offer id="rs4u31946" selling_type="r" available="false">
         <name>Cчетчик холодной воды B METERS Ø1/2" 110мм Italy 1/40</name>
         <name_ua>Лічильник холодної води B METERS Ø1/2" 110мм  Italy 1/40</name_ua>
         <article>53452</article>
@@ -314606,9 +314606,9 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_201</categoryId>
         <price>1190.93</price>
-        <amount>1</amount>
-        <quantity_in_stock>1</quantity_in_stock>
-        <available>true</available>
+        <amount>0</amount>
+        <quantity_in_stock>0</quantity_in_stock>
+        <available>false</available>
         <picture>https://rs4u.com.ua/gallery/product/original/31946/cold_magnet_box.jpg</picture>
         <vendor>B METERS</vendor>
         <vendorCode>ТР-00020622</vendorCode>
@@ -314983,8 +314983,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_87</categoryId>
         <price>1167</price>
-        <amount>81</amount>
-        <quantity_in_stock>81</quantity_in_stock>
+        <amount>80</amount>
+        <quantity_in_stock>80</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/33323/z_membrane3.jpg</picture>
         <vendor>toНасоси</vendor>
@@ -322750,8 +322750,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_214</categoryId>
         <price>53.1</price>
-        <amount>40</amount>
-        <quantity_in_stock>40</quantity_in_stock>
+        <amount>35</amount>
+        <quantity_in_stock>35</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/34036/000mufta_ZOVN.jpg</picture>
         <vendor>ASCO</vendor>
@@ -324198,8 +324198,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_64</categoryId>
         <price>135</price>
-        <amount>93</amount>
-        <quantity_in_stock>93</quantity_in_stock>
+        <amount>87</amount>
+        <quantity_in_stock>87</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/34077/000planka_VV.jpg</picture>
         <vendor>ASCO</vendor>
@@ -328335,8 +328335,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_197</categoryId>
         <price>250.01</price>
-        <amount>18</amount>
-        <quantity_in_stock>18</quantity_in_stock>
+        <amount>17</amount>
+        <quantity_in_stock>17</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/36048/zzIMG_20201106_132303.jpg</picture>
         <vendor>NO Brand</vendor>
@@ -328781,7 +328781,7 @@ ISO 2548
         <param name="Размер/диаметр,мм2" unit="">100</param>
         <param name="Длина" unit="">100 мм</param>
       </offer>
-      <offer id="rs4u36387" selling_type="r" available="true">
+      <offer id="rs4u36387" selling_type="r" available="false">
         <name>Картридж для фильтра СТО - 20ВВ из спеченного угля 1/25</name>
         <name_ua>Картридж для фільтра СТО - 20ВВ  із спеченого вугілля 1/25</name_ua>
         <article>СТО-20ВВ AF</article>
@@ -328793,9 +328793,9 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_197</categoryId>
         <price>1799.9</price>
-        <amount>2</amount>
-        <quantity_in_stock>2</quantity_in_stock>
-        <available>true</available>
+        <amount>0</amount>
+        <quantity_in_stock>0</quantity_in_stock>
+        <available>false</available>
         <picture>https://rs4u.com.ua/gallery/product/original/36387/DSC_0131_USTM_ugolniy.jpg</picture>
         <vendor>NO Brand</vendor>
         <vendorCode>ТР-00025284</vendorCode>
@@ -331298,8 +331298,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_89</categoryId>
         <price>3929</price>
-        <amount>37</amount>
-        <quantity_in_stock>37</quantity_in_stock>
+        <amount>35</amount>
+        <quantity_in_stock>35</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/36752/zzzzzz_SHNEK3.jpg</picture>
         <vendor>toНасоси</vendor>
@@ -331468,8 +331468,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_114</categoryId>
         <price>80.1</price>
-        <amount>33</amount>
-        <quantity_in_stock>33</quantity_in_stock>
+        <amount>31</amount>
+        <quantity_in_stock>31</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/36866/0_tri_rozhkoviy.jpg</picture>
         <vendor>NO Brand</vendor>
@@ -331498,8 +331498,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_114</categoryId>
         <price>76.5</price>
-        <amount>10</amount>
-        <quantity_in_stock>10</quantity_in_stock>
+        <amount>8</amount>
+        <quantity_in_stock>8</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/36867/0_tuman.jpg</picture>
         <vendor>NO Brand</vendor>
@@ -331528,8 +331528,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_114</categoryId>
         <price>107.1</price>
-        <amount>9</amount>
-        <quantity_in_stock>9</quantity_in_stock>
+        <amount>7</amount>
+        <quantity_in_stock>7</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/36868/UKR-028.jpg</picture>
         <vendor>NO Brand</vendor>
@@ -331558,8 +331558,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_113</categoryId>
         <price>136.35</price>
-        <amount>6</amount>
-        <quantity_in_stock>6</quantity_in_stock>
+        <amount>4</amount>
+        <quantity_in_stock>4</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/36869/0_big_plast.jpg</picture>
         <vendor>NO Brand</vendor>
@@ -331588,8 +331588,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_113</categoryId>
         <price>112.05</price>
-        <amount>30</amount>
-        <quantity_in_stock>30</quantity_in_stock>
+        <amount>28</amount>
+        <quantity_in_stock>28</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/36870/UKR-011.jpg</picture>
         <vendor>NO Brand</vendor>
@@ -331618,8 +331618,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_113</categoryId>
         <price>72.45</price>
-        <amount>62</amount>
-        <quantity_in_stock>62</quantity_in_stock>
+        <amount>60</amount>
+        <quantity_in_stock>60</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/36871/0_small_plast.jpg</picture>
         <vendor>NO Brand</vendor>
@@ -331648,8 +331648,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_113</categoryId>
         <price>176.4</price>
-        <amount>20</amount>
-        <quantity_in_stock>20</quantity_in_stock>
+        <amount>18</amount>
+        <quantity_in_stock>18</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/36872/0_latun_big.jpg</picture>
         <vendor>NO Brand</vendor>
@@ -331678,8 +331678,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_113</categoryId>
         <price>113.85</price>
-        <amount>11</amount>
-        <quantity_in_stock>11</quantity_in_stock>
+        <amount>9</amount>
+        <quantity_in_stock>9</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/36873/0_small_lat.jpg</picture>
         <vendor>NO Brand</vendor>
@@ -331708,8 +331708,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_113</categoryId>
         <price>35.55</price>
-        <amount>8</amount>
-        <quantity_in_stock>8</quantity_in_stock>
+        <amount>6</amount>
+        <quantity_in_stock>6</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/36874/0_nasadka_bransboyt.jpg</picture>
         <vendor>NO Brand</vendor>
@@ -331894,8 +331894,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_111</categoryId>
         <price>7.2</price>
-        <amount>99</amount>
-        <quantity_in_stock>99</quantity_in_stock>
+        <amount>93</amount>
+        <quantity_in_stock>93</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/36880/000_adapt_zovn.jpg</picture>
         <vendor>NO Brand</vendor>
@@ -331987,8 +331987,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_111</categoryId>
         <price>28.35</price>
-        <amount>50</amount>
-        <quantity_in_stock>50</quantity_in_stock>
+        <amount>20</amount>
+        <quantity_in_stock>20</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/36883/0_m_bogg.jpg</picture>
         <vendor>NO Brand</vendor>
@@ -332018,8 +332018,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_111</categoryId>
         <price>41.85</price>
-        <amount>70</amount>
-        <quantity_in_stock>70</quantity_in_stock>
+        <amount>60</amount>
+        <quantity_in_stock>60</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/36884/0_lux_12.jpg</picture>
         <vendor>NO Brand</vendor>
@@ -332080,8 +332080,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_112</categoryId>
         <price>24.75</price>
-        <amount>99</amount>
-        <quantity_in_stock>99</quantity_in_stock>
+        <amount>98</amount>
+        <quantity_in_stock>98</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/36886/0_perehod.jpg</picture>
         <vendor>NO Brand</vendor>
@@ -332142,8 +332142,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_112</categoryId>
         <price>24.75</price>
-        <amount>79</amount>
-        <quantity_in_stock>79</quantity_in_stock>
+        <amount>69</amount>
+        <quantity_in_stock>69</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/36888/0_biigg.jpg</picture>
         <vendor>NO Brand</vendor>
@@ -332937,8 +332937,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_201</categoryId>
         <price>471.15</price>
-        <amount>19</amount>
-        <quantity_in_stock>19</quantity_in_stock>
+        <amount>18</amount>
+        <quantity_in_stock>18</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/37079/0_ETR-C.jpg</picture>
         <vendor>NO Brand</vendor>
@@ -334224,8 +334224,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_196</categoryId>
         <price>426.15</price>
-        <amount>20</amount>
-        <quantity_in_stock>20</quantity_in_stock>
+        <amount>16</amount>
+        <quantity_in_stock>16</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/37155/zzzzBOX.jpg</picture>
         <vendor>Tiger Filtration</vendor>
@@ -334366,8 +334366,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_200</categoryId>
         <price>701.1</price>
-        <amount>1</amount>
-        <quantity_in_stock>1</quantity_in_stock>
+        <amount>2</amount>
+        <quantity_in_stock>2</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/37159/1812-75.jpg</picture>
         <vendor>Tiger Filtration</vendor>
@@ -334429,8 +334429,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_200</categoryId>
         <price>151.2</price>
-        <amount>6</amount>
-        <quantity_in_stock>6</quantity_in_stock>
+        <amount>5</amount>
+        <quantity_in_stock>5</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/37162/zzpostcarbon-coconut-TZZ.jpg</picture>
         <vendor>Tiger Filtration</vendor>
@@ -334737,7 +334737,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип механизма смешивания" unit="">Картридж</param>
         <param name="Тип гусака" unit="">Литой</param>
         <param name="Тип крепления смесителя" unit="">На борт</param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">хром</param>
       </offer>
       <offer id="rs4u37217" selling_type="r" available="true">
         <name>Смеситель для умывальника латунь AIM черный матовый DG01110 (matte black)</name>
@@ -334921,7 +334921,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Литой</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">хром</param>
       </offer>
       <offer id="rs4u37220" selling_type="r" available="true">
         <name>Смеситель для ванны латунь AIM черный матовый DG01130 (matte black)</name>
@@ -335105,7 +335105,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип смесителя" unit="">Картриджный</param>
         <param name="Тип механизма смешивания" unit="">Картридж</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">хром</param>
       </offer>
       <offer id="rs4u37223" selling_type="r" available="true">
         <name>Смеситель для душевой кабины AIM черный матовый DG01140 (matte black)</name>
@@ -335286,7 +335286,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Высокий</param>
         <param name="Тип крепления смесителя" unit="">На борт</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">хром</param>
       </offer>
       <offer id="rs4u37226" selling_type="r" available="true">
         <name>Смеситель для кухонной мойки AIM черный матовый DG01150 (matte black)</name>
@@ -335468,7 +335468,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Длинный</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">хром</param>
       </offer>
       <offer id="rs4u37229" selling_type="r" available="true">
         <name>Смеситель для кухонной мойки AIM настенный черный матовый DG01152 (matte black)</name>
@@ -335649,7 +335649,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Литой</param>
         <param name="Тип крепления смесителя" unit="">На борт</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">хром</param>
       </offer>
       <offer id="rs4u37232" selling_type="r" available="true">
         <name>Смеситель для умывальника латунь AIM черный матовый DG01114 (matte black)</name>
@@ -335832,7 +335832,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Литой</param>
         <param name="Тип крепления смесителя" unit="">На борт</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">хром</param>
       </offer>
       <offer id="rs4u37235" selling_type="r" available="true">
         <name>Смеситель для умывальника AIM удлиненный корпус черный матовый DG01115 (matte black)</name>
@@ -336014,7 +336014,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Поворотный</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">хром</param>
       </offer>
       <offer id="rs4u37238" selling_type="r" available="true">
         <name>Смеситель для ванны длинный излив AIM черный матовый DG01153 (matte black)</name>
@@ -336201,7 +336201,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Встроенный</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">хром</param>
       </offer>
       <offer id="rs4u37241" selling_type="r" available="true">
         <name>Душевая система AIM в комплекте черный матовый DG01144-5 (matte black)</name>
@@ -336391,7 +336391,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип механизма смешивания" unit="">Картридж</param>
         <param name="Тип гусака" unit="">Литой</param>
         <param name="Тип крепления смесителя" unit="">На борт</param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">хром</param>
       </offer>
       <offer id="rs4u37244" selling_type="r" available="true">
         <name>Смеситель для умывальника латунь AIM черный матовый DG08910 (matte black)</name>
@@ -336571,7 +336571,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип механизма смешивания" unit="">Картридж</param>
         <param name="Тип гусака" unit="">Литой</param>
         <param name="Тип крепления смесителя" unit="">На борт</param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">хром</param>
       </offer>
       <offer id="rs4u37247" selling_type="r" available="true">
         <name>Смеситель для умывальника AIM удлиненный корпус черный матовый DG08911 (matte black)</name>
@@ -336756,7 +336756,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Литой</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">эмаль </param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">хром</param>
       </offer>
       <offer id="rs4u37250" selling_type="r" available="true">
         <name>Смеситель для ванны латунь AIM черный матовый DG08930 (matte black)</name>
@@ -336944,7 +336944,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип смесителя" unit="">Картриджный</param>
         <param name="Тип механизма смешивания" unit="">Картридж</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">хром</param>
       </offer>
       <offer id="rs4u37253" selling_type="r" available="true">
         <name>Смеситель для душевой кабины AIM черный матовый DG08940 (matte black)</name>
@@ -337126,7 +337126,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Высокий</param>
         <param name="Тип крепления смесителя" unit="">На борт</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">хром</param>
       </offer>
       <offer id="rs4u37256" selling_type="r" available="true">
         <name>Смеситель для кухонной мойки AIM черный матовый DG08950 (matte black)</name>
@@ -337313,7 +337313,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Литой</param>
         <param name="Тип крепления смесителя" unit="">На борт</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">хром</param>
       </offer>
       <offer id="rs4u37259" selling_type="r" available="true">
         <name>Смеситель для умывальника латунь AIM черный матовый DG00710 (matte black)</name>
@@ -337484,7 +337484,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип механизма смешивания" unit="">Картридж</param>
         <param name="Тип гусака" unit="">Высокий</param>
         <param name="Тип крепления смесителя" unit="">На борт</param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">хром</param>
       </offer>
       <offer id="rs4u37262" selling_type="r" available="true">
         <name>Смеситель для кухонной мойки AIM черный матовый DG00751 (matte black)</name>
@@ -337599,7 +337599,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Высокий</param>
         <param name="Тип крепления смесителя" unit="">На борт</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">хром</param>
       </offer>
       <offer id="rs4u37264" selling_type="r" available="true">
         <name>Смеситель для кухонной мойки AIM черный матовый DG00750 (matte black)</name>
@@ -337781,7 +337781,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Литой</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">хром</param>
       </offer>
       <offer id="rs4u37268" selling_type="r" available="true">
         <name>Смеситель для ванны латунь AIM черный матовый DG00731 (matte black)</name>
@@ -337908,7 +337908,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Литой</param>
         <param name="Тип крепления смесителя" unit="">На борт</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">хром</param>
       </offer>
       <offer id="rs4u37270" selling_type="r" available="true">
         <name>Смеситель для умывальника латунь AIM черный матовый DG01210 (matte black)</name>
@@ -338096,7 +338096,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Литой</param>
         <param name="Тип крепления смесителя" unit="">На борт</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">хром</param>
       </offer>
       <offer id="rs4u37273" selling_type="r" available="true">
         <name>Смеситель для биде латунь AIM  черный матовый DG01260 (matte black)</name>
@@ -338221,7 +338221,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Литой</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">хром</param>
       </offer>
       <offer id="rs4u37275" selling_type="r" available="true">
         <name>Смеситель для ванны латунь AIM черный матовый DG01230 (matte black)</name>
@@ -338406,7 +338406,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип механизма смешивания" unit="">Картридж</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">хром</param>
       </offer>
       <offer id="rs4u37278" selling_type="r" available="true">
         <name>Смеситель для душевой кабины AIM черный матовый DG01240 (matte black)</name>
@@ -338587,7 +338587,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Высокий</param>
         <param name="Тип крепления смесителя" unit="">На борт</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">хром</param>
       </offer>
       <offer id="rs4u37281" selling_type="r" available="true">
         <name>Смеситель для кухонной мойки AIM черный матовый DG01250 (matte black)</name>
@@ -338772,7 +338772,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Длинный</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">хром</param>
       </offer>
       <offer id="rs4u37284" selling_type="r" available="true">
         <name>Смеситель для кухонной мойки AIM настенный черный матовый DG01252 (matte black)</name>
@@ -338961,7 +338961,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Поворотный</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">хром</param>
       </offer>
       <offer id="rs4u37288" selling_type="r" available="true">
         <name>Душевая система AIM в комплекте черный матовый DG01242 (matte black)</name>
@@ -339149,7 +339149,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип механизма смешивания" unit="">Картридж</param>
         <param name="Тип гусака" unit="">Литой</param>
         <param name="Тип крепления смесителя" unit="">На борт</param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">хром</param>
       </offer>
       <offer id="rs4u37291" selling_type="r" available="true">
         <name>Смеситель для умывальника латунь AIM черный матовый DG13610 (matte black)</name>
@@ -339266,7 +339266,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип механизма смешивания" unit="">Картридж</param>
         <param name="Тип гусака" unit="">Литой</param>
         <param name="Тип крепления смесителя" unit="">На борт</param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">хром</param>
       </offer>
       <offer id="rs4u37293" selling_type="r" available="true">
         <name>Смеситель для умывальника AIM удлиненный корпус черный матовый DG13611 (matte black)</name>
@@ -339388,7 +339388,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Короткий</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">хром</param>
       </offer>
       <offer id="rs4u37295" selling_type="r" available="true">
         <name>Смеситель для ванны латунь AIM черный матовий DG13630 (matte black)</name>
@@ -339511,7 +339511,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип смесителя" unit="">Картриджный</param>
         <param name="Тип механизма смешивания" unit="">Картридж</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">хром</param>
       </offer>
       <offer id="rs4u37297" selling_type="r" available="true">
         <name>Смеситель для душевой кабины AIM черный матовый DG13690 (matte black)</name>
@@ -339690,7 +339690,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Область применения смесителя" unit="">Душ</param>
         <param name="Тип смесителя" unit="">Картриджный</param>
         <param name="Тип механизма смешивания" unit="">Картридж</param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">хром</param>
         <param name="Тип крепления смесителя" unit="">Встроенный</param>
       </offer>
       <offer id="rs4u37301" selling_type="r" available="true">
@@ -339876,7 +339876,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Комплект поставки" unit="">крепежи, паспорт, гарантия</param>
         <param name="Область применения смесителя" unit="">Душ</param>
         <param name="Тип гусака" unit="">Длинный</param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">хром</param>
         <param name="Тип крепления смесителя" unit="">Встроенный</param>
       </offer>
       <offer id="rs4u37304" selling_type="r" available="true">
@@ -340008,7 +340008,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип смесителя" unit="">Картриджный</param>
         <param name="Тип механизма смешивания" unit="">Картридж</param>
         <param name="Тип гусака" unit="">Длинный</param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">хром</param>
         <param name="Тип крепления смесителя" unit="">Встроенный</param>
       </offer>
       <offer id="rs4u37306" selling_type="r" available="true">
@@ -340128,7 +340128,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип механизма смешивания" unit="">Картридж</param>
         <param name="Тип гусака" unit="">Литой</param>
         <param name="Тип крепления смесителя" unit="">Встроенный</param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">хром</param>
       </offer>
       <offer id="rs4u37308" selling_type="r" available="true">
         <name>Смеситель для умывальника скрытого монтажа латунь AIM черный матовый DG503 (matte black)</name>
@@ -340305,7 +340305,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Встроенный</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">хром</param>
       </offer>
       <offer id="rs4u37315" selling_type="r" available="false">
         <name>Душевая система AIM со смесителем на 4 функции черная матовая DG10745 (matte black)</name>
@@ -340575,7 +340575,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Встроенный</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">хром</param>
       </offer>
       <offer id="rs4u37319" selling_type="r" available="true">
         <name>Душевая система AIM со смесителем на 3 функции  черный матовый DG06344 (matte black)</name>
@@ -340705,7 +340705,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Встроенный</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">хром</param>
       </offer>
       <offer id="rs4u37321" selling_type="r" available="true">
         <name>Душевая система AIM со смесителем на 3 функции  черный матовый DG06344-2 (matte black)</name>
@@ -341023,8 +341023,8 @@ AIM - це відомий завод-виробник, що має високи�
         <typePrefix />
         <categoryId>c3_181</categoryId>
         <price>548</price>
-        <amount>86</amount>
-        <quantity_in_stock>86</quantity_in_stock>
+        <amount>85</amount>
+        <quantity_in_stock>85</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/37332/z_antyvibra_kut_0707.2023-004_zelena_birka.jpg</picture>
         <vendor>toНасоси</vendor>
@@ -341339,8 +341339,8 @@ AIM - це відомий завод-виробник, що має високи�
         <typePrefix />
         <categoryId>c3_88</categoryId>
         <price>5329</price>
-        <amount>47</amount>
-        <quantity_in_stock>47</quantity_in_stock>
+        <amount>46</amount>
+        <quantity_in_stock>46</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/37373/zzbakblue-100L.jpg</picture>
         <vendor>toНасоси</vendor>
@@ -342293,8 +342293,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_196</categoryId>
         <price>539.86</price>
-        <amount>6</amount>
-        <quantity_in_stock>6</quantity_in_stock>
+        <amount>7</amount>
+        <quantity_in_stock>7</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/37445/zzZkolba.jpg</picture>
         <vendor>NO Brand</vendor>
@@ -342395,8 +342395,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_177</categoryId>
         <price>263</price>
-        <amount>59</amount>
-        <quantity_in_stock>59</quantity_in_stock>
+        <amount>57</amount>
+        <quantity_in_stock>57</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/37465/yyyyy-nerzhq.jpg</picture>
         <vendor>toНасоси</vendor>
@@ -342708,8 +342708,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_196</categoryId>
         <price>1951.2</price>
-        <amount>4</amount>
-        <quantity_in_stock>4</quantity_in_stock>
+        <amount>3</amount>
+        <quantity_in_stock>3</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/37485/0000BB-transparent.jpg</picture>
         <vendor>Tiger Filtration</vendor>
@@ -342835,8 +342835,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_87</categoryId>
         <price>366</price>
-        <amount>82</amount>
-        <quantity_in_stock>82</quantity_in_stock>
+        <amount>84</amount>
+        <quantity_in_stock>84</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/37496/3.jpg</picture>
         <vendor>toНасоси</vendor>
@@ -343045,7 +343045,7 @@ ISO 2548
         <param name="Целевое назначение" unit="">Водоснабжение</param>
         <param name="Тип упаковки" unit="">Полиэтилен</param>
         <param name="Регистрация бренда" unit="">Украина</param>
-        <param name="Температура жидкости, до" unit="" />
+        <param name="Температура жидкости, до" unit="">+90°</param>
       </offer>
       <offer id="rs4u37500" selling_type="r" available="true">
         <name>Мембрана для гидроакум. Lemon D.90 24л. с хвостом EPDM toHacocи 1/50</name>
@@ -343100,7 +343100,7 @@ ISO 2548
         <param name="Целевое назначение" unit="">Водоснабжение</param>
         <param name="Тип упаковки" unit="">Полиэтилен</param>
         <param name="Регистрация бренда" unit="">Украина</param>
-        <param name="Температура жидкости, до" unit="" />
+        <param name="Температура жидкости, до" unit="">+90°</param>
       </offer>
       <offer id="rs4u37501" selling_type="r" available="true">
         <name>Мембрана для гидроакум. Lemon D.90 36-60л. EPDM toHacocи с хвостом 1/30</name>
@@ -343156,7 +343156,7 @@ ISO 2548
         <param name="Тип упаковки" unit="">Полиэтилен</param>
         <param name="Регистрация бренда" unit="">Украина</param>
         <param name="Емкость бака (л)" unit="">60 л</param>
-        <param name="Температура жидкости, до" unit="" />
+        <param name="Температура жидкости, до" unit="">+90°</param>
       </offer>
       <offer id="rs4u37502" selling_type="r" available="true">
         <name>Мембрана для гидроакум. Lemon D.90 80-100л. EPDM toHacocи с хвостом 1/20</name>
@@ -343212,7 +343212,7 @@ ISO 2548
         <param name="Целевое назначение" unit="">Водоснабжение</param>
         <param name="Тип упаковки" unit="">Полиэтилен</param>
         <param name="Регистрация бренда" unit="">Украина</param>
-        <param name="Температура жидкости, до" unit="" />
+        <param name="Температура жидкости, до" unit="">+90°</param>
       </offer>
       <offer id="rs4u37539" selling_type="r" available="true">
         <name>D-JSWm-15H Насос центробежный 1,1кВт Qmax 75л/хв, H59m</name>
@@ -345003,8 +345003,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_126</categoryId>
         <price>219.54</price>
-        <amount>59</amount>
-        <quantity_in_stock>59</quantity_in_stock>
+        <amount>53</amount>
+        <quantity_in_stock>53</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/37666/zSY11000043.jpg</picture>
         <vendor>MILLZ</vendor>
@@ -345037,8 +345037,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_124</categoryId>
         <price>238.12</price>
-        <amount>29</amount>
-        <quantity_in_stock>29</quantity_in_stock>
+        <amount>28</amount>
+        <quantity_in_stock>28</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/37667/zSM11000043.jpg</picture>
         <vendor>MILLZ</vendor>
@@ -345345,8 +345345,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_122</categoryId>
         <price>398.04</price>
-        <amount>5</amount>
-        <quantity_in_stock>5</quantity_in_stock>
+        <amount>4</amount>
+        <quantity_in_stock>4</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/37676/zSV26000133.jpg</picture>
         <vendor>MILLZ</vendor>
@@ -347066,8 +347066,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_130</categoryId>
         <price>411.28</price>
-        <amount>10</amount>
-        <quantity_in_stock>10</quantity_in_stock>
+        <amount>8</amount>
+        <quantity_in_stock>8</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/37715/zBD1R0310.jpg</picture>
         <vendor>MILLZ</vendor>
@@ -347624,8 +347624,8 @@ Cersanit: President.</description_ua>
         <typePrefix />
         <categoryId>c3_128</categoryId>
         <price>553.8</price>
-        <amount>45</amount>
-        <quantity_in_stock>45</quantity_in_stock>
+        <amount>43</amount>
+        <quantity_in_stock>43</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/37728/zzzzzzzNeptun.jpg</picture>
         <vendor>MILLZ</vendor>
@@ -347675,8 +347675,8 @@ Budfarfor Sanitek Colombo: Akcent.</description_ua>
         <typePrefix />
         <categoryId>c3_128</categoryId>
         <price>102.32</price>
-        <amount>64</amount>
-        <quantity_in_stock>64</quantity_in_stock>
+        <amount>63</amount>
+        <quantity_in_stock>63</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/37729/zCK0N0307.jpg</picture>
         <vendor>MILLZ</vendor>
@@ -347869,8 +347869,8 @@ Kolo: Idol тощо.</description_ua>
         <typePrefix />
         <categoryId>c3_128</categoryId>
         <price>472</price>
-        <amount>28</amount>
-        <quantity_in_stock>28</quantity_in_stock>
+        <amount>26</amount>
+        <quantity_in_stock>26</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/37736/zzzzzzzHermes.jpg</picture>
         <vendor>MILLZ</vendor>
@@ -348012,8 +348012,8 @@ Kolo: Freja.</description_ua>
         <typePrefix />
         <categoryId>c3_128</categoryId>
         <price>476.5</price>
-        <amount>5</amount>
-        <quantity_in_stock>5</quantity_in_stock>
+        <amount>2</amount>
+        <quantity_in_stock>2</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/37739/zzzzzzzSaturn.jpg</picture>
         <vendor>MILLZ</vendor>
@@ -348124,7 +348124,7 @@ Kolo: Idol, Record тощо.</description_ua>
         <amount>3</amount>
         <quantity_in_stock>3</quantity_in_stock>
         <available>true</available>
-        <picture>https://rs4u.com.ua/gallery/product/original/37741/zCK0N1107.jpg</picture>
+        <picture>https://rs4u.com.ua/gallery/product/original/37741/zCK0N1207.jpg</picture>
         <vendor>MILLZ</vendor>
         <vendorCode>ТР-00026835</vendorCode>
         <description>MILLZ - качественные сиденья и крепления для унитазов. Сиденья (крышки) для унитаза изготовлены из качественного безопасного материала - полипропилена. Каждая крышка разработана под определенную модель унитаза, представленную на рынке. Аналогично отдельно продается и крепления к этому типу унитаза. Крышки поставляется в полиэтиленовом пакете с вкладышем. Каждый товар простикерован наклейкой, которая содержит информацию о названии и артикул товара. Девиз бренда MILLZ - качество и приятная цена для украинских потребителей.</description>
@@ -348213,7 +348213,7 @@ Kolo: Freja, Solo, Primo тощо.</description_ua>
         <amount>33</amount>
         <quantity_in_stock>33</quantity_in_stock>
         <available>true</available>
-        <picture>https://rs4u.com.ua/gallery/product/original/37743/zCK0N1207.jpg</picture>
+        <picture>https://rs4u.com.ua/gallery/product/original/37743/zCK0N1107.jpg</picture>
         <vendor>MILLZ</vendor>
         <vendorCode>ТР-00026837</vendorCode>
         <description>MILLZ - качественные сиденья и крепления для унитазов. Сиденья (крышки) для унитаза изготовлены из качественного безопасного материала - полипропилена. Каждая крышка разработана под определенную модель унитаза, представленную на рынке. Аналогично отдельно продается и крепления к этому типу унитаза. Крышки поставляется в полиэтиленовом пакете с вкладышем. Каждый товар простикерован наклейкой, которая содержит информацию о названии и артикул товара. Девиз бренда MILLZ - качество и приятная цена для украинских потребителей.</description>
@@ -348493,7 +348493,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип механизма смешивания" unit="">Картридж</param>
         <param name="Тип гусака" unit="">Литой</param>
         <param name="Тип крепления смесителя" unit="">На борт</param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">хром</param>
       </offer>
       <offer id="rs4u37797" selling_type="r" available="false">
         <name>Американка с внутренней резьбой PPR Ø20x1/2" серый цвет ASCO® 1/240 шт</name>
@@ -350827,7 +350827,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Подходит для питьевой воды" unit="">Да</param>
         <param name="Материал резьб" unit="">Латунь</param>
       </offer>
-      <offer id="rs4u37873" selling_type="r" available="false">
+      <offer id="rs4u37873" selling_type="r" available="true">
         <name>Фильтр-колба холодная вода 8 атм ASCO 3/4''` + картридж полипропилен 20 мкм</name>
         <name_ua>Фільтр-колба холодна вода 8 атм ASCO 3/4''` + картридж поліпропілен 20 мкм</name_ua>
         <article>AS-FPV34</article>
@@ -350843,9 +350843,9 @@ AIM - це відомий завод-виробник, що має високи�
         <typePrefix />
         <categoryId>c3_196</categoryId>
         <price>450</price>
-        <amount>0</amount>
-        <quantity_in_stock>0</quantity_in_stock>
-        <available>false</available>
+        <amount>8</amount>
+        <quantity_in_stock>8</quantity_in_stock>
+        <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/37873/y-colba-3_4.jpg</picture>
         <vendor>ASCO</vendor>
         <vendorCode>ТР-00026961</vendorCode>
@@ -351446,7 +351446,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип механизма смешивания" unit="">Картридж</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">эмаль </param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">Чорний/Золото</param>
       </offer>
       <offer id="rs4u37889" selling_type="r" available="true">
         <name>Смеситель для умывальника MILLZ черный-золото MRS-AL-B-13(Black&amp;Gold) 1/12</name>
@@ -351498,7 +351498,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип механизма смешивания" unit="">Картридж</param>
         <param name="Тип крепления смесителя" unit="">На борт</param>
         <param name="Покрытие" unit="">эмаль </param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">Чорний/Золото</param>
       </offer>
       <offer id="rs4u37890" selling_type="r" available="true">
         <name>Смеситель для умывальника MILLZ золото MRS-AL-B-13(Gold) 1/12</name>
@@ -351547,7 +351547,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип механизма смешивания" unit="">Картридж</param>
         <param name="Тип крепления смесителя" unit="">На борт</param>
         <param name="Покрытие" unit="">эмаль </param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">ЗОЛОТО</param>
       </offer>
       <offer id="rs4u37891" selling_type="r" available="true">
         <name>Смеситель для кухонной мойки MILLZ черный-золото MRS-AL-A-22(Black&amp;Gold) 1/12</name>
@@ -351601,7 +351601,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип механизма смешивания" unit="">Картридж</param>
         <param name="Тип крепления смесителя" unit="">На борт</param>
         <param name="Покрытие" unit="">эмаль </param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">Чорний/Золото</param>
       </offer>
       <offer id="rs4u37892" selling_type="r" available="true">
         <name>Смеситель для кухонной мойки MILLZ золото MRS-AL-A-22(Gold) 1/12</name>
@@ -351650,7 +351650,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип механизма смешивания" unit="">Картридж</param>
         <param name="Тип крепления смесителя" unit="">На борт</param>
         <param name="Покрытие" unit="">эмаль </param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">ЗОЛОТО</param>
       </offer>
       <offer id="rs4u37893" selling_type="r" available="true">
         <name>Смеситель для гигиенического душа кран-буксовый MILLZ черный MRS-AL-D2(Black) 1/20</name>
@@ -351716,8 +351716,8 @@ AIM - це відомий завод-виробник, що має високи�
         <typePrefix />
         <categoryId>c3_535</categoryId>
         <price>696</price>
-        <amount>25</amount>
-        <quantity_in_stock>25</quantity_in_stock>
+        <amount>24</amount>
+        <quantity_in_stock>24</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/37894/yyy-book_card.jpg</picture>
         <vendor>MILLZ</vendor>
@@ -351960,7 +351960,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип механизма смешивания" unit="">Картридж</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">эмаль </param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">ЗОЛОТО</param>
       </offer>
       <offer id="rs4u37900" selling_type="r" available="true">
         <name>Смеситель для ванны короткий гусак  MILLZ черный-золото MRS-AL-F1(Black&amp;Gold) 1/10</name>
@@ -352013,7 +352013,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип механизма смешивания" unit="">Картридж</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">эмаль </param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">Чорний/Золото</param>
       </offer>
       <offer id="rs4u37901" selling_type="r" available="true">
         <name>Смеситель для ванны короткий гусак MILLZ черный MRS-AL-F2(Black) 1/10</name>
@@ -352220,7 +352220,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип механизма смешивания" unit="">Картридж</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">эмаль </param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">ЗОЛОТО</param>
       </offer>
       <offer id="rs4u37905" selling_type="r" available="true">
         <name>Смеситель для ванны короткий гусак MILLZ черный-золото MRS-AL-F2(Black&amp;Gold) 1/10</name>
@@ -352274,7 +352274,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Литой</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">эмаль </param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">Чорний/Золото</param>
       </offer>
       <offer id="rs4u37931" selling_type="r" available="false">
         <name>Гофротруба унитазная армированная 110/410мм для пластиковой канализации MILLZ 1/30</name>
@@ -353610,7 +353610,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Литой</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">хром</param>
       </offer>
       <offer id="rs4u37986" selling_type="r" available="true">
         <name>Гигиенический набор MILLZ черный MRS-P-039</name>
@@ -353694,7 +353694,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Литой</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">хром</param>
       </offer>
       <offer id="rs4u37988" selling_type="r" available="true">
         <name>Гигиенический набор MILLZ черный MRS-P-041</name>
@@ -356367,8 +356367,8 @@ AIM - це відомий завод-виробник, що має високи�
         <typePrefix />
         <categoryId>c3_44</categoryId>
         <price>190</price>
-        <amount>25</amount>
-        <quantity_in_stock>25</quantity_in_stock>
+        <amount>15</amount>
+        <quantity_in_stock>15</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/38123/yyyy10.001.jpg</picture>
         <vendor>ASCO armatura</vendor>
@@ -356450,8 +356450,8 @@ AIM - це відомий завод-виробник, що має високи�
         <typePrefix />
         <categoryId>c3_44</categoryId>
         <price>190</price>
-        <amount>69</amount>
-        <quantity_in_stock>69</quantity_in_stock>
+        <amount>59</amount>
+        <quantity_in_stock>59</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/38125/yyy-10.007.jpg</picture>
         <vendor>ASCO armatura</vendor>
@@ -356626,8 +356626,8 @@ AIM - це відомий завод-виробник, що має високи�
         <typePrefix />
         <categoryId>c3_25</categoryId>
         <price>179</price>
-        <amount>72</amount>
-        <quantity_in_stock>72</quantity_in_stock>
+        <amount>74</amount>
+        <quantity_in_stock>74</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/38188/3-0.jpg</picture>
         <vendor>ASCO armatura</vendor>
@@ -356724,8 +356724,8 @@ AIM - це відомий завод-виробник, що має високи�
         <typePrefix />
         <categoryId>c3_22</categoryId>
         <price>666</price>
-        <amount>56</amount>
-        <quantity_in_stock>56</quantity_in_stock>
+        <amount>54</amount>
+        <quantity_in_stock>54</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/38192/000-klapan.jpg</picture>
         <vendor>ASCO</vendor>
@@ -356854,8 +356854,8 @@ AIM - це відомий завод-виробник, що має високи�
         <typePrefix />
         <categoryId>c3_24</categoryId>
         <price>625</price>
-        <amount>57</amount>
-        <quantity_in_stock>57</quantity_in_stock>
+        <amount>56</amount>
+        <quantity_in_stock>56</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/38201/yAS-20.115.jpg</picture>
         <vendor>ASCO</vendor>
@@ -357025,7 +357025,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Литой</param>
         <param name="Тип крепления смесителя" unit="">На борт</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">хром</param>
       </offer>
       <offer id="rs4u38282" selling_type="r" available="true">
         <name>Смеситель для раковины с бок. ручкой, латунь, черный матовый AIM, DG06514 black matte</name>
@@ -357227,7 +357227,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Литой</param>
         <param name="Тип крепления смесителя" unit="">На борт</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">хром</param>
       </offer>
       <offer id="rs4u38286" selling_type="r" available="true">
         <name>Смеситель для раковины, латунь, черный матовый AIM, DG06510-1 black matte</name>
@@ -357427,7 +357427,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Высокий</param>
         <param name="Тип крепления смесителя" unit="">На борт</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">хром</param>
       </offer>
       <offer id="rs4u38290" selling_type="r" available="true">
         <name>Смеситель для раковины удлиненный корп, латунь, латунь, черный матовый AIM, DG06511-1 black matte</name>
@@ -357629,7 +357629,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Поворотный</param>
         <param name="Тип крепления смесителя" unit="">На борт</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">хром</param>
       </offer>
       <offer id="rs4u38294" selling_type="r" available="true">
         <name>Смеситель для мойки, латунь, черный матовый AIM, DG06550 black matte</name>
@@ -357835,7 +357835,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Короткий</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">хром</param>
       </offer>
       <offer id="rs4u38298" selling_type="r" available="true">
         <name>Смеситель для ванны, латунь, черный матовый AIM, DG06530 black matte</name>
@@ -358037,7 +358037,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип механизма смешивания" unit="">Картридж</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">хром</param>
       </offer>
       <offer id="rs4u38302" selling_type="r" available="true">
         <name>Смеситель для душ. кабины, латунь, черный матовый AIM, DG06540 black matte</name>
@@ -358240,7 +358240,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Встроенный</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">хром</param>
       </offer>
       <offer id="rs4u38306" selling_type="r" available="true">
         <name>Душевая стойка в комплекте, черный матовый AIM,DG06544-1 black matte</name>
@@ -358441,7 +358441,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Поворотный</param>
         <param name="Тип крепления смесителя" unit="">На борт</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">хром</param>
       </offer>
       <offer id="rs4u38310" selling_type="r" available="true">
         <name>Смеситель для раковины серии ELEPHANT, поворот 360", латунь, хром AIM,DG04710-2 chrome</name>
@@ -358486,7 +358486,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Поворотный</param>
         <param name="Тип крепления смесителя" unit="">На борт</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">хром</param>
       </offer>
       <offer id="rs4u38311" selling_type="r" available="true">
         <name>Смеситель для раковины серии ELEPHANT, поворот 360", латунь, хром AIM,DG04710-3 chrome</name>
@@ -358532,7 +358532,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Поворотный</param>
         <param name="Тип крепления смесителя" unit="">На борт</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">хром</param>
       </offer>
       <offer id="rs4u38312" selling_type="r" available="true">
         <name>Смеситель для раковины серии ELEPHANT, поворот 360", латунь, хром AIM,DG04710-4 chrome</name>
@@ -358577,7 +358577,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Поворотный</param>
         <param name="Тип крепления смесителя" unit="">На борт</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">хром</param>
       </offer>
       <offer id="rs4u38313" selling_type="r" available="true">
         <name>Смеситель для раковины серии ELEPHANT, удлиненный, поворот 360", латунь, хром AIM,DG04711 chrome</name>
@@ -358625,7 +358625,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Поворотный</param>
         <param name="Тип крепления смесителя" unit="">На борт</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">хром</param>
       </offer>
       <offer id="rs4u38314" selling_type="r" available="true">
         <name>Смеситель для душа серии ELEPHANT, латунь, хром AIM,DG04730-2 chrome</name>
@@ -358677,7 +358677,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Поворотный</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">хром</param>
       </offer>
       <offer id="rs4u38315" selling_type="r" available="true">
         <name>Смеситель для душа со стойкой серии ELEPHANT, латунь, хром AIM,DG04730-1 chrome</name>
@@ -358727,7 +358727,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Поворотный</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">хром</param>
       </offer>
       <offer id="rs4u38316" selling_type="r" available="true">
         <name>Смеситель для умывальника латунь AIM хром DG01810-7 (chrome)</name>
@@ -358771,7 +358771,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Литой</param>
         <param name="Тип крепления смесителя" unit="">На борт</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">хром</param>
       </offer>
       <offer id="rs4u38317" selling_type="r" available="true">
         <name>Смеситель для умывальника латунь AIM графитовый DG01810-7 (gun grey)</name>
@@ -358860,7 +358860,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Литой</param>
         <param name="Тип крепления смесителя" unit="">На борт</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">хром</param>
       </offer>
       <offer id="rs4u38319" selling_type="r" available="true">
         <name>Смеситель для умывальника AIM удлиненный корпус графитовый DG01811-5 (gun grey)</name>
@@ -358952,7 +358952,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Поворотный</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">хром</param>
       </offer>
       <offer id="rs4u38321" selling_type="r" available="true">
         <name>Смеситель для ванны кор. поворот. гусак серии KEYS, латунь, графитовый AIM,DG01730 gun grey</name>
@@ -359009,7 +359009,7 @@ AIM - це відомий завод-виробник, що має високи�
         <name_ua>Змішувач для душу серії KEYS, латунь ,хром AIM,DG01740 chrome</name_ua>
         <article>DG01740 chrome</article>
         <barcode>4823122432070</barcode>
-        <uktzed />
+        <uktzed>8481 80 11 00</uktzed>
         <picture>https://rs4u.com.ua/gallery/product/original/38322/00-DG01740_chrome.jpg</picture>
         <picture>https://rs4u.com.ua/gallery/product/original/38322/1DG01740chrome.jpg</picture>
         <picture>https://rs4u.com.ua/gallery/product/original/38322/DG01740_chrome.jpg</picture>
@@ -359046,7 +359046,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип механизма смешивания" unit="">Картридж</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">хром</param>
       </offer>
       <offer id="rs4u38323" selling_type="r" available="true">
         <name>Смеситель для душа серии KEYS, латунь, графитовый AIM, DG01740 gun grey</name>
@@ -359137,7 +359137,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип крепления смесителя" unit="">На борт</param>
         <param name="Покрытие" unit="">Хром</param>
         <param name="Особенности" unit="">выдвижная лейка</param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">хром</param>
       </offer>
       <offer id="rs4u38325" selling_type="r" available="true">
         <name>Смеситель для мойки вытяжн. лейка, латунь, черный матовый AIM, DG16057- black matte</name>
@@ -359328,7 +359328,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип крепления смесителя" unit="">На борт</param>
         <param name="Покрытие" unit="">Хром</param>
         <param name="Особенности" unit="">выдвижная лейка</param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">хром</param>
       </offer>
       <offer id="rs4u38329" selling_type="r" available="true">
         <name>Смеситель для мойки вытяжн. лейка, латунь, черный матовый AIM,DG16057-S black matte</name>
@@ -359532,7 +359532,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип смесителя" unit="">Картриджный</param>
         <param name="Тип механизма смешивания" unit="">Картридж</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">хром</param>
         <param name="Тип крепления смесителя" unit="">Встроенный</param>
       </offer>
       <offer id="rs4u38333" selling_type="r" available="true">
@@ -359691,7 +359691,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип смесителя" unit="">Картриджный</param>
         <param name="Тип механизма смешивания" unit="">Картридж</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">хром</param>
         <param name="Тип крепления смесителя" unit="">Встроенный</param>
       </offer>
       <offer id="rs4u38336" selling_type="r" available="true">
@@ -359837,7 +359837,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип механизма смешивания" unit="">Картридж</param>
         <param name="Тип гусака" unit="">Литой</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">хром</param>
         <param name="Тип крепления смесителя" unit="">Встроенный</param>
       </offer>
       <offer id="rs4u38339" selling_type="r" available="true">
@@ -359992,7 +359992,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип смесителя" unit="">Картриджный</param>
         <param name="Тип механизма смешивания" unit="">Картридж</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">хром</param>
         <param name="Тип крепления смесителя" unit="">Встроенный</param>
       </offer>
       <offer id="rs4u38342" selling_type="r" available="true">
@@ -360146,7 +360146,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Литой</param>
         <param name="Тип крепления смесителя" unit="">Встроенный</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">хром</param>
       </offer>
       <offer id="rs4u38345" selling_type="r" available="true">
         <name>Комплект для раковины (монтир. в стену), графитовый AIM,DG504 gun grey</name>
@@ -360289,7 +360289,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Литой</param>
         <param name="Тип крепления смесителя" unit="">Встроенный</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">хром</param>
       </offer>
       <offer id="rs4u38348" selling_type="r" available="true">
         <name>Комплект для раковины (монтир. в стену), графитовый AIM,DG510 gun grey</name>
@@ -360578,7 +360578,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Литой</param>
         <param name="Тип крепления смесителя" unit="">На борт</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">хром</param>
       </offer>
       <offer id="rs4u38373" selling_type="r" available="true">
         <name>Смеситель для ванны MILLZ литой корпус MZA 3-A182-40 хром</name>
@@ -360627,7 +360627,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Литой</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">хром</param>
       </offer>
       <offer id="rs4u38374" selling_type="r" available="true">
         <name>Смеситель для душевой кабины MILLZ хром MZA 5-A182-40</name>
@@ -360711,7 +360711,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Поворотный</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">хром</param>
       </offer>
       <offer id="rs4u38376" selling_type="r" available="true">
         <name>Смеситель для ванны излив поворотный MILLZ хром MZJ 60D-A182-40</name>
@@ -360730,8 +360730,8 @@ AIM - це відомий завод-виробник, що має високи�
         <typePrefix />
         <categoryId>c3_146</categoryId>
         <price>1495</price>
-        <amount>28</amount>
-        <quantity_in_stock>28</quantity_in_stock>
+        <amount>27</amount>
+        <quantity_in_stock>27</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/38376/u000-MZJ60D-A182-40.jpg</picture>
         <vendor>MILLZ</vendor>
@@ -360756,7 +360756,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип смесителя" unit="">Картриджный</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">хром</param>
       </offer>
       <offer id="rs4u38377" selling_type="r" available="true">
         <name>Смеситель для кухни, боковая ручка, хром MILLZ</name>
@@ -361305,8 +361305,8 @@ AIM - це відомий завод-виробник, що має високи�
         <typePrefix />
         <categoryId>c3_232</categoryId>
         <price>798</price>
-        <amount>86</amount>
-        <quantity_in_stock>86</quantity_in_stock>
+        <amount>85</amount>
+        <quantity_in_stock>85</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/38390/yyy-box.jpg</picture>
         <vendor>MILLZ</vendor>
@@ -361332,7 +361332,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Поворотный</param>
         <param name="Тип крепления смесителя" unit="">Гайка</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">хром</param>
       </offer>
       <offer id="rs4u38391" selling_type="r" available="true">
         <name>Смеситель для умывальника MILLZ хром MZ11A-В045-35</name>
@@ -361423,7 +361423,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Поворотный</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">хром</param>
       </offer>
       <offer id="rs4u38393" selling_type="r" available="true">
         <name>Смеситель для душевой кабины MILLZ хром MZH 5-В045-35</name>
@@ -361510,7 +361510,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Поворотный</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">хром</param>
       </offer>
       <offer id="rs4u38395" selling_type="r" available="true">
         <name>Смеситель для кухонной мойки MILLZ боковая ручка MZH 7-В045-35 хром</name>
@@ -361614,8 +361614,8 @@ AIM - це відомий завод-виробник, що має високи�
         <typePrefix />
         <categoryId>c3_527</categoryId>
         <price>875</price>
-        <amount>7</amount>
-        <quantity_in_stock>7</quantity_in_stock>
+        <amount>6</amount>
+        <quantity_in_stock>6</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/38397/yyy-box.jpg</picture>
         <vendor>MILLZ</vendor>
@@ -361763,7 +361763,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Поворотный</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">хром</param>
       </offer>
       <offer id="rs4u38401" selling_type="r" available="true">
         <name>Смеситель для кухонной мойки MILLZ буксовый ручки-крестики MZA A7-C102  хром 2/20</name>
@@ -361883,7 +361883,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Поворотный</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">хром</param>
       </offer>
       <offer id="rs4u38404" selling_type="r" available="true">
         <name>Смеситель для кухонной мойки MILLZ буксовый ручки-крестики MZA B7-C005  хром 2/20</name>
@@ -361927,7 +361927,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип кранбуксы" unit="">Керамика</param>
         <param name="Покрытие" unit="">Хром</param>
         <param name="Особенности" unit="">2 шт в коробке</param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">хром</param>
       </offer>
       <offer id="rs4u38405" selling_type="r" available="true">
         <name>Монокран для умывальника MILLZ хром MZA B10-C005 2/20</name>
@@ -362049,7 +362049,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Поворотный</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">хром</param>
       </offer>
       <offer id="rs4u38408" selling_type="r" available="true">
         <name>Смеситель для ванны излив поворотный MILLZ хром MZX G6-C027</name>
@@ -362066,8 +362066,8 @@ AIM - це відомий завод-виробник, що має високи�
         <typePrefix />
         <categoryId>c3_146</categoryId>
         <price>1617</price>
-        <amount>41</amount>
-        <quantity_in_stock>41</quantity_in_stock>
+        <amount>36</amount>
+        <quantity_in_stock>36</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/38408/liyka_4.jpg</picture>
         <vendor>MILLZ</vendor>
@@ -362092,7 +362092,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип механизма смешивания" unit="">Кранбукса</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">хром</param>
       </offer>
       <offer id="rs4u38409" selling_type="r" available="true">
         <name>Смеситель для кухонной мойки MILLZ боковая ручка MZX G7B-C027 хром</name>
@@ -362216,7 +362216,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Поворотный</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">хром</param>
       </offer>
       <offer id="rs4u38412" selling_type="r" available="true">
         <name>Смеситель для ванны излив поворотный MILLZ хром MZX I6-C027</name>
@@ -362257,7 +362257,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Поворотный</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">хром</param>
       </offer>
       <offer id="rs4u38413" selling_type="r" available="true">
         <name>Смеситель для умывальника MILLZ хром MZ-NOG1</name>
@@ -362300,7 +362300,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Литой</param>
         <param name="Тип крепления смесителя" unit="">Гайка</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">хром</param>
       </offer>
       <offer id="rs4u38415" selling_type="r" available="true">
         <name>Смеситель для кухонной мойки MILLZ боковая ручка MZ-NOG4-A хром</name>
@@ -362388,7 +362388,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Короткий</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">хром</param>
       </offer>
       <offer id="rs4u38417" selling_type="r" available="true">
         <name>Смеситель для ванны излив поворотный MILLZ хром MZ-NOG-7</name>
@@ -362406,8 +362406,8 @@ AIM - це відомий завод-виробник, що має високи�
         <typePrefix />
         <categoryId>c3_146</categoryId>
         <price>1248</price>
-        <amount>36</amount>
-        <quantity_in_stock>36</quantity_in_stock>
+        <amount>35</amount>
+        <quantity_in_stock>35</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/38417/liyka_3.jpg</picture>
         <vendor>MILLZ</vendor>
@@ -362435,7 +362435,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Поворотный</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">хром</param>
       </offer>
       <offer id="rs4u38418" selling_type="r" available="true">
         <name>Смеситель для умывальника MILLZ хром MZ-KTB1-168</name>
@@ -362567,7 +362567,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Литой</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">хром</param>
       </offer>
       <offer id="rs4u38421" selling_type="r" available="true">
         <name>Смеситель для душевой кабины MILLZ хром MZ-KTB5-168</name>
@@ -362652,7 +362652,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Плоский</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">хром</param>
       </offer>
       <offer id="rs4u38423" selling_type="r" available="true">
         <name>Смеситель для умывальника MILLZ хром MZ-KTC1-168</name>
@@ -362696,7 +362696,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Литой</param>
         <param name="Тип крепления смесителя" unit="">Гайка</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">хром</param>
       </offer>
       <offer id="rs4u38424" selling_type="r" available="true">
         <name>Смеситель для кухонной мойки MILLZ боковая ручка MZ-KTC2-168 хром</name>
@@ -362787,7 +362787,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Литой</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">хром</param>
       </offer>
       <offer id="rs4u38426" selling_type="r" available="true">
         <name>Смеситель для душевой кабины MILLZ хром MZ-KTC5-168</name>
@@ -362844,8 +362844,8 @@ AIM - це відомий завод-виробник, що має високи�
         <typePrefix />
         <categoryId>c3_146</categoryId>
         <price>1285</price>
-        <amount>10</amount>
-        <quantity_in_stock>10</quantity_in_stock>
+        <amount>9</amount>
+        <quantity_in_stock>9</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/38427/liyka_3.jpg</picture>
         <vendor>MILLZ</vendor>
@@ -362871,7 +362871,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Поворотный</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">хром</param>
       </offer>
       <offer id="rs4u38428" selling_type="r" available="true">
         <name>Смеситель для ванны излив поворотный MILLZ черный матовый MZ-JXE 6-B046KB-40</name>
@@ -362918,7 +362918,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Поворотный</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">эмаль </param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">хром</param>
       </offer>
       <offer id="rs4u38430" selling_type="r" available="true">
         <name>Сварочный аппарат плоский 650вт Ø20-32 с регул.нагрева ASCO</name>
@@ -363194,8 +363194,8 @@ AIM - це відомий завод-виробник, що має високи�
         <typePrefix />
         <categoryId>c3_531</categoryId>
         <price>1600</price>
-        <amount>40</amount>
-        <quantity_in_stock>40</quantity_in_stock>
+        <amount>39</amount>
+        <quantity_in_stock>39</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/38467/zzz-gray4.jpg</picture>
         <vendor>MILLZ</vendor>
@@ -363316,7 +363316,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Длинный</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">эмаль </param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">ЗОЛОТО</param>
       </offer>
       <offer id="rs4u38470" selling_type="r" available="true">
         <name>Смеситель для ванны MILLZ черный-золото MRS-AL-F10 (Black&amp;Gold) 1/10</name>
@@ -363363,7 +363363,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Длинный</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">эмаль </param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">Чорний/Золото</param>
       </offer>
       <offer id="rs4u38475" selling_type="r" available="true">
         <name>Реле давления с защитой сухого хода toНасосы гайка 1/4"В 1,4-2,8bar 10.26.RS.PС-2А</name>
@@ -363862,8 +363862,8 @@ AIM - це відомий завод-виробник, що має високи�
         <typePrefix />
         <categoryId>c3_96</categoryId>
         <price>4324</price>
-        <amount>19</amount>
-        <quantity_in_stock>19</quantity_in_stock>
+        <amount>16</amount>
+        <quantity_in_stock>16</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/38526/yyyyJetX.jpg</picture>
         <vendor>toНасоси</vendor>
@@ -364102,7 +364102,7 @@ ISO 2548</description_ua>
         <param name="Страна" unit="">Китай</param>
         <param name="Назначение" unit="">Вода</param>
         <param name="Класc товара" unit="">Премиум</param>
-        <param name="Вес, кг" unit="" />
+        <param name="Вес, кг" unit="">29</param>
         <param name="Материал изделия" unit="">Сталь с эмалевым покрытием </param>
         <param name="Цвет" unit="">Белый</param>
         <param name="Целевое назначение" unit="">Водоснабжение/отопление</param>
@@ -364350,7 +364350,7 @@ ISO 2548</description_ua>
         <param name="Большая упаковка" unit="" />
         <param name="Назначение" unit="">Вода</param>
         <param name="Класc товара" unit="">Премиум</param>
-        <param name="Вес, кг" unit="" />
+        <param name="Вес, кг" unit="">24</param>
         <param name="Материал изделия" unit="">Сталь с эмалевым покрытием </param>
         <param name="Цвет" unit="">Белый</param>
         <param name="Целевое назначение" unit="">Водоснабжение/отопление</param>
@@ -364412,7 +364412,7 @@ ISO 2548</description_ua>
         <param name="Тип бойлера" unit="">мокрый тэн</param>
         <param name="Время нагрева, ч" unit="">0,22</param>
         <param name="Объём, л" unit="">10</param>
-        <param name="Габариты (ВхШхГ)" unit="" />
+        <param name="Габариты (ВхШхГ)" unit="">324х324х315</param>
         <param name="Количество тэнов" unit="" />
         <param name="Тип управления" unit="">Механический</param>
         <param name="Толщина изоляционного слоя, мм" unit="" />
@@ -367461,7 +367461,7 @@ ISO 2548
         <param name="Водородный показатель воды (рН)" unit="">4-10</param>
         <param name="Общая минерализация воды, г/м³" unit="">1500</param>
         <param name="Тип питания" unit="">Сеть</param>
-        <param name="Модель насоса" unit="" />
+        <param name="Модель насоса" unit="">WQD</param>
       </offer>
       <offer id="rs4u38667" selling_type="r" available="true">
         <name>WQD10-7-0.75kW Насос дренажно-фекальный с ножом H11(7) Q308(160)л/мин., кабель 7м. toНасоси</name>
@@ -367542,7 +367542,7 @@ ISO 2548
         <param name="Водородный показатель воды (рН)" unit="">4-10</param>
         <param name="Общая минерализация воды, г/м³" unit="">1500</param>
         <param name="Тип питания" unit="">Сеть</param>
-        <param name="Модель насоса" unit="" />
+        <param name="Модель насоса" unit="">WQD</param>
       </offer>
       <offer id="rs4u38668" selling_type="r" available="false">
         <name>WQD10-10-1.1kW Насос дренажно-фекальный H15(10) Q415(167)л/мин., кабель 7м. toНасоси</name>
@@ -367623,7 +367623,7 @@ ISO 2548
         <param name="Водородный показатель воды (рН)" unit="">4-10</param>
         <param name="Общая минерализация воды, г/м³" unit="">1500</param>
         <param name="Тип питания" unit="">Сеть</param>
-        <param name="Модель насоса" unit="" />
+        <param name="Модель насоса" unit="">WQD</param>
       </offer>
       <offer id="rs4u38669" selling_type="r" available="true">
         <name>WQD12-13-1.5kW Насос дренажно-фекальный H18(12) Q380(217)л/мин., кабель 7м. toНасоси</name>
@@ -367642,8 +367642,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_182</categoryId>
         <price>5442</price>
-        <amount>14</amount>
-        <quantity_in_stock>14</quantity_in_stock>
+        <amount>13</amount>
+        <quantity_in_stock>13</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/38669/WQD.jpg</picture>
         <vendor>toНасоси</vendor>
@@ -367704,7 +367704,7 @@ ISO 2548
         <param name="Водородный показатель воды (рН)" unit="">4-10</param>
         <param name="Общая минерализация воды, г/м³" unit="">1500</param>
         <param name="Тип питания" unit="">Сеть</param>
-        <param name="Модель насоса" unit="" />
+        <param name="Модель насоса" unit="">WQD</param>
       </offer>
       <offer id="rs4u38670" selling_type="r" available="true">
         <name>QDP750B Насос дренажный H9(6) Q135(75)л/мин, 0.75кВт,кабель 5м toНасосы</name>
@@ -367886,7 +367886,7 @@ ISO 2548
         <param name="Водородный показатель воды (рН)" unit="">4-10</param>
         <param name="Общая минерализация воды, г/м³" unit="">1500</param>
         <param name="Тип питания" unit="">Сеть</param>
-        <param name="Модель насоса" unit="" />
+        <param name="Модель насоса" unit="">WQD</param>
       </offer>
       <offer id="rs4u38672" selling_type="r" available="true">
         <name>3SDm2/8B Насос скважин. центр.,0,25kW (1.8m3/ч.,29m.), 25м каб.+ 25м.шнур toHacocи</name>
@@ -368710,7 +368710,7 @@ ISO 2548
         <param name="Большая упаковка" unit="" />
         <param name="Назначение" unit="">Вода</param>
         <param name="Класc товара" unit="">Стандарт</param>
-        <param name="Вес, кг" unit="" />
+        <param name="Вес, кг" unit="">24</param>
         <param name="Материал изделия" unit="">Сталь с эмалевым покрытием </param>
         <param name="Цвет" unit="">Белый</param>
         <param name="Целевое назначение" unit="">Водоснабжение/отопление</param>
@@ -368762,7 +368762,7 @@ ISO 2548
         <param name="Тип смесителя" unit="">Картриджный</param>
         <param name="Тип механизма смешивания" unit="">Картридж</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">хром</param>
       </offer>
       <offer id="rs4u38842" selling_type="r" available="true">
         <name>Электр. реле давления 1,5кВт с двойной защитой + кабель toHacocы</name>
@@ -368970,7 +368970,7 @@ ISO 2548
         <param name="Страна" unit="">Китай</param>
         <param name="Назначение" unit="">Вода</param>
         <param name="Класc товара" unit="">Премиум</param>
-        <param name="Вес, кг" unit="" />
+        <param name="Вес, кг" unit="">18</param>
         <param name="Материал изделия" unit="">Сталь с эмалевым покрытием </param>
         <param name="Цвет" unit="">Белый</param>
         <param name="Целевое назначение" unit="">Водоснабжение/отопление</param>
@@ -369020,7 +369020,7 @@ ISO 2548
         <param name="Страна" unit="">Китай</param>
         <param name="Назначение" unit="">Вода</param>
         <param name="Класc товара" unit="">Премиум</param>
-        <param name="Вес, кг" unit="" />
+        <param name="Вес, кг" unit="">28</param>
         <param name="Материал изделия" unit="">Сталь с эмалевым покрытием </param>
         <param name="Цвет" unit="">Белый</param>
         <param name="Целевое назначение" unit="">Водоснабжение/отопление</param>
@@ -369272,8 +369272,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_196</categoryId>
         <price>505.38</price>
-        <amount>48</amount>
-        <quantity_in_stock>48</quantity_in_stock>
+        <amount>51</amount>
+        <quantity_in_stock>51</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/39014/yyyyyyy-kolba805.jpg</picture>
         <vendor>NO Brand</vendor>
@@ -381221,7 +381221,7 @@ ISO 2548
         <barcode>2880000045632</barcode>
         <vendorCode>000004563</vendorCode>
         <categoryId>c4_30</categoryId>
-        <price>534.00</price>
+        <price>550.00</price>
         <vendor>Perfect Sanitary Appliances</vendor>
         <personal_price>7.62</personal_price>
         <personal_currency>USD</personal_currency>
@@ -381289,9 +381289,9 @@ ISO 2548
         <barcode>2880000045663</barcode>
         <vendorCode>000004566</vendorCode>
         <categoryId>c4_30</categoryId>
-        <price>802.00</price>
+        <price>864.00</price>
         <vendor>Perfect Sanitary Appliances</vendor>
-        <personal_price>11.46</personal_price>
+        <personal_price>11.97</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -381312,9 +381312,9 @@ ISO 2548
         <barcode>2880000045670</barcode>
         <vendorCode>000004567</vendorCode>
         <categoryId>c4_30</categoryId>
-        <price>1067.00</price>
+        <price>1120.00</price>
         <vendor>Perfect Sanitary Appliances</vendor>
-        <personal_price>15.24</personal_price>
+        <personal_price>15.51</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -382201,7 +382201,7 @@ ISO 2548
         <barcode>2880000052272</barcode>
         <vendorCode>000005227</vendorCode>
         <categoryId>c4_30</categoryId>
-        <price>2474.00</price>
+        <price>2550.00</price>
         <vendor>TOPAZ</vendor>
         <personal_price>35.32</personal_price>
         <personal_currency>USD</personal_currency>
@@ -391984,7 +391984,7 @@ ISO 2548
         <barcode>2880000122739</barcode>
         <vendorCode>000012273</vendorCode>
         <categoryId>c4_30</categoryId>
-        <price>1236.00</price>
+        <price>1274.00</price>
         <vendor>TOPAZ</vendor>
         <personal_price>17.65</personal_price>
         <personal_currency>USD</personal_currency>
@@ -406433,7 +406433,7 @@ ISO 2548
         <barcode>2880000197645</barcode>
         <vendorCode>000019764</vendorCode>
         <categoryId>c4_30</categoryId>
-        <price>146.00</price>
+        <price>144.00</price>
         <vendor>Globus Lux</vendor>
         <personal_price>1.99</personal_price>
         <personal_currency>USD</personal_currency>
@@ -408893,7 +408893,7 @@ ISO 2548
         <barcode>2880000212270</barcode>
         <vendorCode>000021227</vendorCode>
         <categoryId>c4_30</categoryId>
-        <price>876.00</price>
+        <price>903.00</price>
         <vendor>TOPAZ</vendor>
         <personal_price>12.51</personal_price>
         <personal_currency>USD</personal_currency>
@@ -408920,7 +408920,7 @@ ISO 2548
         <barcode>2880000212287</barcode>
         <vendorCode>000021228</vendorCode>
         <categoryId>c4_30</categoryId>
-        <price>558.00</price>
+        <price>575.00</price>
         <vendor>TOPAZ</vendor>
         <personal_price>7.97</personal_price>
         <personal_currency>USD</personal_currency>
@@ -408947,7 +408947,7 @@ ISO 2548
         <barcode>2880000212294</barcode>
         <vendorCode>000021229</vendorCode>
         <categoryId>c4_30</categoryId>
-        <price>1021.00</price>
+        <price>1053.00</price>
         <vendor>TOPAZ</vendor>
         <personal_price>14.58</personal_price>
         <personal_currency>USD</personal_currency>
@@ -408974,7 +408974,7 @@ ISO 2548
         <barcode>2880000212300</barcode>
         <vendorCode>000021230</vendorCode>
         <categoryId>c4_30</categoryId>
-        <price>852.00</price>
+        <price>878.00</price>
         <vendor>TOPAZ</vendor>
         <personal_price>12.17</personal_price>
         <personal_currency>USD</personal_currency>
@@ -409001,7 +409001,7 @@ ISO 2548
         <barcode>2880000212317</barcode>
         <vendorCode>000021231</vendorCode>
         <categoryId>c4_30</categoryId>
-        <price>852.00</price>
+        <price>878.00</price>
         <vendor>TOPAZ</vendor>
         <personal_price>12.17</personal_price>
         <personal_currency>USD</personal_currency>
@@ -409028,7 +409028,7 @@ ISO 2548
         <barcode>2880000212324</barcode>
         <vendorCode>000021232</vendorCode>
         <categoryId>c4_30</categoryId>
-        <price>726.00</price>
+        <price>748.00</price>
         <vendor>TOPAZ</vendor>
         <personal_price>10.36</personal_price>
         <personal_currency>USD</personal_currency>
@@ -409054,7 +409054,7 @@ ISO 2548
         <barcode>2880000212331</barcode>
         <vendorCode>000021233</vendorCode>
         <categoryId>c4_30</categoryId>
-        <price>1292.00</price>
+        <price>1332.00</price>
         <vendor>TOPAZ</vendor>
         <personal_price>18.45</personal_price>
         <personal_currency>USD</personal_currency>
@@ -409081,7 +409081,7 @@ ISO 2548
         <barcode>2880000212348</barcode>
         <vendorCode>000021234</vendorCode>
         <categoryId>c4_30</categoryId>
-        <price>1605.00</price>
+        <price>1654.00</price>
         <vendor>TOPAZ</vendor>
         <personal_price>22.91</personal_price>
         <personal_currency>USD</personal_currency>
@@ -409108,7 +409108,7 @@ ISO 2548
         <barcode>2880000212362</barcode>
         <vendorCode>000021236</vendorCode>
         <categoryId>c4_30</categoryId>
-        <price>1329.00</price>
+        <price>1370.00</price>
         <vendor>TOPAZ</vendor>
         <personal_price>18.97</personal_price>
         <personal_currency>USD</personal_currency>
@@ -409136,7 +409136,7 @@ ISO 2548
         <barcode>2880000212393</barcode>
         <vendorCode>000021239</vendorCode>
         <categoryId>c4_30</categoryId>
-        <price>1246.00</price>
+        <price>1285.00</price>
         <vendor>TOPAZ</vendor>
         <personal_price>17.79</personal_price>
         <personal_currency>USD</personal_currency>
@@ -409163,7 +409163,7 @@ ISO 2548
         <barcode>2880000212409</barcode>
         <vendorCode>000021240</vendorCode>
         <categoryId>c4_30</categoryId>
-        <price>1257.00</price>
+        <price>1296.00</price>
         <vendor>TOPAZ</vendor>
         <personal_price>17.95</personal_price>
         <personal_currency>USD</personal_currency>
@@ -409297,9 +409297,9 @@ ISO 2548
         <barcode>2880000212461</barcode>
         <vendorCode>000021246</vendorCode>
         <categoryId>c4_30</categoryId>
-        <price>534.00</price>
+        <price>576.00</price>
         <vendor>TOPAZ</vendor>
-        <personal_price>7.62</personal_price>
+        <personal_price>7.98</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -409349,9 +409349,9 @@ ISO 2548
         <barcode>2880000212485</barcode>
         <vendorCode>000021248</vendorCode>
         <categoryId>c4_30</categoryId>
-        <price>802.00</price>
+        <price>856.00</price>
         <vendor>TOPAZ</vendor>
-        <personal_price>11.46</personal_price>
+        <personal_price>11.86</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -409402,9 +409402,9 @@ ISO 2548
         <barcode>2880000212508</barcode>
         <vendorCode>000021250</vendorCode>
         <categoryId>c4_30</categoryId>
-        <price>666.00</price>
+        <price>746.00</price>
         <vendor>TOPAZ</vendor>
-        <personal_price>9.51</personal_price>
+        <personal_price>10.34</personal_price>
         <personal_currency>USD</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
@@ -409532,7 +409532,7 @@ ISO 2548
         <barcode>2880000212553</barcode>
         <vendorCode>000021255</vendorCode>
         <categoryId>c4_30</categoryId>
-        <price>724.00</price>
+        <price>746.00</price>
         <vendor>TOPAZ</vendor>
         <personal_price>10.34</personal_price>
         <personal_currency>USD</personal_currency>
@@ -409560,7 +409560,7 @@ ISO 2548
         <barcode>2880000212591</barcode>
         <vendorCode>000021259</vendorCode>
         <categoryId>c4_30</categoryId>
-        <price>3040.00</price>
+        <price>3134.00</price>
         <vendor>TOPAZ</vendor>
         <personal_price>43.41</personal_price>
         <personal_currency>USD</personal_currency>
@@ -409716,7 +409716,7 @@ ISO 2548
         <barcode>2880000213451</barcode>
         <vendorCode>000021345</vendorCode>
         <categoryId>c4_30</categoryId>
-        <price>1229.00</price>
+        <price>1267.00</price>
         <vendor>TOPAZ</vendor>
         <personal_price>17.55</personal_price>
         <personal_currency>USD</personal_currency>
@@ -411941,7 +411941,7 @@ ISO 2548
         <barcode>2880000225201</barcode>
         <vendorCode>000022520</vendorCode>
         <categoryId>c4_62</categoryId>
-        <price>347.00</price>
+        <price>358.00</price>
         <vendor>TOPAZ</vendor>
         <personal_price>4.95</personal_price>
         <personal_currency>USD</personal_currency>
@@ -411985,7 +411985,7 @@ ISO 2548
         <barcode>2880000225225</barcode>
         <vendorCode>000022522</vendorCode>
         <categoryId>c4_62</categoryId>
-        <price>407.00</price>
+        <price>419.00</price>
         <vendor>TOPAZ</vendor>
         <personal_price>5.81</personal_price>
         <personal_currency>USD</personal_currency>
@@ -457842,8 +457842,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_126</categoryId>
         <price>147.47</price>
-        <amount>30</amount>
-        <quantity_in_stock>30</quantity_in_stock>
+        <amount>29</amount>
+        <quantity_in_stock>29</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/17349/zLN02-01.jpg</picture>
         <vendor>SANTEHPLAST</vendor>
@@ -457877,8 +457877,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_126</categoryId>
         <price>159.57</price>
-        <amount>17</amount>
-        <quantity_in_stock>17</quantity_in_stock>
+        <amount>15</amount>
+        <quantity_in_stock>15</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/17350/zLN03-01.jpg</picture>
         <vendor>SANTEHPLAST</vendor>
@@ -458052,8 +458052,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_124</categoryId>
         <price>193.5</price>
-        <amount>40</amount>
-        <quantity_in_stock>40</quantity_in_stock>
+        <amount>39</amount>
+        <quantity_in_stock>39</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/17441/siffon2.jpeg</picture>
         <vendor>SANTEHPLAST</vendor>
@@ -458158,8 +458158,8 @@ ISO 2548
         <typePrefix />
         <categoryId>c3_115</categoryId>
         <price>77.39</price>
-        <amount>79</amount>
-        <quantity_in_stock>79</quantity_in_stock>
+        <amount>76</amount>
+        <quantity_in_stock>76</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/18956/00G0402.jpg</picture>
         <vendor>SANTEHPLAST</vendor>
@@ -459951,7 +459951,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип гусака" unit="">Поворотный</param>
         <param name="Тип крепления смесителя" unit="">Настенный</param>
         <param name="Покрытие" unit="">Хром</param>
-        <param name="Цвет смесителя" unit="" />
+        <param name="Цвет смесителя" unit="">хром</param>
       </offer>
       <offer id="rs4u37340" selling_type="r" available="true">
         <name>Сифон Перламутр Тюльпан эконом. пластиковый выпуск L800  COS 1/25</name>
@@ -460181,7 +460181,7 @@ AIM - це відомий завод-виробник, що має високи�
         <param name="Тип бойлера" unit="">мокрый тэн</param>
         <param name="Время нагрева, ч" unit="">0,22</param>
         <param name="Объём, л" unit="">10</param>
-        <param name="Габариты (ВхШхГ)" unit="" />
+        <param name="Габариты (ВхШхГ)" unit="">324х324х315</param>
         <param name="Количество тэнов" unit="" />
         <param name="Тип управления" unit="">Механический</param>
         <param name="Толщина изоляционного слоя, мм" unit="" />
@@ -460439,8 +460439,8 @@ AIM - це відомий завод-виробник, що має високи�
         <typePrefix />
         <categoryId>c3_43</categoryId>
         <price>1258</price>
-        <amount>12</amount>
-        <quantity_in_stock>12</quantity_in_stock>
+        <amount>6</amount>
+        <quantity_in_stock>6</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/39023/yyhandle.jpg</picture>
         <vendor>ASCO armatura</vendor>
@@ -461033,8 +461033,8 @@ AIM - це відомий завод-виробник, що має високи�
         <typePrefix />
         <categoryId>c3_126</categoryId>
         <price>730.14</price>
-        <amount>16</amount>
-        <quantity_in_stock>16</quantity_in_stock>
+        <amount>15</amount>
+        <quantity_in_stock>15</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/39265/yyy_syfon_box.jpg</picture>
         <vendor>SANTEHPLAST</vendor>
@@ -461463,7 +461463,7 @@ AIM - це відомий завод-виробник, що має високи�
         <name_ua>Преміум сифон для умивальника з нерж решіткою 70мм та прямою трубою 35шт</name_ua>
         <article>CN-02.02</article>
         <barcode>2000000145969</barcode>
-        <uktzed />
+        <uktzed>3922</uktzed>
         <keywords>сифон для умивальника, сифон для раковини, преміум сифон, сифон з решіткою, сифон з нержавіючою решіткою, зливна решітка 70 мм, сифон з прямою трубою</keywords>
         <currencyId>UAH</currencyId>
         <portal_category_id>13240208</portal_category_id>
@@ -461535,8 +461535,8 @@ AIM - це відомий завод-виробник, що має високи�
         <typePrefix />
         <categoryId>c3_126</categoryId>
         <price>165.26</price>
-        <amount>6</amount>
-        <quantity_in_stock>6</quantity_in_stock>
+        <amount>5</amount>
+        <quantity_in_stock>5</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/39272/CN-02.01.jpg</picture>
         <vendor>SANTEHPLAST</vendor>
@@ -461659,8 +461659,8 @@ AIM - це відомий завод-виробник, що має високи�
         <typePrefix />
         <categoryId>c3_126</categoryId>
         <price>146.79</price>
-        <amount>27</amount>
-        <quantity_in_stock>27</quantity_in_stock>
+        <amount>26</amount>
+        <quantity_in_stock>26</quantity_in_stock>
         <available>true</available>
         <picture>https://rs4u.com.ua/gallery/product/original/39274/CN-00.02.01.jpg</picture>
         <vendor>SANTEHPLAST</vendor>
@@ -461976,7 +461976,7 @@ AIM - це відомий завод-виробник, що має високи�
         <name_ua>Телескопічний сифон «Водяний павук» серія РХ для нержавіючої мийки М-02.PX.03.01</name_ua>
         <article>М-02.PX.03.01</article>
         <barcode />
-        <uktzed />
+        <uktzed>3922</uktzed>
         <picture>https://rs4u.com.ua/gallery/product/original/39301/00M-02.PX.03.01.jpg</picture>
         <keywords>Телескопічний сифон, Евросіфон, євросифон, сантехпласт, сантех пласт, сифон, сифони, для мийки, для мийок, для кухонної мийки, М-02.PX.03.01</keywords>
         <currencyId>UAH</currencyId>
@@ -498432,7 +498432,7 @@ AIM - це відомий завод-виробник, що має високи�
         <barcode>2880000197638</barcode>
         <vendorCode>000019763</vendorCode>
         <categoryId>c4_30</categoryId>
-        <price>146.00</price>
+        <price>144.00</price>
         <vendor>Globus Lux</vendor>
         <personal_price>1.99</personal_price>
         <personal_currency>USD</personal_currency>
@@ -498454,7 +498454,7 @@ AIM - це відомий завод-виробник, що має високи�
         <barcode>2880000197669</barcode>
         <vendorCode>000019766</vendorCode>
         <categoryId>c4_30</categoryId>
-        <price>146.00</price>
+        <price>144.00</price>
         <vendor>Globus Lux</vendor>
         <personal_price>1.99</personal_price>
         <personal_currency>USD</personal_currency>
@@ -498476,7 +498476,7 @@ AIM - це відомий завод-виробник, що має високи�
         <barcode>2880000197683</barcode>
         <vendorCode>000019768</vendorCode>
         <categoryId>c4_30</categoryId>
-        <price>129.00</price>
+        <price>128.00</price>
         <vendor>Globus Lux</vendor>
         <personal_price>1.77</personal_price>
         <personal_currency>USD</personal_currency>
@@ -507255,7 +507255,7 @@ AIM - це відомий завод-виробник, що має високи�
         <barcode>2880000225263</barcode>
         <vendorCode>000022526</vendorCode>
         <categoryId>c4_61</categoryId>
-        <price>773.00</price>
+        <price>800.00</price>
         <vendor>TOPAZ</vendor>
         <personal_price>11.08</personal_price>
         <personal_currency>USD</personal_currency>
@@ -521113,7 +521113,7 @@ AIM - це відомий завод-виробник, що має високи�
         <personal_currency>EUR</personal_currency>
         <stock_quantity>0</stock_quantity>
         <main_stock_quantity>0</main_stock_quantity>
-        <name>Кран кульовий з фільтром ″ARCO Sena″  1″ вн./вн.         152305          (Ручка)</name>
+        <name>Кран кульовий з фільтром ″ARCO Sena″  1″ вн./вн.         752305          (Ручка)</name>
         <description>Кран шаровый полнопроходной ARCO VA30 1/2″ 152203  со спускником (краном Маевського)&lt;br&gt;Для изготовления крана под замуровку  ARCO  используется латунь марки CW 617N. Кран  имеет наружное никелевое покрытие.&lt;br&gt;Краны  ARCO производятся  в Испании  на  основе  новейших технологий, лучших материалов, благодаря чему  является надежными и прочными в процессе их эксплуатации.&lt;br&gt;Назначение крана:&lt;br&gt;Кран шаровый полнопроходной ARCO VA30 1/2″ 152203 совмещает в цельном корпусе запорный кран высокого качества и кран маевского (он же спускник воздуха или кран зимний). &lt;br&gt;Предназначен для работы в различных средах: вода, не агрессивные жидкости, пар, сжатый воздух, газ.&lt;br&gt;Тип соединения, резьба – внутренняя /внутренняя &lt;br&gt;Диаметр – 1/2″&lt;br&gt;&lt;br&gt;Продукция бренда  ARCO отлично зарекомендовала себя на рынке Украины как изделия, отвечающие европейским стандартам качества. &lt;br&gt;Никелированный   корпус  крана  значительно увеличивает срок эксплуатации.&lt;br&gt;Особенность кранов   ARCO  заключается в удобстве эксплуатации - они не требуют ухода. Кран характеризуется простотой и удобством монтажа на трубопровод, надёжностью и длительным сроком эксплуатации.&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;•-Резьба: внутренняя - внутренняя&lt;br&gt;•-Диаметр: 1/2″  (Dn 15)&lt;br&gt;•-Максимальное давление: 30 bar&lt;br&gt;•-Полнопроходной&lt;br&gt;•-Материал корпуса и шара: высококачественная сантехническая латунь CW617N&lt;br&gt;•-Диапазон температур: -20°С .... +120°С&lt;br&gt;•-Класс герметичности: ″А″&lt;br&gt;•-Алюминиевая бабочка&lt;br&gt;-Нормативный срок службы - 25 лет &lt;br&gt;-Минимальный ресурс - 25000 циклов&lt;br&gt;&lt;br&gt;Конструкция крана - шаровый, что подразумевает два рабочих положения: открыт / закрыт. &lt;br&gt;Не допускается использование как регулирующего крана. &lt;br&gt;При не полном закрытии / открытии происходит повышенный износ латунного шара вплоть до выхода из строя. &lt;br&gt;Преимущества:&lt;br&gt;-Корпус шарового крана  ARCO изготовлен из сантехнической горячепрессованной  латуни CW617N покрытой никелем, устойчивой к слабощелочной и слабокислотной среде.&lt;br&gt;-Никелированный  корпус  значительно увеличивает срок эксплуатации.&lt;br&gt;-Незначительное изнашивание при активных амортизационных действиях.&lt;br&gt;-Быстрое, легкое и надежное открытие и перекрытие воды, легкое управление.&lt;br&gt;-Латунные штоки и шаровые затворы, обработаны методом полировки, что избавляет от прилипания и закипания инородных частиц на деталях запорной арматуры.&lt;br&gt;-Обеспечивает надёжное функционирование системы различных видов водоснабжения и на подаче и обратной линии водяного радиаторного отопления.&lt;br&gt;-Полное отсутствие засорений и образование застойных пробок.&lt;br&gt;-Малые гидравлические потери,  повышенная герметичность.&lt;br&gt;-Прочность и длительная эксплуатационная пригодность,  низкий уровень шума.&lt;br&gt;-Оптимальное соотношение качество - цена.</description>
         <param name="Страна происхождения">Испания</param>
         <param name="Страна регистрации бренда">Испания</param>
